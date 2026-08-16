@@ -50,7 +50,7 @@ class FixtureImportTests(unittest.TestCase):
         ingestion_service.assert_not_called()
         rendered = json.loads(output.getvalue())
         self.assertEqual(rendered["mode"], "dry_run")
-        self.assertEqual(rendered["records"][0]["resolved_source"]["natural_key"], "Lowe's")
+        self.assertEqual(rendered["records"][0]["source_name"], "Lowe's")
 
     def test_write_flag_is_blocked_when_environment_gate_is_false(self) -> None:
         with (

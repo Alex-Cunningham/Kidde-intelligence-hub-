@@ -33,7 +33,13 @@ class ProductIngestionService:
         self.connection_factory = AzureSqlConnectionFactory(settings)
         self.repository = repository or HubRepository()
 
-    def ingest(self, collector: CollectionRunSource, products: list[NormalizedProduct]) -> IngestionSummary:
+    def ingest(
+        self,
+        collector: CollectionRunSource,
+        products: list[NormalizedProduct],
+        rejected_records: int = 0,
+        rejection_errors: list[str] | None = None,
+    ) -> IngestionSummary:
         with self.connection_factory.connect() as connection:
             cursor = connection.cursor()
             source_id = self.repository.resolve_source(cursor, collector.source_name)
@@ -43,7 +49,14 @@ class ProductIngestionService:
             )
             connection.commit()
             return self._ingest_started_run(
-                connection, cursor, products, brand_id, source_id, run_id
+                connection,
+                cursor,
+                products,
+                brand_id,
+                source_id,
+                run_id,
+                rejected_records,
+                rejection_errors,
             )
 
     def collect_and_ingest(
@@ -79,13 +92,22 @@ class ProductIngestionService:
         brand_id: int,
         source_id: int,
         run_id: int,
+        rejected_records: int = 0,
+        rejection_errors: list[str] | None = None,
     ) -> IngestionSummary:
-        processed = succeeded = failed = 0
-        errors: list[str] = []
+        processed = failed = rejected_records
+        succeeded = 0
+        errors: list[str] = list(rejection_errors or [])
 
         for product in products:
             processed += 1
             try:
+                if _is_test_fixture(product):
+                    failed += 1
+                    errors.append(
+                        f"{product.source_product_id or product.canonical_url}: test-only fixture blocked"
+                    )
+                    continue
                 if product.requires_manual_review:
                     self.repository.queue_manual_review(
                         cursor, product, product.review_reason or "Uncertain product mapping"
@@ -120,3 +142,8 @@ class ProductIngestionService:
         )
         connection.commit()
         return IngestionSummary(run_id, processed, succeeded, failed, status)
+
+
+def _is_test_fixture(product: NormalizedProduct) -> bool:
+    metadata = product.raw_metadata.get("fixture_metadata", {})
+    return isinstance(metadata, dict) and metadata.get("test_only") is True

@@ -1,0 +1,100 @@
+[
+  {
+    "title": "First Alert Battery-operated Carbon Monoxide Detector with 10-Year Battery",
+    "product_url": "https://www.lowes.com/pd/First-Alert-Carbon-Monoxide-Detector/1000456461",
+    "brand": "First Alert",
+    "model_number": "1039752-CO710-6",
+    "manufacturer_sku": "1039752-CO710-6",
+    "gtin": null,
+    "lowes_item_id": "986244",
+    "lowes_model_id": "1039752-CO710-6",
+    "category": "Carbon Monoxide Detectors",
+    "price": "52.98",
+    "original_price": null,
+    "currency_code": "USD",
+    "rating": "4.7",
+    "review_count": 239,
+    "availability": "unknown",
+    "image_url": null,
+    "description": "Battery-operated carbon monoxide alarm with a 10-year battery and digital display.",
+    "specifications": {
+      "Battery Life": "10 years",
+      "Alarm Sound Level": "85 dB",
+      "Sensor Type": "Electrochemical"
+    },
+    "features": [
+      "10-year built-in battery",
+      "Digital display",
+      "Tested to meet UL standards"
+    ],
+    "collected_timestamp": "2026-08-15T20:00:00Z",
+    "fixture_metadata": {
+      "test_only": false,
+      "label": "reviewed-production-capable",
+      "notes": "Existing verified fixture copied into the batch format."
+    }
+  },
+  {
+    "title": "SAMPLE PLACEHOLDER First Alert Smoke Alarm",
+    "product_url": "https://www.lowes.com/pd/SAMPLE-PLACEHOLDER-Smoke-Alarm/TEST-FIXTURE-001",
+    "brand": "First Alert",
+    "model_number": "SAMPLE-SMOKE-001",
+    "manufacturer_sku": "SAMPLE-SMOKE-001",
+    "lowes_item_id": "TEST-FIXTURE-001",
+    "category": "Smoke Alarms",
+    "price": "0.01",
+    "rating": "1.0",
+    "review_count": 0,
+    "availability": "unknown",
+    "specifications": {"Fixture Status": "Synthetic placeholder; not collected"},
+    "features": ["SAMPLE DATA ONLY"],
+    "collected_timestamp": "2026-08-15T20:01:00Z",
+    "fixture_metadata": {
+      "test_only": true,
+      "label": "SAMPLE-PLACEHOLDER-001",
+      "notes": "Synthetic format demonstration. Values are not real-world product facts."
+    }
+  },
+  {
+    "title": "SAMPLE PLACEHOLDER First Alert Combination Alarm",
+    "product_url": "https://www.lowes.com/pd/SAMPLE-PLACEHOLDER-Combination-Alarm/TEST-FIXTURE-002",
+    "brand": "First Alert",
+    "model_number": "SAMPLE-COMBO-002",
+    "manufacturer_sku": "SAMPLE-COMBO-002",
+    "lowes_item_id": "TEST-FIXTURE-002",
+    "category": "Combination Smoke and Carbon Monoxide Alarms",
+    "price": null,
+    "rating": null,
+    "review_count": null,
+    "availability": "unknown",
+    "specifications": {"Fixture Status": "Synthetic placeholder; not collected"},
+    "features": ["SAMPLE DATA ONLY"],
+    "collected_timestamp": "2026-08-15T20:02:00Z",
+    "fixture_metadata": {
+      "test_only": true,
+      "label": "SAMPLE-PLACEHOLDER-002",
+      "notes": "Synthetic format demonstration. Values are not real-world product facts."
+    }
+  },
+  {
+    "title": "SAMPLE PLACEHOLDER First Alert Fire Extinguisher",
+    "product_url": "https://www.lowes.com/pd/SAMPLE-PLACEHOLDER-Fire-Extinguisher/TEST-FIXTURE-003",
+    "brand": "First Alert",
+    "model_number": "SAMPLE-EXT-003",
+    "manufacturer_sku": "SAMPLE-EXT-003",
+    "lowes_item_id": "TEST-FIXTURE-003",
+    "category": "Fire Extinguishers",
+    "price": null,
+    "rating": null,
+    "review_count": null,
+    "availability": "unknown",
+    "specifications": {"Fixture Status": "Synthetic placeholder; not collected"},
+    "features": ["SAMPLE DATA ONLY"],
+    "collected_timestamp": "2026-08-15T20:03:00Z",
+    "fixture_metadata": {
+      "test_only": true,
+      "label": "SAMPLE-PLACEHOLDER-003",
+      "notes": "Synthetic format demonstration. Values are not real-world product facts."
+    }
+  }
+]

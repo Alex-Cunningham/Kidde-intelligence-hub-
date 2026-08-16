@@ -14,8 +14,12 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from config.settings import Settings  # noqa: E402
 from src.database.ingestion import ProductIngestionService  # noqa: E402
-from src.processing.fixture_loader import FixtureLoadError, load_product_fixture  # noqa: E402
-from src.processing.ingestion_preview import build_ingestion_preview  # noqa: E402
+from src.processing.fixture_loader import (  # noqa: E402
+    FixtureLoadError,
+    FixtureRecordRejection,
+    load_product_fixture_batch,
+)
+from src.processing.ingestion_preview import build_batch_ingestion_preview  # noqa: E402
 from src.processing.normalization import normalize_product  # noqa: E402
 
 
@@ -47,16 +51,22 @@ def main(argv: list[str] | None = None) -> int:
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
     )
     try:
-        collected = load_product_fixture(args.file)
-        normalized = [normalize_product(product) for product in collected]
+        loaded = load_product_fixture_batch(args.file)
     except FixtureLoadError as exc:
         logging.error("Fixture import stopped safely: %s", exc)
         return 2
 
-    preview = {
-        "mode": "azure_write" if args.write_db else "dry_run",
-        "records": [build_ingestion_preview(product) for product in normalized],
-    }
+    normalized = []
+    rejections = list(loaded.rejected_records)
+    for product in loaded.products:
+        record_index = int(product.raw_metadata.get("fixture_record_index", 0))
+        try:
+            normalized.append(normalize_product(product))
+        except Exception as exc:
+            rejections.append(FixtureRecordRejection(record_index, f"normalization failed: {exc}"))
+
+    preview = build_batch_ingestion_preview(normalized, loaded.input_records, rejections)
+    preview["mode"] = "azure_write" if args.write_db else "dry_run"
     print(json.dumps(preview, ensure_ascii=False, indent=2))
 
     if not args.write_db:
@@ -70,7 +80,14 @@ def main(argv: list[str] | None = None) -> int:
         )
         return 3
     try:
-        summary = ProductIngestionService(settings).ingest(FixtureRunSource(), normalized)
+        summary = ProductIngestionService(settings).ingest(
+            FixtureRunSource(),
+            normalized,
+            rejected_records=len(rejections),
+            rejection_errors=[
+                f"fixture record {item.record_index}: {item.error}" for item in rejections
+            ],
+        )
     except Exception as exc:
         logging.error("Fixture ingestion failed: %s", exc)
         return 1

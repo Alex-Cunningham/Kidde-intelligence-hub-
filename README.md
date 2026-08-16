@@ -13,7 +13,21 @@ python scripts/import_product_fixture.py \
   --file data/manual/lowes_first_alert_sample.json
 ```
 
-The fixture loader emits the same `CollectedProduct` model as the live collector. It then uses the same normalization, observation deduplication, collection-run tracking, repository, and Azure SQL ingestion service. The preview labels the exact canonical product, SKU, listing, observations, specifications, and manual-review decision that would flow to the repository.
+The same command accepts a JSON array and reports isolated validation failures,
+within-batch identity matches, and append/suppress decisions without contacting Azure SQL:
+
+```bash
+python scripts/import_product_fixture.py \
+  --file data/manual/lowes_first_alert_batch.json
+```
+
+The sample batch contains the verified production-capable record plus explicitly
+synthetic examples marked `fixture_metadata.test_only=true`. The ingestion service
+rejects test-only records before any product, SKU, listing, observation, or manual-review
+write. Malformed records are accounted for as failures in the one collection run used
+for an approved batch write; valid records retain per-record transaction boundaries.
+
+The fixture loader emits the same `CollectedProduct` model as the live collector. It then uses the same normalization, observation deduplication, collection-run tracking, repository, and Azure SQL ingestion service. The database-free batch preview summarizes product, SKU, listing, observation, and manual-review decisions using identities found in the input; it explicitly does not claim knowledge of current Azure rows.
 
 Copy `.env.example` to `.env` and fill in only local, uncommitted configuration. Microsoft Entra access-token authentication and ODBC Driver 18 are the defaults.
 
@@ -56,6 +70,13 @@ A reviewed manual fixture can later be written through the same ingestion servic
 ALLOW_AZURE_SQL_WRITES=true python scripts/import_product_fixture.py \
   --file data/manual/lowes_first_alert_sample.json \
   --write-db
+```
+
+Run the read-only Azure SQL integrity report separately (it executes only `SELECT`
+statements and rolls back the connection):
+
+```bash
+python scripts/validate_ingestion_batch.py
 ```
 
 ## Ingestion flow
