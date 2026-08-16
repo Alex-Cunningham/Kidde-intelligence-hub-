@@ -1,0 +1,30 @@
+{
+  "title": "First Alert Battery-operated Carbon Monoxide Detector with 10-Year Battery",
+  "product_url": "https://www.lowes.com/pd/First-Alert-Carbon-Monoxide-Detector/1000456461",
+  "brand": "First Alert",
+  "model_number": "1039752-CO710-6",
+  "manufacturer_sku": "1039752-CO710-6",
+  "gtin": null,
+  "lowes_item_id": "986244",
+  "lowes_model_id": "1039752-CO710-6",
+  "category": "Carbon Monoxide Detectors",
+  "price": "52.98",
+  "original_price": null,
+  "currency_code": "USD",
+  "rating": "4.7",
+  "review_count": 239,
+  "availability": "unknown",
+  "image_url": null,
+  "description": "Battery-operated carbon monoxide alarm with a 10-year battery and digital display.",
+  "specifications": {
+    "Battery Life": "10 years",
+    "Alarm Sound Level": "85 dB",
+    "Sensor Type": "Electrochemical"
+  },
+  "features": [
+    "10-year built-in battery",
+    "Digital display",
+    "Tested to meet UL standards"
+  ],
+  "collected_timestamp": "2026-08-15T20:00:00Z"
+}

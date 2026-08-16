@@ -1,0 +1,8 @@
+# Add one public Lowe's product URL per line. Only strict /pd/<name>/<numeric-id>
+# URLs on lowes.com or www.lowes.com are accepted. Query strings and fragments
+# are removed during normalization. Blank lines and comments are ignored.
+#
+# Example shape (replace with a reviewed public First Alert product URL):
+# https://www.lowes.com/pd/product-name/123456789
+
+https://www.lowes.com/pd/First-Alert-Carbon-Monoxide-Detector/1000456461
