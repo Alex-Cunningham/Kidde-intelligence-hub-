@@ -1,10 +1,49 @@
 # Kidde Product & Competitive Intelligence Hub
 
-This repository currently implements the first ingestion vertical slice: public First Alert product listings from Lowe's into the Azure SQL schema created by migrations `001`–`004`.
+This repository implements manufacturer-side Kidde catalog collection and the proven First Alert/Lowe's ingestion vertical slice into the Azure SQL schema created by migrations `001`–`004`.
 
 ## Safety and scope
 
 The default command is a dry run. It collects public pages, normalizes and validates records, and prints JSON. It does not connect to Azure SQL. Database writes require both the `--write-db` argument and `ALLOW_AZURE_SQL_WRITES=true` in the local `.env` file. No credentials, cookies, CAPTCHA handling, or anti-bot circumvention are used.
+
+## Kidde manufacturer catalog
+
+Kidde.com is the authoritative manufacturer-side source. The collector prefers
+public category pages, then the public sitemap, with optional Agent Reach/Exa
+discovery and a reviewed URL-file mode. Product pages are requested sequentially
+with a configurable delay. Schema.org `Product` JSON-LD and Kidde's structured
+page payload supply model IDs, categories, images, lifecycle markers,
+specifications, features, product lines, and support resources. Playwright is an
+opt-in fallback only when a normal public response cannot be parsed; access
+challenges stop collection without invoking the fallback.
+
+```bash
+python scripts/collect_kidde_products.py \
+  --max-products 10 \
+  --output tmp/kidde_products.json
+
+python scripts/collect_kidde_products.py \
+  --url-file config/kidde_product_urls.txt \
+  --max-products 10 \
+  --output tmp/kidde_products.json
+```
+
+Family membership is confirmed only from the explicit structured Kidde product
+line. Exact `DETECT` or `Iris` values map to seeded `Iris / Detect`; the other
+seeded names map only from their exact explicit values. Missing product-line data
+stays unmapped. Unknown, multiple, low-confidence, or database-conflicting family
+signals route to manual review. Discontinued status does not imply `Legacy`.
+
+After reviewing the exact dry-run snapshot, the same file can be replayed through
+the existing ingestion service with both write gates:
+
+```bash
+ALLOW_AZURE_SQL_WRITES=true python scripts/collect_kidde_products.py \
+  --input-file tmp/kidde_products.json \
+  --write-db
+```
+
+No manufacturer price or review observations are collected in this stage.
 
 When Lowe's public pages are inaccessible, a reviewed local fixture can prove the same downstream path without any HTTP request:
 

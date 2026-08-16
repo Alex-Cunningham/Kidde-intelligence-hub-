@@ -43,7 +43,7 @@ class ProductIngestionService:
         with self.connection_factory.connect() as connection:
             cursor = connection.cursor()
             source_id = self.repository.resolve_source(cursor, collector.source_name)
-            brand_id = self.repository.resolve_brand(cursor, "First Alert")
+            brand_id = self.repository.resolve_brand(cursor, collector.brand_name)
             run_id = self.repository.start_run(
                 cursor, source_id, collector.collector_name, collector.collector_version
             )
@@ -66,7 +66,7 @@ class ProductIngestionService:
         with self.connection_factory.connect() as connection:
             cursor = connection.cursor()
             source_id = self.repository.resolve_source(cursor, collector.source_name)
-            brand_id = self.repository.resolve_brand(cursor, "First Alert")
+            brand_id = self.repository.resolve_brand(cursor, collector.brand_name)
             run_id = self.repository.start_run(
                 cursor, source_id, collector.collector_name, collector.collector_version
             )
@@ -74,7 +74,9 @@ class ProductIngestionService:
             try:
                 products = [normalize_product(item) for item in collector.collect(max_products=max_products)]
                 if not products:
-                    raise RuntimeError("Collection produced no valid First Alert products")
+                    raise RuntimeError(
+                        f"Collection produced no valid {collector.brand_name} products"
+                    )
             except Exception as exc:
                 connection.rollback()
                 self.repository.complete_run(cursor, run_id, "failed", 0, 0, 0, str(exc)[:8000])
@@ -108,14 +110,25 @@ class ProductIngestionService:
                         f"{product.source_product_id or product.canonical_url}: test-only fixture blocked"
                     )
                     continue
-                if product.requires_manual_review:
+                family_review_only = _is_family_mapping_only_review(product)
+                if product.requires_manual_review and not family_review_only:
                     self.repository.queue_manual_review(
                         cursor, product, product.review_reason or "Uncertain product mapping"
                     )
                     connection.commit()
                     failed += 1
                     continue
-                self.repository.ingest_product(cursor, product, brand_id, source_id, run_id)
+                listing_id = self.repository.ingest_product(
+                    cursor, product, brand_id, source_id, run_id
+                )
+                if family_review_only:
+                    self.repository.queue_manual_review(
+                        cursor,
+                        product,
+                        product.family_mapping_review_reason
+                        or "Unresolved product-family mapping",
+                        listing_id=listing_id,
+                    )
                 connection.commit()
                 succeeded += 1
             except MappingConflictError as exc:
@@ -128,7 +141,9 @@ class ProductIngestionService:
                 connection.rollback()
                 failed += 1
                 errors.append(f"{product.source_product_id or product.canonical_url}: {exc}")
-                LOGGER.exception("Failed to ingest Lowe's product %s", product.canonical_url)
+                LOGGER.exception(
+                    "Failed to ingest %s product %s", product.source_name, product.canonical_url
+                )
 
         status = "succeeded" if failed == 0 else "partial" if succeeded else "failed"
         self.repository.complete_run(
@@ -147,3 +162,14 @@ class ProductIngestionService:
 def _is_test_fixture(product: NormalizedProduct) -> bool:
     metadata = product.raw_metadata.get("fixture_metadata", {})
     return isinstance(metadata, dict) and metadata.get("test_only") is True
+
+
+def _is_family_mapping_only_review(product: NormalizedProduct) -> bool:
+    """Allow valid product facts through when only family assignment needs review."""
+    reason = product.family_mapping_review_reason
+    return bool(
+        product.requires_manual_review
+        and reason
+        and product.product_family_name is None
+        and product.review_reason == reason
+    )

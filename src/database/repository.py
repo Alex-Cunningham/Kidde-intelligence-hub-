@@ -28,12 +28,14 @@ class HubRepository:
         rows = cursor.execute(
             """
             SELECT source_id FROM dbo.data_sources
-            WHERE source_name = ? AND source_type = 'retailer' AND is_active = 1 AND is_approved = 1
+            WHERE source_name = ? AND is_active = 1 AND is_approved = 1
             """,
             source_name,
         ).fetchall()
         if len(rows) != 1:
-            raise LookupError(f"Expected one approved active retailer source named {source_name!r}; found {len(rows)}")
+            raise LookupError(
+                f"Expected one approved active source named {source_name!r}; found {len(rows)}"
+            )
         return int(rows[0][0])
 
     def resolve_category(self, cursor: pyodbc.Cursor, category_name: str) -> int:
@@ -94,14 +96,16 @@ class HubRepository:
         brand_id: int,
         source_id: int,
         run_id: int,
-    ) -> None:
+    ) -> int:
         category_id = self.resolve_category(cursor, product.category_name)
         listing_match = self._find_listing(cursor, source_id, product.source_product_id, product.canonical_url)
         if listing_match:
             product_id = int(listing_match[1])
             existing_brand_id = int(listing_match[2])
             if existing_brand_id != brand_id:
-                raise MappingConflictError("Existing Lowe's listing belongs to a different brand")
+                raise MappingConflictError(
+                    f"Existing {product.source_name} listing belongs to a different brand"
+                )
         else:
             product_id = self._resolve_product(cursor, product, brand_id)
             if product_id is None:
@@ -111,13 +115,18 @@ class HubRepository:
         sku_id = self._upsert_sku(cursor, product_id, product)
         listing_id = self._upsert_listing(cursor, product_id, source_id, product, listing_match)
         if sku_id is not None:
-            self._upsert_listing_sku(cursor, listing_id, sku_id, product_id, source_id, run_id)
+            self._upsert_listing_sku(
+                cursor, listing_id, sku_id, product_id, source_id, run_id, product
+            )
+        if product.product_family_name:
+            self._upsert_family_membership(cursor, product_id, brand_id, source_id, product)
         self._append_price_if_changed(cursor, listing_id, product, run_id)
         self._append_rating_if_changed(cursor, listing_id, product, run_id)
         for specification in product.specifications:
             self._append_specification_if_changed(
                 cursor, product_id, category_id, source_id, listing_id, run_id, product, specification
             )
+        return listing_id
 
     def queue_manual_review(
         self,
@@ -127,34 +136,58 @@ class HubRepository:
         listing_id: int | None = None,
     ) -> None:
         reference = product.source_product_id or product.canonical_url
+        entity_type = _review_entity_type(product)
         existing = cursor.execute(
             """
             SELECT TOP (1) manual_review_queue_id
             FROM dbo.manual_review_queue WITH (UPDLOCK, HOLDLOCK)
-            WHERE queue_type = 'product_mapping' AND queue_status IN ('new', 'assigned')
-              AND entity_type = 'lowes_product' AND entity_reference = ?
+            WHERE queue_type = 'product_mapping'
+              AND entity_type = ? AND entity_reference = ?
+            ORDER BY CASE WHEN queue_status IN ('new', 'assigned') THEN 0 ELSE 1 END,
+                     manual_review_queue_id DESC
             """,
+            entity_type,
             reference,
         ).fetchone()
-        if existing:
-            return
         notes = json.dumps(
             {
+                "brand_name": product.brand_name,
+                "product_name": product.canonical_product_name,
                 "title": product.title,
                 "url": product.canonical_url,
+                "source_product_id": product.source_product_id,
                 "model_number": product.normalized_model_number,
                 "manufacturer_sku": product.normalized_manufacturer_sku,
                 "gtin": product.gtin,
+                "manufacturer_product_line": _manufacturer_product_line(product),
+                "product_family_name": product.product_family_name,
+                "product_family_evidence": product.product_family_evidence,
+                "family_mapping_reason": product.family_mapping_review_reason,
             },
             ensure_ascii=False,
         )
+        if existing:
+            cursor.execute(
+                """
+                UPDATE dbo.manual_review_queue
+                SET listing_id = COALESCE(listing_id, ?), reason = ?, notes = ?,
+                    updated_at = SYSUTCDATETIME()
+                WHERE manual_review_queue_id = ?
+                """,
+                listing_id,
+                reason[:2000],
+                notes,
+                int(existing[0]),
+            )
+            return
         cursor.execute(
             """
             INSERT INTO dbo.manual_review_queue
                 (queue_type, listing_id, entity_type, entity_reference, reason, priority, notes)
-            VALUES ('product_mapping', ?, 'lowes_product', ?, ?, 3, ?)
+            VALUES ('product_mapping', ?, ?, ?, ?, 3, ?)
             """,
             listing_id,
+            entity_type,
             reference,
             reason[:2000],
             notes,
@@ -179,7 +212,9 @@ class HubRepository:
         ).fetchall()
         identities = {(int(row[0]), int(row[1]), int(row[2])) for row in rows}
         if len(identities) > 1:
-            raise MappingConflictError("Lowe's item ID and URL resolve to different existing listings")
+            raise MappingConflictError(
+                "Source product ID and URL resolve to different existing listings"
+            )
         return next(iter(identities)) if identities else None
 
     def _resolve_product(self, cursor: pyodbc.Cursor, product: NormalizedProduct, brand_id: int) -> int | None:
@@ -243,7 +278,7 @@ class HubRepository:
             INSERT INTO dbo.products
                 (brand_id, category_id, product_name, model_number, description, product_url,
                  image_url, lifecycle_status)
-            VALUES (?, ?, ?, ?, ?, ?, ?, 'unknown');
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?);
             SELECT CAST(SCOPE_IDENTITY() AS BIGINT);
             """,
             brand_id,
@@ -253,6 +288,7 @@ class HubRepository:
             product.description,
             product.canonical_url,
             str(product.image_url) if product.image_url else None,
+            _product_lifecycle(product),
         ).fetchone()
         return int(row[0])
 
@@ -262,14 +298,22 @@ class HubRepository:
             UPDATE dbo.products
             SET model_number = COALESCE(model_number, ?), description = COALESCE(description, ?),
                 product_url = COALESCE(product_url, ?), image_url = COALESCE(image_url, ?),
+                lifecycle_status = CASE
+                    WHEN lifecycle_status = 'unknown' AND ? <> 'unknown' THEN ?
+                    ELSE lifecycle_status END,
                 updated_at = CASE WHEN model_number IS NULL OR description IS NULL OR
-                    product_url IS NULL OR image_url IS NULL THEN SYSUTCDATETIME() ELSE updated_at END
+                    product_url IS NULL OR image_url IS NULL OR
+                    (lifecycle_status = 'unknown' AND ? <> 'unknown')
+                    THEN SYSUTCDATETIME() ELSE updated_at END
             WHERE product_id = ?
             """,
             _core_model_number(product.normalized_model_number),
             product.description,
             product.canonical_url,
             str(product.image_url) if product.image_url else None,
+            _product_lifecycle(product),
+            _product_lifecycle(product),
+            _product_lifecycle(product),
             product_id,
         )
 
@@ -303,12 +347,19 @@ class HubRepository:
                 UPDATE dbo.product_skus
                 SET model_number = COALESCE(model_number, ?),
                     manufacturer_sku = COALESCE(manufacturer_sku, ?), gtin = COALESCE(gtin, ?),
+                    lifecycle_status = CASE
+                        WHEN lifecycle_status = 'unknown' AND ? <> 'unknown' THEN ?
+                        ELSE lifecycle_status END,
+                    is_currently_sold = COALESCE(is_currently_sold, ?),
                     updated_at = SYSUTCDATETIME()
                 WHERE product_sku_id = ?
                 """,
                 product.normalized_model_number,
                 product.normalized_manufacturer_sku,
                 product.gtin,
+                _sku_lifecycle(product),
+                _sku_lifecycle(product),
+                _currently_sold(product),
                 sku_id,
             )
             return sku_id
@@ -317,14 +368,15 @@ class HubRepository:
             SET NOCOUNT ON;
             INSERT INTO dbo.product_skus
                 (product_id, model_number, manufacturer_sku, gtin, lifecycle_status, is_currently_sold)
-            VALUES (?, ?, ?, ?, 'unknown', ?);
+            VALUES (?, ?, ?, ?, ?, ?);
             SELECT CAST(SCOPE_IDENTITY() AS BIGINT);
             """,
             product_id,
             product.normalized_model_number,
             product.normalized_manufacturer_sku,
             product.gtin,
-            0 if product.availability_status.value == "discontinued" else None,
+            _sku_lifecycle(product),
+            _currently_sold(product),
         ).fetchone()
         return int(row[0])
 
@@ -378,7 +430,14 @@ class HubRepository:
         return int(row[0])
 
     def _upsert_listing_sku(
-        self, cursor: pyodbc.Cursor, listing_id: int, sku_id: int, product_id: int, source_id: int, run_id: int
+        self,
+        cursor: pyodbc.Cursor,
+        listing_id: int,
+        sku_id: int,
+        product_id: int,
+        source_id: int,
+        run_id: int,
+        product: NormalizedProduct,
     ) -> None:
         cursor.execute(
             """
@@ -390,7 +449,7 @@ class HubRepository:
                 (listing_id, product_sku_id, product_id, source_id, is_primary, mapping_status,
                  confidence_score, collection_run_id, mapping_notes, mapped_by)
             VALUES (?, ?, ?, ?, 1, 'confirmed', 1.0000, ?,
-                    'Exact retailer-published manufacturer identifier', 'lowes_first_alert');
+                    'Exact source-published manufacturer identifier', ?);
             """,
             listing_id,
             sku_id,
@@ -399,6 +458,89 @@ class HubRepository:
             product_id,
             source_id,
             run_id,
+            _mapped_by(product),
+        )
+
+    def _upsert_family_membership(
+        self,
+        cursor: pyodbc.Cursor,
+        product_id: int,
+        brand_id: int,
+        source_id: int,
+        product: NormalizedProduct,
+    ) -> None:
+        family_rows = cursor.execute(
+            """
+            SELECT product_family_id FROM dbo.product_families WITH (UPDLOCK, HOLDLOCK)
+            WHERE brand_id = ? AND family_name = ?
+            """,
+            brand_id,
+            product.product_family_name,
+        ).fetchall()
+        if len(family_rows) != 1:
+            raise MappingConflictError(
+                f"Expected one seeded family named {product.product_family_name!r}; found {len(family_rows)}"
+            )
+        family_id = int(family_rows[0][0])
+        primary_rows = cursor.execute(
+            """
+            SELECT pfm.product_family_membership_id, pfm.product_family_id, pf.family_name,
+                   pfm.membership_type, pfm.mapping_status
+            FROM dbo.product_family_memberships AS pfm WITH (UPDLOCK, HOLDLOCK)
+            INNER JOIN dbo.product_families AS pf
+                ON pf.product_family_id = pfm.product_family_id
+            WHERE pfm.product_id = ?
+            """,
+            product_id,
+        ).fetchall()
+        conflicting = [
+            row
+            for row in primary_rows
+            if int(row[1]) != family_id
+            and str(row[3]) == "primary"
+            and str(row[4]) in {"candidate", "confirmed", "needs_review"}
+        ]
+        if conflicting:
+            names = ", ".join(str(row[2]) for row in conflicting)
+            raise MappingConflictError(
+                f"Explicit family {product.product_family_name!r} conflicts with primary family {names}"
+            )
+        existing = next((row for row in primary_rows if int(row[1]) == family_id), None)
+        if existing:
+            if str(existing[4]) == "rejected":
+                raise MappingConflictError(
+                    f"Explicit family {product.product_family_name!r} was previously rejected"
+                )
+            cursor.execute(
+                """
+                UPDATE dbo.product_family_memberships
+                SET membership_type = 'primary', mapping_status = 'confirmed', confidence_score = ?,
+                    provenance_source_id = ?, provenance_url = ?, mapping_notes = ?, mapped_by = ?,
+                    updated_at = SYSUTCDATETIME()
+                WHERE product_family_membership_id = ?
+                """,
+                product.product_family_confidence,
+                source_id,
+                product.canonical_url,
+                product.product_family_evidence,
+                _mapped_by(product),
+                int(existing[0]),
+            )
+            return
+        cursor.execute(
+            """
+            INSERT INTO dbo.product_family_memberships
+                (product_id, product_family_id, membership_type, mapping_status,
+                 confidence_score, mapping_notes, provenance_source_id, provenance_url, mapped_by)
+            VALUES (?, ?, 'primary', 'confirmed', ?, ?, ?, ?, ?)
+            """,
+            product_id,
+            family_id,
+            product.product_family_confidence,
+            product.product_family_evidence,
+            source_id,
+            product.canonical_url,
+            _mapped_by(product),
         )
 
     def _append_price_if_changed(
@@ -598,6 +740,57 @@ class HubRepository:
 def _core_model_number(value: str | None) -> str | None:
     """Migration 001 allows 200 chars; migration 003 SKU models allow 300."""
     return value if value is not None and len(value) <= 200 else None
+
+
+def _review_entity_type(product: NormalizedProduct) -> str:
+    return "kidde_product" if product.source_name.casefold() == "kidde.com" else "lowes_product"
+
+
+def _manufacturer_product_line(product: NormalizedProduct) -> str | list[str] | None:
+    value = product.raw_metadata.get("manufacturer_product_line")
+    if isinstance(value, str) and value.strip():
+        return value.strip()
+    if isinstance(value, list):
+        cleaned = [str(item).strip() for item in value if str(item).strip()]
+        if cleaned:
+            return cleaned
+    reason = product.family_mapping_review_reason or ""
+    for prefix in (
+        "unrecognized explicit Kidde product line: ",
+        "ambiguous explicit Kidde product lines: ",
+    ):
+        if reason.startswith(prefix):
+            return reason.removeprefix(prefix).strip() or None
+    return None
+
+
+def _mapped_by(product: NormalizedProduct) -> str:
+    return (
+        "kidde_product_collector"
+        if product.source_name.casefold() == "kidde.com"
+        else "lowes_first_alert"
+    )
+
+
+def _product_lifecycle(product: NormalizedProduct) -> str:
+    if (
+        product.lifecycle_status.value == "discontinued"
+        or product.availability_status.value == "discontinued"
+    ):
+        return "discontinued"
+    if product.lifecycle_status.value == "current":
+        return "active"
+    return "unknown"
+
+
+def _sku_lifecycle(product: NormalizedProduct) -> str:
+    lifecycle = _product_lifecycle(product)
+    return "current" if lifecycle == "active" else lifecycle
+
+
+def _currently_sold(product: NormalizedProduct) -> int | None:
+    lifecycle = _product_lifecycle(product)
+    return 1 if lifecycle == "active" else 0 if lifecycle == "discontinued" else None
 
 
 def _as_utc_naive(value: datetime) -> datetime:

@@ -18,6 +18,14 @@ SEEDED_CATEGORIES = (
     "Other Safety Product",
 )
 
+SEEDED_KIDDE_FAMILIES = {
+    "Legacy",
+    "Iris / Detect",
+    "Tulip",
+    "Zinnia",
+    "Theo",
+}
+
 _IDENTIFIER_NOISE = re.compile(r"[^A-Z0-9]+")
 _SPACE = re.compile(r"\s+")
 
@@ -33,6 +41,12 @@ def canonicalize_lowes_url(value: str) -> str:
     parts = urlsplit(value)
     path = re.sub(r"/+", "/", parts.path).rstrip("/") or "/"
     return urlunsplit(("https", "www.lowes.com", path, "", ""))
+
+
+def canonicalize_kidde_url(value: str) -> str:
+    parts = urlsplit(value)
+    path = re.sub(r"/+", "/", parts.path).rstrip("/") or "/"
+    return urlunsplit(("https", "www.kidde.com", path, "", ""))
 
 
 def normalize_specification_name(value: str) -> str:
@@ -54,8 +68,15 @@ def classify_category(title: str, category_text: str | None = None) -> tuple[str
         return "Fire Escape / Emergency Escape Product", Decimal("0.98")
     if "fire blanket" in text:
         return "Fire Blanket", Decimal("0.98")
-    if any(term in text for term in ("mounting bracket", "adapter plug", "alarm adapter", "replacement bracket")):
+    if any(
+        term in text
+        for term in ("mounting bracket", "adapter plug", "alarm adapter", "replacement bracket")
+    ):
         return "Accessory / Adapter", Decimal("0.90")
+    if any(term in text for term in ("safety accessory", "alarm accessory")):
+        return "Accessory / Adapter", Decimal("0.85")
+    if any(term in text for term in ("key safe", "key security", "key cabinet")):
+        return "Other Safety Product", Decimal("0.85")
     return None, Decimal("0")
 
 
@@ -66,13 +87,25 @@ def normalize_product(product: CollectedProduct) -> NormalizedProduct:
     normalized_sku = normalize_identifier(product.manufacturer_sku)
 
     reasons: list[str] = []
-    if brand.casefold() != "first alert":
-        reasons.append(f"unexpected brand: {brand}")
+    expected_brand = {"lowe's": "First Alert", "kidde.com": "Kidde"}.get(
+        product.source_name.casefold()
+    )
+    if expected_brand and brand.casefold() != expected_brand.casefold():
+        reasons.append(f"unexpected brand for {product.source_name}: {brand}")
     if category_name is None:
         reasons.append("category could not be mapped to a seeded category")
         category_name = "Other Safety Product"
     if not any((normalized_model, normalized_sku, product.gtin)):
         reasons.append("no confident manufacturer identifier (model, SKU, or GTIN)")
+    if product.family_mapping_review_reason:
+        reasons.append(product.family_mapping_review_reason)
+    if product.product_family_name and product.product_family_name not in SEEDED_KIDDE_FAMILIES:
+        reasons.append(f"product family is not seeded: {product.product_family_name}")
+    if product.product_family_name and (
+        product.product_family_confidence is None
+        or product.product_family_confidence < Decimal("0.90")
+    ):
+        reasons.append("product family evidence is below the confirmed mapping threshold")
 
     specifications = list(product.specifications)
     if product.features:
@@ -82,12 +115,22 @@ def normalize_product(product: CollectedProduct) -> NormalizedProduct:
     specifications = _deduplicate_specifications(specifications)
     data = product.model_dump()
     data.update(
-        brand_name="First Alert" if brand.casefold() == "first alert" else brand,
+        brand_name=(
+            expected_brand
+            if expected_brand and brand.casefold() == expected_brand.casefold()
+            else brand
+        ),
         category_name=category_name,
         canonical_product_name=product.title[:500],
         normalized_model_number=normalized_model,
         normalized_manufacturer_sku=normalized_sku,
-        canonical_url=canonicalize_lowes_url(str(product.url)),
+        canonical_url=(
+            canonicalize_lowes_url(str(product.url))
+            if product.source_name.casefold() == "lowe's"
+            else canonicalize_kidde_url(str(product.url))
+            if product.source_name.casefold() == "kidde.com"
+            else str(product.url)
+        ),
         mapping_confidence=confidence if normalized_model or normalized_sku or product.gtin else Decimal("0"),
         requires_manual_review=bool(reasons),
         review_reason="; ".join(reasons) or None,

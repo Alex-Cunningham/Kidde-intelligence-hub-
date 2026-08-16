@@ -11,12 +11,14 @@ class CollectionRunSource(Protocol):
     """Metadata required to associate an ingestion run with its source."""
 
     source_name: str
+    brand_name: str
     collector_name: str
     collector_version: str
 
 
 class ProductCollector(ABC):
     source_name: str
+    brand_name: str
     collector_name: str
     collector_version: str
 

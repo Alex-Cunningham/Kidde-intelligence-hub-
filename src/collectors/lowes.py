@@ -34,6 +34,7 @@ class CollectionAccessError(RuntimeError):
 
 class LowesFirstAlertCollector(ProductCollector):
     source_name = "Lowe's"
+    brand_name = "First Alert"
     collector_name = "lowes_first_alert"
     collector_version = "0.2.0"
 

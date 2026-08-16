@@ -26,6 +26,7 @@ from src.processing.normalization import normalize_product  # noqa: E402
 @dataclass(frozen=True)
 class FixtureRunSource:
     source_name: str = "Lowe's"
+    brand_name: str = "First Alert"
     collector_name: str = "lowes_first_alert_manual_fixture"
     collector_version: str = "0.1.0"
 

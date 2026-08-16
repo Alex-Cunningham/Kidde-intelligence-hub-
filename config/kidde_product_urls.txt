@@ -1,0 +1,3 @@
+# Reviewed public Kidde.com product-detail URLs. Keep one canonical URL per line.
+https://www.kidde.com/products/smoke-alarms/smoke-alarm-aa-battery-powered
+https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-with-aa-backup-battery

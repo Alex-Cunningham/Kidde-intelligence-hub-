@@ -17,6 +17,12 @@ class AvailabilityStatus(StrEnum):
     UNKNOWN = "unknown"
 
 
+class ProductLifecycleStatus(StrEnum):
+    CURRENT = "current"
+    DISCONTINUED = "discontinued"
+    UNKNOWN = "unknown"
+
+
 class ProductSpecification(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True)
 
@@ -50,9 +56,14 @@ class CollectedProduct(BaseModel):
     rating_scale: Decimal = Decimal("5")
     review_count: int | None = None
     availability_status: AvailabilityStatus = AvailabilityStatus.UNKNOWN
+    lifecycle_status: ProductLifecycleStatus = ProductLifecycleStatus.UNKNOWN
     image_url: HttpUrl | None = None
     specifications: list[ProductSpecification] = Field(default_factory=list)
     features: list[str] = Field(default_factory=list)
+    product_family_name: str | None = Field(default=None, max_length=300)
+    product_family_confidence: Decimal | None = None
+    product_family_evidence: str | None = Field(default=None, max_length=2000)
+    family_mapping_review_reason: str | None = Field(default=None, max_length=2000)
     collected_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
     raw_metadata: dict[str, Any] = Field(default_factory=dict)
 
@@ -86,6 +97,10 @@ class CollectedProduct(BaseModel):
             raise ValueError("rating cannot be negative")
         if self.review_count is not None and self.review_count < 0:
             raise ValueError("review_count cannot be negative")
+        if self.product_family_confidence is not None and not (
+            Decimal("0") <= self.product_family_confidence <= Decimal("1")
+        ):
+            raise ValueError("product_family_confidence must be between 0 and 1")
         return self
 
 
