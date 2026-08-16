@@ -15,7 +15,16 @@ python scripts/import_product_fixture.py \
 
 The fixture loader emits the same `CollectedProduct` model as the live collector. It then uses the same normalization, observation deduplication, collection-run tracking, repository, and Azure SQL ingestion service. The preview labels the exact canonical product, SKU, listing, observations, specifications, and manual-review decision that would flow to the repository.
 
-Copy `.env.example` to `.env` and fill in only local, uncommitted configuration. Microsoft Entra interactive authentication and ODBC Driver 18 are the defaults.
+Copy `.env.example` to `.env` and fill in only local, uncommitted configuration. Microsoft Entra access-token authentication and ODBC Driver 18 are the defaults.
+
+Azure SQL authentication uses `DefaultAzureCredential` to obtain a short-lived token for `https://database.windows.net/.default`, then passes it to ODBC Driver 18 through `SQL_COPT_SS_ACCESS_TOKEN`. The ODBC connection string intentionally has no `Authentication`, `UID`, or `PWD` field and enforces `Encrypt=yes;TrustServerCertificate=no`. For local macOS development:
+
+```bash
+az login
+python scripts/test_database_connection.py
+```
+
+The connectivity command executes only `SELECT DB_NAME()` and performs no ingestion or writes. Remove the obsolete `AZURE_SQL_AUTHENTICATION` entry from an existing local `.env`; no token or password belongs in that file.
 
 ```bash
 python scripts/collect_lowes_first_alert.py --max-products 10 --output tmp/lowes_first_alert.json

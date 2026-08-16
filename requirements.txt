@@ -1,5 +1,6 @@
 agent-reach @ https://github.com/Panniantong/agent-reach/archive/main.zip#sha256=1b2a6991dd9a520e1face27a9a5fc2c7b45736634b83c3c79b10c490ca4d92a6
 annotated-types==0.8.0
+azure-identity==1.25.3
 beautifulsoup4==4.15.0
 brotli==1.2.0
 certifi==2026.7.22

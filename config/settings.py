@@ -11,7 +11,6 @@ class Settings:
     azure_sql_server: str | None
     azure_sql_database: str | None
     azure_sql_driver: str
-    azure_sql_authentication: str
     azure_sql_encrypt: bool
     azure_sql_trust_server_certificate: bool
     lowes_request_timeout_seconds: float
@@ -28,7 +27,6 @@ class Settings:
             azure_sql_server=os.getenv("AZURE_SQL_SERVER"),
             azure_sql_database=os.getenv("AZURE_SQL_DATABASE"),
             azure_sql_driver=os.getenv("AZURE_SQL_DRIVER", "ODBC Driver 18 for SQL Server"),
-            azure_sql_authentication=os.getenv("AZURE_SQL_AUTHENTICATION", "ActiveDirectoryInteractive"),
             azure_sql_encrypt=_as_bool(os.getenv("AZURE_SQL_ENCRYPT", "true")),
             azure_sql_trust_server_certificate=_as_bool(
                 os.getenv("AZURE_SQL_TRUST_SERVER_CERTIFICATE", "false")
