@@ -32,3 +32,6 @@ logs/
 # Temporary files
 tmp/
 temp/
+
+# Local resumable-ingestion state
+data/checkpoints/

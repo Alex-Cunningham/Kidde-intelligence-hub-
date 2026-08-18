@@ -134,12 +134,12 @@ class HubRepository:
         product: NormalizedProduct,
         reason: str,
         listing_id: int | None = None,
-    ) -> None:
+    ) -> str:
         reference = product.source_product_id or product.canonical_url
         entity_type = _review_entity_type(product)
         existing = cursor.execute(
             """
-            SELECT TOP (1) manual_review_queue_id
+            SELECT TOP (1) manual_review_queue_id, notes
             FROM dbo.manual_review_queue WITH (UPDLOCK, HOLDLOCK)
             WHERE queue_type = 'product_mapping'
               AND entity_type = ? AND entity_reference = ?
@@ -149,21 +149,22 @@ class HubRepository:
             entity_type,
             reference,
         ).fetchone()
+        context = {
+            "brand_name": product.brand_name,
+            "product_name": product.canonical_product_name,
+            "title": product.title,
+            "url": product.canonical_url,
+            "source_product_id": product.source_product_id,
+            "model_number": product.normalized_model_number,
+            "manufacturer_sku": product.normalized_manufacturer_sku,
+            "gtin": product.gtin,
+            "manufacturer_product_line": _manufacturer_product_line(product),
+            "product_family_name": product.product_family_name,
+            "product_family_evidence": product.product_family_evidence,
+            "family_mapping_reason": product.family_mapping_review_reason,
+        }
         notes = json.dumps(
-            {
-                "brand_name": product.brand_name,
-                "product_name": product.canonical_product_name,
-                "title": product.title,
-                "url": product.canonical_url,
-                "source_product_id": product.source_product_id,
-                "model_number": product.normalized_model_number,
-                "manufacturer_sku": product.normalized_manufacturer_sku,
-                "gtin": product.gtin,
-                "manufacturer_product_line": _manufacturer_product_line(product),
-                "product_family_name": product.product_family_name,
-                "product_family_evidence": product.product_family_evidence,
-                "family_mapping_reason": product.family_mapping_review_reason,
-            },
+            _merge_manual_review_notes(existing[1] if existing else None, context),
             ensure_ascii=False,
         )
         if existing:
@@ -179,7 +180,7 @@ class HubRepository:
                 notes,
                 int(existing[0]),
             )
-            return
+            return "reused"
         cursor.execute(
             """
             INSERT INTO dbo.manual_review_queue
@@ -192,6 +193,7 @@ class HubRepository:
             reason[:2000],
             notes,
         )
+        return "created"
 
     def _find_listing(
         self, cursor: pyodbc.Cursor, source_id: int, source_product_id: str | None, url: str
@@ -762,6 +764,26 @@ def _manufacturer_product_line(product: NormalizedProduct) -> str | list[str] | 
         if reason.startswith(prefix):
             return reason.removeprefix(prefix).strip() or None
     return None
+
+
+def _merge_manual_review_notes(
+    existing_notes: str | None, context: dict[str, object]
+) -> dict[str, object]:
+    if not existing_notes:
+        return context
+    try:
+        existing = json.loads(existing_notes)
+    except (json.JSONDecodeError, TypeError):
+        existing = {"legacy_notes": existing_notes}
+    if not isinstance(existing, dict):
+        existing = {"legacy_notes": existing_notes}
+    history = existing.get("review_history")
+    merged = dict(context)
+    if isinstance(history, list):
+        merged["review_history"] = history
+    if "legacy_notes" in existing:
+        merged["legacy_notes"] = existing["legacy_notes"]
+    return merged
 
 
 def _mapped_by(product: NormalizedProduct) -> str:

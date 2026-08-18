@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import logging
+from collections.abc import Callable
 from dataclasses import dataclass
 
 import pyodbc
@@ -22,6 +23,17 @@ class IngestionSummary:
     records_succeeded: int
     records_failed: int
     status: str
+    manual_review_created: int = 0
+    manual_review_reused: int = 0
+
+
+@dataclass(frozen=True)
+class IngestionRecordResult:
+    product: NormalizedProduct
+    status: str
+    collection_run_id: int
+    error: str | None = None
+    manual_review_action: str | None = None
 
 
 class ProductIngestionService:
@@ -39,6 +51,7 @@ class ProductIngestionService:
         products: list[NormalizedProduct],
         rejected_records: int = 0,
         rejection_errors: list[str] | None = None,
+        on_record_result: Callable[[IngestionRecordResult], None] | None = None,
     ) -> IngestionSummary:
         with self.connection_factory.connect() as connection:
             cursor = connection.cursor()
@@ -57,6 +70,7 @@ class ProductIngestionService:
                 run_id,
                 rejected_records,
                 rejection_errors,
+                on_record_result,
             )
 
     def collect_and_ingest(
@@ -96,53 +110,79 @@ class ProductIngestionService:
         run_id: int,
         rejected_records: int = 0,
         rejection_errors: list[str] | None = None,
+        on_record_result: Callable[[IngestionRecordResult], None] | None = None,
     ) -> IngestionSummary:
         processed = failed = rejected_records
         succeeded = 0
+        manual_review_created = manual_review_reused = 0
         errors: list[str] = list(rejection_errors or [])
 
         for product in products:
             processed += 1
+            record_status = "failed"
+            record_error: str | None = None
+            manual_review_action: str | None = None
             try:
                 if _is_test_fixture(product):
                     failed += 1
-                    errors.append(
-                        f"{product.source_product_id or product.canonical_url}: test-only fixture blocked"
-                    )
-                    continue
-                family_review_only = _is_family_mapping_only_review(product)
-                if product.requires_manual_review and not family_review_only:
-                    self.repository.queue_manual_review(
-                        cursor, product, product.review_reason or "Uncertain product mapping"
-                    )
-                    connection.commit()
-                    failed += 1
-                    continue
-                listing_id = self.repository.ingest_product(
-                    cursor, product, brand_id, source_id, run_id
-                )
-                if family_review_only:
-                    self.repository.queue_manual_review(
-                        cursor,
-                        product,
-                        product.family_mapping_review_reason
-                        or "Unresolved product-family mapping",
-                        listing_id=listing_id,
-                    )
-                connection.commit()
-                succeeded += 1
+                    record_error = "test-only fixture blocked"
+                    errors.append(f"{product.source_product_id or product.canonical_url}: {record_error}")
+                else:
+                    family_review_only = _is_family_mapping_only_review(product)
+                    if product.requires_manual_review and not family_review_only:
+                        manual_review_action = self.repository.queue_manual_review(
+                            cursor, product, product.review_reason or "Uncertain product mapping"
+                        )
+                        connection.commit()
+                        failed += 1
+                        record_error = product.review_reason or "Uncertain product mapping"
+                    else:
+                        listing_id = self.repository.ingest_product(
+                            cursor, product, brand_id, source_id, run_id
+                        )
+                        if family_review_only:
+                            manual_review_action = self.repository.queue_manual_review(
+                                cursor,
+                                product,
+                                product.family_mapping_review_reason
+                                or "Unresolved product-family mapping",
+                                listing_id=listing_id,
+                            )
+                        connection.commit()
+                        succeeded += 1
+                        record_status = "succeeded"
+                if manual_review_action == "created":
+                    manual_review_created += 1
+                elif manual_review_action == "reused":
+                    manual_review_reused += 1
             except MappingConflictError as exc:
                 connection.rollback()
-                self.repository.queue_manual_review(cursor, product, str(exc))
+                manual_review_action = self.repository.queue_manual_review(cursor, product, str(exc))
                 connection.commit()
                 failed += 1
-                errors.append(f"{product.source_product_id or product.canonical_url}: {exc}")
+                record_error = str(exc)
+                errors.append(f"{product.source_product_id or product.canonical_url}: {record_error}")
+                if manual_review_action == "created":
+                    manual_review_created += 1
+                elif manual_review_action == "reused":
+                    manual_review_reused += 1
             except Exception as exc:
                 connection.rollback()
                 failed += 1
-                errors.append(f"{product.source_product_id or product.canonical_url}: {exc}")
+                record_error = str(exc)
+                errors.append(f"{product.source_product_id or product.canonical_url}: {record_error}")
                 LOGGER.exception(
                     "Failed to ingest %s product %s", product.source_name, product.canonical_url
+                )
+            if on_record_result:
+                on_record_result(
+                    IngestionRecordResult(
+                        product=product,
+                        status=record_status,
+                        collection_run_id=run_id,
+                        error=record_error,
+                        manual_review_action=manual_review_action,
+                    )
                 )
 
         status = "succeeded" if failed == 0 else "partial" if succeeded else "failed"
@@ -156,7 +196,15 @@ class ProductIngestionService:
             "\n".join(errors)[:8000] or None,
         )
         connection.commit()
-        return IngestionSummary(run_id, processed, succeeded, failed, status)
+        return IngestionSummary(
+            run_id,
+            processed,
+            succeeded,
+            failed,
+            status,
+            manual_review_created,
+            manual_review_reused,
+        )
 
 
 def _is_test_fixture(product: NormalizedProduct) -> bool:

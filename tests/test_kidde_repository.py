@@ -92,6 +92,7 @@ class KiddeRepositoryTests(unittest.TestCase):
         product = _family_review_product(reason, "Ring")
         repository, connection, cursor = Mock(), Mock(), Mock()
         repository.ingest_product.return_value = 41
+        repository.queue_manual_review.return_value = "created"
 
         summary = ProductIngestionService._ingest_started_run(
             SimpleNamespace(repository=repository),
@@ -104,6 +105,7 @@ class KiddeRepositoryTests(unittest.TestCase):
         )
 
         self.assertEqual((summary.records_succeeded, summary.records_failed), (1, 0))
+        self.assertEqual(summary.manual_review_created, 1)
         self.assertEqual(summary.status, "succeeded")
         repository.ingest_product.assert_called_once_with(cursor, product, 1, 2, 3)
         repository.queue_manual_review.assert_called_once_with(
@@ -139,6 +141,7 @@ class KiddeRepositoryTests(unittest.TestCase):
         product = _family_review_product(reason, "Smart")
         repository, connection, cursor = Mock(), Mock(), Mock()
         repository.ingest_product.return_value = 43
+        repository.queue_manual_review.side_effect = ["created", "reused"]
 
         summary = ProductIngestionService._ingest_started_run(
             SimpleNamespace(repository=repository),
@@ -151,6 +154,7 @@ class KiddeRepositoryTests(unittest.TestCase):
         )
 
         self.assertEqual((summary.records_succeeded, summary.records_failed), (2, 0))
+        self.assertEqual((summary.manual_review_created, summary.manual_review_reused), (1, 1))
         self.assertEqual(repository.ingest_product.call_count, 2)
         self.assertEqual(repository.queue_manual_review.call_count, 2)
 
@@ -160,19 +164,39 @@ class KiddeRepositoryTests(unittest.TestCase):
         cursor = ReviewCursor()
         repository = HubRepository()
 
-        repository.queue_manual_review(cursor, product, reason, listing_id=41)
-        repository.queue_manual_review(cursor, product, reason, listing_id=41)
+        created = repository.queue_manual_review(cursor, product, reason, listing_id=41)
+        reused = repository.queue_manual_review(cursor, product, reason, listing_id=41)
 
         inserts = [call for call in cursor.calls if "INSERT INTO dbo.manual_review_queue" in call[0]]
         updates = [call for call in cursor.calls if "UPDATE dbo.manual_review_queue" in call[0]]
         self.assertEqual(len(inserts), 1)
         self.assertEqual(len(updates), 1)
+        self.assertEqual((created, reused), ("created", "reused"))
         context = json.loads(updates[0][1][2])
         self.assertEqual(context["brand_name"], "Kidde")
         self.assertEqual(context["model_number"], "20SDR")
         self.assertEqual(context["manufacturer_product_line"], "Ring")
         self.assertEqual(context["family_mapping_reason"], reason)
         self.assertEqual(updates[0][1][0], 41)
+
+    def test_ingestion_refresh_preserves_existing_review_history(self) -> None:
+        reason = "unrecognized explicit Kidde product line: Ring"
+        cursor = ReviewCursor()
+        cursor.existing = True
+        cursor.notes = json.dumps(
+            {
+                "manufacturer_product_line": "Ring",
+                "review_history": [
+                    {"action": "reopen", "reviewer": "lead", "at": "2026-08-18T01:00:00Z"}
+                ],
+            }
+        )
+        HubRepository().queue_manual_review(
+            cursor, _family_review_product(reason, "Ring"), reason, listing_id=41
+        )
+        refreshed = json.loads(cursor.notes or "{}")
+        self.assertEqual(refreshed["manufacturer_product_line"], "Ring")
+        self.assertEqual(refreshed["review_history"][0]["action"], "reopen")
 
     def test_explicit_family_creates_confirmed_primary_membership(self) -> None:
         cursor = FamilyCursor(family_rows=[(7,)], primary_rows=[])
@@ -233,14 +257,19 @@ class ReviewCursor:
     def __init__(self) -> None:
         self.calls: list[tuple[str, tuple]] = []
         self.existing = False
+        self.notes: str | None = None
         self.current: tuple[int] | None = None
 
     def execute(self, query: str, *args):
         self.calls.append((query, args))
         if "SELECT TOP (1) manual_review_queue_id" in query:
-            self.current = (77,) if self.existing else None
+            self.current = (77, self.notes) if self.existing else None
         elif "INSERT INTO dbo.manual_review_queue" in query:
             self.existing = True
+            self.notes = args[-1]
+            self.current = None
+        elif "UPDATE dbo.manual_review_queue" in query:
+            self.notes = args[2]
             self.current = None
         else:
             self.current = None

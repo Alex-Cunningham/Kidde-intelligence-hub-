@@ -44,6 +44,106 @@ available for controlled checks; discovery remains exhaustive and unparsed URLs
 are explicitly marked `not_attempted`. A URL absent from a later run is retained
 as `not_observed` and is never inferred to be discontinued.
 
+### Resumable Kidde catalog ingestion
+
+The audited manifest can be preflighted and ingested through the same
+`CollectedProduct` → normalization → `ProductIngestionService` → `HubRepository`
+pipeline. Dry-run is the default and reads only manifest/checkpoint metadata; it
+does not fetch Kidde pages or create an Azure SQL connection:
+
+```bash
+.venv/bin/python scripts/ingest_kidde_catalog.py \
+  --batch-size 25 \
+  --start-offset 0
+```
+
+After reviewing that preflight, the first conservative Azure batch is:
+
+```bash
+ALLOW_AZURE_SQL_WRITES=true .venv/bin/python scripts/ingest_kidde_catalog.py \
+  --batch-size 25 \
+  --start-offset 0 \
+  --write-db
+```
+
+Successful records are atomically recorded after their database transaction in
+`data/checkpoints/kidde_catalog_ingestion_checkpoint.json`, keyed by the SHA-256
+identity of the exact manifest. The checkpoint stores only URL, model/SKU,
+status, timestamp, collection-run ID, and manual-review outcome—never
+credentials. Failed records remain retryable. Resume the same batch after a
+partial run; successful records are skipped and failures are attempted again:
+
+```bash
+ALLOW_AZURE_SQL_WRITES=true .venv/bin/python scripts/ingest_kidde_catalog.py \
+  --batch-size 25 \
+  --start-offset 0 \
+  --write-db
+```
+
+Use `--ignore-checkpoint` to intentionally reprocess the selected batch while
+retaining the checkpoint file, or `--reset-checkpoint` to explicitly clear all local
+checkpoint history. Both operations remain dry-run unless `--write-db` and the
+environment write gate are also present:
+
+```bash
+.venv/bin/python scripts/ingest_kidde_catalog.py \
+  --batch-size 25 --start-offset 0 --ignore-checkpoint
+
+.venv/bin/python scripts/ingest_kidde_catalog.py \
+  --batch-size 25 --start-offset 0 --reset-checkpoint
+```
+
+After every approved Azure batch, run the existing read-only integrity report:
+
+```bash
+.venv/bin/python scripts/validate_ingestion_batch.py
+```
+
+### Governed manual-review resolution
+
+Queue inspection is read-only, does not require the write gate, executes only
+`SELECT` statements, and rolls back the connection before closing it:
+
+```bash
+.venv/bin/python scripts/review_queue.py list \
+  --status new \
+  --queue-type product_mapping \
+  --source Kidde.com
+
+.venv/bin/python scripts/review_queue.py show --id 123
+```
+
+`list` also accepts `--entity-type` and `--priority`. Output includes the linked
+product/listing, model and manufacturer SKU, explicit manufacturer product line,
+source, timestamps, and any existing family membership. `show` includes the full
+stored context and review-history events.
+
+Approval accepts only an existing family code for the linked product's brand. It
+never creates a family, never infers Ring or Smart, reuses the unique
+product/family membership, and stops on a competing active primary mapping. The
+mutation subcommand is the explicit action gate and the environment variable is
+the independent write gate:
+
+```bash
+ALLOW_AZURE_SQL_WRITES=true .venv/bin/python scripts/review_queue.py \
+  approve-family --id 123 --family-code iris_detect \
+  --reviewer "analyst@example.com" --note "Approved from reviewed manufacturer evidence"
+
+ALLOW_AZURE_SQL_WRITES=true .venv/bin/python scripts/review_queue.py \
+  dismiss --id 123 --reviewer "analyst@example.com" \
+  --note "Product line is not a governed family"
+
+ALLOW_AZURE_SQL_WRITES=true .venv/bin/python scripts/review_queue.py \
+  reopen --id 123 --reviewer "lead@example.com" --note "Needs another review"
+```
+
+Reviewer identity can alternatively come from `REVIEWER_IDENTITY` or the local
+OS account. Each action appends a timestamped event to the queue's existing JSON
+notes; approvals also populate membership provenance, reviewer, and review time.
+This is sufficient for the lightweight workflow without a migration, but it is
+not an immutable or tamper-evident audit ledger. A future compliance requirement
+for immutable event history would require a new append-only resolution table.
+
 Family membership is confirmed only from the explicit structured Kidde product
 line. Exact `DETECT` or `Iris` values map to seeded `Iris / Detect`; the other
 seeded names map only from their exact explicit values. Missing product-line data

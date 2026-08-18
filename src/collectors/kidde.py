@@ -84,19 +84,29 @@ class KiddeProductCollector(ProductCollector):
             raise CollectionAccessError("Discovery returned no valid public Kidde product URLs")
 
         for url in list(product_urls)[:max_products]:
-            html = self._fetch(url)
             try:
-                product = parse_kidde_product_page(html, url)
+                product = self.collect_url(url)
             except ValueError as exc:
-                if not self.settings.kidde_use_playwright:
-                    LOGGER.warning("Skipping unparseable Kidde page %s: %s", url, exc)
-                    continue
-                LOGGER.info("Trying opted-in direct Playwright rendering for %s", url)
-                product = parse_kidde_product_page(self._fetch_with_playwright(url), url)
-            if product.brand_name.casefold() != "kidde":
-                LOGGER.warning("Skipping non-Kidde product at %s", url)
+                LOGGER.warning("Skipping unparseable Kidde page %s: %s", url, exc)
                 continue
             yield product
+
+    def collect_url(self, url: str) -> CollectedProduct:
+        """Collect one reviewed manifest URL through the normal Kidde parser path."""
+        canonical_url = normalize_kidde_product_url(url)
+        html = self._fetch(canonical_url)
+        try:
+            product = parse_kidde_product_page(html, canonical_url)
+        except ValueError:
+            if not self.settings.kidde_use_playwright:
+                raise
+            LOGGER.info("Trying opted-in direct Playwright rendering for %s", canonical_url)
+            product = parse_kidde_product_page(
+                self._fetch_with_playwright(canonical_url), canonical_url
+            )
+        if product.brand_name.casefold() != "kidde":
+            raise ValueError("parsed product brand is not Kidde")
+        return product
 
     def _fetch(self, url: str) -> str:
         elapsed = time.monotonic() - self._last_request_at
