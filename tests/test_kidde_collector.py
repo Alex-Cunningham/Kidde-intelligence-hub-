@@ -91,6 +91,12 @@ class KiddeCollectorTests(unittest.TestCase):
             ),
             PRODUCT_URL,
         )
+        self.assertEqual(
+            normalize_kidde_product_url(
+                "https://www.kidde.com/products/new-public-category/example-product"
+            ),
+            "https://www.kidde.com/products/new-public-category/example-product",
+        )
         for value in (
             "https://example.com/products/smoke-alarms/example",
             "https://www.kidde.com/products/smoke-alarms",

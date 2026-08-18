@@ -28,6 +28,22 @@ python scripts/collect_kidde_products.py \
   --output tmp/kidde_products.json
 ```
 
+Run the catalog completeness auditor separately to union the public product
+index, every configured or index-discovered category (including bounded
+pagination), sitemap indexes/sitemaps, and the reviewed URL file. It reuses the
+normal Kidde product parser, writes a provenance-preserving manifest and diff,
+and has no database-write mode or database imports:
+
+```bash
+.venv/bin/python scripts/audit_kidde_catalog.py
+```
+
+The default outputs are `data/manifests/kidde_product_manifest.json` and
+`exports/kidde_catalog_audit.json`. An optional `--max-parse-products N` cap is
+available for controlled checks; discovery remains exhaustive and unparsed URLs
+are explicitly marked `not_attempted`. A URL absent from a later run is retained
+as `not_observed` and is never inferred to be discontinued.
+
 Family membership is confirmed only from the explicit structured Kidde product
 line. Exact `DETECT` or `Iris` values map to seeded `Iris / Detect`; the other
 seeded names map only from their exact explicit values. Missing product-line data
