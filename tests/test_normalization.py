@@ -4,7 +4,12 @@ import unittest
 from decimal import Decimal
 
 from src.models.products import CollectedProduct, ProductSpecification
-from src.processing.normalization import canonicalize_lowes_url, normalize_identifier, normalize_product
+from src.processing.normalization import (
+    canonicalize_lowes_url,
+    classify_category,
+    normalize_identifier,
+    normalize_product,
+)
 
 
 class NormalizationTests(unittest.TestCase):
@@ -47,6 +52,15 @@ class NormalizationTests(unittest.TestCase):
             canonicalize_lowes_url("https://lowes.com/pd/name/100/?cm_mmc=x#reviews"),
             "https://www.lowes.com/pd/name/100",
         )
+
+    def test_kidde_combo_models_with_plus_co_are_not_classified_as_co_only(self) -> None:
+        for title in (
+            "Combo Smoke + CO Alarm, 10-Year Battery Powered",
+            "Combo Smoke + CO Alarm, Hardwired with 10-Year Backup Battery and Voice Alerts",
+        ):
+            category, confidence = classify_category(title, "Combo Alarms")
+            self.assertEqual(category, "Smoke + Carbon Monoxide Combo Alarm")
+            self.assertEqual(confidence, Decimal("0.98"))
 
 
 if __name__ == "__main__":

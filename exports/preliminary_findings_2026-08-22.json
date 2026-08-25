@@ -1,0 +1,3387 @@
+{
+  "report_metadata": {
+    "title": "Kidde vs. First Alert Preliminary Findings Evidence Panel",
+    "generated_for": "directional preliminary analysis only",
+    "panel_design": "Six outcome-neutral matched pairs: two battery-powered, two hardwired/plug-in, across smoke, CO, and combination alarms",
+    "evidence_standard": "Observed facts, calculated metrics, directional interpretations, and recommendations are separately labeled. No result is portfolio-wide.",
+    "analysis_mode": "review_collection_only",
+    "as_of": "2026-08-22"
+  },
+  "azure_verification": {
+    "verified_at": "2026-08-22T22:00:00Z",
+    "mode": "read_only",
+    "products": {
+      "Kidde": 197,
+      "First Alert": 1
+    },
+    "skus": 198,
+    "product_listings": {
+      "Kidde.com": 197,
+      "Lowe's": 1
+    },
+    "price_observations": 1,
+    "rating_review_observations": 1,
+    "product_specifications": 1871,
+    "reviews": 0,
+    "review_analyses": 0,
+    "review_term_assignments": 0,
+    "competitive_product_mappings": 0,
+    "intelligence_signals": 0,
+    "collection_runs": 14,
+    "unresolved_manual_review_items": 84,
+    "integrity": {
+      "duplicate_natural_keys": 0,
+      "orphans": 0,
+      "listing_sku_mismatches": 0
+    },
+    "nine_failed_kidde_records_panel_impact": "none",
+    "nine_failed_kidde_records_reason": "The failed records are accessories or non-panel products (batteries, adapters, heat/radon/mold/strobe accessories, and a water leak/freeze alarm), not the selected smoke, CO, or combination models.",
+    "evidence_type": "observed_fact"
+  },
+  "dataset_coverage": {
+    "product_count": 12,
+    "captured_review_count": 58,
+    "captured_reviews_with_text": 58,
+    "reviews_per_product": {
+      "Kidde | 20SD10 / 21031466": 4,
+      "First Alert | 1046731": 5,
+      "Kidde | 20SA10 / 21031556": 2,
+      "First Alert | 1046848": 1,
+      "Kidde | COBD10 / 21033776": 5,
+      "First Alert | 1039752-CO710-6": 13,
+      "Kidde | COPD / 21033779": 1,
+      "First Alert | 1043691 / CO615": 1,
+      "Kidde | 30CUD10 / 21031514": 7,
+      "First Alert | 1046796": 11,
+      "Kidde | 30CUA10-V / 21032783": 7,
+      "First Alert | SMCO100V-AC-T": 1
+    },
+    "reviews_by_brand": {
+      "Kidde": 26,
+      "First Alert": 32
+    },
+    "reviews_by_category": {
+      "Smoke Alarm": 12,
+      "CO Alarm": 20,
+      "Smoke + CO Alarm": 26
+    },
+    "reviews_by_source": {
+      "homedepot.com": 10,
+      "ebay.com": 17,
+      "lowes.com": 6,
+      "walmart.com": 15,
+      "business.walmart.com": 8,
+      "ebay.ca": 2
+    },
+    "duplicates_excluded": 2,
+    "cross_variant_reviews_excluded": 2,
+    "products_below_15_reviews": [
+      {
+        "product": "Kidde | 20SD10 / 21031466",
+        "captured_review_count": 4
+      },
+      {
+        "product": "First Alert | 1046731",
+        "captured_review_count": 5
+      },
+      {
+        "product": "Kidde | 20SA10 / 21031556",
+        "captured_review_count": 2
+      },
+      {
+        "product": "First Alert | 1046848",
+        "captured_review_count": 1
+      },
+      {
+        "product": "Kidde | COBD10 / 21033776",
+        "captured_review_count": 5
+      },
+      {
+        "product": "First Alert | 1039752-CO710-6",
+        "captured_review_count": 13
+      },
+      {
+        "product": "Kidde | COPD / 21033779",
+        "captured_review_count": 1
+      },
+      {
+        "product": "First Alert | 1043691 / CO615",
+        "captured_review_count": 1
+      },
+      {
+        "product": "Kidde | 30CUD10 / 21031514",
+        "captured_review_count": 7
+      },
+      {
+        "product": "First Alert | 1046796",
+        "captured_review_count": 11
+      },
+      {
+        "product": "Kidde | 30CUA10-V / 21032783",
+        "captured_review_count": 7
+      },
+      {
+        "product": "First Alert | SMCO100V-AC-T",
+        "captured_review_count": 1
+      }
+    ],
+    "brands": {
+      "Kidde": 6,
+      "First Alert": 6
+    },
+    "categories": {
+      "Smoke Alarm": 4,
+      "CO Alarm": 4,
+      "Smoke + CO Alarm": 4
+    },
+    "sources": {
+      "homedepot.com": 6,
+      "lowes.com": 6
+    },
+    "date_range": {
+      "min_review_date": "2020-05-09",
+      "max_review_date": "2026-08-18"
+    },
+    "limitations": [
+      "Retailer source differs by brand: Kidde facts are from Home Depot and First Alert facts are from Lowe's because a balanced common-retailer panel could not be collected; retailer effects confound direct rating and review-volume comparisons.",
+      "Walmart exposed a balanced assortment but presented a robot challenge. No CAPTCHA was solved or bypassed.",
+      "The expanded individual-review sample remains uneven by product and should be used only for directional, sample-scoped analysis; products below 15 captured reviews are listed in dataset_coverage.",
+      "Home Depot may pool reviews across pack sizes or related variants. Explicitly mismatched variant reviews were excluded; retailer aggregate counts remain retailer-reported totals and are not the captured sample size.",
+      "Lowe's exposes fewer written reviews than its aggregate rating count on some products; ratings without review text were not reconstructed.",
+      "Prices and availability are point-in-time observations for the selected store/ZIP contexts and can change.",
+      "The Azure database category assigned to several current Kidde combination products is Carbon Monoxide Alarm even though names and specifications identify them as combination alarms; the panel classification uses observed product type.",
+      "Incentivized review incidence is not comparable across retailers in this incomplete sample."
+    ],
+    "evidence_type": "calculated_metric"
+  },
+  "product_comparison_table": [
+    {
+      "pair_id": "smoke_battery",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "product_name": "10-Year Battery-Powered Smoke Detector, 20SD10",
+      "model_sku": "20SD10 / 21031466",
+      "retailer": "Home Depot",
+      "source": "homedepot.com",
+      "product_url": "https://www.homedepot.com/p/328119795",
+      "capture_timestamp": "2026-08-22T22:40:00Z",
+      "current_price": 32.47,
+      "currency": "USD",
+      "availability": "Available; 247 in stock and 1,311 available in selected Independence, MO context",
+      "average_star_rating": 4.1,
+      "aggregate_review_count": 1011,
+      "specifications": {
+        "power_source": "10-year built-in battery",
+        "sensor": "photoelectric",
+        "alert": "85 dB alarm",
+        "status_lights": "three LED status indications"
+      },
+      "features": [
+        "Reduced cooking nuisance alarm claim",
+        "test/hush button",
+        "self-testing",
+        "end-of-life notification"
+      ],
+      "pairing_rationale": "Matched to First Alert 1046731 on single-unit smoke-only product type, photoelectric sensing, and sealed 10-year battery power."
+    },
+    {
+      "pair_id": "smoke_battery",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "product_name": "10-Year Battery Powered Photoelectric Smoke detector",
+      "model_sku": "1046731",
+      "retailer": "Lowe's",
+      "source": "lowes.com",
+      "product_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Sensor-Smoke-Detector/5014520193",
+      "capture_timestamp": "2026-08-22T22:18:00Z",
+      "current_price": 25.98,
+      "currency": "USD",
+      "availability": "Parcel, pickup, truck delivery, and same-day delivery available in selected store context",
+      "average_star_rating": 3.9,
+      "aggregate_review_count": 10,
+      "specifications": {
+        "power_source": "10-year battery",
+        "sensor": "photoelectric",
+        "product_type": "smoke detector"
+      },
+      "features": [
+        "single-unit smoke detection"
+      ],
+      "pairing_rationale": "Matched to Kidde 20SD10 on single-unit smoke-only product type, photoelectric sensing, and sealed 10-year battery power."
+    },
+    {
+      "pair_id": "smoke_hardwired",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "product_name": "10-Year Hardwired Interconnected Smoke Detector with Photoelectric Sensor, 20SA10",
+      "model_sku": "20SA10 / 21031556",
+      "retailer": "Home Depot",
+      "source": "homedepot.com",
+      "product_url": "https://www.homedepot.com/p/328175220",
+      "capture_timestamp": "2026-08-22T22:42:00Z",
+      "current_price": 39.97,
+      "currency": "USD",
+      "availability": "Available; 76 in stock and 720 available in selected context",
+      "average_star_rating": 4.3,
+      "aggregate_review_count": 1052,
+      "specifications": {
+        "power_source": "hardwired with 10-year battery backup",
+        "sensor": "photoelectric",
+        "interconnection": "hardwired"
+      },
+      "features": [
+        "three LED status indications",
+        "wiring adapter available"
+      ],
+      "pairing_rationale": "Matched to First Alert 1046848 on smoke-only, hardwired, interconnected product type with 10-year backup; sensor technology differs and is disclosed."
+    },
+    {
+      "pair_id": "smoke_hardwired",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "product_name": "10-Year Battery Hardwired Ionization Interconnected Smoke detector",
+      "model_sku": "1046848",
+      "retailer": "Lowe's",
+      "source": "lowes.com",
+      "product_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-Hardwired-Ionization-Sensor-Smoke-Detector/5014520159",
+      "capture_timestamp": "2026-08-22T22:20:00Z",
+      "current_price": 39.98,
+      "currency": "USD",
+      "availability": "Parcel, pickup, truck delivery, and same-day delivery available",
+      "average_star_rating": 4.7,
+      "aggregate_review_count": 671,
+      "specifications": {
+        "power_source": "hardwired with 10-year battery backup",
+        "sensor": "ionization",
+        "interconnection": "yes"
+      },
+      "features": [
+        "interconnected smoke alarm"
+      ],
+      "pairing_rationale": "Matched to Kidde 20SA10 on smoke-only, hardwired, interconnected product type with 10-year backup; ionization versus photoelectric is a known mismatch."
+    },
+    {
+      "pair_id": "co_battery_display",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "product_name": "10-Year Battery Carbon Monoxide Detector with Digital Backlit Display, COBD10",
+      "model_sku": "COBD10 / 21033776",
+      "retailer": "Home Depot",
+      "source": "homedepot.com",
+      "product_url": "https://www.homedepot.com/p/340574691",
+      "capture_timestamp": "2026-08-22T22:45:00Z",
+      "current_price": 51.97,
+      "currency": "USD",
+      "availability": "Available; 10 in stock and 49 available in selected context",
+      "average_star_rating": 4.7,
+      "aggregate_review_count": 467,
+      "specifications": {
+        "power_source": "built-in 10-year battery",
+        "display": "digital backlit",
+        "sensor": "electrochemical",
+        "alarm": "85 dB"
+      },
+      "features": [
+        "LED status lights",
+        "test/hush",
+        "wall or tabletop placement"
+      ],
+      "pairing_rationale": "Matched to First Alert CO710 on CO-only product type, sealed 10-year battery, digital display, and flexible placement."
+    },
+    {
+      "pair_id": "co_battery_display",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "product_name": "Battery-operated Carbon Monoxide Detector with 10-Year Battery",
+      "model_sku": "1039752-CO710-6",
+      "retailer": "Lowe's",
+      "source": "lowes.com",
+      "product_url": "https://www.lowes.com/pd/10-Year-Battery-Battery-operated-Carbon-Monoxide-Detector/1000456461",
+      "capture_timestamp": "2026-08-22T22:22:00Z",
+      "current_price": 52.98,
+      "currency": "USD",
+      "availability": "Parcel and truck delivery available",
+      "average_star_rating": 4.9,
+      "aggregate_review_count": 33,
+      "specifications": {
+        "power_source": "10-year battery",
+        "display": "digital",
+        "product_type": "CO detector"
+      },
+      "features": [
+        "wall mount or countertop placement"
+      ],
+      "pairing_rationale": "Matched to Kidde COBD10 on CO-only product type, sealed 10-year battery, digital display, and flexible placement."
+    },
+    {
+      "pair_id": "co_plugin_display",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "product_name": "Plug-In Carbon Monoxide Detector with AA Battery Backup, Digital Backlit Display, COPD",
+      "model_sku": "COPD / 21033779",
+      "retailer": "Home Depot",
+      "source": "homedepot.com",
+      "product_url": "https://www.homedepot.com/p/340574705",
+      "capture_timestamp": "2026-08-22T22:47:00Z",
+      "current_price": 43.97,
+      "currency": "USD",
+      "availability": "Available; 24 in stock and 50 available in selected context",
+      "average_star_rating": 4.7,
+      "aggregate_review_count": 1091,
+      "specifications": {
+        "power_source": "plug-in with two-AA backup",
+        "display": "digital backlit",
+        "plug": "rotating"
+      },
+      "features": [
+        "battery backup",
+        "LED status"
+      ],
+      "pairing_rationale": "Matched to First Alert CO615 on CO-only plug-in product type with battery backup and digital display."
+    },
+    {
+      "pair_id": "co_plugin_display",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "product_name": "Plug-in Carbon Monoxide Detector",
+      "model_sku": "1043691 / CO615",
+      "retailer": "Lowe's",
+      "source": "lowes.com",
+      "product_url": "https://www.lowes.com/pd/First-Alert-Plug-in-Carbon-Monoxide-Detector/1000956814",
+      "capture_timestamp": "2026-08-22T22:24:00Z",
+      "current_price": 39.98,
+      "currency": "USD",
+      "availability": "Parcel, pickup, truck delivery, and same-day delivery available",
+      "average_star_rating": 4.8,
+      "aggregate_review_count": 5,
+      "specifications": {
+        "power_source": "plug-in with battery backup",
+        "display": "digital",
+        "product_type": "CO detector"
+      },
+      "features": [
+        "screen differentiates CO level, low battery, and end-of-life indications"
+      ],
+      "pairing_rationale": "Matched to Kidde COPD on CO-only plug-in product type with battery backup and digital display."
+    },
+    {
+      "pair_id": "combo_battery",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "product_name": "10-Year Battery Smoke and Carbon Monoxide Detector, 30CUD10",
+      "model_sku": "30CUD10 / 21031514",
+      "retailer": "Home Depot",
+      "source": "homedepot.com",
+      "product_url": "https://www.homedepot.com/p/328175569",
+      "capture_timestamp": "2026-08-22T22:49:00Z",
+      "current_price": 59.97,
+      "currency": "USD",
+      "availability": "Available; 265 in stock and 1,665 available in selected context",
+      "average_star_rating": 4.3,
+      "aggregate_review_count": 1681,
+      "specifications": {
+        "power_source": "10-year battery",
+        "sensors": "photoelectric smoke and electrochemical CO",
+        "product_type": "combination"
+      },
+      "features": [
+        "LED warning lights",
+        "reduced cooking nuisance alarm claim"
+      ],
+      "pairing_rationale": "Matched to First Alert 1046796 on combination smoke/CO product type, photoelectric smoke sensing, and sealed 10-year battery power."
+    },
+    {
+      "pair_id": "combo_battery",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "product_name": "10-Year Battery Photoelectric Combination Smoke and Carbon Monoxide Detector",
+      "model_sku": "1046796",
+      "retailer": "Lowe's",
+      "source": "lowes.com",
+      "product_url": "https://www.lowes.com/pd/First-Alert-FA-10YR-BATT-PHOTO-COMBO-8E/5014520243",
+      "capture_timestamp": "2026-08-22T22:26:00Z",
+      "current_price": 59.98,
+      "currency": "USD",
+      "availability": "Parcel and truck delivery available",
+      "average_star_rating": 3.4,
+      "aggregate_review_count": 15,
+      "specifications": {
+        "power_source": "10-year battery",
+        "sensor": "photoelectric smoke",
+        "product_type": "combination smoke and CO"
+      },
+      "features": [
+        "single combination alarm"
+      ],
+      "pairing_rationale": "Matched to Kidde 30CUD10 on combination smoke/CO product type, photoelectric smoke sensing, and sealed 10-year battery power."
+    },
+    {
+      "pair_id": "combo_hardwired_voice",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "product_name": "Hardwired Smoke and Carbon Monoxide Detector with 10-Year Battery Backup and Voice Alerts, 30CUA10-V",
+      "model_sku": "30CUA10-V / 21032783",
+      "retailer": "Home Depot",
+      "source": "homedepot.com",
+      "product_url": "https://www.homedepot.com/p/328175574",
+      "capture_timestamp": "2026-08-22T22:51:00Z",
+      "current_price": 74.97,
+      "currency": "USD",
+      "availability": "Available; 2,666 available in selected context",
+      "average_star_rating": 4.4,
+      "aggregate_review_count": 960,
+      "specifications": {
+        "power_source": "hardwired with 10-year battery backup",
+        "sensors": "photoelectric smoke and electrochemical CO",
+        "interconnection": "hardwired"
+      },
+      "features": [
+        "voice alerts",
+        "LED status",
+        "wiring adapter available"
+      ],
+      "pairing_rationale": "Matched to First Alert SMCO100V-AC-T on hardwired combination smoke/CO product type, battery backup, photoelectric smoke sensing, interconnection, and voice alerts."
+    },
+    {
+      "pair_id": "combo_hardwired_voice",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "product_name": "Hardwired Photoelectric Interconnected Combination Smoke and Carbon Monoxide Detector with Voice Alert",
+      "model_sku": "SMCO100V-AC-T",
+      "retailer": "Lowe's",
+      "source": "lowes.com",
+      "product_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371",
+      "capture_timestamp": "2026-08-22T22:28:00Z",
+      "current_price": null,
+      "currency": "USD",
+      "availability": "Not available for selected store/ZIP",
+      "average_star_rating": 4.5,
+      "aggregate_review_count": 119,
+      "specifications": {
+        "power_source": "hardwired with battery backup",
+        "sensor": "photoelectric smoke",
+        "interconnection": "yes",
+        "voice_alert": "yes"
+      },
+      "features": [
+        "combination smoke and CO",
+        "voice alert"
+      ],
+      "pairing_rationale": "Matched to Kidde 30CUA10-V on hardwired combination smoke/CO product type, battery backup, photoelectric smoke sensing, interconnection, and voice alerts."
+    }
+  ],
+  "rating_review_count_comparison": [
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SD10 / 21031466",
+      "average_star_rating": 4.1,
+      "retailer_reported_aggregate_review_count": 1011,
+      "captured_review_count": 4,
+      "source": "homedepot.com",
+      "capture_timestamp": "2026-08-22T22:40:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046731",
+      "average_star_rating": 3.9,
+      "retailer_reported_aggregate_review_count": 10,
+      "captured_review_count": 5,
+      "source": "lowes.com",
+      "capture_timestamp": "2026-08-22T22:18:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SA10 / 21031556",
+      "average_star_rating": 4.3,
+      "retailer_reported_aggregate_review_count": 1052,
+      "captured_review_count": 2,
+      "source": "homedepot.com",
+      "capture_timestamp": "2026-08-22T22:42:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046848",
+      "average_star_rating": 4.7,
+      "retailer_reported_aggregate_review_count": 671,
+      "captured_review_count": 1,
+      "source": "lowes.com",
+      "capture_timestamp": "2026-08-22T22:20:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COBD10 / 21033776",
+      "average_star_rating": 4.7,
+      "retailer_reported_aggregate_review_count": 467,
+      "captured_review_count": 5,
+      "source": "homedepot.com",
+      "capture_timestamp": "2026-08-22T22:45:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "average_star_rating": 4.9,
+      "retailer_reported_aggregate_review_count": 33,
+      "captured_review_count": 13,
+      "source": "lowes.com",
+      "capture_timestamp": "2026-08-22T22:22:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COPD / 21033779",
+      "average_star_rating": 4.7,
+      "retailer_reported_aggregate_review_count": 1091,
+      "captured_review_count": 1,
+      "source": "homedepot.com",
+      "capture_timestamp": "2026-08-22T22:47:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1043691 / CO615",
+      "average_star_rating": 4.8,
+      "retailer_reported_aggregate_review_count": 5,
+      "captured_review_count": 1,
+      "source": "lowes.com",
+      "capture_timestamp": "2026-08-22T22:24:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "average_star_rating": 4.3,
+      "retailer_reported_aggregate_review_count": 1681,
+      "captured_review_count": 7,
+      "source": "homedepot.com",
+      "capture_timestamp": "2026-08-22T22:49:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "average_star_rating": 3.4,
+      "retailer_reported_aggregate_review_count": 15,
+      "captured_review_count": 11,
+      "source": "lowes.com",
+      "capture_timestamp": "2026-08-22T22:26:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "average_star_rating": 4.4,
+      "retailer_reported_aggregate_review_count": 960,
+      "captured_review_count": 7,
+      "source": "homedepot.com",
+      "capture_timestamp": "2026-08-22T22:51:00Z",
+      "evidence_type": "observed_fact"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "SMCO100V-AC-T",
+      "average_star_rating": 4.5,
+      "retailer_reported_aggregate_review_count": 119,
+      "captured_review_count": 1,
+      "source": "lowes.com",
+      "capture_timestamp": "2026-08-22T22:28:00Z",
+      "evidence_type": "observed_fact"
+    }
+  ],
+  "positive_themes_by_brand_category": [
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "alarm_experience",
+      "review_count": 3,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 21.4,
+      "review_ids": [
+        "25aad3acb2f918ca3d2a10a982774fce43a96526b8596a4c1001a98b603cf8f1",
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "9bdb8d70c4f27185fa7b4bdef885c41eb24db1bf2d8fe05175d0b5c7beae6ad1"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "battery_experience",
+      "review_count": 7,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 50.0,
+      "review_ids": [
+        "06db5038d28eb9e72e5a45ee47932cd9c4337f90738a41e17605d0aa5dc08565",
+        "25aad3acb2f918ca3d2a10a982774fce43a96526b8596a4c1001a98b603cf8f1",
+        "2801a56fad94052a98443d1b190febeabda8790568de8393d9681fdb2717d631",
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "9bdb8d70c4f27185fa7b4bdef885c41eb24db1bf2d8fe05175d0b5c7beae6ad1",
+        "ab31b146c2bd489e3a77c41e8ad961927b191208e09f73f697e58cbfc7bd07e2",
+        "e3cf4a48ed27f9f736d6462016a8d8929b195d630d63332d73816f0984f60fd3"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "brand_trust",
+      "review_count": 2,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 14.3,
+      "review_ids": [
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "a3b22e187beb4c0358e50e7baf3a1d6ad7f8b993be9eaf4a7a9fda029dc02758"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "ease_of_use",
+      "review_count": 5,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 35.7,
+      "review_ids": [
+        "06db5038d28eb9e72e5a45ee47932cd9c4337f90738a41e17605d0aa5dc08565",
+        "2801a56fad94052a98443d1b190febeabda8790568de8393d9681fdb2717d631",
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "bea7ce161d83f0a8af7ea9fb6000fdb0cc49646160365cece275b26b21cc354a",
+        "c8b8ce01124cd85d35704d478db13bef2b7321c3f6e0d74ec7a7319d1e103c18"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "features",
+      "review_count": 3,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 21.4,
+      "review_ids": [
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "9bdb8d70c4f27185fa7b4bdef885c41eb24db1bf2d8fe05175d0b5c7beae6ad1",
+        "ab31b146c2bd489e3a77c41e8ad961927b191208e09f73f697e58cbfc7bd07e2"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "installation_setup",
+      "review_count": 4,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 28.6,
+      "review_ids": [
+        "06db5038d28eb9e72e5a45ee47932cd9c4337f90738a41e17605d0aa5dc08565",
+        "5b2f678551895cdea76aa1a90457ccacfaa43d12d6929b76e996536f315a13aa",
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "c8b8ce01124cd85d35704d478db13bef2b7321c3f6e0d74ec7a7319d1e103c18"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "peace_of_mind",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "5b2f678551895cdea76aa1a90457ccacfaa43d12d6929b76e996536f315a13aa"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 5,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 35.7,
+      "review_ids": [
+        "25aad3acb2f918ca3d2a10a982774fce43a96526b8596a4c1001a98b603cf8f1",
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "9bdb8d70c4f27185fa7b4bdef885c41eb24db1bf2d8fe05175d0b5c7beae6ad1",
+        "ab31b146c2bd489e3a77c41e8ad961927b191208e09f73f697e58cbfc7bd07e2",
+        "e3cf4a48ed27f9f736d6462016a8d8929b195d630d63332d73816f0984f60fd3"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "alarm_experience",
+      "review_count": 2,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "a397881193e7e8a406f919a7f5d6d03d14c7ca72d981ed9db3b47f05150bd56b",
+        "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "battery_experience",
+      "review_count": 4,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 33.3,
+      "review_ids": [
+        "0645f33de5b4865372e9dbe6bb6ae5cbedd5c56ad26e191b356f5ec669887ad1",
+        "768e85f5043e0875a48c40e4dc85ada26ae34a158796eb36b6bde6aabe09066a",
+        "a397881193e7e8a406f919a7f5d6d03d14c7ca72d981ed9db3b47f05150bd56b",
+        "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "ease_of_use",
+      "review_count": 6,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 50.0,
+      "review_ids": [
+        "0645f33de5b4865372e9dbe6bb6ae5cbedd5c56ad26e191b356f5ec669887ad1",
+        "409219cc9ed4d44f23b5bc6d11fe62e756f05953a26f3a5abdb75f960eaad5b7",
+        "768e85f5043e0875a48c40e4dc85ada26ae34a158796eb36b6bde6aabe09066a",
+        "9ef560a4992caa0af72824ec9ec372f78d08b6ff5c68d0d2ff1f246b384c51c9",
+        "a397881193e7e8a406f919a7f5d6d03d14c7ca72d981ed9db3b47f05150bd56b",
+        "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "features",
+      "review_count": 2,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "a397881193e7e8a406f919a7f5d6d03d14c7ca72d981ed9db3b47f05150bd56b",
+        "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "installation_setup",
+      "review_count": 5,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 41.7,
+      "review_ids": [
+        "0645f33de5b4865372e9dbe6bb6ae5cbedd5c56ad26e191b356f5ec669887ad1",
+        "409219cc9ed4d44f23b5bc6d11fe62e756f05953a26f3a5abdb75f960eaad5b7",
+        "768e85f5043e0875a48c40e4dc85ada26ae34a158796eb36b6bde6aabe09066a",
+        "9ef560a4992caa0af72824ec9ec372f78d08b6ff5c68d0d2ff1f246b384c51c9",
+        "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "peace_of_mind",
+      "review_count": 1,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 8.3,
+      "review_ids": [
+        "768e85f5043e0875a48c40e4dc85ada26ae34a158796eb36b6bde6aabe09066a"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 4,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 33.3,
+      "review_ids": [
+        "0645f33de5b4865372e9dbe6bb6ae5cbedd5c56ad26e191b356f5ec669887ad1",
+        "768e85f5043e0875a48c40e4dc85ada26ae34a158796eb36b6bde6aabe09066a",
+        "a397881193e7e8a406f919a7f5d6d03d14c7ca72d981ed9db3b47f05150bd56b",
+        "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "voice_alerts",
+      "review_count": 1,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 8.3,
+      "review_ids": [
+        "b937b6a278765e417125607e79032510e26c498b3ecc6b35ba94dab9a0972874"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "alarm_experience",
+      "review_count": 2,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 33.3,
+      "review_ids": [
+        "db2d5da0cde9ce4f5f8905f143233f884d5f73464fd04671a46c2b9a72ff7719",
+        "ffc47fdcd7dfb370a9d6dd011c9a282779cc6acdce96b00da6363c778b0fc9ce"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "battery_experience",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "db2d5da0cde9ce4f5f8905f143233f884d5f73464fd04671a46c2b9a72ff7719"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "ease_of_use",
+      "review_count": 3,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 50.0,
+      "review_ids": [
+        "4c919247ff548d04df9b061c4513dd4d1b45a0feb5e382dd677e21be990ded09",
+        "d955cae9bf02bb5c92d72129bc1525a8977c59d3b49f7ae1cc94875d093db47c",
+        "db2d5da0cde9ce4f5f8905f143233f884d5f73464fd04671a46c2b9a72ff7719"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "features",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "db2d5da0cde9ce4f5f8905f143233f884d5f73464fd04671a46c2b9a72ff7719"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "installation_setup",
+      "review_count": 3,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 50.0,
+      "review_ids": [
+        "4c919247ff548d04df9b061c4513dd4d1b45a0feb5e382dd677e21be990ded09",
+        "d955cae9bf02bb5c92d72129bc1525a8977c59d3b49f7ae1cc94875d093db47c",
+        "db2d5da0cde9ce4f5f8905f143233f884d5f73464fd04671a46c2b9a72ff7719"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "peace_of_mind",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "d955cae9bf02bb5c92d72129bc1525a8977c59d3b49f7ae1cc94875d093db47c"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "ffc47fdcd7dfb370a9d6dd011c9a282779cc6acdce96b00da6363c778b0fc9ce"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "alarm_experience",
+      "review_count": 3,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 50.0,
+      "review_ids": [
+        "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242",
+        "c1884f03b19c7ad3fea1f715d5ec5e61365b5bbf02b8c69753c043c39f9bf8e8",
+        "eea611f5481486832075be2ac08c2f1f5d8ee8e7cf3ea3c36dddf362981ac617"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "battery_experience",
+      "review_count": 5,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 83.3,
+      "review_ids": [
+        "407082f6cbe54ff6679e0ea6e76588a0d2f503ff65feda36018ad8353cc4d9ee",
+        "470113f1205aefb5f03f45fcfa596061f44d4f4d49c8aa5db1e5df3fc8edb8a5",
+        "abd0be9f0b73bd41cb73e835bf9ef5727665a6a33e385ae18f7080eaa0c35e6c",
+        "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242",
+        "eea611f5481486832075be2ac08c2f1f5d8ee8e7cf3ea3c36dddf362981ac617"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "ease_of_use",
+      "review_count": 6,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 100.0,
+      "review_ids": [
+        "407082f6cbe54ff6679e0ea6e76588a0d2f503ff65feda36018ad8353cc4d9ee",
+        "470113f1205aefb5f03f45fcfa596061f44d4f4d49c8aa5db1e5df3fc8edb8a5",
+        "abd0be9f0b73bd41cb73e835bf9ef5727665a6a33e385ae18f7080eaa0c35e6c",
+        "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242",
+        "c1884f03b19c7ad3fea1f715d5ec5e61365b5bbf02b8c69753c043c39f9bf8e8",
+        "eea611f5481486832075be2ac08c2f1f5d8ee8e7cf3ea3c36dddf362981ac617"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "features",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "installation_setup",
+      "review_count": 5,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 83.3,
+      "review_ids": [
+        "407082f6cbe54ff6679e0ea6e76588a0d2f503ff65feda36018ad8353cc4d9ee",
+        "470113f1205aefb5f03f45fcfa596061f44d4f4d49c8aa5db1e5df3fc8edb8a5",
+        "abd0be9f0b73bd41cb73e835bf9ef5727665a6a33e385ae18f7080eaa0c35e6c",
+        "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242",
+        "eea611f5481486832075be2ac08c2f1f5d8ee8e7cf3ea3c36dddf362981ac617"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "peace_of_mind",
+      "review_count": 2,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 33.3,
+      "review_ids": [
+        "abd0be9f0b73bd41cb73e835bf9ef5727665a6a33e385ae18f7080eaa0c35e6c",
+        "c1884f03b19c7ad3fea1f715d5ec5e61365b5bbf02b8c69753c043c39f9bf8e8"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 4,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 66.7,
+      "review_ids": [
+        "407082f6cbe54ff6679e0ea6e76588a0d2f503ff65feda36018ad8353cc4d9ee",
+        "abd0be9f0b73bd41cb73e835bf9ef5727665a6a33e385ae18f7080eaa0c35e6c",
+        "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242",
+        "eea611f5481486832075be2ac08c2f1f5d8ee8e7cf3ea3c36dddf362981ac617"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "theme": "reliability",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "470113f1205aefb5f03f45fcfa596061f44d4f4d49c8aa5db1e5df3fc8edb8a5"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "alarm_experience",
+      "review_count": 2,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 14.3,
+      "review_ids": [
+        "596319f35bba28a98a25651b431ad44f8da587cd50569d3d90bed90a4ff82dc1",
+        "d61dda9d9ae5c05d522c3c31741461c3b7854ddb32010c7413002226cd32569f"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "battery_experience",
+      "review_count": 6,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 42.9,
+      "review_ids": [
+        "2a6a305d72d3f2f51b9e70d38126d899ec2c8b897c312d2251eb03d1f6610e57",
+        "35b48712409c42992e9894d76d0c43e0150ef0da6168897deb4a0706646f9bb6",
+        "596319f35bba28a98a25651b431ad44f8da587cd50569d3d90bed90a4ff82dc1",
+        "a37fe0d8fd84179645f7670965b64a0cba3ba9d087d069fea118a0ab819b6984",
+        "d22e155b0bf654e65e629410cc8e983da6a9be2eb68fcf0ebd137d58ce16f04b",
+        "d61dda9d9ae5c05d522c3c31741461c3b7854ddb32010c7413002226cd32569f"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "ease_of_use",
+      "review_count": 5,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 35.7,
+      "review_ids": [
+        "2a6a305d72d3f2f51b9e70d38126d899ec2c8b897c312d2251eb03d1f6610e57",
+        "596319f35bba28a98a25651b431ad44f8da587cd50569d3d90bed90a4ff82dc1",
+        "ad126d4f56a46b259e939f570fa2d388eece1c64e19f3286333d34c0089ee503",
+        "d22e155b0bf654e65e629410cc8e983da6a9be2eb68fcf0ebd137d58ce16f04b",
+        "d61dda9d9ae5c05d522c3c31741461c3b7854ddb32010c7413002226cd32569f"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "false_nuisance_alarms",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "a37fe0d8fd84179645f7670965b64a0cba3ba9d087d069fea118a0ab819b6984"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "features",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "e96f53ef07708338f5e68e492c743d1a2318e3d9b9c114620a0251f17a7e9148"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "installation_setup",
+      "review_count": 8,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 57.1,
+      "review_ids": [
+        "2a6a305d72d3f2f51b9e70d38126d899ec2c8b897c312d2251eb03d1f6610e57",
+        "596319f35bba28a98a25651b431ad44f8da587cd50569d3d90bed90a4ff82dc1",
+        "98bd53a783e3699348d9daafa9a754ef9c67a59906255d3145f5066fb2b65fbe",
+        "a37fe0d8fd84179645f7670965b64a0cba3ba9d087d069fea118a0ab819b6984",
+        "ad126d4f56a46b259e939f570fa2d388eece1c64e19f3286333d34c0089ee503",
+        "d22e155b0bf654e65e629410cc8e983da6a9be2eb68fcf0ebd137d58ce16f04b",
+        "d61dda9d9ae5c05d522c3c31741461c3b7854ddb32010c7413002226cd32569f",
+        "e96f53ef07708338f5e68e492c743d1a2318e3d9b9c114620a0251f17a7e9148"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "interconnectivity_wifi",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "9e54a130042f309dd9dc751faa7114ad2adba9ea8efdbeaaa16eefb0738f28f6"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "peace_of_mind",
+      "review_count": 2,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 14.3,
+      "review_ids": [
+        "98bd53a783e3699348d9daafa9a754ef9c67a59906255d3145f5066fb2b65fbe",
+        "ad126d4f56a46b259e939f570fa2d388eece1c64e19f3286333d34c0089ee503"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 4,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 28.6,
+      "review_ids": [
+        "2a6a305d72d3f2f51b9e70d38126d899ec2c8b897c312d2251eb03d1f6610e57",
+        "35b48712409c42992e9894d76d0c43e0150ef0da6168897deb4a0706646f9bb6",
+        "596319f35bba28a98a25651b431ad44f8da587cd50569d3d90bed90a4ff82dc1",
+        "d22e155b0bf654e65e629410cc8e983da6a9be2eb68fcf0ebd137d58ce16f04b"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "reliability",
+      "review_count": 2,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 14.3,
+      "review_ids": [
+        "2a6a305d72d3f2f51b9e70d38126d899ec2c8b897c312d2251eb03d1f6610e57",
+        "9e54a130042f309dd9dc751faa7114ad2adba9ea8efdbeaaa16eefb0738f28f6"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "troubleshooting",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "d61dda9d9ae5c05d522c3c31741461c3b7854ddb32010c7413002226cd32569f"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "battery_experience",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "154fb9c23b8b6bac49e83f75e8e136bc6de863d8a86aa7a2e5f55dba246c5bdb"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "brand_trust",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "b6688631fd508e8e8b7d16a3b2f9c0f3e45684678c9615c3edfee38d9150c9b3"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "ease_of_use",
+      "review_count": 3,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 50.0,
+      "review_ids": [
+        "154fb9c23b8b6bac49e83f75e8e136bc6de863d8a86aa7a2e5f55dba246c5bdb",
+        "7708adb33ce7c3cb84ff80314bfdbc67f4ccc16cef9c5f27eec8df90c7c22736",
+        "cd7d901fb658db14566c2218bac2221e61b9134993631f9435d299730d3272fb"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "false_nuisance_alarms",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "b6688631fd508e8e8b7d16a3b2f9c0f3e45684678c9615c3edfee38d9150c9b3"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "features",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "154fb9c23b8b6bac49e83f75e8e136bc6de863d8a86aa7a2e5f55dba246c5bdb"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "installation_setup",
+      "review_count": 5,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 83.3,
+      "review_ids": [
+        "154fb9c23b8b6bac49e83f75e8e136bc6de863d8a86aa7a2e5f55dba246c5bdb",
+        "7708adb33ce7c3cb84ff80314bfdbc67f4ccc16cef9c5f27eec8df90c7c22736",
+        "b6688631fd508e8e8b7d16a3b2f9c0f3e45684678c9615c3edfee38d9150c9b3",
+        "cd7d901fb658db14566c2218bac2221e61b9134993631f9435d299730d3272fb",
+        "e4df2a9062000860953d973b8b86ff16377aea0366c1b6cb91e04f6b6ef4c052"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 3,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 50.0,
+      "review_ids": [
+        "154fb9c23b8b6bac49e83f75e8e136bc6de863d8a86aa7a2e5f55dba246c5bdb",
+        "7708adb33ce7c3cb84ff80314bfdbc67f4ccc16cef9c5f27eec8df90c7c22736",
+        "cd7d901fb658db14566c2218bac2221e61b9134993631f9435d299730d3272fb"
+      ],
+      "evidence_type": "calculated_metric"
+    }
+  ],
+  "negative_friction_themes_by_brand_category": [
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "alarm_experience",
+      "review_count": 2,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "7a29699ff99569fc92c2fb909e01366fb37ceb07aaf592870047c8d5835116b5",
+        "9cde6a0bb32b8834166d14df969d49309a011f4742d37e316031507253821fb2"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "false_nuisance_alarms",
+      "review_count": 2,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "7a29699ff99569fc92c2fb909e01366fb37ceb07aaf592870047c8d5835116b5",
+        "9cde6a0bb32b8834166d14df969d49309a011f4742d37e316031507253821fb2"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "features",
+      "review_count": 1,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 8.3,
+      "review_ids": [
+        "9cde6a0bb32b8834166d14df969d49309a011f4742d37e316031507253821fb2"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "installation_setup",
+      "review_count": 1,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 8.3,
+      "review_ids": [
+        "9cde6a0bb32b8834166d14df969d49309a011f4742d37e316031507253821fb2"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 1,
+      "sample_review_count": 12,
+      "percentage_of_captured_reviews": 8.3,
+      "review_ids": [
+        "7a29699ff99569fc92c2fb909e01366fb37ceb07aaf592870047c8d5835116b5"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "b2345f8d442b53fe861d9fbffc37da8d1e207815482c018837be2fc0e2d7317d"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "alarm_experience",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "1759f6b5275fc7788aee767373bc0199936a3de89dab06b130e122b09b37acb5"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "false_nuisance_alarms",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "1759f6b5275fc7788aee767373bc0199936a3de89dab06b130e122b09b37acb5"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "theme": "troubleshooting",
+      "review_count": 1,
+      "sample_review_count": 14,
+      "percentage_of_captured_reviews": 7.1,
+      "review_ids": [
+        "1759f6b5275fc7788aee767373bc0199936a3de89dab06b130e122b09b37acb5"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "battery_experience",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "d3ea4df219146529d1387786cccdfd275c88c69c25018d21dc5ae14551786fb1"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "perceived_product_lifespan",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "d3ea4df219146529d1387786cccdfd275c88c69c25018d21dc5ae14551786fb1"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "theme": "reliability",
+      "review_count": 1,
+      "sample_review_count": 6,
+      "percentage_of_captured_reviews": 16.7,
+      "review_ids": [
+        "d3ea4df219146529d1387786cccdfd275c88c69c25018d21dc5ae14551786fb1"
+      ],
+      "evidence_type": "calculated_metric"
+    }
+  ],
+  "product_level_signals": [
+    {
+      "brand": "First Alert",
+      "model_sku": "1039752-CO710-6",
+      "captured_review_count": 13,
+      "average_captured_review_rating": 4.62,
+      "most_observed_themes": [
+        [
+          "battery_experience",
+          6
+        ],
+        [
+          "ease_of_use",
+          5
+        ],
+        [
+          "installation_setup",
+          4
+        ],
+        [
+          "perceived_product_lifespan",
+          4
+        ],
+        [
+          "alarm_experience",
+          3
+        ]
+      ],
+      "review_ids": [
+        "06db5038d28eb9e72e5a45ee47932cd9c4337f90738a41e17605d0aa5dc08565",
+        "9bdb8d70c4f27185fa7b4bdef885c41eb24db1bf2d8fe05175d0b5c7beae6ad1",
+        "2801a56fad94052a98443d1b190febeabda8790568de8393d9681fdb2717d631",
+        "c8b8ce01124cd85d35704d478db13bef2b7321c3f6e0d74ec7a7319d1e103c18",
+        "5b2f678551895cdea76aa1a90457ccacfaa43d12d6929b76e996536f315a13aa",
+        "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+        "bea7ce161d83f0a8af7ea9fb6000fdb0cc49646160365cece275b26b21cc354a",
+        "020afec5b40e83649df0209b76fe2811e3c4cdf46a467af36dad3d9f0e5cbbb9",
+        "e3cf4a48ed27f9f736d6462016a8d8929b195d630d63332d73816f0984f60fd3",
+        "a3b22e187beb4c0358e50e7baf3a1d6ad7f8b993be9eaf4a7a9fda029dc02758",
+        "25aad3acb2f918ca3d2a10a982774fce43a96526b8596a4c1001a98b603cf8f1",
+        "9432cb0af5c75f3c53a3a2386c8ef19f7512bb29578b485d709c422b32de935c",
+        "cee787b03bad75fea3856f6a13bf958da1f6acfd51c7680c39cb695d3e7faad4"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "model_sku": "1043691 / CO615",
+      "captured_review_count": 1,
+      "average_captured_review_rating": 5.0,
+      "most_observed_themes": [
+        [
+          "battery_experience",
+          1
+        ],
+        [
+          "features",
+          1
+        ],
+        [
+          "perceived_product_lifespan",
+          1
+        ]
+      ],
+      "review_ids": [
+        "ab31b146c2bd489e3a77c41e8ad961927b191208e09f73f697e58cbfc7bd07e2"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "model_sku": "1046731",
+      "captured_review_count": 5,
+      "average_captured_review_rating": 4.2,
+      "most_observed_themes": [
+        [
+          "perceived_product_lifespan",
+          2
+        ],
+        [
+          "ease_of_use",
+          2
+        ],
+        [
+          "installation_setup",
+          2
+        ],
+        [
+          "alarm_experience",
+          2
+        ],
+        [
+          "peace_of_mind",
+          1
+        ]
+      ],
+      "review_ids": [
+        "b2345f8d442b53fe861d9fbffc37da8d1e207815482c018837be2fc0e2d7317d",
+        "d955cae9bf02bb5c92d72129bc1525a8977c59d3b49f7ae1cc94875d093db47c",
+        "ffc47fdcd7dfb370a9d6dd011c9a282779cc6acdce96b00da6363c778b0fc9ce",
+        "db2d5da0cde9ce4f5f8905f143233f884d5f73464fd04671a46c2b9a72ff7719",
+        "868f20b969b9a8b26cb0e2dbd977d0c1e948a49df18d55aeee210f1ecf20c2b0"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "model_sku": "1046796",
+      "captured_review_count": 11,
+      "average_captured_review_rating": 4.64,
+      "most_observed_themes": [
+        [
+          "installation_setup",
+          6
+        ],
+        [
+          "ease_of_use",
+          6
+        ],
+        [
+          "battery_experience",
+          4
+        ],
+        [
+          "perceived_product_lifespan",
+          4
+        ],
+        [
+          "alarm_experience",
+          3
+        ]
+      ],
+      "review_ids": [
+        "9cde6a0bb32b8834166d14df969d49309a011f4742d37e316031507253821fb2",
+        "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37",
+        "768e85f5043e0875a48c40e4dc85ada26ae34a158796eb36b6bde6aabe09066a",
+        "a397881193e7e8a406f919a7f5d6d03d14c7ca72d981ed9db3b47f05150bd56b",
+        "b937b6a278765e417125607e79032510e26c498b3ecc6b35ba94dab9a0972874",
+        "7083ccf70c91b11fa49680351b8f1a2d75a79ad85c50a910ac54cd10a1c69cdf",
+        "06178251e78ab98516a4e052cba164738695fdf3f3e755b7d05b1c7599cba79a",
+        "0645f33de5b4865372e9dbe6bb6ae5cbedd5c56ad26e191b356f5ec669887ad1",
+        "b7e66d623d126daef62c2272d20c2fc6101181859745546deb3d941029c1a7cb",
+        "409219cc9ed4d44f23b5bc6d11fe62e756f05953a26f3a5abdb75f960eaad5b7",
+        "9ef560a4992caa0af72824ec9ec372f78d08b6ff5c68d0d2ff1f246b384c51c9"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "model_sku": "1046848",
+      "captured_review_count": 1,
+      "average_captured_review_rating": 5.0,
+      "most_observed_themes": [
+        [
+          "ease_of_use",
+          1
+        ],
+        [
+          "installation_setup",
+          1
+        ]
+      ],
+      "review_ids": [
+        "4c919247ff548d04df9b061c4513dd4d1b45a0feb5e382dd677e21be990ded09"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "First Alert",
+      "model_sku": "SMCO100V-AC-T",
+      "captured_review_count": 1,
+      "average_captured_review_rating": 1.0,
+      "most_observed_themes": [
+        [
+          "alarm_experience",
+          1
+        ],
+        [
+          "false_nuisance_alarms",
+          1
+        ],
+        [
+          "perceived_product_lifespan",
+          1
+        ]
+      ],
+      "review_ids": [
+        "7a29699ff99569fc92c2fb909e01366fb37ceb07aaf592870047c8d5835116b5"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "model_sku": "20SA10 / 21031556",
+      "captured_review_count": 2,
+      "average_captured_review_rating": 4.5,
+      "most_observed_themes": [
+        [
+          "installation_setup",
+          2
+        ],
+        [
+          "brand_trust",
+          1
+        ],
+        [
+          "false_nuisance_alarms",
+          1
+        ],
+        [
+          "battery_experience",
+          1
+        ],
+        [
+          "ease_of_use",
+          1
+        ]
+      ],
+      "review_ids": [
+        "b6688631fd508e8e8b7d16a3b2f9c0f3e45684678c9615c3edfee38d9150c9b3",
+        "154fb9c23b8b6bac49e83f75e8e136bc6de863d8a86aa7a2e5f55dba246c5bdb"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "model_sku": "20SD10 / 21031466",
+      "captured_review_count": 4,
+      "average_captured_review_rating": 4.25,
+      "most_observed_themes": [
+        [
+          "perceived_product_lifespan",
+          3
+        ],
+        [
+          "installation_setup",
+          3
+        ],
+        [
+          "ease_of_use",
+          2
+        ],
+        [
+          "battery_experience",
+          1
+        ],
+        [
+          "reliability",
+          1
+        ]
+      ],
+      "review_ids": [
+        "d3ea4df219146529d1387786cccdfd275c88c69c25018d21dc5ae14551786fb1",
+        "e4df2a9062000860953d973b8b86ff16377aea0366c1b6cb91e04f6b6ef4c052",
+        "cd7d901fb658db14566c2218bac2221e61b9134993631f9435d299730d3272fb",
+        "7708adb33ce7c3cb84ff80314bfdbc67f4ccc16cef9c5f27eec8df90c7c22736"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "model_sku": "30CUA10-V / 21032783",
+      "captured_review_count": 7,
+      "average_captured_review_rating": 5.0,
+      "most_observed_themes": [
+        [
+          "installation_setup",
+          5
+        ],
+        [
+          "battery_experience",
+          2
+        ],
+        [
+          "ease_of_use",
+          2
+        ],
+        [
+          "peace_of_mind",
+          2
+        ],
+        [
+          "false_nuisance_alarms",
+          1
+        ]
+      ],
+      "review_ids": [
+        "a37fe0d8fd84179645f7670965b64a0cba3ba9d087d069fea118a0ab819b6984",
+        "d61dda9d9ae5c05d522c3c31741461c3b7854ddb32010c7413002226cd32569f",
+        "e96f53ef07708338f5e68e492c743d1a2318e3d9b9c114620a0251f17a7e9148",
+        "ad126d4f56a46b259e939f570fa2d388eece1c64e19f3286333d34c0089ee503",
+        "98bd53a783e3699348d9daafa9a754ef9c67a59906255d3145f5066fb2b65fbe",
+        "3a269292ab0fbd3e102121efd1494dcda938855e2e7939e26312e4d90e4b1ec0",
+        "9e54a130042f309dd9dc751faa7114ad2adba9ea8efdbeaaa16eefb0738f28f6"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "model_sku": "30CUD10 / 21031514",
+      "captured_review_count": 7,
+      "average_captured_review_rating": 4.43,
+      "most_observed_themes": [
+        [
+          "battery_experience",
+          4
+        ],
+        [
+          "perceived_product_lifespan",
+          4
+        ],
+        [
+          "ease_of_use",
+          3
+        ],
+        [
+          "installation_setup",
+          3
+        ],
+        [
+          "alarm_experience",
+          2
+        ]
+      ],
+      "review_ids": [
+        "1759f6b5275fc7788aee767373bc0199936a3de89dab06b130e122b09b37acb5",
+        "2a6a305d72d3f2f51b9e70d38126d899ec2c8b897c312d2251eb03d1f6610e57",
+        "596319f35bba28a98a25651b431ad44f8da587cd50569d3d90bed90a4ff82dc1",
+        "d22e155b0bf654e65e629410cc8e983da6a9be2eb68fcf0ebd137d58ce16f04b",
+        "35b48712409c42992e9894d76d0c43e0150ef0da6168897deb4a0706646f9bb6",
+        "65956c226b93b2ca6a4e0faf22e284f517da93501c9b264e107089206ffd195b",
+        "81e2400b424cc6aa9d0c35fbaa383ba46394b0ff671f3a7188e72328269162b3"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "model_sku": "COBD10 / 21033776",
+      "captured_review_count": 5,
+      "average_captured_review_rating": 5.0,
+      "most_observed_themes": [
+        [
+          "ease_of_use",
+          5
+        ],
+        [
+          "battery_experience",
+          4
+        ],
+        [
+          "installation_setup",
+          4
+        ],
+        [
+          "perceived_product_lifespan",
+          4
+        ],
+        [
+          "alarm_experience",
+          3
+        ]
+      ],
+      "review_ids": [
+        "eea611f5481486832075be2ac08c2f1f5d8ee8e7cf3ea3c36dddf362981ac617",
+        "407082f6cbe54ff6679e0ea6e76588a0d2f503ff65feda36018ad8353cc4d9ee",
+        "c1884f03b19c7ad3fea1f715d5ec5e61365b5bbf02b8c69753c043c39f9bf8e8",
+        "abd0be9f0b73bd41cb73e835bf9ef5727665a6a33e385ae18f7080eaa0c35e6c",
+        "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242"
+      ],
+      "evidence_type": "calculated_metric"
+    },
+    {
+      "brand": "Kidde",
+      "model_sku": "COPD / 21033779",
+      "captured_review_count": 1,
+      "average_captured_review_rating": 5.0,
+      "most_observed_themes": [
+        [
+          "battery_experience",
+          1
+        ],
+        [
+          "ease_of_use",
+          1
+        ],
+        [
+          "installation_setup",
+          1
+        ],
+        [
+          "reliability",
+          1
+        ]
+      ],
+      "review_ids": [
+        "470113f1205aefb5f03f45fcfa596061f44d4f4d49c8aa5db1e5df3fc8edb8a5"
+      ],
+      "evidence_type": "calculated_metric"
+    }
+  ],
+  "client_conclusions_status": "withheld for review-expansion phase",
+  "potential_kidde_strengths": [],
+  "potential_kidde_weaknesses": [],
+  "potential_competitive_opportunities": [],
+  "consumer_recommendations": [],
+  "product_recommendations": [],
+  "social_content_recommendations": [],
+  "review_evidence": [
+    {
+      "sample_rank": 1,
+      "rating": 2,
+      "review_date": "2026-08-16",
+      "title": "",
+      "review_text": "I like the product but we are buying this one to replace one we bought last October that stopped working and would not stop beeping. The 10 year battery didn't even last a year.",
+      "author": "JAS3",
+      "verified": true,
+      "incentivized": false,
+      "review_id": "d3ea4df219146529d1387786cccdfd275c88c69c25018d21dc5ae14551786fb1",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SD10 / 21031466",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/328119795",
+      "capture_timestamp": "2026-08-22T22:40:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "negative",
+      "themes": [
+        "battery_experience",
+        "perceived_product_lifespan",
+        "reliability"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 25,
+      "rating": 5,
+      "review_date": "2026-07-22",
+      "title": "",
+      "review_text": "I like this particular smoke detector because it lets me do a one-time install only. I never have to come back and service this house to change batteries. The Customer doesn't have to ever change batteries ever again either.",
+      "author": "ED BANNON",
+      "verified": true,
+      "incentivized": false,
+      "review_id": "e4df2a9062000860953d973b8b86ff16377aea0366c1b6cb91e04f6b6ef4c052",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SD10 / 21031466",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/328119795",
+      "capture_timestamp": "2026-08-22T22:40:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-05-18",
+      "title": "Good smoke detector",
+      "review_text": "easy to install, good for 10 years, no maintence",
+      "author": "skykinger",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/137273988500",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "cd7d901fb658db14566c2218bac2221e61b9134993631f9435d299730d3272fb",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SD10 / 21031466",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-05-26",
+      "title": "Great detectors",
+      "review_text": "Replaced my 10 year old smoke detectors with these 10 year smoke detectors. Easy installation. Good for another 10 years.",
+      "author": "vanman54",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/306976928173",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "7708adb33ce7c3cb84ff80314bfdbc67f4ccc16cef9c5f27eec8df90c7c22736",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SD10 / 21031466",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 1,
+      "review_date": "2026-08-15",
+      "title": "",
+      "review_text": "lasted less than 1",
+      "author": "tom",
+      "verified": false,
+      "incentivized": false,
+      "review_id": "b2345f8d442b53fe861d9fbffc37da8d1e207815482c018837be2fc0e2d7317d",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046731",
+      "source": "lowes.com",
+      "retailer": "Lowe's",
+      "source_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Sensor-Smoke-Detector/5014520193",
+      "capture_timestamp": "2026-08-22T22:18:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "negative",
+      "themes": [
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-10-23",
+      "title": "A necessity for every home",
+      "review_text": "Very easy (and quick!) to install. Had to replace the previous smoke detector, as it ran its course and had to be retired. This new one was the right price, a bit bigger than the old detector, but we're glad to continue to keep the protection in place at home.",
+      "author": "AuntieEss",
+      "verified": true,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/ip/5430022239",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "d955cae9bf02bb5c92d72129bc1525a8977c59d3b49f7ae1cc94875d093db47c",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046731",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup",
+        "peace_of_mind"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-12-21",
+      "title": "A GREAT SMOKE DETECTOR",
+      "review_text": "This alarm is ready to go and lasts years…..now that's a REAL SMOKE ALARM. Sbs Walmart has a REAL good price on it too. Thanks",
+      "author": "Robert",
+      "verified": true,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/ip/5430022239",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "ffc47fdcd7dfb370a9d6dd011c9a282779cc6acdce96b00da6363c778b0fc9ce",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046731",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2024-11-16",
+      "title": "No more 9V batteries!",
+      "review_text": "I had no idea that smoke alarms now have a 10-yr. built-in battery that needs NO replacing! No more 9V batteries! It's easy to install, has a place to write when installed and when to replace in 10 yrs. I love that I don't have to worry about it for 10 yrs., at which time you replace the entire unit. I definitely recommend it!",
+      "author": "scooby1",
+      "verified": true,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/ip/5430022239",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "db2d5da0cde9ce4f5f8905f143233f884d5f73464fd04671a46c2b9a72ff7719",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046731",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "ease_of_use",
+        "features",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-02-13",
+      "title": "best buy for my money",
+      "review_text": "great product",
+      "author": "larrbang",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/315580221474",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "868f20b969b9a8b26cb0e2dbd977d0c1e948a49df18d55aeee210f1ecf20c2b0",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046731",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 4,
+      "review_date": "2026-08-13",
+      "title": "",
+      "review_text": "Had to replace some older Kidde smoke detectors that were giving me trouble (random trips). Of course those older models used a different connector so also had to buy the adapters or re-wire. And since different brands are not compatible when wired together, it was either buy more Kidde or replace the rest of my smoke and CO detectors.",
+      "author": "MattInNewYork",
+      "verified": true,
+      "incentivized": false,
+      "review_id": "b6688631fd508e8e8b7d16a3b2f9c0f3e45684678c9615c3edfee38d9150c9b3",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SA10 / 21031556",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/328175220",
+      "capture_timestamp": "2026-08-22T22:42:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "brand_trust",
+        "false_nuisance_alarms",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 25,
+      "rating": 5,
+      "review_date": "2025-05-14",
+      "title": "",
+      "review_text": "This was easy to install and I like that it has a sealed 10-year backup battery, which I hope actually lasts 10 years without issue. The base plate is design so it can accommodate different size and styles of electrical boxes, and the screws can be partially preinstalled in the box since the plate slides over them and then rotates into place so the screws can then be fully secured. The newer style electrical connector is okay, but the older style felt like an easier to use design.",
+      "author": "Siite",
+      "verified": true,
+      "incentivized": false,
+      "review_id": "154fb9c23b8b6bac49e83f75e8e136bc6de863d8a86aa7a2e5f55dba246c5bdb",
+      "brand": "Kidde",
+      "category": "Smoke Alarm",
+      "model_sku": "20SA10 / 21031556",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/328175220",
+      "capture_timestamp": "2026-08-22T22:42:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "features",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 5,
+      "review_date": "2026-07-30",
+      "title": "",
+      "review_text": "Directions make this very easy to install",
+      "author": "Hoke",
+      "verified": true,
+      "incentivized": false,
+      "review_id": "4c919247ff548d04df9b061c4513dd4d1b45a0feb5e382dd677e21be990ded09",
+      "brand": "First Alert",
+      "category": "Smoke Alarm",
+      "model_sku": "1046848",
+      "source": "lowes.com",
+      "retailer": "Lowe's",
+      "source_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-Hardwired-Ionization-Sensor-Smoke-Detector/5014520159",
+      "capture_timestamp": "2026-08-22T22:20:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 5,
+      "review_date": "2026-06-29",
+      "title": "Alarms at dangerous levels of CO",
+      "review_text": "I received this Kidde carbon monoxide alarm free from influencer for my honest review. It's easy to install. It has a 10 year never replaced battery. It's easy to read with the press of a button.",
+      "author": "RonU",
+      "verified": false,
+      "incentivized": true,
+      "review_id": "eea611f5481486832075be2ac08c2f1f5d8ee8e7cf3ea3c36dddf362981ac617",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COBD10 / 21033776",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/340574691",
+      "capture_timestamp": "2026-08-22T22:45:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 25,
+      "rating": 5,
+      "review_date": "2026-05-01",
+      "title": "Very easy setup",
+      "review_text": "This took just a couple minutes to set up and understand. I really like that you can mount it on a wall or just put it on a tabletop. I can't speak to if the battery will actually last 10 years or not but I'm willing to find out!",
+      "author": "HarmonyR",
+      "verified": false,
+      "incentivized": true,
+      "review_id": "407082f6cbe54ff6679e0ea6e76588a0d2f503ff65feda36018ad8353cc4d9ee",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COBD10 / 21033776",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/340574691",
+      "capture_timestamp": "2026-08-22T22:45:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-07-31",
+      "title": "The product is help for added safety measures to your property.",
+      "review_text": "The Kiddie minoxide detector and simpler to put together and use. The alarm notification is clear and reassuring of know my family and I have added safety measure on our hands. The product is small and light weight every home should have one.",
+      "author": "ShannonB",
+      "verified": false,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/Carbon-Monoxide-Alarm-10-year-Battery-Powered-with-Display-1-Pack/20031056540",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "c1884f03b19c7ad3fea1f715d5ec5e61365b5bbf02b8c69753c043c39f9bf8e8",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COBD10 / 21033776",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "ease_of_use",
+        "peace_of_mind"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-04-24",
+      "title": "Easy, easy, easy! Setup and go! Protection in seco",
+      "review_text": "I absolutely love the 10 year batteries on these systems. We moved into this house 2 years ago and upgraded all our smoke detectors with Kidde 10 year battery systems and to add the carbon monoxide detector was a no brainer. I also love that you have the option to place it on a piece of furniture rather than drilling more holes in the wall. It's small enough than you don't notice it. Setup was easy just removed the red tab on the back and switched the battery to on. It literally took seconds to do. Small amount of time to protect my family.",
+      "author": "SamanthaW",
+      "verified": false,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/Carbon-Monoxide-Alarm-10-year-Battery-Powered-with-Display-1-Pack/20031056540",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "abd0be9f0b73bd41cb73e835bf9ef5727665a6a33e385ae18f7080eaa0c35e6c",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COBD10 / 21033776",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "peace_of_mind",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-04-25",
+      "title": "Functional design",
+      "review_text": "I received this compliments of Influenster. This is a great carbon monoxide alarm. I am a single mom and wasn't too sure if the installation would be easy but it was! You can safely secure it at wall/ceiling level or you can position it table-top. The instructions were super easy to follow. It hadn't been 10 years, so I cannot comment on the true battery life. You can test the alarm and hopefully it never goes off. Super easy to power up and in the end, it makes for a great compact product.",
+      "author": "AmyD",
+      "verified": false,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/Carbon-Monoxide-Alarm-10-year-Battery-Powered-with-Display-1-Pack/20031056540",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "ac20fd5588a1ac0591d707ad34a3e76d1378f42c14af1e6ce4acc89eb5a72242",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COBD10 / 21033776",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "ease_of_use",
+        "features",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 5,
+      "review_date": "2021-07-18",
+      "title": "",
+      "review_text": "I am very happy with this item so far! This was very easy to set up and is wonderful to read. It is small and fits very easily anywhere. I like that it doesn't have to be plugged in and runs on a battery. I do like that you can mount it or just have it set up on a counter.",
+      "author": null,
+      "verified": false,
+      "incentivized": true,
+      "review_id": "06db5038d28eb9e72e5a45ee47932cd9c4337f90738a41e17605d0aa5dc08565",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "source": "lowes.com",
+      "retailer": "Lowe's",
+      "source_url": "https://www.lowes.com/pd/10-Year-Battery-Battery-operated-Carbon-Monoxide-Detector/1000456461",
+      "capture_timestamp": "2026-08-22T22:22:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-04-22",
+      "title": "This is a great CO detector!",
+      "review_text": "This is our second First Alert CO detector stand alone model. This particular model has a closed battery and the last one gave us flawless service for well over 10 years. At the end of its life it will start beeping, it sounds different from a smoke detector and is very obvious that it is no longer in service. We were bummed at first because although we have smoke/CO detectors in our house, this little unit displays the temperature and we grew to depend on that display. We were thrilled to find the same model is still being produced. Shipping was fast and we have our little buddy back in place. Probably not a bad idea to have redundant CO detection since CO is a ruthless and silent killer.",
+      "author": "KiloRomeo",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "9bdb8d70c4f27185fa7b4bdef885c41eb24db1bf2d8fe05175d0b5c7beae6ad1",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "features",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-04-02",
+      "title": "Definite improvement over previous one",
+      "review_text": "Great feature on this one versus my previous one is it actually tells you what the temperature in your home is so it's much more convenient than having to go look at the thermostat on the wall in the hallway. It's pretty much the same size as the one I had before but it is just a teensy bit smaller I guess because just one of the screws had to be moved over on the wall just a smidge to fit. There's no assembly. You don't have to put a battery in it. It comes with a battery already in it Thank you so much!",
+      "author": "Donna",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "2801a56fad94052a98443d1b190febeabda8790568de8393d9681fdb2717d631",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-04-01",
+      "title": "",
+      "review_text": "very easy install or sits on shelf. Bought these for my duplex home. Home is all electric appliances however we do heat with propane.",
+      "author": "Walmart customer",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "c8b8ce01124cd85d35704d478db13bef2b7321c3f6e0d74ec7a7319d1e103c18",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2020-11-10",
+      "title": "Good buy",
+      "review_text": "We are really happy with this device. I love that you have the option to mount it or have it as a portable option on a nightstand. The sleek design doesntWe are really happy with this device. I love that you have the option to mount it or have it as a portable option on a nightstand. The sleek design doesnt stand out as an eye sore. It blends nicely with other items. Happy to have something that will give me peace of mind.",
+      "author": "Janet",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "5b2f678551895cdea76aa1a90457ccacfaa43d12d6929b76e996536f315a13aa",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "installation_setup",
+        "peace_of_mind"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2021-03-03",
+      "title": "Excellent choice.",
+      "review_text": "First Alert brand has always been a favorite of mine. I especially liked the ten-year battery. Alarm is loud enough to hear from anywhere in the house. I like the dual display of temperature and CO levels. Compact unit, easy to mount if desired. And the price is definitely right!",
+      "author": "arrietty9",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "7e38cfa3491a8f0496ce1bc98fcaea6951dac06d72ce8af19c06f575cb3908a4",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "brand_trust",
+        "ease_of_use",
+        "features",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2021-12-17",
+      "title": "Easy.",
+      "review_text": "Couldn't be any easier. Turn it on, put the 2 screws in the wall. Hang the device on the screws. Done. I am slightly concerned that the temp registers up to 4 degrees off of my thermostat reading 6 \" away.",
+      "author": "Catherine",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "bea7ce161d83f0a8af7ea9fb6000fdb0cc49646160365cece275b26b21cc354a",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2020-05-09",
+      "title": "",
+      "review_text": "My third one of these....only one from walmart....saved $16 er last two I purchased from Target",
+      "author": "Dominick",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "020afec5b40e83649df0209b76fe2811e3c4cdf46a467af36dad3d9f0e5cbbb9",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2021-11-07",
+      "title": "good purchase",
+      "review_text": "This little unit has a 10 year battery that will expire when the unit will be ready to replace so I don't have to worry about it for 10 years.",
+      "author": "Barbara",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "e3cf4a48ed27f9f736d6462016a8d8929b195d630d63332d73816f0984f60fd3",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2023-10-04",
+      "title": "",
+      "review_text": "It was a well known brand and the price was significantly marked down and was less expensive than others.",
+      "author": "WalmartCustomer",
+      "verified": true,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "a3b22e187beb4c0358e50e7baf3a1d6ad7f8b993be9eaf4a7a9fda029dc02758",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "brand_trust"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 4,
+      "review_date": "2023-04-11",
+      "title": "Good Product",
+      "review_text": "Worked well straight out of the box and functions exactly as advertised. I bought 2 and would recommend this alarm. 4 stars now and will upgrade to 5 after I have it for awhile and see what the battery life is.",
+      "author": "Roland",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "25aad3acb2f918ca3d2a10a982774fce43a96526b8596a4c1001a98b603cf8f1",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 3,
+      "review_date": "2023-11-08",
+      "title": "",
+      "review_text": "as far as I can tell it works the test button makes it go off but I assumed that the digital readout was the gas level in the home like most of them however it's a glorified thermometer that tells you how warm it is in the house instead was intensely disappointed at this feature I wanted one with a readout so that I would know the gas levels not how warm it was",
+      "author": "Dawn",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "9432cb0af5c75f3c53a3a2386c8ef19f7512bb29578b485d709c422b32de935c",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "neutral",
+      "themes": [
+        "features"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 3,
+      "review_date": "2020-12-16",
+      "title": "Sleek desogn",
+      "review_text": "I’m only giving it a 3 because we just bought it but, I am sure it is everything we were looking for. Really like the new design, kind of a sleek. I have it sitting on my dresser and it gives the temperature also. It will say on the back that “ Do not hang near the furnace or air ducks on the same wall in the hallway. Read the instructions on where to hang it etc...",
+      "author": "Kimberly",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "walmart.com",
+      "source_url": "https://www.walmart.com/reviews/product/947342692",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "cee787b03bad75fea3856f6a13bf958da1f6acfd51c7680c39cb695d3e7faad4",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1039752-CO710-6",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "neutral",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 25,
+      "rating": 5,
+      "review_date": "2026-05-06",
+      "title": "Easy To Use",
+      "review_text": "It's easy to set up and works great. I like that it has a backup battery in case the power goes out. But otherwise it plugs right into our outlet and the green light lets us know it's working.",
+      "author": "DianaS",
+      "verified": false,
+      "incentivized": true,
+      "review_id": "470113f1205aefb5f03f45fcfa596061f44d4f4d49c8aa5db1e5df3fc8edb8a5",
+      "brand": "Kidde",
+      "category": "CO Alarm",
+      "model_sku": "COPD / 21033779",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/340574705",
+      "capture_timestamp": "2026-08-22T22:47:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "reliability"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 5,
+      "review_date": "2026-08-12",
+      "title": "",
+      "review_text": "This works very well. We had three of these exact same ones and used them until they had completed their entire life. It's really nice to have a screen to show things like the CO levels and to be able to tell things like low battery and end of life beeps without having to look up what those specific beeps mean.",
+      "author": "Nathan",
+      "verified": true,
+      "incentivized": false,
+      "review_id": "ab31b146c2bd489e3a77c41e8ad961927b191208e09f73f697e58cbfc7bd07e2",
+      "brand": "First Alert",
+      "category": "CO Alarm",
+      "model_sku": "1043691 / CO615",
+      "source": "lowes.com",
+      "retailer": "Lowe's",
+      "source_url": "https://www.lowes.com/pd/First-Alert-Plug-in-Carbon-Monoxide-Detector/1000956814",
+      "capture_timestamp": "2026-08-22T22:24:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "features",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 25,
+      "rating": 1,
+      "review_date": "2025-08-30",
+      "title": "Lots of false alarms",
+      "review_text": "These alarms constantly trigger false alarms, often early in the morning, causing unnecessary stress and disruption. When attempting to silence them, they do not respond as they should.",
+      "author": "Sunshine",
+      "verified": false,
+      "incentivized": false,
+      "review_id": "1759f6b5275fc7788aee767373bc0199936a3de89dab06b130e122b09b37acb5",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/328175569",
+      "capture_timestamp": "2026-08-22T22:49:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "negative",
+      "themes": [
+        "alarm_experience",
+        "false_nuisance_alarms",
+        "troubleshooting"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-03-26",
+      "title": "Kidde is a good name product",
+      "review_text": "Was easy to install works great looks good Don't have to worry about the battery for 10 years",
+      "author": "retroman1942",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.ca",
+      "source_url": "https://www.ebay.ca/p/18089388348?iid=298446591390",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "2a6a305d72d3f2f51b9e70d38126d899ec2c8b897c312d2251eb03d1f6610e57",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan",
+        "reliability"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-03-27",
+      "title": "High quality life saving fire alarms",
+      "review_text": "Easy install high quality and don't have to worry about the battery for 10 years",
+      "author": "bacon69",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.ca",
+      "source_url": "https://www.ebay.ca/p/18089388348?iid=298446591390",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "596319f35bba28a98a25651b431ad44f8da587cd50569d3d90bed90a4ff82dc1",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-01-15",
+      "title": "I love the 10 year battery",
+      "review_text": "Easy to install and love the 10 year battery",
+      "author": "leeler_yysfqn2a2",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/135583030895",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "d22e155b0bf654e65e629410cc8e983da6a9be2eb68fcf0ebd137d58ce16f04b",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-04-06",
+      "title": "I like that it has a 10 year battery in ...",
+      "review_text": "I like that it has a 10 year battery in it. Very nice and great quality.",
+      "author": "beeg-7212",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/389508724609",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "35b48712409c42992e9894d76d0c43e0150ef0da6168897deb4a0706646f9bb6",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-06-21",
+      "title": "wonderful product",
+      "review_text": "This was exactly what I was looking for. Smooth transition and great price.",
+      "author": "frz_97",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/389508724609",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "65956c226b93b2ca6a4e0faf22e284f517da93501c9b264e107089206ffd195b",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2024-11-19",
+      "title": "Great buy",
+      "review_text": "Quality product and a very good price",
+      "author": "joniv_62",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/389508724609",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "81e2400b424cc6aa9d0c35fbaa383ba46394b0ff671f3a7188e72328269162b3",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUD10 / 21031514",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 1,
+      "review_date": "2026-08-18",
+      "title": "",
+      "review_text": "I purchased and installed this combo smoke/carbon monoxide detector on Aug 11, 2025, and by February of 2026, the alarm would go off all times of the day and night for no reason. Now it won't even go through the test function.",
+      "author": "NCKat",
+      "verified": false,
+      "incentivized": false,
+      "review_id": "9cde6a0bb32b8834166d14df969d49309a011f4742d37e316031507253821fb2",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "source": "lowes.com",
+      "retailer": "Lowe's",
+      "source_url": "https://www.lowes.com/pd/First-Alert-FA-10YR-BATT-PHOTO-COMBO-8E/5014520243",
+      "capture_timestamp": "2026-08-22T22:26:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "negative",
+      "themes": [
+        "alarm_experience",
+        "false_nuisance_alarms",
+        "features",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-05-17",
+      "title": "Good price, simple install",
+      "review_text": "As it has the integrated battery, you don't need to bring any wires to it. Placing the plate to the wall is super simple (you can use two drywall screws), no pre-drill needed, and the twist in the alarm unit. Press the button to test it and voila! Hopefully the units lasts the promised the 10 years. :)",
+      "author": "Eduardo",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/First-Alert-SMCO210-Sealed-10-Year-Battery-2-in-1-Smoke-and-CO-Alarm-with-Slim-Profile-1046796/5432251602",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "f42d3091631f770fd24b332299b37e0be626bc5a1818a08c3a168c4be0e14e37",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "ease_of_use",
+        "features",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-02-20",
+      "title": "Give it a try if you prefer “long” battery life.",
+      "review_text": "It was easy to install and seemed well made and functional with a “10 year” battery. How do you rate something like this objectively? I placed it in my basement near my furnace for peace of mind. Seemed like a logical place and not to worry about replacing the battery. It was moderately priced and below many others. I guess I would recommend it.",
+      "author": "Gary",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/First-Alert-SMCO210-Sealed-10-Year-Battery-2-in-1-Smoke-and-CO-Alarm-with-Slim-Profile-1046796/5432251602",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "768e85f5043e0875a48c40e4dc85ada26ae34a158796eb36b6bde6aabe09066a",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "peace_of_mind",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-02-25",
+      "title": "",
+      "review_text": "This smoke and co alarm has a sealed 10 year battery. That is so convenient not to have to change its battery every year. It is a compact design and a great price. Love it.",
+      "author": "WalmartCustomer",
+      "verified": true,
+      "incentivized": true,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/First-Alert-SMCO210-Sealed-10-Year-Battery-2-in-1-Smoke-and-CO-Alarm-with-Slim-Profile-1046796/5432251602",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "a397881193e7e8a406f919a7f5d6d03d14c7ca72d981ed9db3b47f05150bd56b",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "ease_of_use",
+        "features",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-01-30",
+      "title": "",
+      "review_text": "ordered 2 units, one came with voice one without. I did not order voice, so no complaint.",
+      "author": "Pat",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/First-Alert-SMCO210-Sealed-10-Year-Battery-2-in-1-Smoke-and-CO-Alarm-with-Slim-Profile-1046796/5432251602",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "b937b6a278765e417125607e79032510e26c498b3ecc6b35ba94dab9a0972874",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "voice_alerts"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-07-10",
+      "title": "",
+      "review_text": "It is a good product to invest in.",
+      "author": "Bennie",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "Walmart",
+      "source": "business.walmart.com",
+      "source_url": "https://business.walmart.com/ip/First-Alert-SMCO210-Sealed-10-Year-Battery-2-in-1-Smoke-and-CO-Alarm-with-Slim-Profile-1046796/5432251602",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "7083ccf70c91b11fa49680351b8f1a2d75a79ad85c50a910ac54cd10a1c69cdf",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-11-07",
+      "title": "Great quality and great item!!...",
+      "review_text": "Great quality and great item!!",
+      "author": "amhar_4031",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/177457935903",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "06178251e78ab98516a4e052cba164738695fdf3f3e755b7d05b1c7599cba79a",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-01-17",
+      "title": "Easy installation. 10 year battery. Ver...",
+      "review_text": "Easy installation. 10 year battery. Very pleased",
+      "author": "gbenelli",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/177457935903",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "0645f33de5b4865372e9dbe6bb6ae5cbedd5c56ad26e191b356f5ec669887ad1",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-09-21",
+      "title": "Needed a few more smoke/carbon monoxide ...",
+      "review_text": "Needed a few more smoke/carbon monoxide detectors. Now I am up to code. And so nice looking. Thanx Needed a few more smoke/carbon monoxide detectors. Now I am up to code. And so nice looking. Thanx",
+      "author": "newme-394",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/177457935903",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "b7e66d623d126daef62c2272d20c2fc6101181859745546deb3d941029c1a7cb",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2024-11-23",
+      "title": "First alert, gold",
+      "review_text": "Easy to install and I have 10 of these emoji",
+      "author": "fulton-49",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/177457935903",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "409219cc9ed4d44f23b5bc6d11fe62e756f05953a26f3a5abdb75f960eaad5b7",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-09-17",
+      "title": "Easy to install and looks great....",
+      "review_text": "Easy to install and looks great.",
+      "author": "rodne_dobb",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/177457935903",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "9ef560a4992caa0af72824ec9ec372f78d08b6ff5c68d0d2ff1f246b384c51c9",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "1046796",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 5,
+      "review_date": "2026-08-05",
+      "title": "",
+      "review_text": "Replaced old and expired detectors with these newer models. The green light on these is a little brighter than on my old ones but perfectly fine and not a nuisance. I am pleased to have CO detection and 10-yr batteries so as not to be awakened by chirping when old 9V batteries go bad. IMPORTANT: if you're replacing older models, determine if you need the quick connect wiring adapter to fit your existing home wiring connectors.",
+      "author": "MarkFargo",
+      "verified": true,
+      "incentivized": false,
+      "review_id": "a37fe0d8fd84179645f7670965b64a0cba3ba9d087d069fea118a0ab819b6984",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/328175574",
+      "capture_timestamp": "2026-08-22T22:51:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "battery_experience",
+        "false_nuisance_alarms",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 25,
+      "rating": 5,
+      "review_date": "2024-04-11",
+      "title": "Great",
+      "review_text": "The detect smoke alarm was easy to install. Instructions were easy to follow. The sound is loud and easy to shut off. We are slowly replacing all of our battery ones to wired.",
+      "author": "samanthairene",
+      "verified": false,
+      "incentivized": true,
+      "review_id": "d61dda9d9ae5c05d522c3c31741461c3b7854ddb32010c7413002226cd32569f",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "source": "homedepot.com",
+      "retailer": "Home Depot",
+      "source_url": "https://www.homedepot.com/p/328175574",
+      "capture_timestamp": "2026-08-22T22:51:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "alarm_experience",
+        "battery_experience",
+        "ease_of_use",
+        "installation_setup",
+        "troubleshooting"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-02-01",
+      "title": "Item is the next gen of the detectors I ...",
+      "review_text": "Item is the next gen of the detectors I had to replace. Easily installed and functioned as the old ones Item is the next gen of the detectors I had to replace. Easily installed and functioned as the old ones",
+      "author": "newhorizonmarketplace",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/357294492138",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "e96f53ef07708338f5e68e492c743d1a2318e3d9b9c114620a0251f17a7e9148",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "features",
+        "installation_setup"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2024-12-06",
+      "title": "Great value and top safety pick. Sleek design that blends with home decor.",
+      "review_text": "Great top of the line Kidde combination smoke and CO detector. Easy to install and operates flawlessly. This is highly rated among all the competitive products available.Great top of the line Kidde combination smoke and CO detector. Easy to install and operates flawlessly. This is highly rated among all the competitive products available.",
+      "author": "pbard72",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/357294492138",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "ad126d4f56a46b259e939f570fa2d388eece1c64e19f3286333d34c0089ee503",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "ease_of_use",
+        "installation_setup",
+        "peace_of_mind"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2025-05-20",
+      "title": "STAY SAFE AND PROTECTED",
+      "review_text": "Great product and I would recommend this particular detector when hardwire combinations are required!Great product and I would recommend this particular detector when hardwire combinations are required!",
+      "author": "wbar2627",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/357294492138",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "98bd53a783e3699348d9daafa9a754ef9c67a59906255d3145f5066fb2b65fbe",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "installation_setup",
+        "peace_of_mind"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-07-22",
+      "title": "Great product",
+      "review_text": "Great product perfect condition.",
+      "author": "jokbar19",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/357294492138",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "3a269292ab0fbd3e102121efd1494dcda938855e2e7939e26312e4d90e4b1ec0",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": null,
+      "rating": 5,
+      "review_date": "2026-03-12",
+      "title": "Works great and connected together!...",
+      "review_text": "Works great and connected together!",
+      "author": "2015-hrnci",
+      "verified": true,
+      "incentivized": false,
+      "retailer": "eBay",
+      "source": "ebay.com",
+      "source_url": "https://www.ebay.com/itm/357294492138",
+      "capture_timestamp": "2026-08-23T02:10:00Z",
+      "review_id": "9e54a130042f309dd9dc751faa7114ad2adba9ea8efdbeaaa16eefb0738f28f6",
+      "brand": "Kidde",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "30CUA10-V / 21032783",
+      "rating_evidence_type": "calculated_metric",
+      "rating_basis": "Exact eBay product page reported that every rating in the displayed review corpus was 5 of 5.",
+      "sentiment_bucket": "positive",
+      "themes": [
+        "interconnectivity_wifi",
+        "reliability"
+      ],
+      "evidence_type": "observed_fact"
+    },
+    {
+      "sample_rank": 1,
+      "rating": 1,
+      "review_date": "2026-07-27",
+      "title": "Constant Nuisance Alarms",
+      "review_text": "Poorly constructed product. Constant nuisance alarms at all hours of the day and night, terrifying my wife and kids. Have tried every method of correction but it happens regardless of power source. Unit is less than two years old.",
+      "author": "John",
+      "verified": false,
+      "incentivized": false,
+      "review_id": "7a29699ff99569fc92c2fb909e01366fb37ceb07aaf592870047c8d5835116b5",
+      "brand": "First Alert",
+      "category": "Smoke + CO Alarm",
+      "model_sku": "SMCO100V-AC-T",
+      "source": "lowes.com",
+      "retailer": "Lowe's",
+      "source_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371",
+      "capture_timestamp": "2026-08-22T22:28:00Z",
+      "rating_evidence_type": "observed_fact",
+      "rating_basis": "Individual review rating displayed by the source.",
+      "sentiment_bucket": "negative",
+      "themes": [
+        "alarm_experience",
+        "false_nuisance_alarms",
+        "perceived_product_lifespan"
+      ],
+      "evidence_type": "observed_fact"
+    }
+  ]
+}

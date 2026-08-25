@@ -8,7 +8,11 @@ from types import SimpleNamespace
 from unittest.mock import Mock
 
 from src.database.ingestion import ProductIngestionService
-from src.database.repository import HubRepository, MappingConflictError
+from src.database.repository import (
+    HubRepository,
+    ManualReviewQueueResult,
+    MappingConflictError,
+)
 from src.models.products import NormalizedProduct
 
 
@@ -171,7 +175,10 @@ class KiddeRepositoryTests(unittest.TestCase):
         updates = [call for call in cursor.calls if "UPDATE dbo.manual_review_queue" in call[0]]
         self.assertEqual(len(inserts), 1)
         self.assertEqual(len(updates), 1)
-        self.assertEqual((created, reused), ("created", "reused"))
+        self.assertEqual(
+            (created, reused),
+            (ManualReviewQueueResult("created", 77), ManualReviewQueueResult("reused", 77)),
+        )
         context = json.loads(updates[0][1][2])
         self.assertEqual(context["brand_name"], "Kidde")
         self.assertEqual(context["model_number"], "20SDR")
@@ -267,7 +274,7 @@ class ReviewCursor:
         elif "INSERT INTO dbo.manual_review_queue" in query:
             self.existing = True
             self.notes = args[-1]
-            self.current = None
+            self.current = (77,)
         elif "UPDATE dbo.manual_review_queue" in query:
             self.notes = args[2]
             self.current = None

@@ -12,7 +12,9 @@ from unittest.mock import Mock, patch
 
 from scripts.ingest_kidde_catalog import main
 from src.database.ingestion import IngestionRecordResult, IngestionSummary
+from src.database.repository import ManualReviewQueueResult
 from src.models.products import CollectedProduct
+from src.processing.failure_reporting import build_record_failure
 from src.processing.kidde_catalog_batch import (
     CatalogCheckpoint,
     build_preflight_report,
@@ -39,6 +41,7 @@ def _write_manifest(path: Path, count: int = 6) -> None:
                         "parse_status": "success",
                         "model_number": f"MODEL-{index}",
                         "manufacturer_sku": f"SKU-{index}",
+                        "product_title": f"Manifest Product {index}",
                         "manual_review": index % 2 == 1,
                     }
                     for index in range(count)
@@ -60,6 +63,20 @@ def _product(index: int) -> CollectedProduct:
         manufacturer_sku=f"SKU-{index}",
         category_text="Smoke Alarm",
     )
+
+
+def _json_documents(rendered: str) -> list[dict]:
+    decoder = json.JSONDecoder()
+    documents: list[dict] = []
+    offset = 0
+    while offset < len(rendered):
+        while offset < len(rendered) and rendered[offset].isspace():
+            offset += 1
+        if offset >= len(rendered):
+            break
+        document, offset = decoder.raw_decode(rendered, offset)
+        documents.append(document)
+    return documents
 
 
 class KiddeCatalogBatchTests(unittest.TestCase):
@@ -186,7 +203,77 @@ class KiddeCatalogBatchTests(unittest.TestCase):
         self.assertEqual((summary.records_succeeded, summary.records_failed), (1, 1))
         self.assertEqual(repository.ingest_product.call_count, 2)
         self.assertEqual([result.status for result in results], ["failed", "succeeded"])
+        self.assertEqual(results[0].failure.stage, "database ingestion")
+        self.assertEqual(results[0].failure.error_type, "RuntimeError")
+        self.assertTrue(results[0].failure.retryable)
+        self.assertEqual(results[0].failure.product_title, "Test Smoke Alarm 0")
         connection.rollback.assert_called_once()
+
+    def test_manual_review_failure_reports_action_queue_and_non_retryable(self) -> None:
+        product = normalize_product(_product(0)).model_copy(
+            update={
+                "requires_manual_review": True,
+                "review_reason": "category could not be mapped to a seeded category",
+            }
+        )
+        repository, connection, cursor = Mock(), Mock(), Mock()
+        repository.queue_manual_review.return_value = ManualReviewQueueResult("reused", 91)
+
+        from src.database.ingestion import ProductIngestionService
+
+        summary = ProductIngestionService._ingest_started_run(
+            SimpleNamespace(repository=repository),
+            connection,
+            cursor,
+            [product],
+            brand_id=1,
+            source_id=2,
+            run_id=3,
+        )
+
+        self.assertEqual((summary.records_succeeded, summary.records_failed), (0, 1))
+        failure = summary.failures[0]
+        self.assertEqual(failure.stage, "manual-review/blocking validation")
+        self.assertEqual(failure.manual_review_action, "reused")
+        self.assertEqual(failure.queue_id, 91)
+        self.assertFalse(failure.retryable)
+        repository.ingest_product.assert_not_called()
+
+    def test_retryable_classification_distinguishes_transient_and_validation_failures(self) -> None:
+        transient = build_record_failure(
+            url=_url(0), stage="collection", error=TimeoutError("request timed out")
+        )
+        validation = build_record_failure(
+            url=_url(1),
+            stage="validation",
+            error="category is not mapped",
+            error_type="ValidationError",
+        )
+        access_block = build_record_failure(
+            url=_url(2),
+            stage="collection",
+            error="Kidde.com returned HTTP 403",
+            error_type="CollectionAccessError",
+        )
+
+        self.assertTrue(transient.retryable)
+        self.assertFalse(validation.retryable)
+        self.assertFalse(access_block.retryable)
+
+    def test_failure_message_redacts_secrets_and_connection_values(self) -> None:
+        failure = build_record_failure(
+            url=_url(0),
+            stage="database ingestion",
+            error=RuntimeError(
+                "Server=tcp:private.database.windows.net;Database=hub;"
+                "Password=top-secret;token=abc123;Bearer xyz987"
+            ),
+        )
+        rendered = json.dumps(failure.as_dict())
+
+        for secret in ("private.database.windows.net", "top-secret", "abc123", "xyz987"):
+            self.assertNotIn(secret, rendered)
+        self.assertIn("[REDACTED]", rendered)
 
     def test_write_flag_is_blocked_without_environment_gate(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -280,6 +367,16 @@ class KiddeCatalogBatchTests(unittest.TestCase):
         self.assertIn('"manual_review_items_created": 1', rendered)
         self.assertIn('"manual_review_items_reused": 1', rendered)
         self.assertIn('"next_recommended_offset": 0', rendered)
+        result = _json_documents(rendered)[-1]
+        self.assertEqual((result["succeeded"], result["failed"]), (2, 1))
+        self.assertEqual(len(result["failures"]), 1)
+        failure = result["failures"][0]
+        self.assertEqual(failure["url"], _url(1))
+        self.assertEqual(failure["model_number"], "MODEL-1")
+        self.assertEqual(failure["product_title"], "Manifest Product 1")
+        self.assertEqual(failure["stage"], "parsing")
+        self.assertEqual(failure["error_type"], "ValueError")
+        self.assertFalse(failure["retryable"])
 
 
 if __name__ == "__main__":

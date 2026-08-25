@@ -13,9 +13,16 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from config.settings import Settings  # noqa: E402
 from src.collectors.kidde import KiddeProductCollector  # noqa: E402
+from src.collectors.lowes import CollectionAccessError  # noqa: E402
 from src.database.ingestion import IngestionRecordResult, ProductIngestionService  # noqa: E402
+from src.processing.failure_reporting import (  # noqa: E402
+    RecordFailure,
+    build_record_failure,
+    sanitize_error_message,
+)
 from src.processing.kidde_catalog_batch import (  # noqa: E402
     CatalogCheckpoint,
+    ManifestRecord,
     build_preflight_report,
     load_kidde_manifest,
     select_manifest_batch,
@@ -107,9 +114,18 @@ def main(argv: list[str] | None = None) -> int:
         record for record in selection.records if record.eligible and record.url in attempt_urls
     ]
     manifest_rejections = [record for record in selection.records if not record.eligible]
+    failures = [_manifest_rejection_failure(record) for record in manifest_rejections]
     if not attempt_records:
         final = _final_report(
-            selection, preflight, None, 0, 0, len(manifest_rejections), 0, 0
+            selection,
+            preflight,
+            None,
+            0,
+            0,
+            len(manifest_rejections),
+            0,
+            0,
+            failures=failures,
         )
         print(json.dumps({"phase": "result", **final}, ensure_ascii=False, indent=2))
         logging.info("No records required processing; Azure SQL was not contacted")
@@ -128,10 +144,19 @@ def main(argv: list[str] | None = None) -> int:
         attempted += 1
         try:
             product = collector.collect_url(record.url or "")
-            normalized.append(normalize_product(product))
         except Exception as exc:
             collection_failures += 1
-            error = f"manifest offset {record.offset} ({record.url}): {exc}"
+            stage = "collection" if isinstance(exc, CollectionAccessError) else "parsing"
+            failure = build_record_failure(
+                url=record.url,
+                model_number=record.model_number,
+                manufacturer_sku=record.manufacturer_sku,
+                product_title=record.product_title,
+                stage=stage,
+                error=exc,
+            )
+            failures.append(failure)
+            error = f"manifest offset {record.offset} ({record.url}): {failure.message}"
             rejection_errors.append(error)
             checkpoint.record(
                 catalog.identity,
@@ -148,6 +173,33 @@ def main(argv: list[str] | None = None) -> int:
                     not_attempted_after_access_restriction,
                 )
                 break
+            continue
+        try:
+            normalized.append(normalize_product(product))
+        except Exception as exc:
+            collection_failures += 1
+            failure = build_record_failure(
+                url=str(product.url),
+                model_number=product.model_number,
+                manufacturer_sku=product.manufacturer_sku,
+                product_title=product.title,
+                stage="normalization",
+                error=exc,
+            )
+            failures.append(failure)
+            rejection_errors.append(
+                f"manifest offset {record.offset} ({record.url}): {failure.message}"
+            )
+            checkpoint.record(
+                catalog.identity,
+                record.url or f"invalid-offset-{record.offset}",
+                "failed",
+                model_number=record.model_number,
+                manufacturer_sku=record.manufacturer_sku,
+            )
+            logging.error(
+                "Product normalization failed without stopping the batch: %s", failure.message
+            )
 
     def record_checkpoint(result: IngestionRecordResult) -> None:
         checkpoint.record(
@@ -159,6 +211,8 @@ def main(argv: list[str] | None = None) -> int:
             collection_run_id=result.collection_run_id,
             manual_review_action=result.manual_review_action,
         )
+        if result.failure is not None:
+            failures.append(result.failure)
 
     try:
         summary = ProductIngestionService(settings).ingest(
@@ -169,8 +223,10 @@ def main(argv: list[str] | None = None) -> int:
             on_record_result=record_checkpoint,
         )
     except Exception as exc:
-        logging.error("Catalog batch ingestion failed: %s", exc)
+        logging.error("Catalog batch ingestion failed: %s", sanitize_error_message(str(exc)))
         return 1
+
+    failures = _deduplicate_failures([*failures, *summary.failures])
 
     final = _final_report(
         selection,
@@ -182,6 +238,7 @@ def main(argv: list[str] | None = None) -> int:
         summary.manual_review_created,
         summary.manual_review_reused,
         not_attempted_after_access_restriction,
+        failures,
     )
     print(json.dumps({"phase": "result", **final}, ensure_ascii=False, indent=2))
     return 0 if summary.records_failed == 0 else 1
@@ -197,6 +254,7 @@ def _final_report(
     manual_review_created: int,
     manual_review_reused: int,
     not_attempted_after_access_restriction: int = 0,
+    failures: list[RecordFailure] | tuple[RecordFailure, ...] = (),
 ) -> dict:
     skipped = preflight["selection"]["already_checkpointed"]
     if failed:
@@ -222,7 +280,38 @@ def _final_report(
         "collection_run_id": collection_run_id,
         "completion_state": state,
         "next_recommended_offset": next_offset,
+        "failures": [failure.as_dict() for failure in failures],
     }
+
+
+def _manifest_rejection_failure(record: ManifestRecord) -> RecordFailure:
+    return build_record_failure(
+        url=record.url,
+        model_number=record.model_number,
+        manufacturer_sku=record.manufacturer_sku,
+        product_title=record.product_title,
+        stage="validation",
+        error=record.rejection_reason or "manifest record was rejected",
+        error_type="ManifestValidationError",
+        retryable=False,
+    )
+
+
+def _deduplicate_failures(failures: list[RecordFailure]) -> list[RecordFailure]:
+    unique: list[RecordFailure] = []
+    seen: set[tuple] = set()
+    for failure in failures:
+        key = (
+            failure.url,
+            failure.stage,
+            failure.error_type,
+            failure.message,
+            failure.queue_id,
+        )
+        if key not in seen:
+            seen.add(key)
+            unique.append(failure)
+    return unique
 
 
 def _is_access_restriction(exc: Exception) -> bool:

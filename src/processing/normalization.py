@@ -56,7 +56,10 @@ def normalize_specification_name(value: str) -> str:
 
 def classify_category(title: str, category_text: str | None = None) -> tuple[str | None, Decimal]:
     text = f"{category_text or ''} {title}".casefold()
-    if any(term in text for term in ("combination smoke", "smoke and carbon", "smoke & carbon", "smoke/co")):
+    if any(
+        term in text
+        for term in ("combination smoke", "smoke and carbon", "smoke & carbon", "smoke/co")
+    ) or re.search(r"\bsmoke\s*(?:\+|&|/|and)\s*(?:co|carbon monoxide)\b", text):
         return "Smoke + Carbon Monoxide Combo Alarm", Decimal("0.98")
     if "carbon monoxide" in text or re.search(r"\bco detector\b|\bco alarm\b", text):
         return "Carbon Monoxide Alarm", Decimal("0.95")

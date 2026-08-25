@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from decimal import Decimal
 
@@ -13,6 +14,12 @@ from src.processing.normalization import normalize_specification_name
 
 class MappingConflictError(RuntimeError):
     pass
+
+
+@dataclass(frozen=True)
+class ManualReviewQueueResult:
+    action: str
+    queue_id: int
 
 
 class HubRepository:
@@ -134,7 +141,7 @@ class HubRepository:
         product: NormalizedProduct,
         reason: str,
         listing_id: int | None = None,
-    ) -> str:
+    ) -> ManualReviewQueueResult:
         reference = product.source_product_id or product.canonical_url
         entity_type = _review_entity_type(product)
         existing = cursor.execute(
@@ -180,20 +187,24 @@ class HubRepository:
                 notes,
                 int(existing[0]),
             )
-            return "reused"
-        cursor.execute(
+            return ManualReviewQueueResult("reused", int(existing[0]))
+        inserted = cursor.execute(
             """
+            SET NOCOUNT ON;
             INSERT INTO dbo.manual_review_queue
                 (queue_type, listing_id, entity_type, entity_reference, reason, priority, notes)
-            VALUES ('product_mapping', ?, ?, ?, ?, 3, ?)
+            VALUES ('product_mapping', ?, ?, ?, ?, 3, ?);
+            SELECT CAST(SCOPE_IDENTITY() AS BIGINT);
             """,
             listing_id,
             entity_type,
             reference,
             reason[:2000],
             notes,
-        )
-        return "created"
+        ).fetchone()
+        if inserted is None:
+            raise RuntimeError("manual-review queue insert did not return an item ID")
+        return ManualReviewQueueResult("created", int(inserted[0]))
 
     def _find_listing(
         self, cursor: pyodbc.Cursor, source_id: int, source_product_id: str | None, url: str

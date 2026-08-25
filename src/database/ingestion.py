@@ -9,8 +9,17 @@ import pyodbc
 from config.settings import Settings
 from src.collectors.base import CollectionRunSource, ProductCollector
 from src.database.connection import AzureSqlConnectionFactory
-from src.database.repository import HubRepository, MappingConflictError
+from src.database.repository import (
+    HubRepository,
+    ManualReviewQueueResult,
+    MappingConflictError,
+)
 from src.models.products import NormalizedProduct
+from src.processing.failure_reporting import (
+    RecordFailure,
+    build_record_failure,
+    sanitize_error_message,
+)
 from src.processing.normalization import normalize_product
 
 LOGGER = logging.getLogger(__name__)
@@ -25,6 +34,7 @@ class IngestionSummary:
     status: str
     manual_review_created: int = 0
     manual_review_reused: int = 0
+    failures: tuple[RecordFailure, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -34,6 +44,8 @@ class IngestionRecordResult:
     collection_run_id: int
     error: str | None = None
     manual_review_action: str | None = None
+    queue_id: int | None = None
+    failure: RecordFailure | None = None
 
 
 class ProductIngestionService:
@@ -86,14 +98,25 @@ class ProductIngestionService:
             )
             connection.commit()
             try:
-                products = [normalize_product(item) for item in collector.collect(max_products=max_products)]
+                products = [
+                    normalize_product(item)
+                    for item in collector.collect(max_products=max_products)
+                ]
                 if not products:
                     raise RuntimeError(
                         f"Collection produced no valid {collector.brand_name} products"
                     )
             except Exception as exc:
                 connection.rollback()
-                self.repository.complete_run(cursor, run_id, "failed", 0, 0, 0, str(exc)[:8000])
+                self.repository.complete_run(
+                    cursor,
+                    run_id,
+                    "failed",
+                    0,
+                    0,
+                    0,
+                    sanitize_error_message(str(exc), max_length=8000),
+                )
                 connection.commit()
                 raise
             return self._ingest_started_run(
@@ -116,38 +139,57 @@ class ProductIngestionService:
         succeeded = 0
         manual_review_created = manual_review_reused = 0
         errors: list[str] = list(rejection_errors or [])
+        failures: list[RecordFailure] = []
 
         for product in products:
             processed += 1
             record_status = "failed"
             record_error: str | None = None
             manual_review_action: str | None = None
+            queue_id: int | None = None
+            failure: RecordFailure | None = None
             try:
                 if _is_test_fixture(product):
                     failed += 1
                     record_error = "test-only fixture blocked"
-                    errors.append(f"{product.source_product_id or product.canonical_url}: {record_error}")
+                    errors.append(
+                        f"{product.source_product_id or product.canonical_url}: {record_error}"
+                    )
+                    failure = _product_failure(
+                        product, "validation", record_error, "TestFixtureBlocked", retryable=False
+                    )
                 else:
                     family_review_only = _is_family_mapping_only_review(product)
                     if product.requires_manual_review and not family_review_only:
-                        manual_review_action = self.repository.queue_manual_review(
+                        review_result = self.repository.queue_manual_review(
                             cursor, product, product.review_reason or "Uncertain product mapping"
                         )
+                        manual_review_action, queue_id = _review_outcome(review_result)
                         connection.commit()
                         failed += 1
                         record_error = product.review_reason or "Uncertain product mapping"
+                        failure = _product_failure(
+                            product,
+                            "manual-review/blocking validation",
+                            record_error,
+                            "ManualReviewRequired",
+                            manual_review_action=manual_review_action,
+                            queue_id=queue_id,
+                            retryable=False,
+                        )
                     else:
                         listing_id = self.repository.ingest_product(
                             cursor, product, brand_id, source_id, run_id
                         )
                         if family_review_only:
-                            manual_review_action = self.repository.queue_manual_review(
+                            review_result = self.repository.queue_manual_review(
                                 cursor,
                                 product,
                                 product.family_mapping_review_reason
                                 or "Unresolved product-family mapping",
                                 listing_id=listing_id,
                             )
+                            manual_review_action, queue_id = _review_outcome(review_result)
                         connection.commit()
                         succeeded += 1
                         record_status = "succeeded"
@@ -157,11 +199,23 @@ class ProductIngestionService:
                     manual_review_reused += 1
             except MappingConflictError as exc:
                 connection.rollback()
-                manual_review_action = self.repository.queue_manual_review(cursor, product, str(exc))
+                review_result = self.repository.queue_manual_review(cursor, product, str(exc))
+                manual_review_action, queue_id = _review_outcome(review_result)
                 connection.commit()
                 failed += 1
-                record_error = str(exc)
-                errors.append(f"{product.source_product_id or product.canonical_url}: {record_error}")
+                record_error = sanitize_error_message(str(exc))
+                failure = _product_failure(
+                    product,
+                    "identity resolution",
+                    record_error,
+                    type(exc).__name__,
+                    manual_review_action=manual_review_action,
+                    queue_id=queue_id,
+                    retryable=False,
+                )
+                errors.append(
+                    f"{product.source_product_id or product.canonical_url}: {record_error}"
+                )
                 if manual_review_action == "created":
                     manual_review_created += 1
                 elif manual_review_action == "reused":
@@ -169,11 +223,21 @@ class ProductIngestionService:
             except Exception as exc:
                 connection.rollback()
                 failed += 1
-                record_error = str(exc)
-                errors.append(f"{product.source_product_id or product.canonical_url}: {record_error}")
-                LOGGER.exception(
-                    "Failed to ingest %s product %s", product.source_name, product.canonical_url
+                record_error = sanitize_error_message(str(exc))
+                failure = _product_failure(
+                    product, "database ingestion", exc, type(exc).__name__
                 )
+                errors.append(
+                    f"{product.source_product_id or product.canonical_url}: {record_error}"
+                )
+                LOGGER.error(
+                    "Failed to ingest %s product %s: %s",
+                    product.source_name,
+                    product.canonical_url,
+                    record_error,
+                )
+            if failure is not None:
+                failures.append(failure)
             if on_record_result:
                 on_record_result(
                     IngestionRecordResult(
@@ -182,6 +246,8 @@ class ProductIngestionService:
                         collection_run_id=run_id,
                         error=record_error,
                         manual_review_action=manual_review_action,
+                        queue_id=queue_id,
+                        failure=failure,
                     )
                 )
 
@@ -204,7 +270,40 @@ class ProductIngestionService:
             status,
             manual_review_created,
             manual_review_reused,
+            tuple(failures),
         )
+
+
+def _product_failure(
+    product: NormalizedProduct,
+    stage: str,
+    error: BaseException | str,
+    error_type: str,
+    *,
+    manual_review_action: str | None = None,
+    queue_id: int | None = None,
+    retryable: bool | None = None,
+) -> RecordFailure:
+    return build_record_failure(
+        url=product.canonical_url,
+        model_number=product.normalized_model_number,
+        manufacturer_sku=product.normalized_manufacturer_sku,
+        product_title=product.title,
+        stage=stage,
+        error=error,
+        error_type=error_type,
+        manual_review_action=manual_review_action,
+        queue_id=queue_id,
+        retryable=retryable,
+    )
+
+
+def _review_outcome(value: object) -> tuple[str | None, int | None]:
+    if isinstance(value, ManualReviewQueueResult):
+        return value.action, value.queue_id
+    if isinstance(value, str):
+        return value, None
+    return None, None
 
 
 def _is_test_fixture(product: NormalizedProduct) -> bool:

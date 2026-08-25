@@ -38,6 +38,7 @@ class ManifestRecord:
     url: str | None
     model_number: str | None
     manufacturer_sku: str | None
+    product_title: str | None
     manual_review: bool
     rejection_reason: str | None
 
@@ -96,6 +97,7 @@ def load_kidde_manifest(path: Path) -> ManifestCatalog:
                 url=url,
                 model_number=_optional_text(item.get("model_number")),
                 manufacturer_sku=_optional_text(item.get("manufacturer_sku")),
+                product_title=_optional_text(item.get("product_title")),
                 manual_review=item.get("manual_review") is True,
                 rejection_reason=rejection,
             )

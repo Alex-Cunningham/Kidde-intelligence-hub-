@@ -80,6 +80,22 @@ ALLOW_AZURE_SQL_WRITES=true .venv/bin/python scripts/ingest_kidde_catalog.py \
   --write-db
 ```
 
+The final JSON result includes a sanitized `failures` array for every failed
+record. Each entry reports its URL, parsed title/model/SKU when available,
+failure stage and type, concise message, manual-review create/reuse action and
+queue ID when applicable, and whether an unchanged retry is appropriate. It
+does not include tracebacks, credentials, tokens, or connection-string values.
+
+To select the full manifest while retrying only checkpoint-unfinished records,
+omit `--ignore-checkpoint` and `--reset-checkpoint`:
+
+```bash
+ALLOW_AZURE_SQL_WRITES=true .venv/bin/python scripts/ingest_kidde_catalog.py \
+  --batch-size 206 \
+  --start-offset 0 \
+  --write-db
+```
+
 Use `--ignore-checkpoint` to intentionally reprocess the selected batch while
 retaining the checkpoint file, or `--reset-checkpoint` to explicitly clear all local
 checkpoint history. Both operations remain dry-run unless `--write-db` and the
