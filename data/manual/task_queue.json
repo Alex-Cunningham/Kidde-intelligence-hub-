@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T03:33:23.214097Z",
+  "updated_at": "2026-10-03T03:35:09.373693Z",
   "rules": {
     "statuses": [
       "ready",
@@ -35,14 +35,16 @@
     {
       "id": "WORK-SOURCE-002",
       "owner": "work",
-      "status": "ready",
+      "status": "in_progress",
       "title": "Locate August Amazon reporting source without outreach",
       "depends_on": [],
       "instructions": "Read existing accessible R&R report/source documentation and mailbox evidence for the source behind the August Amazon 482 count, underlying row-level export, eligible ASIN roster, date basis, and use rights. Record exact evidence or unknowns. Draft a concise owner question only if needed; do not send it without separate authorization.",
       "done_when": "Source/export/scope evidence is linked, or a precise external dependency is recorded.",
       "evidence": [
         "docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md"
-      ]
+      ],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T03:35:09.373693Z"
     },
     {
       "id": "CODEX-TAXONOMY-001",
@@ -62,14 +64,16 @@
     {
       "id": "CODEX-BV-002",
       "owner": "codex",
-      "status": "ready",
+      "status": "in_progress",
       "title": "Prepare resumable historical Bazaarvoice batch plan offline",
       "depends_on": [],
       "instructions": "Use the existing staging contract to prepare a month-by-month Jan 2024-present batch manifest, expected identity/date/coverage checks, and retry/resume plan. Keep it offline and do not fabricate export availability or start production persistence.",
       "done_when": "The batch plan and focused offline validation are reviewable; missing source files remain explicit blockers.",
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
-      ]
+      ],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T03:35:09.373693Z"
     },
     {
       "id": "CODEX-BV-003",
