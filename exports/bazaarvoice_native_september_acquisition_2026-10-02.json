@@ -1,0 +1,43 @@
+{
+  "artifact_role": "offline_acquisition_provenance_sidecar",
+  "catalog_file": {
+    "original_filename": "Bazaarvoice_Kidde_V2_validation_product_catalog_active_and_inactive_2026_10_02_23_15.csv",
+    "raw_rows": 567,
+    "sha256": "2762e963b036941b4ab00cb9a6c792b815c420b44349c6208c4a8ed524fd2bf8"
+  },
+  "complete_month_or_requested_window_proven": false,
+  "coverage_state": "PARTIAL_OBSERVED",
+  "distinct_source_review_ids": 3,
+  "exact_catalog_product_id_joins": 3,
+  "offline_staged_at_utc": "2026-10-03T03:50:34+00:00",
+  "original_downloaded_at": "UNKNOWN",
+  "out_of_requested_observed_submission_window": 0,
+  "production_write_executed": false,
+  "quarantined_rows": 0,
+  "rating_bucket_counts": {
+    "1": 1,
+    "2": 2
+  },
+  "report_filter_date_basis": "UNVERIFIED",
+  "report_filter_timezone": "UNVERIFIED",
+  "report_submission_by_this_task": false,
+  "requested_filter_end_inclusive": "2026-09-27",
+  "requested_filter_start_inclusive": "2026-09-21",
+  "run_id": "native_september_21_27_2026_20261003",
+  "run_manifest_sha256": "bfde2e6f1bfd71c3fe46a9351362b8d8e6a5df78fc3e71e9e41ff18464660bd2",
+  "run_seal_verified": true,
+  "schema_version": 1,
+  "source_file": {
+    "original_filename": "Bazaarvoice_Kidde_V2_validation_native_reviews_2026_09_21_to_09_27_2026_10_02_23_12.csv",
+    "raw_rows": 3,
+    "sha256": "76a3bb4c96c0aa94a92bbca1531faa74d976773873ea034c54f07fe144aff857"
+  },
+  "source_kind": "native",
+  "source_observed_date_field": "Review Submission Date",
+  "source_observed_date_max": "2026-09-25",
+  "source_observed_date_min": "2026-09-21",
+  "source_observed_date_timezone": "UNVERIFIED",
+  "source_report_id": "274789",
+  "source_report_id_basis": "Orchestrator-reported native Bazaarvoice report UI; no report configuration export retained here",
+  "staged_rows": 3
+}

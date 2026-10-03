@@ -1,0 +1,42 @@
+{
+  "as_of_utc": "2026-10-03T03:47:10.728092+00:00",
+  "decision": "READY_WITH_CONDITIONS",
+  "scope": "Controlled native source-observed monthly acquisition pilot and offline quarantine/staging only",
+  "not_approved": [
+    "client date-axis equivalence",
+    "monthly submission-cohort completeness",
+    "production persistence",
+    "taxonomy mapping"
+  ],
+  "evidence": {
+    "native_august_accepted": 18,
+    "native_august_quarantine": 0,
+    "native_september_raw_rows": 3,
+    "catalog_unique_product_ids": 567,
+    "native_august_report_id": 274792,
+    "native_september_report_id": 274789,
+    "ui_row_limit": 1000000,
+    "ui_format": "CSV",
+    "explicit_product_filter": false,
+    "explicit_product_status_filter": false,
+    "review_type_restriction": false,
+    "sort": "Review Submission Date New-Old"
+  },
+  "conditions": [
+    "Preserve report date range with basis UNVERIFIED, separately from source Review Submission Date and First Moderated Date",
+    "Record report ID, request/creation/download timestamps and source file hash",
+    "Require report completion and inspect row count against 1000000 cap before next expansion",
+    "Use immutable offline run and quarantine unresolved rows",
+    "Never claim full monthly submission cohort from requested portal range",
+    "Reassess route if historical pilot stalls or fails"
+  ],
+  "pilot": {
+    "name": "Kidde V2 native history 2024-01",
+    "start": "2024-01-01",
+    "end_inclusive": "2024-01-31",
+    "report_filter_date_basis": "UNVERIFIED",
+    "state": "HUMAN_REQUIRED_NOT_SUBMITTED",
+    "report_id": null,
+    "blocker": "Automatic approval review requires explicit review-level data delivery authorization to preconfigured KiddeTeam mailbox"
+  }
+}

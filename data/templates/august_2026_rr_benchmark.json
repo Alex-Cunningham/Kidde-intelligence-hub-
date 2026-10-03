@@ -1,0 +1,24 @@
+{
+  "period_start": "2026-08-01",
+  "period_end_exclusive": "2026-09-01",
+  "date_basis": "review_posted_date",
+  "population_status": "client_benchmark_roster_pending",
+  "fixture_type": "AUTHORITATIVE_RETAILER_BENCHMARK",
+  "evidence_status": "CONFIRMED",
+  "metric_grain": "retailer_aggregate_reviews_received",
+  "source": "Kidde August 2026 Monthly R&R Report.pptx, September 9 deck",
+  "provenance_note": "Retailer counts and total independently confirmed in the recovered client-facing August deck; underlying review-level population and method remain unverified.",
+  "overall_average_rating_reported": 3.6,
+  "rating_grain": "headline_aggregate",
+  "retailers": {
+    "Home Depot US": 358,
+    "Walmart": 109,
+    "Costco US": 4,
+    "Home Depot CA": 9,
+    "Costco CA": 10,
+    "Kidde.com": 19,
+    "Target": 0,
+    "Amazon": 482
+  },
+  "total": 991
+}

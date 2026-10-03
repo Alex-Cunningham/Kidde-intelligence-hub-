@@ -1,15 +1,85 @@
 {
   "schema_version": 1,
-  "handoff_id": "2026-10-02-sprint-bootstrap",
-  "created_at": "2026-10-03T03:27:45Z",
-  "from": "coordination_setup",
-  "to": ["work", "codex"],
-  "task_id": null,
-  "outcome": "ready",
-  "summary": "Shared queue initialized from repository evidence; each owner may claim its next ready task.",
-  "artifacts": ["data/manual/task_queue.json", "data/manual/current_state.json", "docs/SPRINT_COORDINATION.md"],
-  "blockers": ["Bazaarvoice network reports are not yet available as CSVs", "Amazon row-level source and scope are not proven"],
-  "next_actions": ["Work claims WORK-BV-001", "Codex claims CODEX-TAXONOMY-001"],
+  "handoff_id": "astra-2026-10-02-safe-sprint",
+  "created_at": "2026-10-03T03:53:42.414482Z",
+  "from": "astra-master-01a0ffd1",
+  "to": [
+    "work",
+    "codex",
+    "human"
+  ],
+  "task_id": "WORK-BV-005",
+  "outcome": "human_required",
+  "summary": "Native pilot prepared but recipient delivery approval required; 21 native sample identities sealed locally, monthly plan QA corrected and verified, network/Amazon blocked. No client readiness claimed.",
+  "artifacts": [
+    "docs/ASTRA_SPRINT_HANDOFF_2026-10-02.md",
+    "exports/astra_browser_evidence_2026-10-02.json",
+    "exports/bazaarvoice_native_readiness_2026-10-02.json",
+    "exports/Bazaarvoice_integration_discussion_brief_2026-10-02.docx",
+    "exports/bazaarvoice_monthly_batch_plan_2026-10-02.json",
+    "docs/BAZAARVOICE_MONTHLY_BATCH_PLAN_2026-10-02.md",
+    "exports/bazaarvoice_native_september_acquisition_2026-10-02.json",
+    "src/processing/bazaarvoice_staging/history_plan.py",
+    "scripts/plan_bazaarvoice_history.py",
+    "tests/test_bazaarvoice_history_plan.py"
+  ],
+  "artifact_sha256": {
+    "docs/ASTRA_SPRINT_HANDOFF_2026-10-02.md": "93189cc992cb77bafd3af1d6ea6a7e3cbe83332608fceea800c4527b4acef720",
+    "exports/astra_browser_evidence_2026-10-02.json": "58da1dfcd1e0ceea39be5849aa85e90572959327581f03e271473ebfadaae58d",
+    "exports/bazaarvoice_native_readiness_2026-10-02.json": "319bd199ce512c3bbb157dbd8b4f372d31c85d1e9b845172895c192b762773d2",
+    "exports/Bazaarvoice_integration_discussion_brief_2026-10-02.docx": "ad1343acb68eb3b580e08b020356dcf3d0f4f4d4b0411dc2a86449d1f370a1b5",
+    "exports/bazaarvoice_monthly_batch_plan_2026-10-02.json": "29af9b72704e5ed32205e3dd6e9f9ce9fb020fe34c8d8fbf0bf121ea69e40cba",
+    "docs/BAZAARVOICE_MONTHLY_BATCH_PLAN_2026-10-02.md": "f61352d6342c4030ebca3845a62a30b49aecdc3a0ac96e6d5298f160f3b11fff",
+    "exports/bazaarvoice_native_september_acquisition_2026-10-02.json": "b5017556818dbf3980a70a499f2d9ce25bea5df13df463894219935989fec541",
+    "src/processing/bazaarvoice_staging/history_plan.py": "3dfc4359882026eeec54eedbd1a5ab4b6449ea263998466f7353d5d05689b33c",
+    "scripts/plan_bazaarvoice_history.py": "ec2292ae49cf92a5d9d7b1cdba623134f49227ba4d51659c4cc858a410c05e75",
+    "tests/test_bazaarvoice_history_plan.py": "1ad13a65de995c4a1ad998d4241aa6995f738015e5b4662278167e6bd9e48b81"
+  },
+  "completed_tasks": [
+    "WORK-BV-001",
+    "WORK-SOURCE-002",
+    "CODEX-BV-002",
+    "WORK-BV-004",
+    "CODEX-BV-006"
+  ],
+  "blockers": [
+    "Recipient-specific approval required for native report delivery",
+    "Four network reports Generating with no available file",
+    "Amazon row-level source/roster/date/rights unknown",
+    "Portal report filter date basis unverified",
+    "Full historical and benchmark coverage absent"
+  ],
+  "next_actions": [
+    "Human approves exact native report delivery",
+    "Run and validate January native pilot then monthly batches as reliability allows",
+    "Check pending network reports without resubmission",
+    "Obtain separately authorized source-owner clarification",
+    "Review existing taxonomy task when owner returns"
+  ],
+  "tests": {
+    "focused_staging_planner": 10,
+    "identity_backend": 21,
+    "full_regression_this_run": false
+  },
+  "source_coverage": {
+    "native_offline_distinct": 21,
+    "native_catalog_joined": 21,
+    "native_quarantined": 0,
+    "monthly_batches": 68,
+    "partial_observed_batches": 2,
+    "unavailable_batches": 66,
+    "proven_complete_batches": 0,
+    "jan2024_rows_acquired": 0,
+    "amazon_rows_verified": 0,
+    "new_downloads": 0
+  },
+  "confidence": {
+    "verified_local_and_ui_facts": "high",
+    "historical_completeness": "unverified",
+    "client_benchmark_equivalence": "unverified"
+  },
   "production_write_executed": false,
-  "power_bi_modified": false
+  "power_bi_modified": false,
+  "messages_sent": false,
+  "new_reports_submitted": 0
 }

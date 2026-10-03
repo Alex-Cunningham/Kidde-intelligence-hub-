@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-10-02",
-  "phase": "offline_acquisition_and_evidence",
+  "phase": "offline_acquisition_human_gate",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
@@ -10,19 +10,41 @@
     "amazon_row_level": "not_ready",
     "review_date_semantics": "requires_client_definition",
     "generation_and_competitor_mappings": "requires_evidence_review",
-    "power_bi_v2": "not_ready"
+    "power_bi_v2": "not_ready",
+    "bazaarvoice_native_acquisition": "ready_with_conditions_pilot_recipient_approval_required"
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
     "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md",
-    "docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md"
+    "docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md",
+    "docs/ASTRA_SPRINT_HANDOFF_2026-10-02.md",
+    "exports/astra_browser_evidence_2026-10-02.json",
+    "exports/bazaarvoice_native_readiness_2026-10-02.json",
+    "exports/Bazaarvoice_integration_discussion_brief_2026-10-02.docx",
+    "exports/bazaarvoice_monthly_batch_plan_2026-10-02.json",
+    "docs/BAZAARVOICE_MONTHLY_BATCH_PLAN_2026-10-02.md",
+    "exports/bazaarvoice_native_september_acquisition_2026-10-02.json"
   ],
-  "next_work_task": "WORK-BV-001",
+  "next_work_task": "WORK-BV-005",
   "next_codex_task": "CODEX-TAXONOMY-001",
   "human_decisions": [
     "Approve any production Azure write or migration separately",
     "Approve any Power BI publication or refresh separately",
     "Approve source date meaning, product mappings, and client-facing comparison definitions separately",
-    "Authorize outbound support/client messages separately"
-  ]
+    "Authorize outbound support/client messages separately",
+    "Explicitly approve native review-level export delivery to existing KiddeTeam mailbox before new report execution"
+  ],
+  "updated_at": "2026-10-03T03:53:42.414482Z",
+  "source_coverage": {
+    "native_offline_distinct": 21,
+    "native_catalog_joined": 21,
+    "native_quarantined": 0,
+    "monthly_batches": 68,
+    "partial_observed_batches": 2,
+    "unavailable_batches": 66,
+    "proven_complete_batches": 0,
+    "jan2024_rows_acquired": 0,
+    "amazon_rows_verified": 0,
+    "new_downloads": 0
+  }
 }

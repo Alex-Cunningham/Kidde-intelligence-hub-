@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-03T03:35:00Z",
+  "observation_time_note": "Approximate minute of initial live checks; final refresh recorded separately in handoff",
+  "report_page": "https://portal.bazaarvoice.com/reports",
+  "reports": [
+    {
+      "report_id": 274797,
+      "status": "GENERATING",
+      "download_available": false,
+      "completion_time": null,
+      "filename": null,
+      "rows": null
+    },
+    {
+      "report_id": 274798,
+      "status": "GENERATING",
+      "download_available": false,
+      "completion_time": null,
+      "filename": null,
+      "rows": null
+    },
+    {
+      "report_id": 274799,
+      "status": "GENERATING",
+      "download_available": false,
+      "completion_time": null,
+      "filename": null,
+      "rows": null
+    },
+    {
+      "report_id": 274800,
+      "status": "GENERATING",
+      "download_available": false,
+      "completion_time": null,
+      "filename": null,
+      "rows": null
+    }
+  ],
+  "mailbox": {
+    "scope": "KiddeTeam current mailbox including Deleted Items",
+    "query": "\"Kidde V2\"",
+    "observed_deliveries": [
+      "native August 2026-08-01 through 2026-08-31",
+      "product catalog active and inactive",
+      "native 2026-09-21 through 2026-09-27",
+      "network 2026-09-21 through 2026-09-27"
+    ],
+    "pending_four_delivery_found": false,
+    "connector_search_caveat": "Personal connector search for Bazaarvoice today returned no results; native authorized shared mailbox was separately checked."
+  },
+  "downloaded_files_this_run": [],
+  "amazon_discovery": {
+    "row_level_source_found": false,
+    "rows_verified": 0,
+    "august_fixture_unchanged": 482,
+    "scope_exception": {
+      "source_subject": "Re: Weekly Agenda 9/22/26",
+      "source_received_at_utc": "2026-09-23T21:24:23Z",
+      "finding": "A January-August response total excludes 482 Amazon reviews. Determine whether this Amazon count refers to August or YTD; do not replace August deck benchmark."
+    },
+    "aggregate_leads": [
+      {
+        "source_subject": "Kidde August Monthly R&R and CM Reports",
+        "source_date": "2026-09-09",
+        "artifact": "Kidde August 2026 Monthly R&R Report.pptx",
+        "grain": "aggregate"
+      },
+      {
+        "artifact": "Weekly R&R Report Appendix_9.7-9.13.26.xlsx",
+        "worksheet_tabs": [
+          "Per Star Rating",
+          "Retailers",
+          "Rating By Retailer",
+          "Rating By Product"
+        ],
+        "review_row_sheet_visible": false
+      }
+    ],
+    "unknowns": [
+      "original source system/provider",
+      "row-level export",
+      "eligible ASIN and marketplace roster",
+      "review-date definition",
+      "usage rights",
+      "Jan2024 history completeness"
+    ],
+    "unsent_owner_question": "Which system and export produced the 482 Amazon reviews in the August 2026 R&R report? Please provide a small native review-row sample, the eligible ASIN and marketplace roster, the exact review-date definition, and the terms permitting historical analysis. Please clarify whether the 482 cited in the January-August response summary refers to August alone or the full period."
+  },
+  "boundaries": {
+    "reports_submitted": 0,
+    "reports_deleted": 0,
+    "messages_sent": 0,
+    "production_writes": 0,
+    "power_bi_changes": 0
+  },
+  "ui_incident": {
+    "action": "Unexpected permanent-delete confirmation while switching report menus",
+    "resolution": "Canceled No; verified58 reports remain and all4 target IDs present",
+    "deleted_reports": 0
+  },
+  "final_refresh": {
+    "approximate_utc": "2026-10-03T03:44:00Z",
+    "reports_274800_274799": "GENERATING verified again",
+    "reports_274798_274797": "Still present; initial explicit GENERATING observation remains latest complete menu check"
+  }
+}

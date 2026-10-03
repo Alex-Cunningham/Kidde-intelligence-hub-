@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T03:49:10.416085Z",
+  "updated_at": "2026-10-03T03:53:42.414482Z",
   "rules": {
     "statuses": [
       "ready",
@@ -21,7 +21,7 @@
     {
       "id": "WORK-BV-001",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Check existing Bazaarvoice network exports",
       "depends_on": [],
       "instructions": "In signed-in Bazaarvoice, check reports 274797, 274798, 274799, and 274800 and the authorized delivery mailbox. Record status, completed time, filename and row count when available. Do not create, delete, or resubmit reports while these are generating. If downloadable, preserve the original CSV locally and record its local path and SHA-256 in a private handoff; commit only filename, hash, headers, count, and source report ID. Stop at access restrictions or report-processing failure.",
@@ -30,12 +30,15 @@
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
       ],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T03:33:23.214097Z"
+      "claimed_at": "2026-10-03T03:33:23.214097Z",
+      "completed_at": "2026-10-03T03:53:42.414482Z",
+      "result": "Verified outcome and evidence recorded in exports/latest_handoff.json; acquisition/coverage limitations remain explicit.",
+      "handoff_id": "astra-2026-10-02-safe-sprint"
     },
     {
       "id": "WORK-SOURCE-002",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Locate August Amazon reporting source without outreach",
       "depends_on": [],
       "instructions": "Read existing accessible R&R report/source documentation and mailbox evidence for the source behind the August Amazon 482 count, underlying row-level export, eligible ASIN roster, date basis, and use rights. Record exact evidence or unknowns. Draft a concise owner question only if needed; do not send it without separate authorization.",
@@ -44,7 +47,10 @@
         "docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md"
       ],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T03:35:09.373693Z"
+      "claimed_at": "2026-10-03T03:35:09.373693Z",
+      "completed_at": "2026-10-03T03:53:42.414482Z",
+      "result": "Verified outcome and evidence recorded in exports/latest_handoff.json; acquisition/coverage limitations remain explicit.",
+      "handoff_id": "astra-2026-10-02-safe-sprint"
     },
     {
       "id": "CODEX-TAXONOMY-001",
@@ -64,7 +70,7 @@
     {
       "id": "CODEX-BV-002",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Prepare resumable historical Bazaarvoice batch plan offline",
       "depends_on": [],
       "instructions": "Use the existing staging contract to prepare a month-by-month Jan 2024-present batch manifest, expected identity/date/coverage checks, and retry/resume plan. Keep it offline and do not fabricate export availability or start production persistence.",
@@ -73,7 +79,10 @@
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
       ],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T03:35:09.373693Z"
+      "claimed_at": "2026-10-03T03:35:09.373693Z",
+      "completed_at": "2026-10-03T03:53:42.414482Z",
+      "result": "Verified outcome and evidence recorded in exports/latest_handoff.json; acquisition/coverage limitations remain explicit.",
+      "handoff_id": "astra-2026-10-02-safe-sprint"
     },
     {
       "id": "CODEX-BV-003",
@@ -94,7 +103,7 @@
     {
       "id": "WORK-BV-004",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Prepare unsent one page Bazaarvoice integration discussion brief",
       "depends_on": [],
       "instructions": "Prepare the user requested one page discussion brief offline. Do not send.",
@@ -103,12 +112,15 @@
       "claimed_at": "2026-10-03T03:38:22.345359Z",
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
-      ]
+      ],
+      "completed_at": "2026-10-03T03:53:42.414482Z",
+      "result": "Verified outcome and evidence recorded in exports/latest_handoff.json; acquisition/coverage limitations remain explicit.",
+      "handoff_id": "astra-2026-10-02-safe-sprint"
     },
     {
       "id": "WORK-BV-005",
       "owner": "work",
-      "status": "in_progress",
+      "status": "blocked",
       "title": "Validate native historical route and execute controlled backfill when ready",
       "depends_on": [],
       "instructions": "User explicitly authorizes source-specific historical acquisition Jan2024 onward once READY_WITH_CONDITIONS. Assess native independently, capture exact filters and source dates, preserve originals and metadata, stage locally, never claim source completeness from row count. Do not alter or resubmit pending network reports.",
@@ -117,12 +129,15 @@
       "claimed_at": "2026-10-03T03:44:38.375982Z",
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
-      ]
+      ],
+      "blocker_type": "HUMAN_REQUIRED",
+      "blocker": "Automatic approval review requires explicit native review export delivery authorization to configured KiddeTeam mailbox; January form prepared, no job submitted.",
+      "next_action": "Approve exact data and recipient, then run prepared January pilot."
     },
     {
       "id": "CODEX-BV-006",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Seal and stage existing delivered September native sample",
       "depends_on": [],
       "instructions": "Reuse original legitimate downloaded report274789 and catalog. New immutable offline stage only. Preserve unknown original download time separately from current copy/stage time; emit safe aggregate provenance metadata.",
@@ -131,7 +146,10 @@
       "claimed_at": "2026-10-03T03:49:10.416085Z",
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
-      ]
+      ],
+      "completed_at": "2026-10-03T03:53:42.414482Z",
+      "result": "Verified outcome and evidence recorded in exports/latest_handoff.json; acquisition/coverage limitations remain explicit.",
+      "handoff_id": "astra-2026-10-02-safe-sprint"
     }
   ]
 }
