@@ -1,0 +1,91 @@
+{
+  "observed_at_utc": "2026-10-03T21:31:11.053762+00:00",
+  "report_id": "274808",
+  "report_name": "Kidde V2 authorized identity pilot August 2026",
+  "authorization": {
+    "recipient": "kiddeteam@truepointagency.com",
+    "scope": "Single August2026 bounded validation pilot only",
+    "schedule": "None",
+    "row_cap": 2000,
+    "larger_export_authorized": false
+  },
+  "delivery_verified": true,
+  "delivery_utc": "2026-10-03T21:24:00Z",
+  "original_path": "data/raw/network_pilot_274808_2026-10-03/Bazaarvoice_Kidde_V2_authorized_identity_pilot_August_2026_2026_10_03_21_24.csv",
+  "original_sha256": "bee68840b6002b5e663b73a8b7ba0ac8f9be6fec844c7304bd245665acaee177",
+  "original_bytes": 341612,
+  "schema": [
+    "Network Destination (Destination Instance)",
+    "Product Name",
+    "Review First Moderated Date",
+    "Overall Rating",
+    "Review Title",
+    "Review Text",
+    "Response Submission Date",
+    "Response Text",
+    "# Days To Respond",
+    "Product ID",
+    "UPC",
+    "EAN",
+    "Review ID",
+    "Review Submission Date",
+    "Response ID"
+  ],
+  "row_count": 516,
+  "distinct_review_id_strings": 516,
+  "native_4450_exact_id_string_intersection": 0,
+  "prior_909_id_string_intersection": 516,
+  "new_destination_observations": 0,
+  "shared_field_disagreements": {
+    "Network Destination (Destination Instance)": 0,
+    "Product ID": 0,
+    "Product Name": 0,
+    "Review Submission Date": 0,
+    "Review First Moderated Date": 0,
+    "Overall Rating": 0,
+    "Review Title": 0,
+    "Review Text": 0
+  },
+  "destinations": {
+    "canadiantire-ca": 34,
+    "homedepot": 358,
+    "homedepot-canada": 9,
+    "walmart": 115
+  },
+  "submission_months": {
+    "2026-08": 508,
+    "2026-07": 7,
+    "2026-09": 1
+  },
+  "submission_august_rows": 508,
+  "first_moderated_before_submission_rows": 5,
+  "response_ids_distinct_nonblank": 476,
+  "response_id_blank_rows": 40,
+  "current_connections_august_ui_entries": 514,
+  "pilot_rows_minus_ui_entries_diagnostic": 2,
+  "native_network_canonical_overlap": null,
+  "network_only_canonical_count": null,
+  "new_canonical_reviews_proven": 0,
+  "analytical_original_submission_date_governed": false,
+  "source_submission_date_parseable": true,
+  "ui_date_equivalent_to_csv_submission_proven": false,
+  "input_sha256": {
+    "data/raw/network_v2_integration/full_v3_2026-10-03/NetworkReviewExplorer.csv": "f58dc7cebd52c9299b236bfd5141781bf0c1fcb1de960b9e64550e8ed354b0ae",
+    "data/raw/bazaarvoice_native_ui/full_2026-10-03/staged_ui.jsonl": "a0db6063424a42e94c6fea49ee6efd645ad5bea993783f8494eae834e04cc6c7"
+  },
+  "browser_evidence_sha256": {
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/completed.png": "8f3523f860ca2c5cf7ea485e4a546f54107c80e65dc5cd3f5bc47f708a4e3852",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/completed.txt": "a69c4c4bae8337e0312134baf0a81b128c7cabac435e70c7010d229a751c98ce",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/configured.txt": "6b57e9caac08728366936f7c02a05482a36a5f351edb574015b71dced89b4b79",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/connections-august.png": "8c8eabb126c2ca202bf3cf79633f3901589fa0e05119054362694e013a646948",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/connections-august.txt": "49b6c3b25a4d0abfa0d690865c6a186ea70b93096fc81569dd96949bda859df5",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/delivery.txt": "61509b0e4cdae8151a2463cd301fc68d7f26ca9302712f765326fcc37b4b6e78",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/generating.png": "734c93a47a87e6b870a125dc8e17730fc087345d1f1ee4b31422c45d32d85f7b",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/generating.txt": "ab242b58c251e353e1ba829c0acf68085bb36f2e3a67ed3cb36632afc60f3366",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/saved-config.txt": "4535a0c69099180096a33a5c4414274928a183eaa79e2f199c53bfcf864b4af5",
+    "data/raw/network_pilot_274808_2026-10-03/browser_evidence/submitted.txt": "ae2bf67915db147367b91c5cdde53d023c9e86c4554e1e4a9474523678af664a"
+  },
+  "production_write_executed": false,
+  "powerbi_published": false,
+  "mappings_approved": false
+}

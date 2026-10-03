@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-10-03T21:33:47.290489+00:00",
+  "report_id": 274808,
+  "recipient": "kiddeteam@truepointagency.com",
+  "delivery_and_retrieval_verified": true,
+  "single_pilot_completed": true,
+  "larger_export_authorized": false,
+  "full_workspace_tests_passed": 574,
+  "focused_pilot_tests_passed": 8,
+  "artifact_sha256": {
+    "scripts/validate_august_network_pilot.py": "3030e5d6998ee7f416699e1994f12deec302ebfa1af5cbb57e8a9d8d76ac530c",
+    "tests/test_august_network_pilot.py": "0838e8637e1d714d6c1a754ca27d66102d389bb34b3b6740905f82d480dd0c30",
+    "docs/AUGUST_NETWORK_PILOT_VALIDATION_2026-10-03.md": "26a69fab15385be6176d7a1a782f30a71dc1023262970ebb293c47e0861bb522",
+    "exports/august_network_274808_validation_v4_2026-10-03.json": "71127dafa6f3f6d9ad2307a9e0ab6355fc2d02de22e075518d0e98a62a88d4b9",
+    "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md": "dc53f7e7b564584e722767f49723476bd26b9e7cf970cef4fd9794cacf0ff610",
+    "exports/network_pilot_274808_independent_audit_2026-10-03.json": "9a7b08ffb33e96ccb2db5ff4e2bc75ec496d9e688a841634a962f6440fe1015d"
+  },
+  "decision": "HOLD_SOURCE_CHRONOLOGY_REVIEW",
+  "new_canonical_reviews_proven": 0,
+  "production_sql_writes": false,
+  "powerbi_published": false,
+  "product_mappings_approved": false
+}

@@ -1,0 +1,90 @@
+{
+  "approved_canonical_review_additions": 0,
+  "artifact_role": "august_274808_network_source_validation_only",
+  "comparators": {
+    "all_three_date_surfaces_comparable": false,
+    "connections_august_ui_date_range_entries": 514,
+    "previous_sealed_network_destination_observations": 909,
+    "prior_network_content_publish_filter_observations": 516
+  },
+  "comparison_aggregate_receipt_sha256": {
+    "connections_august_ui": "fe0a9f5b4c57ea7e339831743ef425e3ab335ccba246471becc6f5505ef2821f",
+    "prior_network_publish_filter": "207579cb7a2301a05fef16d4096e4491a440ce82ad47afd7f6583fbc1f61dade"
+  },
+  "comparison_manifest_sha256": {
+    "network_909": "ea30103eb2b69204c2ffcee5837044e54fdc5ee7c30552de1538cbf257c5821e",
+    "unified_native": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0"
+  },
+  "cross_source_identity_approved": false,
+  "destination_keys_not_in_existing_909": 0,
+  "destination_source_rows": {
+    "canadiantire-ca": 34,
+    "homedepot": 358,
+    "homedepot-canada": 9,
+    "walmart": 115
+  },
+  "distinct_destination_product_keys": 112,
+  "distinct_destination_review_id_keys": 516,
+  "distinct_review_id_strings": 516,
+  "duplicate_destination_response_id_key_groups": 0,
+  "duplicate_destination_review_id_extra_rows": 0,
+  "duplicate_destination_review_id_key_groups": 0,
+  "existing_909_destination_key_intersection": 516,
+  "existing_909_keys_not_in_pilot": 393,
+  "existing_909_shared_field_mismatches": {},
+  "header_fields": [
+    "Network Destination (Destination Instance)",
+    "Product Name",
+    "Review First Moderated Date",
+    "Overall Rating",
+    "Review Title",
+    "Review Text",
+    "Response Submission Date",
+    "Response Text",
+    "# Days To Respond",
+    "Product ID",
+    "UPC",
+    "EAN",
+    "Review ID",
+    "Review Submission Date",
+    "Response ID"
+  ],
+  "header_sha256": "16c903d1cf7f32bffe369cd30eac32fd54c723ca82c141397b889d987bc5e892",
+  "native_4450_exact_id_string_intersection": 0,
+  "observed_at_utc": "2026-10-03T21:30:31.497080+00:00",
+  "production_write_executed": false,
+  "raw_review_ids_or_text_in_output": false,
+  "raw_row_rating_buckets": {
+    "1": 86,
+    "2": 22,
+    "3": 22,
+    "4": 44,
+    "5": 342
+  },
+  "report_filter": {
+    "field": "Content publish date",
+    "per_review_publish_timestamp_available": false,
+    "requested_end_inclusive": "2026-08-31",
+    "requested_start": "2026-08-01",
+    "source_timezone_verified": false
+  },
+  "report_id": 274808,
+  "response_submission_field_format": "YYYY-MM-DD HH:MM:SS without timezone",
+  "review_id_strings_at_multiple_destinations": 0,
+  "review_submission_date_max": "2026-09-04",
+  "review_submission_date_min": "2026-07-28",
+  "rows_with_ean": 101,
+  "rows_with_response_evidence": 476,
+  "rows_with_upc": 516,
+  "schema_version": 1,
+  "selected_field_count": 15,
+  "source_row_count": 516,
+  "source_sha256": "bee68840b6002b5e663b73a8b7ba0ac8f9be6fec844c7304bd245665acaee177",
+  "status": "HOLD_SOURCE_CHRONOLOGY_REVIEW",
+  "submission_dates_outside_requested_content_publish_window": 8,
+  "submission_dates_within_requested_content_publish_window": 508,
+  "validation_violations": {
+    "first_moderated_before_submission": 5,
+    "response_before_review_submission": 3
+  }
+}
