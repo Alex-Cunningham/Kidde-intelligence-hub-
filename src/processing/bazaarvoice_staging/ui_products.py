@@ -48,9 +48,10 @@ def _base(ui_run):
     return manifest,rows
 
 
-def parse_products(path, base_pages, base_rows):
+def parse_products(path, base_pages, base_rows, *, source_kind='bazaarvoice_native_ui_product_dialogs'):
+    if source_kind not in ('bazaarvoice_native_ui_product_dialogs','bazaarvoice_native_ui_product_dialogs_pre2024_archive'):raise ValueError('unsupported product source kind')
     value=json.loads(path.read_text())
-    if value.get('schema_version')!=1 or value.get('source_kind')!='bazaarvoice_native_ui_product_dialogs':raise ValueError('unsupported product evidence')
+    if value.get('schema_version')!=1 or value.get('source_kind')!=source_kind:raise ValueError('unsupported product evidence')
     number=value.get('page_number',value.get('page'))
     if type(number) is not int or number not in base_pages:raise ValueError('unknown source page')
     page=base_pages[number]
@@ -101,12 +102,12 @@ def parse_products(path, base_pages, base_rows):
     return metadata,records
 
 
-def stage_products(paths, *, ui_run:Path, output_root:Path, run_id:str, catalog_path:Path|None=None):
+def stage_products(paths, *, ui_run:Path, output_root:Path, run_id:str, catalog_path:Path|None=None, source_kind="bazaarvoice_native_ui_product_dialogs"):
     if not re.fullmatch(r'[A-Za-z0-9_.-]+',run_id) or run_id in ('.','..'):raise ValueError('unsafe enrichment run ID')
     base_manifest,base=_base(ui_run);pages={p['page_number']:p for p in base_manifest['pages']};by_page=defaultdict(list)
     for row in base:by_page[row['page_number']].append(row)
     if not paths or len({p.resolve() for p in paths})!=len(paths):raise ValueError('missing or repeated product paths')
-    parsed=sorted(((parse_products(p,pages,by_page),p) for p in paths),key=lambda item:item[0][0]['page_number'])
+    parsed=sorted(((parse_products(p,pages,by_page,source_kind=source_kind),p) for p in paths),key=lambda item:item[0][0]['page_number'])
     metadata=[item[0][0] for item in parsed]
     if len({p['page_number'] for p in metadata})!=len(metadata):raise ValueError('repeated product page')
     if len({p['filename'] for p in metadata})!=len(metadata):raise ValueError('ambiguous product filenames')

@@ -17,8 +17,17 @@
     "primary_submission_filter_2024_01_01_present": 4450,
     "pre2024_submission_filter": 4470,
     "primary_captured_unique_source_ids": 4450,
-    "archive_capture": "in_progress_separate_scope",
-    "date_warning": "UI filter uses submission date but per-record Posted is not yet proven equivalent to submission date"
+    "archive_capture": "complete_4470_distinct_source_ids_179_pages_sealed",
+    "date_warning": "Submission-filter day boundary is verified; individual submission timestamps and First Moderated Date remain unknown. UI Posted is retained separately.",
+    "archive_captured_unique_source_ids": 4470,
+    "all_native_captured_unique_source_ids": 8920,
+    "primary_archive_overlap": 0,
+    "earliest_submission_filter_day": "2011-01-09",
+    "archive_distinct_product_ids": 214,
+    "archive_exact_catalog_bound_reviews": 4470,
+    "archive_included_in_primary_model": false,
+    "history_manifest_sha256": "1a7e2ca0f72e10d7c95901ee71c686bc1fbade2e0593efe46fb3d5e385156e4e",
+    "product_manifest_sha256": "232cc611ddcb6d56471eaa233c699c81f3f414272f635d1cd20df32a5d9eaadf"
   },
   "network_captured": {
     "distinct_destination_observations": 909,
@@ -39,5 +48,8 @@
     "connections-alltime-current.png": "f5bf945f767bdceff4cb25eec51e704d8e28507f5b9f8459592689ec1c4558f8",
     "connections-review-filter.txt": "4d35e1af33b72a0fc0a647413ab3dedb2260a910a1252bb127184cc66b367bdd"
   },
-  "production_writes_executed": false
+  "production_writes_executed": false,
+  "updated_at_utc": "2026-10-03T15:52:04.331503+00:00",
+  "all_native_vs_network_exact_id_string_intersection": 0,
+  "exact_id_nonoverlap_proves_unique_customer_population": false
 }

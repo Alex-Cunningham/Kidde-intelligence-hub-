@@ -1,0 +1,19 @@
+# Separate native archive evidence — October 3, 2026
+
+The archive captures the displayed native UI population under the advertised submission-date filter January 1, 2000 through December 31, 2023. All 179 consecutive pages contain 4,470 distinct Bazaarvoice native Review IDs. The verified primary run contains 4,450 disjoint source IDs; intersection is zero. These are source identities, not a demonstrated cross-retailer canonical customer universe. Archive `source_kind` identifies acquisition scope only; its source identity namespace remains Bazaarvoice native / `kidde_native`, so a future combined source view must deduplicate by that namespace and Review ID rather than processing kind.
+
+Private immutable run: `data/raw/bazaarvoice_native_ui_archive/pre2024_full_2026-10-03`. Manifest SHA256: `1a7e2ca0f72e10d7c95901ee71c686bc1fbade2e0593efe46fb3d5e385156e4e`. Primary manifest remains `f224cc28e9ce1f30cd5c49f4cb6f9786671e19420b706e90582b19c887fc1334`. Safe aggregate receipt: `exports/bazaarvoice_archive_full_2026-10-03.json`, SHA256 `6b2f32e3b62bd25eb3c1de25900b94eff199afdd2549a1686e8439b6b857bf11`. The original filter-panel evidence is copied and hash-bound, not rewritten.
+
+Observed UI Posted dates: 2011-01-09 through 2023-10-04. Capture timestamps: 2026-10-03T15:05:17.473000+00:00 through 2026-10-03T15:33:43.400000+00:00. Posted does not establish the submitted or published timestamp or timezone. Both analytical submission and publication fields remain unknown. The archive is excluded from the January 2024 onward primary model and unified bundle.
+
+All-status observed mean: 3.434675615212527964205816555; star buckets 1–5: 1,439 / 152 / 181 / 423 / 2,275. No blank visible review bodies were observed. Product enrichment is a separate immutable derivative and cannot grant approved V2 model/generation mapping. Source UI population capture is complete for the selected filter, while business/client completeness is unproven.
+
+`stage_bazaarvoice_ui_archive.py` inspects partial reverse-order capture and lists missing pages; sealing requires every page and exact total, validates original hashes and source identity partition, and refuses an existing run ID. The existing product-stage CLI has an explicit archive source-kind option; default primary behavior is unchanged. Raw rows, dialogs, and IDs stay in ignored local data. No cloud upload, Azure write, or report submission occurs in these tools.
+
+## Product enrichment and final validation
+
+Private product run: `data/raw/bazaarvoice_ui_products_archive/pre2024_full_2026-10-03`; manifest SHA256 `232cc611ddcb6d56471eaa233c699c81f3f414272f635d1cd20df32a5d9eaadf`. All 4,470 reviews bind to explicit visible Product IDs (214 distinct); every ID matches exactly one retained source catalog entry. Catalog SHA256 remains `2762e963b036941b4ab00cb9a6c792b815c420b44349c6208c4a8ed524fd2bf8` (567 catalog rows). Activity counts: 4,356 Active / 114 Inactive. No source binding quarantine; approved V2 mappings remain zero. Moderation counts: 4,163 Approved / 307 Rejected. All 179 product pages persist matching pagination; all 4,470 raw drillthrough bindings and all seven aggregate checks pass.
+
+The separate earliest-day UI probe is hash-bound in `exports/bazaarvoice_archive_acceptance_2026-10-03.json` without changing either immutable run. It observes zero reviews through January 8, 2011, one through January 9, and one on January 9 itself under the visible submission-date filter. This bounds the earliest observed source filter day within the requested range; no individual timestamp, timezone, or publication equivalence is invented.
+
+Final complete regression: **533 tests pass**, including five focused archive cases. Safe product receipt SHA256: `21e294478c9442e7d20fcae6e99b747b7c1e2ba8e82047a99c30341212befc82`. No Power BI runtime, production write, or cloud upload was performed by this archive engineering task.

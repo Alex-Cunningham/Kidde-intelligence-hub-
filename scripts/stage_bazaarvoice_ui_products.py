@@ -15,6 +15,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--products-root',type=Path,required=True);p.add_argument('--ui-run',type=Path,required=True)
     p.add_argument('--through-page',type=int);p.add_argument('--catalog',type=Path)
+    p.add_argument('--source-kind',choices=['bazaarvoice_native_ui_product_dialogs','bazaarvoice_native_ui_product_dialogs_pre2024_archive'],default='bazaarvoice_native_ui_product_dialogs')
     p.add_argument('--output-root',type=Path,required=True);p.add_argument('--run-id',required=True)
     p.add_argument('--safe-report',type=Path,required=True);p.add_argument('--start',type=date.fromisoformat,required=True)
     p.add_argument('--end-exclusive',type=date.fromisoformat,required=True)
@@ -24,7 +25,7 @@ if __name__=='__main__':
     if a.through_page is not None:
         if a.through_page<1:raise ValueError('through-page must be positive')
         paths=[path for path in paths if int(path.stem.split('-')[-1])<=a.through_page]
-    summary=stage_products(paths,ui_run=a.ui_run,output_root=a.output_root,run_id=a.run_id,catalog_path=a.catalog)
+    summary=stage_products(paths,ui_run=a.ui_run,output_root=a.output_root,run_id=a.run_id,catalog_path=a.catalog,source_kind=a.source_kind)
     run=a.output_root/a.run_id;rows=load_enriched(run,a.ui_run)
     period=dict(date_basis='ui_displayed_posted_date',start=a.start,end_exclusive=a.end_exclusive)
     overall=metrics(select_rows(rows,**period));groups={}

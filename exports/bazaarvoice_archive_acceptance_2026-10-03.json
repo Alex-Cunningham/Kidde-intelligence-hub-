@@ -1,0 +1,101 @@
+{
+  "aggregate_checks": {
+    "all_captured_raw_product_drillthroughs_verified": true,
+    "monthly_partition_total": true,
+    "no_approved_model_join": true,
+    "no_submitted_date_inference": true,
+    "one_row_per_base_review": true,
+    "rating_bucket_total": true,
+    "status_partition_total": true
+  },
+  "archive_excluded_from_primary_model": true,
+  "archive_manifest_sha256": "1a7e2ca0f72e10d7c95901ee71c686bc1fbade2e0593efe46fb3d5e385156e4e",
+  "archive_review_count": 4470,
+  "catalog_activity_review_counts": {
+    "Active": 4356,
+    "Inactive": 114
+  },
+  "cloud_upload_executed": false,
+  "distinct_native_source_ids_across_disjoint_periods": 8920,
+  "earliest_submission_filter_probe": {
+    "advertised_filter_basis": "Reviews are filtered by submission date.",
+    "conclusion": "Earliest observed submission-filter calendar day within requested 2000 onward UI scope is 2011-01-09; individual submitted timestamp, timezone, and publication equivalence remain unknown.",
+    "observed_at_utc": "2026-10-03T15:35:01.187Z",
+    "probes": [
+      {
+        "declared_review_count": 0,
+        "requested_end": "2011-01-08",
+        "requested_start": "2000-01-01"
+      },
+      {
+        "declared_review_count": 1,
+        "requested_end": "2011-01-09",
+        "requested_start": "2000-01-01"
+      },
+      {
+        "declared_review_count": 1,
+        "requested_end": "2011-01-09",
+        "requested_start": "2011-01-09"
+      }
+    ],
+    "sealed_history_mutated": false,
+    "source_sha256": "966e6302ca7d612acb8bec842851d9072cba0713da7f082cfdb9aa287a116d28"
+  },
+  "global_canonical_customer_review_count": null,
+  "primary_review_count": 4450,
+  "product_manifest_sha256": "232cc611ddcb6d56471eaa233c699c81f3f414272f635d1cd20df32a5d9eaadf",
+  "product_summary": {
+    "all_declared_ui_product_dialogs_captured": true,
+    "approved_v2_mappings": 0,
+    "base_review_count": 4470,
+    "base_ui_manifest_sha256": "1a7e2ca0f72e10d7c95901ee71c686bc1fbade2e0593efe46fb3d5e385156e4e",
+    "base_ui_run_id": "pre2024_full_2026-10-03",
+    "binding_status_counts": {
+      "VISIBLE_SOURCE_PRODUCT_ID": 4470
+    },
+    "capture_observed_at_utc_max": "2026-10-03T15:46:18.952Z",
+    "capture_observed_at_utc_min": "2026-10-03T15:06:02.987Z",
+    "catalog_binding_counts": {
+      "EXACT_SOURCE_CATALOG_ID": 4470
+    },
+    "client_or_historical_completeness_proven": false,
+    "corpora_merged": false,
+    "distinct_visible_product_ids": 214,
+    "expected_product_pages": 179,
+    "moderation_scope": "ALL_RECORDED_STATUSES_NOT_PUBLISHED_POPULATION",
+    "product_capture_observations": 4470,
+    "product_capture_pages": 179,
+    "product_capture_pagination_status_counts": {
+      "recorded_and_matches_sealed_page": 179
+    },
+    "production_write_executed": false,
+    "quarantine_reason_counts": {},
+    "source_moderation_counts": {
+      "Approved": 4163,
+      "Rejected": 307
+    },
+    "submitted_date_quarantine_count": 4470
+  },
+  "production_write_executed": false,
+  "raw_product_drillthrough_verified_count": 4470,
+  "safe_artifacts_sha256": {
+    "exports/bazaarvoice_archive_full_2026-10-03.json": "6b2f32e3b62bd25eb3c1de25900b94eff199afdd2549a1686e8439b6b857bf11",
+    "exports/bazaarvoice_archive_products_full_2026-10-03.json": "21e294478c9442e7d20fcae6e99b747b7c1e2ba8e82047a99c30341212befc82"
+  },
+  "schema_version": 1,
+  "source_identity_namespace": "Bazaarvoice native / kidde_native / Review ID; acquisition kind does not create a new identity",
+  "validation": {
+    "archive_focused_tests": 5,
+    "code_sha256": {
+      "scripts/stage_bazaarvoice_ui_archive.py": "a13e8272b82e77600d8311553f9bf409a0e90a9c16c636ff0d129c923952415c",
+      "scripts/stage_bazaarvoice_ui_products.py": "f271a1e2a636a1360542322920e80ebad3486877971447a34b0d9c7a5c7af325",
+      "src/processing/bazaarvoice_staging/ui_archive.py": "e8510ce0e35c9ee9f1d3bd35db10034a758a8e9f95d3ca335322ea9e1c7ce1ad",
+      "src/processing/bazaarvoice_staging/ui_products.py": "fcb435318fd84a44eac2c6ade474d47767c14822c3c8f6ee033ddb480c9e0c82",
+      "src/processing/bazaarvoice_staging/ui_stage.py": "e86039e27aa359a859b21f0832b91c17e7384baca5a8c7ae7444cc64f0bfadd9",
+      "tests/test_bazaarvoice_ui_archive.py": "2bd08659832090aa1c9065ac589b039af428631e76aa12f1c5daf5c8f136eea0"
+    },
+    "full_unittest_passed": true,
+    "full_unittest_seconds": 4.369,
+    "full_unittest_tests": 533
+  }
+}

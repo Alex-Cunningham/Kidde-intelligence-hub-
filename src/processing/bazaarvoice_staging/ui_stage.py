@@ -14,9 +14,10 @@ from .stage import sha256, write_json, write_jsonl, verify as verify_csv
 FILTER_LABEL = 'Reviews are filtered by submission date.'
 
 
-def parse_page(path: Path) -> tuple[dict, list[dict]]:
+def parse_page(path: Path, *, source_kind='bazaarvoice_native_ui') -> tuple[dict, list[dict]]:
+    if source_kind not in ('bazaarvoice_native_ui','bazaarvoice_native_ui_pre2024_archive'):raise ValueError('unsupported requested UI source kind')
     page = json.loads(path.read_text())
-    if page.get('source_kind') != 'bazaarvoice_native_ui' or page.get('schema_version') != 1:
+    if page.get('source_kind') != source_kind or page.get('schema_version') != 1:
         raise ValueError('unsupported UI page contract')
     url = urlsplit(page['source_url'])
     if url.scheme != 'https' or url.netloc != 'portal.bazaarvoice.com' or not re.fullmatch(r'/ratingsandreviews/reviews(?:/[1-9]\d*)?',url.path):
@@ -65,7 +66,7 @@ def parse_page(path: Path) -> tuple[dict, list[dict]]:
             raise ValueError('full visible review text not captured in card')
         if (card.get('title') is not None and not isinstance(card['title'],str)) or not isinstance(card['product_buttons'],list):
             raise ValueError('invalid title/product labels')
-        record={'source_kind':'bazaarvoice_native_ui','destination_instance':'kidde_native',
+        record={'source_kind':source_kind,'destination_instance':'kidde_native',
                 'review_id':review_id,'rating':int(ratings[0][0]),'title':card.get('title'),'review_text':body,
                 'review_text_status':'visible_text_captured' if body and body.strip() else 'no_visible_review_text',
                 'ui_posted_label_date_raw':labels[0],'ui_displayed_posted_date':displayed,
@@ -117,7 +118,8 @@ def overlap_with_csv(records, csv_runs):
 
 
 def filter_metadata(path: Path, requested_start: str, requested_end: str):
-    value=json.loads(path.read_text());snapshot=value['snapshot'];url=urlsplit(value['source_url'])
+    value=json.loads(path.read_text());snapshot=value.get('snapshot',value.get('panel_snapshot'));url=urlsplit(value['source_url'])
+    if not isinstance(snapshot,str) or ('snapshot' in value and 'panel_snapshot' in value and value['snapshot']!=value['panel_snapshot']):raise ValueError('missing or conflicting filter snapshot')
     if value.get('schema_version')!=1 or url.scheme!='https' or url.netloc!='portal.bazaarvoice.com' or not re.fullmatch(r'/ratingsandreviews/reviews(?:/[1-9]\d*)?',url.path):
         raise ValueError('invalid auxiliary filter source')
     parts=re.findall(r'spinbutton "(month|day|year)": "(\d+)"',snapshot)
@@ -133,10 +135,10 @@ def filter_metadata(path: Path, requested_start: str, requested_end: str):
             'ui_posted_submission_equivalence_approved':False}
 
 
-def stage_ui(page_paths, *, output_root: Path, run_id: str, csv_runs=(), filter_evidence: Path | None = None):
+def stage_ui(page_paths, *, output_root: Path, run_id: str, csv_runs=(), filter_evidence: Path | None = None, source_kind='bazaarvoice_native_ui'):
     if not re.fullmatch(r'[A-Za-z0-9_.-]+',run_id) or run_id in ('.','..'):raise ValueError('unsafe run ID')
     if not page_paths or len({p.resolve() for p in page_paths})!=len(page_paths):raise ValueError('empty or repeated page paths')
-    parsed=sorted(((parse_page(p),p) for p in page_paths),key=lambda x:x[0][0]['page_number'])
+    parsed=sorted(((parse_page(p,source_kind=source_kind),p) for p in page_paths),key=lambda x:x[0][0]['page_number'])
     pages=[x[0][0] for x in parsed];records=[r for x in parsed for r in x[0][1]]
     if [p['page_number'] for p in pages]!=list(range(1,len(pages)+1)):raise ValueError('missing or repeated consecutive UI page')
     scopes={(p['requested_start'],p['requested_end'],p['declared_ui_total']) for p in pages}
@@ -159,7 +161,7 @@ def stage_ui(page_paths, *, output_root: Path, run_id: str, csv_runs=(), filter_
         overlap=overlap_with_csv(records,csv_runs)
         write_jsonl(run/'staged_ui.jsonl',records)
         ratings=Counter(r['rating'] for r in records);total=pages[0]['declared_ui_total']
-        summary={'source_kind':'bazaarvoice_native_ui','captured_distinct_ids':len(records),'declared_ui_total':total,
+        summary={'source_kind':source_kind,'captured_distinct_ids':len(records),'declared_ui_total':total,
                  'captured_pages':len(pages),'expected_pages':(total+24)//25,
                  'declared_ui_population_fully_captured':pages[-1]['last']==total,
                  'client_or_historical_completeness_proven':False,'analytical_submission_date_quarantined':len(records),
