@@ -1,0 +1,29 @@
+{
+  "checks_passed": 18,
+  "checks": [
+    "native same row count",
+    "native identity equality",
+    "native all input field values preserved",
+    "network same row count",
+    "network identity equality",
+    "network all input field values preserved",
+    "native status and identity scope candidate",
+    "all destination links unresolved",
+    "all native submitted dates null",
+    "native review IDs unique",
+    "destination scoped IDs unique",
+    "product keys unique",
+    "all product relationships resolve",
+    "rating sums preserved",
+    "SQLite integrity",
+    "SQLite no foreign key errors",
+    "SQLite counts separated and canonical unknown",
+    "all bundle SHA seals"
+  ],
+  "native_source_candidates": 4450,
+  "network_destination_observations": 909,
+  "canonical_customer_count": null,
+  "all_input_fields_compared_row_by_row": true,
+  "bundle": "data/raw/unified_v2_integration/full_v2_2026-10-03",
+  "manifest_sha256": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0"
+}

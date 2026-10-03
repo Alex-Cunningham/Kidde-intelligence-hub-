@@ -1,0 +1,96 @@
+{
+  "timestamp_utc": "2026-10-03T15:10:53.278753+00:00",
+  "status": "READ_ONLY_PREFLIGHT_PASSED_WITH_RELEASE_CONDITIONS",
+  "database": "Kidde-Intelligence",
+  "server": "kidde-intelligence-sql",
+  "account": "acunningham@truepointagency.com",
+  "method": "authenticated Azure portal Query Editor SELECT-only",
+  "connectivity": "passed after one serverless availability retry",
+  "production_sql_writes_executed": false,
+  "firewall_changes_by_agent": false,
+  "baseline": {
+    "reviews": 765,
+    "distinct_review_ids": 765,
+    "duplicate_source_external_review_groups": 0,
+    "tables": 56,
+    "views": 24,
+    "table_column_contracts": 826,
+    "indexes": 202,
+    "foreign_keys": 149,
+    "check_constraints": 212,
+    "taxonomy_terms": 21
+  },
+  "schema_comparison_to_2026_10_02": {
+    "missing_objects": 0,
+    "unexpected_objects": 0,
+    "missing_or_changed_table_columns": 0,
+    "new_or_changed_table_columns": 0,
+    "comparison_fields": [
+      "schema",
+      "table",
+      "column",
+      "type",
+      "max_length",
+      "precision",
+      "scale",
+      "nullable",
+      "identity"
+    ],
+    "view_definitions_preserved": 24,
+    "view_definition_drift_not_compared": true,
+    "index_constraint_definitions_not_recompared": true
+  },
+  "migration011": {
+    "new_tables": 12,
+    "table_collisions": 0,
+    "planned_indexes": 12,
+    "index_name_collisions": 0,
+    "required_existing_fk_tables": 7,
+    "found_existing_fk_tables": 7,
+    "status": "compatible_existing_schema_no_execution"
+  },
+  "migration012": {
+    "new_views": 8,
+    "view_collisions": 0,
+    "required_existing_dependencies": 9,
+    "found_existing_dependencies": 9,
+    "status": "requires011_first_no_execution"
+  },
+  "candidate_ingestion_targets": {
+    "native_v2_candidate_batches": "absent_as_expected",
+    "native_v2_review_candidates": "absent_as_expected",
+    "status": "requires approved011_012_and_separately_approved_candidate_staging"
+  },
+  "recovery": {
+    "existing_view_definition_file": "data/raw/azure_readonly_preflight/2026-10-03-retry/existing_view_definitions.json",
+    "sha256": "7d4bc76f402fa31f98d0081998464db8c3e2b584588dbd225bae2e706ce24a71",
+    "view_count": 24,
+    "candidate_withdrawal": "sql/native_v2_candidate_withdrawal.sql",
+    "postflight": "sql/native_v2_deployment_postflight.sql",
+    "execution_receipts_required": true,
+    "recovery_not_executed": true
+  },
+  "remaining_gates": [
+    "Separate exact-hash production migration authorization",
+    "Index locking/storage impact and release review",
+    "Separate isolated candidate ingestion authorization",
+    "Native individual submission dates and approved V2 model mappings unresolved",
+    "Unified network bridge currently local and not covered by native-only deployment approval",
+    "Power BI runtime and data transfer destination approval"
+  ],
+  "sql_sha256": {
+    "011_v2_product_identity_foundation.sql": "149abcb4add0d2ae441e9672227f0a208f76f0116f682048ac24b98e2107a3f5",
+    "012_v2_rating_first_serving.sql": "c02302d60a0bac842008e753a65d7c734c429a3ce25566fb180fd863c0aa58ae",
+    "native_v2_candidate_staging.sql": "2e7839aa24d7437a770d7e3c127907a610439521dfaa184224fc953cc46ab5c5",
+    "native_v2_deployment_postflight.sql": "4b34f2e7c2dd293c607a03e3fbfa04c7bedba7b38269cebee89b20c22c829560",
+    "native_v2_candidate_withdrawal.sql": "1bd05e2144a96855fb749022d5fb8470e62623df016a2bf61dc76abc6c8ac713"
+  },
+  "evidence_manifest": {
+    "azure-retry-dependencies.txt": "2684a88682dd4078a85cd75db4bf4d7ef4898f5cab8b978d507d37a9399c8ca3",
+    "schema_compare.sql": "e9549eda552f43ad5873cf631755d102e59e89c56a9e33a8b5f5cf582a10e32d",
+    "dependencies.sql": "491ece104e0f19ed024e198f9a6198cb9d70ba162927d9bc74bf12ca83adc216",
+    "existing_view_definitions.json": "7d4bc76f402fa31f98d0081998464db8c3e2b584588dbd225bae2e706ce24a71",
+    "azure-retry-schema.txt": "6574047cdbff41681f7188c488f5d4362ba12a56bc7c79f397c95349ae21af86",
+    "azure-retry-baseline.txt": "a0ae3d32674827bd7649714eb9afb918695a8385ac21fef3839e3aad2bed7047"
+  }
+}

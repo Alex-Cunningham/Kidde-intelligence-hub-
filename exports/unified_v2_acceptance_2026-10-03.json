@@ -1,0 +1,25 @@
+{
+  "approved_cross_source_links": 0,
+  "bundle": "data/raw/unified_v2_integration/full_v2_2026-10-03",
+  "bundle_manifest_sha256": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
+  "canonical_customer_review_count": null,
+  "files_sha256": {
+    "docs/UNIFIED_REVIEW_DESTINATION_LAYER_2026-10-03.md": "a3751155b79035991cfa6f0d1e5b806b720075c8bf8278f6b7481b06464e3a0a",
+    "exports/unified_v2_integration_2026-10-03.json": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
+    "exports/unified_v2_reconciliation_2026-10-03.json": "d8790ec1c977ad5dc18c0dbd443b3530015b53fbcf256428c246002c276d8d32",
+    "scripts/build_unified_review_evidence.py": "032145b89f7e036d090e847f13f6372e1466c39dd010b267871e75dd4091b71e",
+    "scripts/qa_unified_review_evidence.py": "fbbe13d70817424ecde30a95462ea6780ada8af62f25fb00aa0e9f433a4d07a7",
+    "src/processing/bazaarvoice_staging/unified_review_evidence.py": "a5b9548752165d3fd43cc8056c8cac069803708f4185d4ceb96cc4f1dd62f8b6",
+    "tests/test_unified_review_evidence.py": "dbadc79fbc5c557645ce32041e4203e5a171ac96ee6e4a100684906b6158fb5f"
+  },
+  "full_suite_seconds": 4.572,
+  "full_unittest_count": 523,
+  "full_unittest_passed": true,
+  "native_source_fields_roundtrip_rows": 4450,
+  "network_source_fields_roundtrip_rows": 909,
+  "powerbi_runtime_executed_by_worker": false,
+  "production_write_executed": false,
+  "real_data_checks": 14,
+  "source_product_keys": 325,
+  "unified_regression_tests": 6
+}

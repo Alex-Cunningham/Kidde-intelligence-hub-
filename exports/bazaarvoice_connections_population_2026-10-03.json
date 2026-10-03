@@ -1,0 +1,43 @@
+{
+  "timestamp_utc": "2026-10-03T15:15:23.145361+00:00",
+  "connections": {
+    "displayed_reviews": 56846,
+    "displayed_questions": 7624,
+    "all_questions_and_reviews": 64470,
+    "retailers": 8,
+    "review_only_filter_confirmed": true,
+    "workspace": "Connections shopper network / Questions and Reviews",
+    "url": "https://response.bazaarvoice.com/#/respond",
+    "meaning": "Displayed retailer-network review population; canonical originals and syndication deduplication are not established by the count",
+    "approximate_user_reference": 56884,
+    "current_minus_user_reference": -38
+  },
+  "native_ui_declared_population": {
+    "all_dates": 8920,
+    "primary_submission_filter_2024_01_01_present": 4450,
+    "pre2024_submission_filter": 4470,
+    "primary_captured_unique_source_ids": 4450,
+    "archive_capture": "in_progress_separate_scope",
+    "date_warning": "UI filter uses submission date but per-record Posted is not yet proven equivalent to submission date"
+  },
+  "network_captured": {
+    "distinct_destination_observations": 909,
+    "distinct_network_review_id_strings": 909,
+    "destination_instances": 5,
+    "raw_export_observations_across_eight_files": 2983,
+    "deduplicated_across_overlapping_batches": true
+  },
+  "canonical_customer_review_count": null,
+  "unresolved_differences": {
+    "connections_minus_captured_network_arithmetic": 55937,
+    "connections_minus_alltime_native_arithmetic": 47926,
+    "arithmetic_is_not_verified_missing_reviews": true,
+    "reason": "Native and Connections are different populations; record-level membership/canonical origin links and extraction dates/inclusion remain unresolved"
+  },
+  "evidence_sha256": {
+    "connections-alltime-current.txt": "5d526a0371eb8d721e98f21108919828fa942a77eb82503395d4fd8d16f82579",
+    "connections-alltime-current.png": "f5bf945f767bdceff4cb25eec51e704d8e28507f5b9f8459592689ec1c4558f8",
+    "connections-review-filter.txt": "4d35e1af33b72a0fc0a647413ab3dedb2260a910a1252bb127184cc66b367bdd"
+  },
+  "production_writes_executed": false
+}

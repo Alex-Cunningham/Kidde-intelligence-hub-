@@ -1,0 +1,79 @@
+{
+  "bundle_manifest_sha256": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
+  "canonical_customer_review_count": null,
+  "checks": {
+    "all_source_product_foreign_keys": true,
+    "canonical_customer_count_unknown": true,
+    "destination_distinct_keys": true,
+    "destination_left_join_retains_all": true,
+    "native_distinct_keys": true,
+    "native_join_no_multiplication": true,
+    "native_source_fields_roundtrip": true,
+    "native_submitted_unknown": true,
+    "network_source_fields_roundtrip": true,
+    "no_approved_models": true,
+    "no_physical_appended_review_fact": true,
+    "no_unapproved_bridge_links": true,
+    "source_product_grain": true,
+    "sql_grain_counts_match": true
+  },
+  "matching_calendar_rating_upc_weak_review_pairs": 0,
+  "native_rows_verified": 4450,
+  "network_products_with_multiple_native_upc_candidates": 6,
+  "network_products_with_upc_candidates": 92,
+  "network_rows_verified": 909,
+  "periods": {
+    "native_August2026": {
+      "average_rating": 4.2631578947368425,
+      "causality_claimed": false,
+      "date_basis": "ui_displayed_posted_date",
+      "four_five_percentage": 73.6842105263158,
+      "one_two_percentage": 10.526315789473685,
+      "volume": 19
+    },
+    "native_post": {
+      "average_rating": 2.5492730210016155,
+      "causality_claimed": false,
+      "date_basis": "ui_displayed_posted_date",
+      "four_five_percentage": 37.576736672051695,
+      "one_two_percentage": 59.77382875605816,
+      "volume": 3095
+    },
+    "native_pre": {
+      "average_rating": 3.107011070110701,
+      "causality_claimed": false,
+      "date_basis": "ui_displayed_posted_date",
+      "four_five_percentage": 52.61992619926199,
+      "one_two_percentage": 45.608856088560884,
+      "volume": 1355
+    },
+    "network_August2026": {
+      "average_rating": 4.033138401559454,
+      "causality_claimed": false,
+      "date_basis": "review_submission_date",
+      "four_five_percentage": 74.6588693957115,
+      "one_two_percentage": 21.05263157894737,
+      "volume": 513
+    },
+    "network_post": {
+      "average_rating": 4.004400440044004,
+      "causality_claimed": false,
+      "date_basis": "review_submission_date",
+      "four_five_percentage": 74.58745874587459,
+      "one_two_percentage": 21.892189218921892,
+      "volume": 909
+    },
+    "network_pre": {
+      "average_rating": null,
+      "causality_claimed": false,
+      "date_basis": "review_submission_date",
+      "four_five_percentage": null,
+      "one_two_percentage": null,
+      "volume": null
+    }
+  },
+  "production_write_executed": false,
+  "source_products": 325,
+  "unique_upc_product_candidate_pairs": 98,
+  "weak_date_comparison_meaning": "native UI Posted versus network CSV Submission; not equivalent or identity approval"
+}
