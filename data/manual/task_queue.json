@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T05:07:26.082466Z",
+  "updated_at": "2026-10-03T05:18:41.446102+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -183,6 +183,17 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1",
       "claimed_at": "2026-10-03T05:07:26.082466Z"
+    },
+    {
+      "id": "CODEX-SOURCE-010",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Validate existing Walmart history for a separate offline evidence slice",
+      "instructions": "Reuse validated local review batches and raw lineage; bound source-native stable identity/date/rating, apply Jan2024 cutoff, preserve mapping quarantine and unknown overlap; no production writes, no added acquisition claims, no naive merge with Bazaarvoice. Build reusable offline source slice only after existing hash evidence verifies.",
+      "done_when": "Hash-bound separate local slice and metadata-only coverage/overlap validation are verified with meaningful tests or exact existing adapter validation; raw rows stay local.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T05:18:41.446102+00:00"
     }
   ]
 }
