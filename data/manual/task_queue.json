@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T13:44:26.362884+00:00",
+  "updated_at": "2026-10-03T14:03:32.785953+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -87,7 +87,7 @@
     {
       "id": "CODEX-BV-003",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Stage delivered network CSVs and reconcile August distinct review IDs",
       "depends_on": [
         "WORK-BV-001"
@@ -95,12 +95,14 @@
       "instructions": "After original authorized CSVs are available locally, start a new sealed offline staging run and compare distinct review identities to the August 991 retailer benchmark using governed scope and date semantics. Never treat row count as review count or a missing source as zero.",
       "done_when": "Sealed staging and explicit reconciliation reports exist, including unresolved attribution/date exceptions.",
       "evidence": [
-        "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md",
-        "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md"
+        "docs/ASTRA_V2_CONTINUATION_RESULT_2026-10-03.md",
+        "exports/latest_handoff.json"
       ],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T13:36:06.903803+00:00",
-      "result": "Existing network reports now expose completed run times and Download latest. Root downloading originals; offline staging/reconciliation authorized."
+      "result": "Seven newly completed existing network CSVs downloaded and sealed:776 distinct plus133 prior gives909 separate served observations. All909 raw bindings and overlap/date reconciliation verified; August991 explicitly remains unreconciled.",
+      "completed_at": "2026-10-03T14:03:32.785953+00:00",
+      "handoff_id": "astra-2026-10-03-v2-local-native-network-reports"
     },
     {
       "id": "WORK-BV-004",
@@ -286,62 +288,94 @@
     {
       "id": "CODEX-V2-016",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Integrate native historical corpus into governed V2 and deployment preparation",
       "instructions": "Implement source-faithful canonical candidate/quarantine transforms, local V2 serving and Power BI-ready outputs over all4450 identities. Preserve date uncertainty and unapproved mappings. Prepare deployment/preflight/postflight/rollback without production writes. Run complete regression and counts at every layer.",
       "done_when": "Validated local end-to-end artifacts, exact layer counts, regression results and explicit unresolved deployment gates.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
-      "claimed_at": "2026-10-03T13:14:22.579232+00:00"
+      "claimed_at": "2026-10-03T13:14:22.579232+00:00",
+      "completed_at": "2026-10-03T14:03:32.785953+00:00",
+      "result": "Native 4450 source identities preserved through candidates, local serving and sealed Power BI fact. Deployment scripts prepared; source date/model and Azure gates explicit. Workspace regression517 passed; isolated newtests13 passed.",
+      "handoff_id": "astra-2026-10-03-v2-local-native-network-reports",
+      "evidence": [
+        "docs/ASTRA_V2_CONTINUATION_RESULT_2026-10-03.md",
+        "exports/latest_handoff.json"
+      ]
     },
     {
       "id": "WORK-PBI-017",
       "owner": "work",
-      "status": "in_progress",
+      "status": "blocked",
       "title": "Build separate Power BI V2 report",
       "instructions": "Build isolated V2 report/local copy using validated source data, six requested pages, metrics, source coverage and available filters. No client overwrite/publication or unapproved upload; source Posted date must not be mislabeled submission date.",
       "done_when": "Saved separate report or concrete platform/data access limitation after all safe preparation, with visual and reconciliation QA.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
-      "claimed_at": "2026-10-03T13:14:23.919480+00:00"
+      "claimed_at": "2026-10-03T13:14:23.919480+00:00",
+      "blocker_type": "HUMAN_REQUIRED",
+      "blocker": "Automatic approval review rejected upload of 4450 native review-level records to acunningham@truepointagency.com TruePoint OneDrive through Power BI without exact destination approval. Pending question unanswered. No upload or cloud report created. Local native/network PBIPs completed separately.",
+      "next_action": "After explicit approval for the named native CSV/destination, continue isolated cloud import and actual Power BI runtime QA. Alternatively verify local PBIP in Windows Desktop; Desktop unavailable on this Mac.",
+      "handoff_id": "astra-2026-10-03-v2-local-native-network-reports"
     },
     {
       "id": "WORK-NETWORK-018",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Reassess bounded network UI fallback",
       "instructions": "Inspect legitimate authenticated UI detail routes for stable IDs, dates, destination and product attribution beyond prior card pilot. No report emails, hiddenAPI, access bypass or external communication. Backfill only if governed route validates.",
       "done_when": "Evidence-backed pilot and implementation/acquisition if possible, otherwise precise unresolved field or access dependency.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
-      "claimed_at": "2026-10-03T13:14:25.114704+00:00"
+      "claimed_at": "2026-10-03T13:14:25.114704+00:00",
+      "completed_at": "2026-10-03T14:03:32.785953+00:00",
+      "result": "Bounded UI fallback lacks required identity/date/product fields. Existing report route later completed and seven files were acquired without generation/resubmission; observed-only909 source pipeline verified.",
+      "handoff_id": "astra-2026-10-03-v2-local-native-network-reports",
+      "evidence": [
+        "docs/ASTRA_V2_CONTINUATION_RESULT_2026-10-03.md",
+        "exports/latest_handoff.json"
+      ]
     },
     {
       "id": "WORK-AMAZON-019",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Find existing Amazon reporting workflow evidence",
       "instructions": "Focused read-only review of authorized existing files/mailbox for Amazon482 reporting source, provider, roster, historical export or row sample. Avoid repeating exhausted searches; no contact or access bypass.",
       "done_when": "Concrete new source evidence or exact external dependency with searched evidence recorded.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
-      "claimed_at": "2026-10-03T13:14:26.277251+00:00"
+      "claimed_at": "2026-10-03T13:14:26.277251+00:00",
+      "completed_at": "2026-10-03T14:03:32.785953+00:00",
+      "result": "Existing mail and aggregate workbooks inspected read-only. August482 cell provenance confirmed; row-level source/ASIN/date/rights unavailable and conflicting email period retained. No outreach.",
+      "handoff_id": "astra-2026-10-03-v2-local-native-network-reports",
+      "evidence": [
+        "docs/ASTRA_V2_CONTINUATION_RESULT_2026-10-03.md",
+        "exports/latest_handoff.json"
+      ]
     },
     {
       "id": "CODEX-PBI-020",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Build an isolated local Power BI V2 project artifact",
       "instructions": "Prepare actual local PBIP/PBIR semantic model and six report pages using validated4450-row local data. No raw dataset upload, cloud publication or existing client edits. Use official schemas and mark Desktop runtime verification unavailable if untested. Preserve UI Posted/date and source/mapping limits.",
       "done_when": "Concrete reproducible Power BI project and schema/metric validation exist, with rendering/runtime limitations explicit.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T13:24:14.724781+00:00"
+      "claimed_at": "2026-10-03T13:24:14.724781+00:00",
+      "completed_at": "2026-10-03T14:03:32.785953+00:00",
+      "result": "Native local six-page PBIP built with56 visuals, synchronized supported filters, corrected rating shares and source-product drillthrough binding. All68 official JSON schema-bearing files pass. Desktop runtime unverified.",
+      "handoff_id": "astra-2026-10-03-v2-local-native-network-reports",
+      "evidence": [
+        "docs/ASTRA_V2_CONTINUATION_RESULT_2026-10-03.md",
+        "exports/latest_handoff.json"
+      ]
     },
     {
       "id": "CODEX-PBI-021",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Build separate network-evidence Power BI companion",
       "instructions": "Use newly completed and independently validated network exports as a separate local 909-observation semantic model and six-page companion. Preserve CSV submission dates, content-publish extraction scope, source product quarantine and incomplete history. No native union, cloud upload or publication.",
       "done_when": "Concrete local report definitions, sealed source tables, metrics and independent static QA with runtime limits explicit.",
@@ -349,7 +383,14 @@
         "CODEX-BV-003"
       ],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T13:44:26.362884+00:00"
+      "claimed_at": "2026-10-03T13:44:26.362884+00:00",
+      "completed_at": "2026-10-03T14:03:32.785953+00:00",
+      "result": "Separate909-row network six-page PBIP built with55 visuals and synchronized supported filters. All67 official JSON schema-bearing files pass; source evidence and native populations remain separate. Desktop runtime unverified.",
+      "handoff_id": "astra-2026-10-03-v2-local-native-network-reports",
+      "evidence": [
+        "docs/ASTRA_V2_CONTINUATION_RESULT_2026-10-03.md",
+        "exports/latest_handoff.json"
+      ]
     }
   ]
 }
