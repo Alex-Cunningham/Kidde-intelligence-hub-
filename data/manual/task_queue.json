@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T13:14:22.579232+00:00",
+  "updated_at": "2026-10-03T13:14:23.919480+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -291,6 +291,17 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T13:14:22.579232+00:00"
+    },
+    {
+      "id": "WORK-PBI-017",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Build separate Power BI V2 report",
+      "instructions": "Build isolated V2 report/local copy using validated source data, six requested pages, metrics, source coverage and available filters. No client overwrite/publication or unapproved upload; source Posted date must not be mislabeled submission date.",
+      "done_when": "Saved separate report or concrete platform/data access limitation after all safe preparation, with visual and reconciliation QA.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T13:14:23.919480+00:00"
     }
   ]
 }
