@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T03:53:42.414482Z",
+  "updated_at": "2026-10-03T05:07:26.082466Z",
   "rules": {
     "statuses": [
       "ready",
@@ -120,7 +120,7 @@
     {
       "id": "WORK-BV-005",
       "owner": "work",
-      "status": "blocked",
+      "status": "in_progress",
       "title": "Validate native historical route and execute controlled backfill when ready",
       "depends_on": [],
       "instructions": "User explicitly authorizes source-specific historical acquisition Jan2024 onward once READY_WITH_CONDITIONS. Assess native independently, capture exact filters and source dates, preserve originals and metadata, stage locally, never claim source completeness from row count. Do not alter or resubmit pending network reports.",
@@ -130,9 +130,9 @@
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
       ],
-      "blocker_type": "HUMAN_REQUIRED",
-      "blocker": "Automatic approval review requires explicit native review export delivery authorization to configured KiddeTeam mailbox; January form prepared, no job submitted.",
-      "next_action": "Approve exact data and recipient, then run prepared January pilot."
+      "blocker_type": "WAITING_EXTERNAL",
+      "blocker": "Live January report274801 now exists and is Generating; creation actor not inferred. No resubmission. Approval for additional report delivery remains unresolved.",
+      "next_action": "Inspect legitimate alternatives and process existing report when delivered."
     },
     {
       "id": "CODEX-BV-006",
@@ -150,6 +150,39 @@
       "completed_at": "2026-10-03T03:53:42.414482Z",
       "result": "Verified outcome and evidence recorded in exports/latest_handoff.json; acquisition/coverage limitations remain explicit.",
       "handoff_id": "astra-2026-10-02-safe-sprint"
+    },
+    {
+      "id": "WORK-SOURCE-007",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Find alternate supported Bazaarvoice acquisition route",
+      "instructions": "Inspect signed-in Connections and accessible supported export/feed UI read-only for Jan2024 onward row-level acquisition; no hidden APIs, credentials, access bypass, report resubmission or external messages.",
+      "done_when": "Exact supported route capability and safe next action or concrete account restriction recorded.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T05:07:26.082466Z"
+    },
+    {
+      "id": "CODEX-BV-008",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Stage existing delivered network sample and quantify source grain",
+      "instructions": "Preserve original legitimate September network CSV and source metadata in new sealed offline stage. Distinct source/destination IDs, date ranges, duplicate/conflict and unmatched product counts; no guessed destination/model approvals.",
+      "done_when": "Immutable stage verifies and safe aggregate coverage/provenance report exists.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T05:07:26.082466Z"
+    },
+    {
+      "id": "CODEX-ANALYTICS-009",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Implement offline rating first serving and review drillthrough",
+      "instructions": "Use verified sealed runs to generate local queryable analytics dataset with source identity/date/provenance, rating volume trends and review evidence linkage. Extend existing contracts where possible; no production, no Power BI publication, no false completeness.",
+      "done_when": "Meaningful acceptance tests prove rating math, arbitrary periods, monthly trends, deduplication, quarantine exclusion, source coverage and raw lineage; real available data local output built.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T05:07:26.082466Z"
     }
   ]
 }
