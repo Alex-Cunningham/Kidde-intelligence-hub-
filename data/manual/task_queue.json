@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T13:36:06.903803+00:00",
+  "updated_at": "2026-10-03T13:44:26.362884+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -337,6 +337,19 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
       "claimed_at": "2026-10-03T13:24:14.724781+00:00"
+    },
+    {
+      "id": "CODEX-PBI-021",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Build separate network-evidence Power BI companion",
+      "instructions": "Use newly completed and independently validated network exports as a separate local 909-observation semantic model and six-page companion. Preserve CSV submission dates, content-publish extraction scope, source product quarantine and incomplete history. No native union, cloud upload or publication.",
+      "done_when": "Concrete local report definitions, sealed source tables, metrics and independent static QA with runtime limits explicit.",
+      "depends_on": [
+        "CODEX-BV-003"
+      ],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T13:44:26.362884+00:00"
     }
   ]
 }
