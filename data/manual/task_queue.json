@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T22:18:05.983364+00:00",
+  "updated_at": "2026-10-03T22:33:35.719126+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -613,7 +613,7 @@
     {
       "id": "WORK-MONDAY-031",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Close autonomous Monday readiness gaps with network governance frozen",
       "depends_on": [
         "WORK-SEMANTICS-030"
@@ -621,10 +621,13 @@
       "instructions": "Implement and validate safe local report improvements, reconcile analytics, validate Voice and prepare human governance/deployment/demo packets. External BV clarification deferred; no send, production writes, publication or mapping approvals.",
       "done_when": "Meaningful safe work completed and exact unresolved human/runtime gates handed off.",
       "evidence": [
-        "exports/network_semantics_package_2026-10-03.json"
+        "exports/monday_autonomous_closure_2026-10-03.json"
       ],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T22:18:05.983364+00:00"
+      "claimed_at": "2026-10-03T22:18:05.983364+00:00",
+      "completed_at": "2026-10-03T22:33:35.719126+00:00",
+      "result": "Safe local readiness work completed:592tests;80visual/92schema report;reconciled rating axes;bounded Voice audit;8class decisions;guarded v6;runtime/human gates remain.",
+      "handoff_id": "astra-2026-10-03-autonomous-closure"
     }
   ]
 }

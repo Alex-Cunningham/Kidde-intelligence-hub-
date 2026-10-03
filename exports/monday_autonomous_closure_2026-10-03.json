@@ -1,0 +1,77 @@
+{
+  "created_at": "2026-10-03T22:33:35.719126+00:00",
+  "task_id": "WORK-MONDAY-031",
+  "tests_passed": 592,
+  "power_bi": {
+    "pages": 6,
+    "visuals": 80,
+    "schema_checks": 92,
+    "field_references": 121,
+    "rendered": false,
+    "native_analytical_date": "UI Posted proxy; submission equivalence unverified"
+  },
+  "network_scope_frozen": {
+    "native_primary": 4450,
+    "native_archive": 4470,
+    "network_observations": 909,
+    "included_in_canonical_volume": false,
+    "clarification": "deferred; not active Monday dependency"
+  },
+  "governance": {
+    "physical_class_ready": 8,
+    "mapping_ready": 0,
+    "mapping_needs_review": 160,
+    "directional_replacement_candidates": 7,
+    "dated_generation_ready": 0,
+    "competitor_candidates": 5,
+    "approved_mappings": 0
+  },
+  "customer_voice": {
+    "mention_concepts": 13,
+    "validated_population_counts": "unknown/null",
+    "false_alarm_mentions": 829,
+    "sample_n": 120,
+    "provisional_labels": {
+      "true": 106,
+      "false": 10,
+      "ambiguous": 4
+    },
+    "blind_agreement": "28/30",
+    "human_ground_truth": false
+  },
+  "deployment": {
+    "successor": "v6",
+    "status": "HUMAN_REQUIRED",
+    "executed": false
+  },
+  "implementation_commits": [
+    "83c8bd4",
+    "bd16098",
+    "4e65c84"
+  ],
+  "artifact_sha256": {
+    "docs/MONDAY_AUTONOMOUS_READINESS_DELTA_2026-10-03.md": "e04122616f56cdfb406b4d79f49cbc73d5955a42232ed57d1bafd4940f3380c2",
+    "docs/MONDAY_INTERNAL_DEMO_FLOW_2026-10-03.md": "31c641415cccd869a3f12d1f3c841edce9855c4da00bae547f5559472bef982b",
+    "docs/MONDAY_RUNTIME_QA_RUNBOOK_2026-10-03.md": "0f5c1b2ce33205a0d908a32976ae13d46a5987216157ae27f99d25fc9dad172d",
+    "docs/MONDAY_RATING_RECONCILIATION_2026-10-03.md": "f3716d1fccdd2b4772aa310062d534fc15cbabacf1819706e6eb74990c652f80",
+    "docs/MONDAY_FALSE_ALARM_VALIDATION_2026-10-03.md": "dcd947c69d765f95073a09d0dfd65c0d30225489d3db8f815693faceaff4bec1",
+    "docs/MONDAY_INSIGHT_CANDIDATES_2026-10-03.md": "733636fc274816933ee7d3ab188d898a693e055ab4ee5492b2b37519b94c4c9b",
+    "docs/MONDAY_PRODUCT_APPROVAL_PACKET_2026-10-03.md": "3458fb3164e9404675f014939baf1fff0bf39f44ce907d817a91a268adcfd870",
+    "docs/MONDAY_HOSTILE_DEMO_DELTA_2026-10-03.md": "e9b0fd698521f90f4bc8d3ecd269b519fa0eb88a4019e57bc52dfad0f5e4d603",
+    "docs/V2_DEPLOYMENT_AUTHORIZATION_V6_2026-10-03.md": "869ad64ed6437c72f3a2df96f774937b23ce06dde3d3910ebd4d42e235e5fb28",
+    "exports/monday_rating_reconciliation_2026-10-03.json": "5160777053bac9b4bf2f1d2e91c9c277d07583ed30a84a591b6be0269d9004c3",
+    "exports/monday_false_alarm_sample_validation_2026-10-03.json": "f023bd55e4978f4d16151a00c7c3cd9182f4fd24f803090132684da52a995eb1",
+    "exports/monday_customer_voice_validation_status_2026-10-03.json": "10deea33d3f2f6fd5e8e52af2300a31af6e1feecc777195b7c9fe95d9620e7aa",
+    "exports/monday_insight_candidates_2026-10-03.json": "7b0f729b9e97317e249cf778c9218f54dcaf4688d70f66dab530a645c3c5ed87",
+    "exports/monday_product_approval_packet_2026-10-03.json": "d8d0c2d36df7dde4c2594193b8360a036f9ffd88fdbc3f5e26044f2d61858bce",
+    "exports/monday_powerbi_structure_2026-10-03.json": "f3176587cc22508cfe4d5013a23124e395017aee67709e5533b11182f2b11fb3",
+    "exports/powerbi_monday_autonomous_schema_2026-10-03.json": "6c1d0ec28b2e54eb4d9b69f0fed1c76766c1abb021983a43abdcdd6a07f09789",
+    "exports/v2_production_package_2026-10-03_v6/package_files_sha256.json": "50c91996b1fa7508ff94d423a1613c0f1c5df7cd3a2bebe970243386a46af409",
+    "powerbi/KiddeV2UnifiedLocal/BUILD_RECEIPT.json": "7117f245388fe2fbc23083c74698fb5be1cc3f4a01361745f12ca2389b2e6b48",
+    "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json": "40fc4208f2a3ebb50a6a02d2d8753f99466b7b7255514f39d4d64c562b09cb3b"
+  },
+  "external_email_sent": false,
+  "production_sql_writes": false,
+  "power_bi_published": false,
+  "raw_reviews_committed": false
+}
