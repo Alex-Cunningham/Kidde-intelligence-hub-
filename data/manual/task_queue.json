@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T15:03:41.587116+00:00",
+  "updated_at": "2026-10-03T15:03:42.925182+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -427,6 +427,18 @@
       "evidence": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T15:03:41.587116+00:00"
+    },
+    {
+      "id": "WORK-AZURE-025",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Retry production Azure read-only preflight",
+      "instructions": "Retry SELECT-only connectivity after human firewall update and verify target, schema, row counts, drift and prepared migration compatibility. No writes or firewall edits.",
+      "done_when": "Current read-only evidence and exact migration/deployment gates recorded.",
+      "depends_on": [],
+      "evidence": [],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T15:03:42.925182+00:00"
     }
   ]
 }
