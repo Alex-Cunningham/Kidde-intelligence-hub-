@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-10-02",
+  "phase": "offline_acquisition_and_evidence",
+  "client_ready": false,
+  "production_changes_authorized": false,
+  "known_gates": {
+    "historical_review_coverage": "not_ready",
+    "bazaarvoice_network_august": "waiting_for_reports_274797_274800",
+    "amazon_row_level": "not_ready",
+    "review_date_semantics": "requires_client_definition",
+    "generation_and_competitor_mappings": "requires_evidence_review",
+    "power_bi_v2": "not_ready"
+  },
+  "source_evidence": [
+    "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
+    "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md",
+    "docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md"
+  ],
+  "next_work_task": "WORK-BV-001",
+  "next_codex_task": "CODEX-TAXONOMY-001",
+  "human_decisions": [
+    "Approve any production Azure write or migration separately",
+    "Approve any Power BI publication or refresh separately",
+    "Approve source date meaning, product mappings, and client-facing comparison definitions separately",
+    "Authorize outbound support/client messages separately"
+  ]
+}

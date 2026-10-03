@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "handoff_id": "2026-10-02-sprint-bootstrap",
+  "created_at": "2026-10-03T03:27:45Z",
+  "from": "coordination_setup",
+  "to": ["work", "codex"],
+  "task_id": null,
+  "outcome": "ready",
+  "summary": "Shared queue initialized from repository evidence; each owner may claim its next ready task.",
+  "artifacts": ["data/manual/task_queue.json", "data/manual/current_state.json", "docs/SPRINT_COORDINATION.md"],
+  "blockers": ["Bazaarvoice network reports are not yet available as CSVs", "Amazon row-level source and scope are not proven"],
+  "next_actions": ["Work claims WORK-BV-001", "Codex claims CODEX-TAXONOMY-001"],
+  "production_write_executed": false,
+  "power_bi_modified": false
+}
