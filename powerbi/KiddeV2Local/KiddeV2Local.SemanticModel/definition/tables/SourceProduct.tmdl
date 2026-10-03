@@ -1,0 +1,33 @@
+table SourceProduct
+	column source_product_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_key
+		isHidden
+	column source_product_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_id
+	column source_brand
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_brand
+	column source_product_class
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_class
+	column source_category_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_category_id
+	partition SourceProduct = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents(CSVRoot & "/SourceProduct.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Headers, {"source_product_key", "source_product_id", "source_brand", "source_product_class", "source_category_id"}),
+			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
+			    Typed = Table.TransformColumnTypes(Normalized, {{"source_product_key", type text}, {"source_product_id", type text}, {"source_brand", type text}, {"source_product_class", type text}, {"source_category_id", type text}}, "en-US")
+			in
+			    Typed

@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "89664a3ac35e043f78ec",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "z": 1000,
+    "height": 420,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "review_key"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.review_key",
+              "nativeQueryRef": "review_key"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "destination_instance"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.destination_instance",
+              "nativeQueryRef": "destination_instance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "review_submission_date"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.review_submission_date",
+              "nativeQueryRef": "review_submission_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "rating"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.rating",
+              "nativeQueryRef": "rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "review_title"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.review_title",
+              "nativeQueryRef": "review_title"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "review_text"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.review_text",
+              "nativeQueryRef": "review_text"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "evidence_lineage_json"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.evidence_lineage_json",
+              "nativeQueryRef": "evidence_lineage_json"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

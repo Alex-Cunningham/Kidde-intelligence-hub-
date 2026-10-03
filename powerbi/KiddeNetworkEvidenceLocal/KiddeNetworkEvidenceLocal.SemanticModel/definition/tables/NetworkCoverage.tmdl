@@ -1,0 +1,36 @@
+table NetworkCoverage
+	column source
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source
+	column observed_source_destination_identities
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: observed_source_destination_identities
+	column complete
+		dataType: string
+		summarizeBy: none
+		sourceColumn: complete
+	column date_basis
+		dataType: string
+		summarizeBy: none
+		sourceColumn: date_basis
+	column native_fact_combined
+		dataType: string
+		summarizeBy: none
+		sourceColumn: native_fact_combined
+	column syndicated_originals_deduplicated
+		dataType: string
+		summarizeBy: none
+		sourceColumn: syndicated_originals_deduplicated
+	partition NetworkCoverage = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents(CSVRoot & "/NetworkCoverage.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Headers, {"source", "observed_source_destination_identities", "complete", "date_basis", "native_fact_combined", "syndicated_originals_deduplicated"}),
+			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
+			    Typed = Table.TransformColumnTypes(Normalized, {{"source", type text}, {"observed_source_destination_identities", Int64.Type}, {"complete", type text}, {"date_basis", type text}, {"native_fact_combined", type text}, {"syndicated_originals_deduplicated", type text}}, "en-US")
+			in
+			    Typed

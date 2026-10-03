@@ -1,0 +1,7 @@
+relationship 'Posted date to reviews'
+	fromColumn: ReviewExplorer.ui_displayed_posted_date
+	toColumn: Date.date
+
+relationship 'Source product to reviews'
+	fromColumn: ReviewExplorer.source_product_key
+	toColumn: SourceProduct.source_product_key

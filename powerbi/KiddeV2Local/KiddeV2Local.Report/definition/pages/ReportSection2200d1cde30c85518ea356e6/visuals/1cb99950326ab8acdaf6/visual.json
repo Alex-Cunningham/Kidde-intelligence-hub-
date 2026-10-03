@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "1cb99950326ab8acdaf6",
+  "position": {
+    "x": 950,
+    "y": 125,
+    "z": 303,
+    "height": 80,
+    "width": 290,
+    "tabOrder": 303
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceProduct"
+                    }
+                  },
+                  "Property": "source_product_class"
+                }
+              },
+              "queryRef": "SourceProduct.source_product_class",
+              "nativeQueryRef": "source_product_class"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Product Class'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "syncGroup": {
+      "groupName": "KiddeV2_SourceProduct_source_product_class",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
+  }
+}

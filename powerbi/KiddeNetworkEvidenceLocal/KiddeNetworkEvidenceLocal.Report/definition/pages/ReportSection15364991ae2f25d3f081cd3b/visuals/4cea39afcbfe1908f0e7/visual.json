@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "4cea39afcbfe1908f0e7",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "z": 1000,
+    "height": 420,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "source_product_key"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.source_product_key",
+              "nativeQueryRef": "source_product_key"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "destination_instance"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.destination_instance",
+              "nativeQueryRef": "destination_instance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "source_product_name"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.source_product_name",
+              "nativeQueryRef": "source_product_name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "Network Review Volume"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.Network Review Volume",
+              "nativeQueryRef": "Network Review Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "Network Average Rating"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.Network Average Rating",
+              "nativeQueryRef": "Network Average Rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

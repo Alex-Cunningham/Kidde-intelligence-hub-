@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "6ed82e70b3ead595de2a",
+  "position": {
+    "x": 20,
+    "y": 340,
+    "z": 1100,
+    "height": 260,
+    "width": 610,
+    "tabOrder": 1100
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkDate"
+                    }
+                  },
+                  "Property": "month_start"
+                }
+              },
+              "queryRef": "NetworkDate.month_start",
+              "nativeQueryRef": "month_start"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "Network Review Volume"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.Network Review Volume",
+              "nativeQueryRef": "Network Review Volume"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

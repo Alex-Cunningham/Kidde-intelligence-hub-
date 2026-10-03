@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "e9ff5fa8585dea18d99c",
+  "position": {
+    "x": 650,
+    "y": 220,
+    "z": 1100,
+    "height": 410,
+    "width": 610,
+    "tabOrder": 1100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "destination_instance"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.destination_instance",
+              "nativeQueryRef": "destination_instance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "source_product_name"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.source_product_name",
+              "nativeQueryRef": "source_product_name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "Network Review Volume"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.Network Review Volume",
+              "nativeQueryRef": "Network Review Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "Network Average Rating"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.Network Average Rating",
+              "nativeQueryRef": "Network Average Rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

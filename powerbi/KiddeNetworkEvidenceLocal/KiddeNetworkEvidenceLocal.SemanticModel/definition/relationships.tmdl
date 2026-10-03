@@ -1,0 +1,3 @@
+relationship 'CSV submission date to network reviews'
+	fromColumn: NetworkReviewExplorer.review_submission_date
+	toColumn: NetworkDate.date

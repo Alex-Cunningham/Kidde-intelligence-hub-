@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "7bbff2f824571527c45d",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "z": 1000,
+    "height": 100,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "Network Review Volume"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.Network Review Volume",
+              "nativeQueryRef": "Network Review Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkReviewExplorer"
+                    }
+                  },
+                  "Property": "Network Average Rating"
+                }
+              },
+              "queryRef": "NetworkReviewExplorer.Network Average Rating",
+              "nativeQueryRef": "Network Average Rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

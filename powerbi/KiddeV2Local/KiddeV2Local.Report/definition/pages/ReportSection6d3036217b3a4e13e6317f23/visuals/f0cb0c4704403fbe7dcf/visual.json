@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "f0cb0c4704403fbe7dcf",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "z": 1000,
+    "height": 100,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "Before Sep 2024 Volume"
+                }
+              },
+              "queryRef": "ReviewExplorer.Before Sep 2024 Volume",
+              "nativeQueryRef": "Before Sep 2024 Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "Sep 2024 Onward Volume"
+                }
+              },
+              "queryRef": "ReviewExplorer.Sep 2024 Onward Volume",
+              "nativeQueryRef": "Sep 2024 Onward Volume"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

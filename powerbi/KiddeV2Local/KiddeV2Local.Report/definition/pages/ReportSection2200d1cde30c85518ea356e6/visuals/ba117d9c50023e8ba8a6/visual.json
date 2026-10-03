@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "ba117d9c50023e8ba8a6",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "z": 1000,
+    "height": 420,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "review_key"
+                }
+              },
+              "queryRef": "ReviewExplorer.review_key",
+              "nativeQueryRef": "review_key"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "ReviewExplorer.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "ui_displayed_posted_date"
+                }
+              },
+              "queryRef": "ReviewExplorer.ui_displayed_posted_date",
+              "nativeQueryRef": "ui_displayed_posted_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "rating"
+                }
+              },
+              "queryRef": "ReviewExplorer.rating",
+              "nativeQueryRef": "rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "source_moderation_status"
+                }
+              },
+              "queryRef": "ReviewExplorer.source_moderation_status",
+              "nativeQueryRef": "source_moderation_status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "review_title"
+                }
+              },
+              "queryRef": "ReviewExplorer.review_title",
+              "nativeQueryRef": "review_title"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "review_text"
+                }
+              },
+              "queryRef": "ReviewExplorer.review_text",
+              "nativeQueryRef": "review_text"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "source_page_sha256"
+                }
+              },
+              "queryRef": "ReviewExplorer.source_page_sha256",
+              "nativeQueryRef": "source_page_sha256"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "source_record_sha256"
+                }
+              },
+              "queryRef": "ReviewExplorer.source_record_sha256",
+              "nativeQueryRef": "source_record_sha256"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

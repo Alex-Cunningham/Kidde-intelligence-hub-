@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSection312e60b0da5a3259735c702a",
+  "displayName": "Review Explorer",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter89c714b87fbaed6abe900009",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NetworkReviewExplorer"
+              }
+            },
+            "Property": "source_product_key"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "Pod",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "Param_Filter89c714b87fbaed6abe900009",
+        "boundFilter": "Filter89c714b87fbaed6abe900009",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NetworkReviewExplorer"
+              }
+            },
+            "Property": "source_product_key"
+          }
+        }
+      }
+    ]
+  }
+}

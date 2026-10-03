@@ -1,0 +1,118 @@
+table NetworkReviewExplorer
+	measure 'Network Review Volume' = IF(COUNTROWS(NetworkReviewExplorer)=0,BLANK(),DISTINCTCOUNT(NetworkReviewExplorer[review_key]))
+		formatString: #,##0
+	measure 'Network Average Rating' = AVERAGE(NetworkReviewExplorer[rating])
+		formatString: 0.00
+	measure 'Network Rated Review Volume' = COUNT(NetworkReviewExplorer[rating])
+		formatString: #,##0
+	measure 'Network 1-Star %' = DIVIDE(COALESCE(CALCULATE([Network Rated Review Volume],KEEPFILTERS(NetworkReviewExplorer[rating]=1)),0),[Network Rated Review Volume])
+		formatString: 0.0%
+	measure 'Network 1–2 Star %' = DIVIDE(COALESCE(CALCULATE([Network Rated Review Volume],KEEPFILTERS(NetworkReviewExplorer[rating] IN {1,2})),0),[Network Rated Review Volume])
+		formatString: 0.0%
+	measure 'Network 4–5 Star %' = DIVIDE(COALESCE(CALCULATE([Network Rated Review Volume],KEEPFILTERS(NetworkReviewExplorer[rating] IN {4,5})),0),[Network Rated Review Volume])
+		formatString: 0.0%
+	measure 'Network 5-Star %' = DIVIDE(COALESCE(CALCULATE([Network Rated Review Volume],KEEPFILTERS(NetworkReviewExplorer[rating]=5)),0),[Network Rated Review Volume])
+		formatString: 0.0%
+	measure 'Network Selected Metric Value' = SWITCH(SELECTEDVALUE(NetworkMetricSelector[Metric],"Review Volume"),"Average Rating",[Network Average Rating],"Review Volume",[Network Review Volume],"1-Star %",[Network 1-Star %],"1–2 Star %",[Network 1–2 Star %],"4–5 Star %",[Network 4–5 Star %],"5-Star %",[Network 5-Star %],BLANK())
+		formatStringDefinition = IF(SELECTEDVALUE(NetworkMetricSelector[Metric]) IN {"1-Star %","1–2 Star %","4–5 Star %","5-Star %"},"0.0%",IF(SELECTEDVALUE(NetworkMetricSelector[Metric])="Average Rating","0.00","#,##0"))
+	column review_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_key
+		isHidden
+	column external_review_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: external_review_id
+		isHidden
+	column source_kind
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_kind
+	column destination_instance
+		dataType: string
+		summarizeBy: none
+		sourceColumn: destination_instance
+	column source_product_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_key
+		isHidden
+	column source_product_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_id
+	column source_product_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_name
+	column review_submission_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: review_submission_date
+		formatString: yyyy-MM-dd
+	column review_submission_raw
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_submission_raw
+	column review_first_moderated_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: review_first_moderated_date
+		formatString: yyyy-MM-dd
+	column review_published_at
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: review_published_at
+		formatString: yyyy-MM-dd
+	column rating
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rating
+	column review_title
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_title
+	column review_text
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_text
+	column source_brand
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_brand
+	column model_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model_id
+	column generation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: generation
+	column mapping_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mapping_status
+	column date_basis
+		dataType: string
+		summarizeBy: none
+		sourceColumn: date_basis
+	column unique_syndicated_original_proven
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unique_syndicated_original_proven
+	column evidence_lineage_json
+		dataType: string
+		summarizeBy: none
+		sourceColumn: evidence_lineage_json
+	partition NetworkReviewExplorer = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents(CSVRoot & "/NetworkReviewExplorer.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Headers, {"review_key", "external_review_id", "source_kind", "destination_instance", "source_product_key", "source_product_id", "source_product_name", "review_submission_date", "review_submission_raw", "review_first_moderated_date", "review_published_at", "rating", "review_title", "review_text", "source_brand", "model_id", "generation", "mapping_status", "date_basis", "unique_syndicated_original_proven", "evidence_lineage_json"}),
+			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
+			    Typed = Table.TransformColumnTypes(Normalized, {{"review_key", type text}, {"external_review_id", type text}, {"source_kind", type text}, {"destination_instance", type text}, {"source_product_key", type text}, {"source_product_id", type text}, {"source_product_name", type text}, {"review_submission_date", type date}, {"review_submission_raw", type text}, {"review_first_moderated_date", type date}, {"review_published_at", type date}, {"rating", Int64.Type}, {"review_title", type text}, {"review_text", type text}, {"source_brand", type text}, {"model_id", type text}, {"generation", type text}, {"mapping_status", type text}, {"date_basis", type text}, {"unique_syndicated_original_proven", type text}, {"evidence_lineage_json", type text}}, "en-US")
+			in
+			    Typed

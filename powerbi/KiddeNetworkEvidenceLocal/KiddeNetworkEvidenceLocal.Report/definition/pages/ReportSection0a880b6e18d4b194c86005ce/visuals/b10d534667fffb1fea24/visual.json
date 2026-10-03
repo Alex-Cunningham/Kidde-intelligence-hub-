@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b10d534667fffb1fea24",
+  "position": {
+    "x": 20,
+    "y": 610,
+    "z": 1300,
+    "height": 50,
+    "width": 1240,
+    "tabOrder": 1300
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Only Jul–Sep 2026 network observations are available here. Jan 2024–present coverage and a Sep 2024 comparison are unavailable. Seven new reports used Content publish-date filtering; the prior September filter basis is unverified. CSV submission date is the chart axis. Moderation eligibility was not provided.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "13pt",
+                      "color": "#233047"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

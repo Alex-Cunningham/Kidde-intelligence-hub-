@@ -1,0 +1,28 @@
+{
+  "source_bundle_manifest_sha256": "e2683891f7f72dbd858a2b79ece226174bd0fde789ec20e715a832bfaccf6d41",
+  "source_bundle_path": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/data/raw/native_v2_integration/full_v3_2026-10-03",
+  "pbip": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/powerbi/KiddeV2Local/KiddeV2Local.pbip",
+  "page_names": [
+    "Review Performance",
+    "Product Comparison",
+    "Product Explorer",
+    "Customer Voice",
+    "Review Explorer",
+    "Insights & Opportunities"
+  ],
+  "visual_counts": {
+    "Review Performance": 11,
+    "Product Comparison": 10,
+    "Product Explorer": 8,
+    "Customer Voice": 8,
+    "Review Explorer": 8,
+    "Insights & Opportunities": 11
+  },
+  "source_csv_sha256": {
+    "ReviewExplorer.csv": "ef45bd4987a1c59345eb8c86cbc16349263dbb462cc1aad5d3eeade6e071eb3b",
+    "SourceProduct.csv": "0c4741ab69df52444194f8156c6976045bfe251236d58ec15c2de8c8a4477210",
+    "Date.csv": "77e926de20063df4b4520ca667fdca54705ea53e6ff5d1e1692b4c2721357890",
+    "SourceCoverage.csv": "bc023c3dd5a98aa70c11ec64be003db1e5aa968be5e54ed5a8c9b6672f01e0a9"
+  },
+  "runtime_render_verified": false
+}

@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "project": "powerbi/KiddeV2Local",
+      "pages": 6,
+      "visuals": 56,
+      "global_filter_groups": {
+        "KiddeV2_SourceProduct_source_brand": 6,
+        "KiddeV2_ReviewExplorer_retailer": 6,
+        "KiddeV2_SourceProduct_source_product_class": 6,
+        "KiddeV2_Date_date": 6
+      },
+      "source_hashes_verified": true,
+      "raw_rows_embedded": false,
+      "runtime_executed": false
+    },
+    {
+      "project": "powerbi/KiddeNetworkEvidenceLocal",
+      "pages": 6,
+      "visuals": 55,
+      "global_filter_groups": {
+        "KiddeNetwork_NetworkReviewExplorer_source_product_id": 6,
+        "KiddeNetwork_NetworkDate_date": 6,
+        "KiddeNetwork_NetworkReviewExplorer_rating": 6,
+        "KiddeNetwork_NetworkReviewExplorer_destination_instance": 6
+      },
+      "source_hashes_verified": true,
+      "raw_rows_embedded": false,
+      "runtime_executed": false
+    }
+  ],
+  "isolated_new_tests_passed": 13,
+  "full_workspace_regression_tests_passed": 517,
+  "native_hostile_scenarios": 197,
+  "network_independent_checks": 14,
+  "client_ready": false
+}

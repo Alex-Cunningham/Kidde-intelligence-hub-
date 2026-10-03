@@ -1,0 +1,29 @@
+{
+  "source_bundle_manifest_sha256": "ea30103eb2b69204c2ffcee5837044e54fdc5ee7c30552de1538cbf257c5821e",
+  "source_bundle_path": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/data/raw/network_v2_integration/full_v3_2026-10-03",
+  "pbip": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/powerbi/KiddeNetworkEvidenceLocal/KiddeNetworkEvidenceLocal.pbip",
+  "page_names": [
+    "Review Performance",
+    "Product Comparison",
+    "Product Explorer",
+    "Customer Voice",
+    "Review Explorer",
+    "Insights & Opportunities"
+  ],
+  "visual_counts": {
+    "Review Performance": 11,
+    "Product Comparison": 9,
+    "Product Explorer": 8,
+    "Customer Voice": 8,
+    "Review Explorer": 8,
+    "Insights & Opportunities": 11
+  },
+  "source_csv_sha256": {
+    "NetworkReviewExplorer.csv": "f58dc7cebd52c9299b236bfd5141781bf0c1fcb1de960b9e64550e8ed354b0ae",
+    "NetworkDate.csv": "bf75923f05c649d301c1408a912fc69ae60916e84d6bbb4cf9aeeff21e144781",
+    "NetworkCoverage.csv": "3ca800ac9c6e312213c265ca46a66de24e1ff39c8cf223f7bd7ea85fa4065ff7"
+  },
+  "native_fact_combined": false,
+  "syndication_deduped": false,
+  "runtime_render_verified": false
+}

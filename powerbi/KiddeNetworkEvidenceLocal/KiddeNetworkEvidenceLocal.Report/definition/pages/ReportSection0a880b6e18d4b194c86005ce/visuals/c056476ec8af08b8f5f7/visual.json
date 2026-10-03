@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "c056476ec8af08b8f5f7",
+  "position": {
+    "x": 650,
+    "y": 340,
+    "z": 1200,
+    "height": 260,
+    "width": 610,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkCoverage"
+                    }
+                  },
+                  "Property": "source"
+                }
+              },
+              "queryRef": "NetworkCoverage.source",
+              "nativeQueryRef": "source"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkCoverage"
+                    }
+                  },
+                  "Property": "observed_source_destination_identities"
+                }
+              },
+              "queryRef": "NetworkCoverage.observed_source_destination_identities",
+              "nativeQueryRef": "observed_source_destination_identities"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkCoverage"
+                    }
+                  },
+                  "Property": "complete"
+                }
+              },
+              "queryRef": "NetworkCoverage.complete",
+              "nativeQueryRef": "complete"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkCoverage"
+                    }
+                  },
+                  "Property": "date_basis"
+                }
+              },
+              "queryRef": "NetworkCoverage.date_basis",
+              "nativeQueryRef": "date_basis"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkCoverage"
+                    }
+                  },
+                  "Property": "native_fact_combined"
+                }
+              },
+              "queryRef": "NetworkCoverage.native_fact_combined",
+              "nativeQueryRef": "native_fact_combined"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkCoverage"
+                    }
+                  },
+                  "Property": "syndicated_originals_deduplicated"
+                }
+              },
+              "queryRef": "NetworkCoverage.syndicated_originals_deduplicated",
+              "nativeQueryRef": "syndicated_originals_deduplicated"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

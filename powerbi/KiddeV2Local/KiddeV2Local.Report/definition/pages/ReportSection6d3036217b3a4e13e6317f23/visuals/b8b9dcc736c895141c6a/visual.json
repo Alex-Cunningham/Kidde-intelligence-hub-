@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b8b9dcc736c895141c6a",
+  "position": {
+    "x": 650,
+    "y": 340,
+    "z": 1200,
+    "height": 260,
+    "width": 610,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCoverage"
+                    }
+                  },
+                  "Property": "source"
+                }
+              },
+              "queryRef": "SourceCoverage.source",
+              "nativeQueryRef": "source"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCoverage"
+                    }
+                  },
+                  "Property": "observed_review_count"
+                }
+              },
+              "queryRef": "SourceCoverage.observed_review_count",
+              "nativeQueryRef": "observed_review_count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCoverage"
+                    }
+                  },
+                  "Property": "included_in_model"
+                }
+              },
+              "queryRef": "SourceCoverage.included_in_model",
+              "nativeQueryRef": "included_in_model"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCoverage"
+                    }
+                  },
+                  "Property": "complete"
+                }
+              },
+              "queryRef": "SourceCoverage.complete",
+              "nativeQueryRef": "complete"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCoverage"
+                    }
+                  },
+                  "Property": "date_basis"
+                }
+              },
+              "queryRef": "SourceCoverage.date_basis",
+              "nativeQueryRef": "date_basis"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

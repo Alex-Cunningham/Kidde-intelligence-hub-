@@ -1,0 +1,163 @@
+table ReviewExplorer
+	measure 'Review Volume' = IF(COUNTROWS(ReviewExplorer)=0,BLANK(),DISTINCTCOUNT(ReviewExplorer[review_key]))
+		formatString: #,##0
+	measure 'Average Rating' = AVERAGE(ReviewExplorer[rating])
+		formatString: 0.00
+	measure 'Rated Review Volume' = COUNT(ReviewExplorer[rating])
+		formatString: #,##0
+	measure '1-Star %' = DIVIDE(COALESCE(CALCULATE([Rated Review Volume],KEEPFILTERS(ReviewExplorer[rating]=1)),0),[Rated Review Volume])
+		formatString: 0.0%
+	measure '1–2 Star %' = DIVIDE(COALESCE(CALCULATE([Rated Review Volume],KEEPFILTERS(ReviewExplorer[rating] IN {1,2})),0),[Rated Review Volume])
+		formatString: 0.0%
+	measure '4–5 Star %' = DIVIDE(COALESCE(CALCULATE([Rated Review Volume],KEEPFILTERS(ReviewExplorer[rating] IN {4,5})),0),[Rated Review Volume])
+		formatString: 0.0%
+	measure '5-Star %' = DIVIDE(COALESCE(CALCULATE([Rated Review Volume],KEEPFILTERS(ReviewExplorer[rating]=5)),0),[Rated Review Volume])
+		formatString: 0.0%
+	measure 'Selected Metric Value' = SWITCH(SELECTEDVALUE(MetricSelector[Metric],"Review Volume"),"Average Rating",[Average Rating],"Review Volume",[Review Volume],"1-Star %",[1-Star %],"1–2 Star %",[1–2 Star %],"4–5 Star %",[4–5 Star %],"5-Star %",[5-Star %],BLANK())
+		formatStringDefinition = IF(SELECTEDVALUE(MetricSelector[Metric]) IN {"1-Star %","1–2 Star %","4–5 Star %","5-Star %"},"0.0%",IF(SELECTEDVALUE(MetricSelector[Metric])="Average Rating","0.00","#,##0"))
+	measure 'Before Sep 2024 Volume' = CALCULATE([Review Volume],KEEPFILTERS('Date'[date]<DATE(2024,9,1)))
+		formatString: #,##0
+	measure 'Sep 2024 Onward Volume' = CALCULATE([Review Volume],KEEPFILTERS('Date'[date]>=DATE(2024,9,1)))
+		formatString: #,##0
+	column review_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_key
+		isHidden
+	column external_review_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: external_review_id
+		isHidden
+	column source_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_name
+	column destination_instance
+		dataType: string
+		summarizeBy: none
+		sourceColumn: destination_instance
+	column source_product_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_key
+		isHidden
+	column source_product_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_id
+	column source_brand
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_brand
+	column source_product_class
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_class
+	column retailer
+		dataType: string
+		summarizeBy: none
+		sourceColumn: retailer
+	column model_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model_id
+	column model_number
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model_number
+	column generation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: generation
+	column review_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: review_date
+	column review_submitted_at
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: review_submitted_at
+	column review_published_at
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: review_published_at
+	column ui_displayed_posted_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: ui_displayed_posted_date
+		formatString: yyyy-MM-dd
+	column rating
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rating
+	column review_title
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_title
+	column review_text
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_text
+	column review_url
+		dataType: string
+		summarizeBy: none
+		sourceColumn: review_url
+	column source_moderation_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_moderation_status
+	column mapping_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: mapping_status
+	column date_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: date_status
+	column canonical_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: canonical_status
+	column date_basis
+		dataType: string
+		summarizeBy: none
+		sourceColumn: date_basis
+	column source_page_number
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: source_page_number
+	column source_card_ordinal
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: source_card_ordinal
+	column source_page_sha256
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_page_sha256
+		isHidden
+	column source_record_sha256
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_record_sha256
+		isHidden
+	column product_evidence_sha256
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_evidence_sha256
+		isHidden
+	column catalog_binding_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: catalog_binding_status
+	partition ReviewExplorer = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents(CSVRoot & "/ReviewExplorer.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Headers, {"review_key", "external_review_id", "source_name", "destination_instance", "source_product_key", "source_product_id", "source_brand", "source_product_class", "retailer", "model_id", "model_number", "generation", "review_date", "review_submitted_at", "review_published_at", "ui_displayed_posted_date", "rating", "review_title", "review_text", "review_url", "source_moderation_status", "mapping_status", "date_status", "canonical_status", "date_basis", "source_page_number", "source_card_ordinal", "source_page_sha256", "source_record_sha256", "product_evidence_sha256", "catalog_binding_status"}),
+			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
+			    Typed = Table.TransformColumnTypes(Normalized, {{"review_key", type text}, {"external_review_id", type text}, {"source_name", type text}, {"destination_instance", type text}, {"source_product_key", type text}, {"source_product_id", type text}, {"source_brand", type text}, {"source_product_class", type text}, {"retailer", type text}, {"model_id", type text}, {"model_number", type text}, {"generation", type text}, {"review_date", type date}, {"review_submitted_at", type date}, {"review_published_at", type date}, {"ui_displayed_posted_date", type date}, {"rating", Int64.Type}, {"review_title", type text}, {"review_text", type text}, {"review_url", type text}, {"source_moderation_status", type text}, {"mapping_status", type text}, {"date_status", type text}, {"canonical_status", type text}, {"date_basis", type text}, {"source_page_number", Int64.Type}, {"source_card_ordinal", Int64.Type}, {"source_page_sha256", type text}, {"source_record_sha256", type text}, {"product_evidence_sha256", type text}, {"catalog_binding_status", type text}}, "en-US")
+			in
+			    Typed

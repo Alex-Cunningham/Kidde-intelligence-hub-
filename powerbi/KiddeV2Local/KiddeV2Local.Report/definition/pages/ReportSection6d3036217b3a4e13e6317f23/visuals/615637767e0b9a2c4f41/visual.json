@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "615637767e0b9a2c4f41",
+  "position": {
+    "x": 20,
+    "y": 340,
+    "z": 1100,
+    "height": 260,
+    "width": 610,
+    "tabOrder": 1100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Date"
+                    }
+                  },
+                  "Property": "boundary_period"
+                }
+              },
+              "queryRef": "Date.boundary_period",
+              "nativeQueryRef": "boundary_period"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "Review Volume"
+                }
+              },
+              "queryRef": "ReviewExplorer.Review Volume",
+              "nativeQueryRef": "Review Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewExplorer"
+                    }
+                  },
+                  "Property": "Average Rating"
+                }
+              },
+              "queryRef": "ReviewExplorer.Average Rating",
+              "nativeQueryRef": "Average Rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

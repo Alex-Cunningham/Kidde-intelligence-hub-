@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "dad467409bfbc4f001a4",
+  "position": {
+    "x": 20,
+    "y": 610,
+    "z": 1300,
+    "height": 48,
+    "width": 1240,
+    "tabOrder": 1300
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Sep 1, 2024 is a descriptive split, not evidence of TruePoint causation. Outside this native model, the separate network companion contains 909 observations; they are excluded from the 4,450.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "13pt",
+                      "color": "#233047"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+table 'Compare by'
+
+	column 'Compare by Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+	column 'Compare by Fields'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Compare by Order'
+		extendedProperty ParameterMetadata = {"version":3,"kind":2}
+
+	column 'Compare by'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Compare by Order'
+		relatedColumnDetails
+			groupByColumn: 'Compare by Fields'
+
+	partition 'Compare by' = calculated
+		mode: import
+		source = {("Brand", NAMEOF(SourceProduct[source_brand]), 0),("Retailer", NAMEOF(ReviewExplorer[retailer]), 1),("Product Class", NAMEOF(SourceProduct[source_product_class]), 2)}
