@@ -1,0 +1,51 @@
+# Exact unexecuted production release — HUMAN_REQUIRED
+
+This release prepares schema and isolated native source candidates only. It does not approve models, infer native submission dates, merge network originals, populate canonical historical reviews, or replace a report. The primary source cohort is 4,450 verified native source reviews; the deployable canonical promotion count is **zero**. The 909 network rows remain destination observations, not 909 proven unique additional originals. The 4,470 pre-2024 archive is excluded from this release.
+
+## Package and exact target
+
+Generate once into a new directory with `scripts/build_v2_production_package.py`, using native `data/raw/native_v2_integration/full_v3_2026-10-03`, network `data/raw/network_v2_integration/full_v3_2026-10-03`, and passed receipt `exports/azure_read_only_retry_2026-10-03.json`. Output: `exports/v2_production_package_2026-10-03_v2/`. `release.json` hashes every SQL/runner dependency and both immutable input manifests. `package_files_sha256.json` binds every generated file. The builder never connects to Azure.
+
+Target: **kidde-intelligence-sql.database.windows.net / Kidde-Intelligence**. Prior successful SELECT receipt observed October 3, 2026 15:10:53 UTC: 765 reviews, 56 tables, 24 views, 21 taxonomy terms, no source/external-ID duplicate groups. Live object/column inventory matched the prior baseline; view-definition/index/constraint-definition drift was not fully compared. The prior receipt does not authorize execution and is not an at-execution drift check. Recheck exact target, source seals, object inventory, column contracts, view definitions, index storage/locking impact, write guard, and approved hashes immediately before execution. Halt on any drift; do not revise counts automatically.
+
+## Expected create, reuse and population
+
+| Step | Creates | Reuses or replaces | Row effect |
+|---|---|---|---|
+| 011 | 12 identity tables; 12 explicitly named indexes | 0 new-table/index collisions in passed preflight | 0 identity/model/generation/origin/mapping rows |
+| 012 after 011 | 8 serving views | 0 existing view collisions | Views query existing canonical data; no materialized rows inserted |
+| Native candidate step, separately approved | 2 candidate tables | 0 existing targets; duplicate batch is rejected | 1 quarantined batch + 4,450 candidate rows; rating sum 12,100 |
+| Canonical historical promotion | 0 | No canonical records changed | 0 eligible in this release |
+| Network destination production load | 0 | No Azure destination adapter included | 0 loaded; 909 retained locally |
+
+After 011: 68 tables. After 012: 32 views. After the optional separately approved candidate step: 70 tables / 32 views. Existing canonical reviews remain **765**, taxonomy terms **21**. Do not assert total index count from the 12 explicitly created indexes: table keys/constraints also create indexes. The 12 identity tables remain empty; the eight views may expose the existing 765 canonical review records, not the 4,450 new candidates. The review explorer and performance views must each preserve 765 rows/distinct review identities as a conditional acceptance target, not a live-verified result. Migration 012 starts from reviews and inner-joins data_sources, then left-joins existing mapping/product tables and new empty identity tables; an unexpected missing source or multiple existing exact mappings can violate the intended grain. The postflight fails closed if this occurs; the rated subset is measured, not assumed. Empty model/generation comparison views are expected with no approved population.
+
+The local source catalog supplies descriptive exact matches for 182 native product IDs, not approved V2 model identities. Those IDs are preserved in candidate payloads. No auto-population of `product_models` or relationship tables is safe from that alone. Network has 143 destination-scoped product identities and remains separate. A canonical-population release requires its own reviewed source-date/identity contract, approved mappings where necessary, exact overlap/reuse preflight, executable adapter, expected counts, and human authorization. There is no hidden canonical insert step here.
+
+## Ordered human-gated execution plan — not executed
+
+1. Preserve the current read-only baseline and full view definitions in a private execution receipt. Re-run `sql/native_v2_deployment_preflight.sql` and source-hash verification; compare the complete baseline with `release.json`. Verify exact server/database in Settings. Keep write guards false throughout preparation.
+2. A human reviews the migration package and creates a separate approval file from `migration_approval_TEMPLATE.json`, setting an actual approver and `approved=true` only after exact target and hashes are verified. An independent operator may then enable the repository write guard for that approved window and invoke `scripts/deploy_v2_identity_serving_migrations.py --apply --approval <private approval> --receipt <new private receipt>`. This document and the generated false templates grant no authorization.
+3. The runner executes 011 then 012. Each SQL file owns its transaction; the connection uses autocommit to avoid an accidental outer transaction. The receipt records start, completed SQL, and postflight separately. On execute/connection failure the outcome is uncertain until inspected; a postflight failure after completed SQL must never be called a rollback.
+4. Run package `postflight_migrations_SELECT_ONLY.sql`; compare identities, table/view inventory and all baseline counts. Stop before candidates if any result disagrees. No candidate or canonical population is implied by migration success.
+5. Obtain a **second** exact-batch approval from `candidate_approval_TEMPLATE.json`. If authorized, enable the write guard and invoke `scripts/deploy_native_v2_candidates.py --bundle data/raw/native_v2_integration/full_v3_2026-10-03 --apply --approval <private candidate approval>`. This inserts only the quarantined batch in one connection-managed transaction. The runner checks expected rows, distinct keys, rating sum, null submission dates and null models before commit. Save stdout and the approval as private execution evidence.
+6. Run package `postflight_candidates_SELECT_ONLY.sql`: 4,450 candidates/4,450 keys, sum 12,100, one quarantined batch, zero populated canonical dates/models, canonical reviews unchanged at 765. Compare all-status counts and raw lineage to the sealed source independently. Keep an exact batch receipt. Disable the write guard after the approved window.
+
+The scripts require both destination/hash-bound human approval and `Settings.allow_azure_sql_writes=true`; default and this generated package remain unapproved. The package's SELECT-only SQL contains bound batch identifiers, not review IDs or text.
+
+## Rerun and recovery
+
+A successful migration rerun is designed to reuse existing tables/indexes and alter the same eight views; however, that is a **different observed create/reuse plan** from this first-release package. Capture and review drift before any rerun. The native candidate runner rejects an already present exact batch; use read-only postflight to determine whether it is already complete. Do not silently add a second batch or recast reuse as newly created rows.
+
+Each migration rolls back its own transaction on SQL failure. If 011 succeeds and 012 fails, 011 remains committed: record that partial state and repair/retry 012 only under reviewed authorization. If communication fails, verify actual objects and receipts rather than assuming either commit or rollback. Do not automatically drop newly created identity tables or indexes; they may have acquired dependencies or data. A destructive schema rollback needs a separately reviewed script based on the exact created-object receipt, an empty/dependency check and a new human approval. Existing view definitions are retained privately at `data/raw/azure_readonly_preflight/2026-10-03-retry/existing_view_definitions.json` (SHA in passed preflight). This first release found zero collisions for the eight views; restore definitions only when a later approved run actually replaced them.
+
+Candidate failure before commit rolls back its transaction. After commit, the provided `sql/native_v2_candidate_withdrawal.sql` performs a separately approved **logical withdrawal**, not deletion: bind the exact batch SHA from `release.json`, require exactly one quarantined batch, mark it withdrawn, retain all 4,450 evidence rows, verify zero effect on canonical reviews. Consumers must select quarantined active batches explicitly and exclude withdrawn batches. Do not physically delete source evidence or run withdrawal as part of routine postflight.
+
+## Power BI refresh sequence
+
+1. Before any Azure cutover, keep the isolated local unified PBIP bound to its currently validated local bundle. Its native 4,450 source-grain fact and separate 909 destination fact are not replaced by the 765-row production canonical view.
+2. In an approved Power BI Desktop environment, verify the local bundle manifest, configure the existing local path, refresh, then reconcile 4,450 native identities and separate 909 destination observations, star math, monthly totals, date basis, status filters and raw-review links. Native UI Posted remains explicit; no common submitted-date relationship is invented. No cloud upload is necessary for a local Desktop refresh.
+3. Inspect all six pages and important interactions, and export/inspect a local QA PDF. Static schema checks do not prove rendering or interaction. This deployment package makes no runtime verification claim.
+4. Only after a future approved canonical-population and serving release, conduct a new row-by-row/source-grain reconciliation and explicitly approve a semantic-model connection change. Schema migrations alone cannot justify switching this candidate to Azure views: they would expose a different population. Publishing, replacing the client report and uploading review text/IDs to a cloud destination remain separate gates.
+
+**Stop: HUMAN_REQUIRED for production execution.** This package has made zero production writes and no Azure connection. Other sprint workers performed the separately recorded SELECT-only portal checks.

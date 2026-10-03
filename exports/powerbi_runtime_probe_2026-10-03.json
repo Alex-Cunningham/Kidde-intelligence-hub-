@@ -1,0 +1,46 @@
+{
+  "observed_at_utc": "2026-10-03T16:36:00.615539+00:00",
+  "host": {
+    "system": "Darwin",
+    "architecture": "arm64"
+  },
+  "applications_checked": [
+    "/Applications",
+    "~/Applications"
+  ],
+  "available_desktop_or_vm_apps": [],
+  "runtime_commands": {
+    "wine": null,
+    "wine64": null,
+    "prlctl": null,
+    "vmrun": null,
+    "VBoxManage": null,
+    "qemu-system-x86_64": null
+  },
+  "power_bi_desktop_opened": false,
+  "power_bi_rendered": false,
+  "pages_visually_inspected": 0,
+  "actual_runtime_interactions_tested": 0,
+  "qa_pdf_path": null,
+  "service_observation": {
+    "url": "https://app.powerbi.com/groups/me/quickcreate?experience=power-bi",
+    "account": "acunningham@truepointagency.com",
+    "dialog": "Power Query Text/CSV Upload file",
+    "destination_notice": "Files will be uploaded to your OneDrive for Business account.",
+    "file_selected": false,
+    "next_button_disabled": true
+  },
+  "upload_executed": false,
+  "publication_executed": false,
+  "user_runtime_question_pending": true,
+  "next_action": "Use an existing authorized Windows Power BI Desktop environment; open current PBIP, set CSVRoot to approved local sealed data, refresh, inspect all pages and test interactions, then export and inspect a local PDF.",
+  "official_documentation": [
+    "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop",
+    "https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview"
+  ],
+  "limitations": [
+    "No actual Power BI renderer available on current Mac host.",
+    "No service upload attempted; destination-specific approval remains required.",
+    "Offline report-schema validation is not visual or interaction QA."
+  ]
+}

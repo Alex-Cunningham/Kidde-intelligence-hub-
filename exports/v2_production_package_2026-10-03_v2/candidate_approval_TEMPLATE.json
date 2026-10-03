@@ -1,0 +1,13 @@
+{
+  "action": "stage_native_v2_candidates",
+  "approved": false,
+  "approved_by": null,
+  "batch_sha256": "e2683891f7f72dbd858a2b79ece226174bd0fde789ec20e715a832bfaccf6d41",
+  "database": "Kidde-Intelligence",
+  "migration_sha256": {
+    "011_v2_product_identity_foundation.sql": "149abcb4add0d2ae441e9672227f0a208f76f0116f682048ac24b98e2107a3f5",
+    "012_v2_rating_first_serving.sql": "c02302d60a0bac842008e753a65d7c734c429a3ce25566fb180fd863c0aa58ae",
+    "native_v2_candidate_staging.sql": "2e7839aa24d7437a770d7e3c127907a610439521dfaa184224fc953cc46ab5c5"
+  },
+  "server": "kidde-intelligence-sql.database.windows.net"
+}

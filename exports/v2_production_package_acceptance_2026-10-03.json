@@ -1,0 +1,29 @@
+{
+  "azure_connection_by_package_worker": false,
+  "checks": {
+    "candidate_template_unapproved": true,
+    "canonical_and_network_azure_deltas_zero": true,
+    "migration_template_unapproved": true,
+    "package_files_hash_bound": true,
+    "postflight_candidates_SELECT_ONLY.sql_no_writes": true,
+    "postflight_migrations_SELECT_ONLY.sql_no_writes": true,
+    "release_dependency_hashes_match": true
+  },
+  "focused_tests": {
+    "failures": 0,
+    "passed": 11
+  },
+  "full_suite": {
+    "failure": "test_powerbi_unified_local.UnifiedLocalPowerBITests.test_visual_fields_exist_and_grains_are_not_summed",
+    "failures": 1,
+    "run": 538,
+    "scope": "Concurrent report field-declaration mismatch outside deployment ownership; reported to supervisor"
+  },
+  "package_manifest_sha256": "883df9bda2aee44a583b2b0b89b278c37e817ac6dd68a76db1175ee2c58085ae",
+  "package_path": "exports/v2_production_package_2026-10-03_v2",
+  "production_write_executed": false,
+  "release_sha256": "1b1cd8c6eb3f485ad4811078ae11cd5ef4ab717bbd22aef502294e12cb8482ee",
+  "runbook_sha256": "d2527eb7b6721b6f46bf1a7cd55bec258fc85d374a3dec3a1d8cfe9526f87d28",
+  "status": "HUMAN_REQUIRED",
+  "test_source_sha256": "6b8347da41b47645c389589b5c9f4a019804e7f53b0da13d5b28cc1d29cc1317"
+}

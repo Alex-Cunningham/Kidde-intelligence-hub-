@@ -1,0 +1,371 @@
+{
+  "generated_at_utc": "2026-10-03T16:37:09.523258+00:00",
+  "source_manifest_sha256": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
+  "overall": {
+    "distinct_native_source_ids": 4450,
+    "rows": 4450,
+    "rating_sum": 12100,
+    "average_rating": 2.7191011235955056,
+    "one_two_star_count": 2468,
+    "one_two_star_pct": 55.46067415730337,
+    "four_five_star_count": 1876,
+    "four_five_star_pct": 42.157303370786515
+  },
+  "pre_TruePoint_UI_Posted_Jan_Aug_2024": {
+    "distinct_native_source_ids": 1355,
+    "rows": 1355,
+    "rating_sum": 4210,
+    "average_rating": 3.107011070110701,
+    "one_two_star_count": 618,
+    "one_two_star_pct": 45.608856088560884,
+    "four_five_star_count": 713,
+    "four_five_star_pct": 52.61992619926199
+  },
+  "TruePoint_period_UI_Posted_Sep2024_present": {
+    "distinct_native_source_ids": 3095,
+    "rows": 3095,
+    "rating_sum": 7890,
+    "average_rating": 2.5492730210016155,
+    "one_two_star_count": 1850,
+    "one_two_star_pct": 59.77382875605816,
+    "four_five_star_count": 1163,
+    "four_five_star_pct": 37.576736672051695
+  },
+  "monthly_UI_Posted": {
+    "2024-01": {
+      "distinct_native_source_ids": 1,
+      "rows": 1,
+      "rating_sum": 5,
+      "average_rating": 5.0,
+      "one_two_star_count": 0,
+      "one_two_star_pct": 0.0,
+      "four_five_star_count": 1,
+      "four_five_star_pct": 100.0
+    },
+    "2024-02": {
+      "distinct_native_source_ids": 69,
+      "rows": 69,
+      "rating_sum": 333,
+      "average_rating": 4.826086956521739,
+      "one_two_star_count": 1,
+      "one_two_star_pct": 1.4492753623188406,
+      "four_five_star_count": 67,
+      "four_five_star_pct": 97.10144927536231
+    },
+    "2024-03": {
+      "distinct_native_source_ids": 368,
+      "rows": 368,
+      "rating_sum": 1572,
+      "average_rating": 4.271739130434782,
+      "one_two_star_count": 58,
+      "one_two_star_pct": 15.76086956521739,
+      "four_five_star_count": 303,
+      "four_five_star_pct": 82.33695652173913
+    },
+    "2024-04": {
+      "distinct_native_source_ids": 376,
+      "rows": 376,
+      "rating_sum": 1550,
+      "average_rating": 4.122340425531915,
+      "one_two_star_count": 70,
+      "one_two_star_pct": 18.617021276595743,
+      "four_five_star_count": 297,
+      "four_five_star_pct": 78.98936170212765
+    },
+    "2024-05": {
+      "distinct_native_source_ids": 109,
+      "rows": 109,
+      "rating_sum": 204,
+      "average_rating": 1.871559633027523,
+      "one_two_star_count": 84,
+      "one_two_star_pct": 77.06422018348624,
+      "four_five_star_count": 21,
+      "four_five_star_pct": 19.26605504587156
+    },
+    "2024-06": {
+      "distinct_native_source_ids": 96,
+      "rows": 96,
+      "rating_sum": 133,
+      "average_rating": 1.3854166666666667,
+      "one_two_star_count": 86,
+      "one_two_star_pct": 89.58333333333333,
+      "four_five_star_count": 8,
+      "four_five_star_pct": 8.333333333333334
+    },
+    "2024-07": {
+      "distinct_native_source_ids": 164,
+      "rows": 164,
+      "rating_sum": 214,
+      "average_rating": 1.3048780487804879,
+      "one_two_star_count": 152,
+      "one_two_star_pct": 92.6829268292683,
+      "four_five_star_count": 12,
+      "four_five_star_pct": 7.317073170731708
+    },
+    "2024-08": {
+      "distinct_native_source_ids": 172,
+      "rows": 172,
+      "rating_sum": 199,
+      "average_rating": 1.1569767441860466,
+      "one_two_star_count": 167,
+      "one_two_star_pct": 97.09302325581395,
+      "four_five_star_count": 4,
+      "four_five_star_pct": 2.3255813953488373
+    },
+    "2024-09": {
+      "distinct_native_source_ids": 219,
+      "rows": 219,
+      "rating_sum": 339,
+      "average_rating": 1.547945205479452,
+      "one_two_star_count": 187,
+      "one_two_star_pct": 85.38812785388127,
+      "four_five_star_count": 25,
+      "four_five_star_pct": 11.415525114155251
+    },
+    "2024-10": {
+      "distinct_native_source_ids": 194,
+      "rows": 194,
+      "rating_sum": 428,
+      "average_rating": 2.2061855670103094,
+      "one_two_star_count": 130,
+      "one_two_star_pct": 67.01030927835052,
+      "four_five_star_count": 56,
+      "four_five_star_pct": 28.8659793814433
+    },
+    "2024-11": {
+      "distinct_native_source_ids": 161,
+      "rows": 161,
+      "rating_sum": 253,
+      "average_rating": 1.5714285714285714,
+      "one_two_star_count": 138,
+      "one_two_star_pct": 85.71428571428571,
+      "four_five_star_count": 19,
+      "four_five_star_pct": 11.801242236024844
+    },
+    "2024-12": {
+      "distinct_native_source_ids": 114,
+      "rows": 114,
+      "rating_sum": 169,
+      "average_rating": 1.4824561403508771,
+      "one_two_star_count": 101,
+      "one_two_star_pct": 88.59649122807018,
+      "four_five_star_count": 13,
+      "four_five_star_pct": 11.403508771929825
+    },
+    "2025-01": {
+      "distinct_native_source_ids": 125,
+      "rows": 125,
+      "rating_sum": 212,
+      "average_rating": 1.696,
+      "one_two_star_count": 105,
+      "one_two_star_pct": 84.0,
+      "four_five_star_count": 19,
+      "four_five_star_pct": 15.2
+    },
+    "2025-02": {
+      "distinct_native_source_ids": 127,
+      "rows": 127,
+      "rating_sum": 207,
+      "average_rating": 1.6299212598425197,
+      "one_two_star_count": 106,
+      "one_two_star_pct": 83.46456692913385,
+      "four_five_star_count": 18,
+      "four_five_star_pct": 14.173228346456693
+    },
+    "2025-03": {
+      "distinct_native_source_ids": 135,
+      "rows": 135,
+      "rating_sum": 213,
+      "average_rating": 1.5777777777777777,
+      "one_two_star_count": 114,
+      "one_two_star_pct": 84.44444444444444,
+      "four_five_star_count": 15,
+      "four_five_star_pct": 11.11111111111111
+    },
+    "2025-04": {
+      "distinct_native_source_ids": 193,
+      "rows": 193,
+      "rating_sum": 649,
+      "average_rating": 3.3626943005181347,
+      "one_two_star_count": 74,
+      "one_two_star_pct": 38.3419689119171,
+      "four_five_star_count": 116,
+      "four_five_star_pct": 60.10362694300518
+    },
+    "2025-05": {
+      "distinct_native_source_ids": 153,
+      "rows": 153,
+      "rating_sum": 371,
+      "average_rating": 2.4248366013071894,
+      "one_two_star_count": 95,
+      "one_two_star_pct": 62.091503267973856,
+      "four_five_star_count": 52,
+      "four_five_star_pct": 33.98692810457516
+    },
+    "2025-06": {
+      "distinct_native_source_ids": 160,
+      "rows": 160,
+      "rating_sum": 293,
+      "average_rating": 1.83125,
+      "one_two_star_count": 126,
+      "one_two_star_pct": 78.75,
+      "four_five_star_count": 29,
+      "four_five_star_pct": 18.125
+    },
+    "2025-07": {
+      "distinct_native_source_ids": 176,
+      "rows": 176,
+      "rating_sum": 253,
+      "average_rating": 1.4375,
+      "one_two_star_count": 153,
+      "one_two_star_pct": 86.93181818181819,
+      "four_five_star_count": 13,
+      "four_five_star_pct": 7.386363636363637
+    },
+    "2025-08": {
+      "distinct_native_source_ids": 158,
+      "rows": 158,
+      "rating_sum": 229,
+      "average_rating": 1.4493670886075949,
+      "one_two_star_count": 140,
+      "one_two_star_pct": 88.60759493670886,
+      "four_five_star_count": 17,
+      "four_five_star_pct": 10.759493670886076
+    },
+    "2025-09": {
+      "distinct_native_source_ids": 164,
+      "rows": 164,
+      "rating_sum": 359,
+      "average_rating": 2.1890243902439024,
+      "one_two_star_count": 115,
+      "one_two_star_pct": 70.1219512195122,
+      "four_five_star_count": 47,
+      "four_five_star_pct": 28.658536585365855
+    },
+    "2025-10": {
+      "distinct_native_source_ids": 179,
+      "rows": 179,
+      "rating_sum": 399,
+      "average_rating": 2.2290502793296088,
+      "one_two_star_count": 123,
+      "one_two_star_pct": 68.71508379888269,
+      "four_five_star_count": 53,
+      "four_five_star_pct": 29.608938547486034
+    },
+    "2025-11": {
+      "distinct_native_source_ids": 105,
+      "rows": 105,
+      "rating_sum": 190,
+      "average_rating": 1.8095238095238095,
+      "one_two_star_count": 85,
+      "one_two_star_pct": 80.95238095238095,
+      "four_five_star_count": 20,
+      "four_five_star_pct": 19.047619047619047
+    },
+    "2025-12": {
+      "distinct_native_source_ids": 44,
+      "rows": 44,
+      "rating_sum": 90,
+      "average_rating": 2.0454545454545454,
+      "one_two_star_count": 32,
+      "one_two_star_pct": 72.72727272727273,
+      "four_five_star_count": 9,
+      "four_five_star_pct": 20.454545454545453
+    },
+    "2026-01": {
+      "distinct_native_source_ids": 3,
+      "rows": 3,
+      "rating_sum": 7,
+      "average_rating": 2.3333333333333335,
+      "one_two_star_count": 2,
+      "one_two_star_pct": 66.66666666666667,
+      "four_five_star_count": 1,
+      "four_five_star_pct": 33.333333333333336
+    },
+    "2026-02": {
+      "distinct_native_source_ids": 3,
+      "rows": 3,
+      "rating_sum": 7,
+      "average_rating": 2.3333333333333335,
+      "one_two_star_count": 2,
+      "one_two_star_pct": 66.66666666666667,
+      "four_five_star_count": 1,
+      "four_five_star_pct": 33.333333333333336
+    },
+    "2026-03": {
+      "distinct_native_source_ids": 53,
+      "rows": 53,
+      "rating_sum": 248,
+      "average_rating": 4.679245283018868,
+      "one_two_star_count": 2,
+      "one_two_star_pct": 3.7735849056603774,
+      "four_five_star_count": 48,
+      "four_five_star_pct": 90.56603773584905
+    },
+    "2026-04": {
+      "distinct_native_source_ids": 168,
+      "rows": 168,
+      "rating_sum": 803,
+      "average_rating": 4.779761904761905,
+      "one_two_star_count": 3,
+      "one_two_star_pct": 1.7857142857142858,
+      "four_five_star_count": 159,
+      "four_five_star_pct": 94.64285714285714
+    },
+    "2026-05": {
+      "distinct_native_source_ids": 185,
+      "rows": 185,
+      "rating_sum": 884,
+      "average_rating": 4.778378378378378,
+      "one_two_star_count": 5,
+      "one_two_star_pct": 2.7027027027027026,
+      "four_five_star_count": 175,
+      "four_five_star_pct": 94.5945945945946
+    },
+    "2026-06": {
+      "distinct_native_source_ids": 166,
+      "rows": 166,
+      "rating_sum": 800,
+      "average_rating": 4.819277108433735,
+      "one_two_star_count": 1,
+      "one_two_star_pct": 0.6024096385542169,
+      "four_five_star_count": 163,
+      "four_five_star_pct": 98.19277108433735
+    },
+    "2026-07": {
+      "distinct_native_source_ids": 81,
+      "rows": 81,
+      "rating_sum": 373,
+      "average_rating": 4.604938271604938,
+      "one_two_star_count": 4,
+      "one_two_star_pct": 4.938271604938271,
+      "four_five_star_count": 76,
+      "four_five_star_pct": 93.82716049382717
+    },
+    "2026-08": {
+      "distinct_native_source_ids": 19,
+      "rows": 19,
+      "rating_sum": 81,
+      "average_rating": 4.2631578947368425,
+      "one_two_star_count": 2,
+      "one_two_star_pct": 10.526315789473685,
+      "four_five_star_count": 14,
+      "four_five_star_pct": 73.6842105263158
+    },
+    "2026-09": {
+      "distinct_native_source_ids": 10,
+      "rows": 10,
+      "rating_sum": 33,
+      "average_rating": 3.3,
+      "one_two_star_count": 5,
+      "one_two_star_pct": 50.0,
+      "four_five_star_count": 5,
+      "four_five_star_pct": 50.0
+    }
+  },
+  "monthly_counts_reconcile": true,
+  "monthly_rating_sums_reconcile": true,
+  "date_basis": "UI Posted proxy; not verified individual Review Submission Date. Jan2024-present membership derives from source UI submission filter.",
+  "causal_claim": false,
+  "actual_DAX_runtime_executed": false
+}

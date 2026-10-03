@@ -1,0 +1,117 @@
+{
+  "AUGUST_2026": {
+    "benchmark": {
+      "date_basis": "review_posted_date",
+      "metric_grain": "retailer_aggregate_reviews_received",
+      "retailers": {
+        "Amazon": 482,
+        "Costco CA": 10,
+        "Costco US": 4,
+        "Home Depot CA": 9,
+        "Home Depot US": 358,
+        "Kidde.com": 19,
+        "Target": 0,
+        "Walmart": 109
+      },
+      "total": 991
+    },
+    "native_ui_displayed_posted_month_rows": 19,
+    "network_csv_submission_month_observations": {
+      "destinations": {
+        "canadiantire-ca": 37,
+        "homedepot": 353,
+        "homedepot-canada": 9,
+        "walmart": 114
+      },
+      "source_timezone_verified": false,
+      "total": 513
+    },
+    "network_report_content_publish_filter_observations": {
+      "destinations": {
+        "canadiantire-ca": 34,
+        "homedepot": 358,
+        "homedepot-canada": 9,
+        "walmart": 115
+      },
+      "per_review_publish_timestamp_available": false,
+      "total": 516
+    },
+    "numeric_aggregate_agreement_only": {
+      "Home Depot CA": 9,
+      "Home Depot US": 358,
+      "Kidde.com": 19,
+      "agreeing_category_sum": 386
+    },
+    "reason": "Benchmark retailer eligibility, review-posted date and publish-filter equivalence, and original-review grain are unverified; Amazon rows absent",
+    "validated_benchmark_coverage_count": null,
+    "validated_benchmark_coverage_percentage": null,
+    "walmart_publish_observations_above_benchmark": 6
+  },
+  "CANONICAL_NATIVE_REVIEWS": {
+    "date_analytics_status": "source-filtered UI cohort; individual submission timestamp quarantined",
+    "jan_2024_present_primary_count": 4450,
+    "pre_2024_archive_count": 4470,
+    "source_identity_count": 8920
+  },
+  "CANONICAL_NETWORK_ONLY_REVIEWS": {
+    "candidate_count_with_distinct_network_review_ids": 909,
+    "reason": "No original/syndication identity or approved cross-source equivalence in retained export",
+    "verified_count": 0
+  },
+  "NATIVE_NETWORK_OVERLAP": {
+    "body_rating_hints_all_short_two_word": true,
+    "body_rating_hints_with_same_calendar_year": 0,
+    "body_rating_hints_with_title_agreement": 0,
+    "body_rating_only_hint_count": 4,
+    "content_hints_used_as_identity": false,
+    "exact_normalized_title_body_rating_signature_count": 0,
+    "exact_review_id_count": 0
+  },
+  "NETWORK_DESTINATION_OBSERVATIONS": {
+    "destinations": {
+      "bestbuy": 1,
+      "canadiantire-ca": 64,
+      "homedepot": 616,
+      "homedepot-canada": 21,
+      "walmart": 207
+    },
+    "distinct_destination_review_id_keys": 909,
+    "distinct_network_review_ids": 909,
+    "duplicate_destination_review_id_keys": 0,
+    "rows": 909,
+    "same_review_id_across_destinations_in_sample": 0
+  },
+  "PRODUCT_IDENTITY": {
+    "approved_native_network_product_join_count": 0,
+    "exact_string_overlap_count": 2,
+    "native_source_product_ids": 321,
+    "network_rows_with_exact_string_overlap": 17,
+    "network_source_product_ids": 143,
+    "reason": "Equal source ID strings do not prove a shared product namespace"
+  },
+  "UNRESOLVED_NETWORK_ROWS": {
+    "reason": "No verified syndicated-original key; repeated text never merges Review IDs",
+    "rows": 909,
+    "rows_in_repeated_groups": 9,
+    "same_destination_date_title_body_rating_repeated_groups": 4
+  },
+  "input_sha256": {
+    "august_benchmark_sha256": "1818047b7dd9a4c7fe50837cb1a604a5d23c441a7956aa2d31a4b939ed6ae0b7",
+    "full_2026-10-03_manifest_sha256": "f224cc28e9ce1f30cd5c49f4cb6f9786671e19420b706e90582b19c887fc1334",
+    "full_2026-10-03_product_manifest_sha256": "49ed5df0c8f962df8435a6413a3ccdb3695c980f7278200bfba47613e2a2ee03",
+    "full_2026-10-03_staged_sha256": "a0db6063424a42e94c6fea49ee6efd645ad5bea993783f8494eae834e04cc6c7",
+    "network_csv_sha256": "f58dc7cebd52c9299b236bfd5141781bf0c1fcb1de960b9e64550e8ed354b0ae",
+    "network_manifest_sha256": "ea30103eb2b69204c2ffcee5837044e54fdc5ee7c30552de1538cbf257c5821e",
+    "network_minimal_a_20261003_manifest_sha256": "0e567c87325fe2acf7facf17412971f64aa28800dc111cb4efcbe0cc00d122ac",
+    "network_minimal_b_20261003_manifest_sha256": "c81ba427ef605328156272eb4b1421b290ca3cbf0dd94505b6a38bdc74cd988c",
+    "pre2024_full_2026-10-03_manifest_sha256": "1a7e2ca0f72e10d7c95901ee71c686bc1fbade2e0593efe46fb3d5e385156e4e",
+    "pre2024_full_2026-10-03_product_manifest_sha256": "232cc611ddcb6d56471eaa233c699c81f3f414272f635d1cd20df32a5d9eaadf",
+    "pre2024_full_2026-10-03_staged_sha256": "0d8dbeaf660c2073c131583592dcf313407dbab2cd12828f737b88d5676bae23",
+    "report_ui_receipt_sha256": "d3727ceabbd2443806308ca66595190a4e44b2d98228b85f9b290bddd10e30aa"
+  },
+  "safety": {
+    "native_network_union_authorized": false,
+    "production_write_executed": false,
+    "raw_review_ids_or_text_in_output": false
+  }
+}
