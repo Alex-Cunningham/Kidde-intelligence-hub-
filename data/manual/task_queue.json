@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T13:24:14.724781+00:00",
+  "updated_at": "2026-10-03T13:36:06.903803+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -87,18 +87,20 @@
     {
       "id": "CODEX-BV-003",
       "owner": "codex",
-      "status": "blocked",
+      "status": "in_progress",
       "title": "Stage delivered network CSVs and reconcile August distinct review IDs",
       "depends_on": [
         "WORK-BV-001"
       ],
       "instructions": "After original authorized CSVs are available locally, start a new sealed offline staging run and compare distinct review identities to the August 991 retailer benchmark using governed scope and date semantics. Never treat row count as review count or a missing source as zero.",
       "done_when": "Sealed staging and explicit reconciliation reports exist, including unresolved attribution/date exceptions.",
-      "blocker": "Bazaarvoice reports have not produced downloadable CSVs.",
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md",
         "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md"
-      ]
+      ],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T13:36:06.903803+00:00",
+      "result": "Existing network reports now expose completed run times and Download latest. Root downloading originals; offline staging/reconciliation authorized."
     },
     {
       "id": "WORK-BV-004",
