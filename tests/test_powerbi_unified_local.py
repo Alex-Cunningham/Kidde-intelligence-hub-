@@ -161,6 +161,38 @@ class UnifiedLocalPowerBITests(unittest.TestCase):
                 self.assertTrue(all(not row['canonical_review_key'] for row in rows))
         self.assertFalse(self.receipt['runtime_render_verified'])
 
+    def test_source_scoped_star_schema_and_date_keys(self):
+        if not (BUNDLE / 'CanonicalReview.csv').is_file():
+            self.skipTest('ignored local source bundle unavailable')
+        def load(name):
+            with (BUNDLE / (name + '.csv')).open(encoding='utf-8-sig', newline='') as handle:
+                return list(csv.DictReader(handle))
+        native, network, products = load('CanonicalReview'), load('ReviewDestination'), load('SourceProduct')
+        native_dates, network_dates = load('NativeDate'), load('NetworkDate')
+        product_keys = {row['source_product_key'] for row in products}
+        self.assertEqual(len(product_keys), len(products))
+        self.assertEqual({row['source_name'] for row in native}, {'bazaarvoice_native_ui'})
+        self.assertEqual({row['canonical_identity_scope'] for row in native}, {'native_source_candidate_only'})
+        self.assertEqual({row['source_kind'] for row in network}, {'network'})
+        self.assertTrue(all(row['source_product_key'] in product_keys for row in native + network))
+        self.assertTrue(all(not row['canonical_review_key'] for row in network))
+        self.assertEqual(len({row['canonical_review_key'] for row in native}), 4450)
+        self.assertEqual(len({row['destination_observation_key'] for row in network}), 909)
+        native_date_keys = {row['date'] for row in native_dates}
+        network_date_keys = {row['date'] for row in network_dates}
+        self.assertEqual(len(native_date_keys), len(native_dates))
+        self.assertEqual(len(network_date_keys), len(network_dates))
+        self.assertTrue(all(row['ui_displayed_posted_date'] in native_date_keys for row in native))
+        self.assertTrue(all(row['review_submission_date'] in network_date_keys for row in network))
+        self.assertGreaterEqual(min(native_date_keys), '2024-01-01')
+        self.assertEqual(len({int(row['rating']) for row in native}), 5)
+        self.assertTrue(all(1 <= int(row['rating']) <= 5 for row in native + network))
+        relationships = (MODEL / 'relationships.tmdl').read_text()
+        self.assertEqual(relationships.count('relationship '), 4)
+        self.assertEqual(relationships.count('crossFilteringBehavior: oneDirection'), 4)
+        self.assertNotIn('crossFilteringBehavior: bothDirections', relationships)
+        self.assertNotIn('CanonicalReview.canonical_review_key\n\ttoColumn: ReviewDestination', relationships)
+
 
 if __name__ == '__main__':
     unittest.main()

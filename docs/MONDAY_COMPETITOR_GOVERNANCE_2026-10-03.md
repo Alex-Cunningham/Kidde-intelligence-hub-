@@ -1,0 +1,47 @@
+# Competitor governance evidence — 2026-10-03
+
+Supplemental human review package. No mapping, comparison group, generation relation, review link, collection, or production write is approved by this document.
+
+## Decision summary
+
+- **Five First Alert ↔ Kidde pairs:** one `STRONG_CANDIDATE` (SMCO100V-AC ↔ 30CUAR-V), four `NEEDS_REVIEW`. These are feature-tier candidates only. No shared review cohort, effective historical period, or reviewed sellable variant is established.
+- **Bazaarvoice source products:** 160 exact typed-code rows across 98 proposed models remain `STRONG_CANDIDATE` for human mapping review, not executable. Six of eight catalog class disagreements have `EVIDENCE_READY` manufacturer class evidence; two P4010ACLEDSCO-2 rows remain `NEEDS_REVIEW` because the manufacturer page contradicts itself. The one Ring code/class case stays `BLOCKED`.
+- **Review acquisition:** zero new rows or stable native review IDs qualified. Lowe's visible pages expose reviews but mix destination and originating pack variants. Walmart item 5430022239 has a current SM210 description where the earlier package recorded 1046731; its rendered review token repeats across visible entries, so it is not a proven per-review ID. Home Depot search did not yield a stable exact First Alert listing in this bounded check.
+
+## Five candidate pairs
+
+Each linked manufacturer page is current public evidence checked 2026-10-03. A SKU or UPC on a product page is not a retailer review-variant join. `null` means no verified evidence for that field.
+
+| Status | First Alert model / observed SKU | Kidde model | Supported comparison tier | Missing before approval |
+| --- | --- | --- | --- | --- |
+| `NEEDS_REVIEW` | [SMCO100 / 1046776](https://www.firstalert.com/products/battery-operated-2-in-1-smoke-carbon-monoxide-alarm?variant=51388206612754) | [30CUDR](https://www.kidde.com/products/combo-alarms/aa-battery-powered-combo-alarm) | Combo, 2 replaceable AA. FA photoelectric/electrochemical; FA page gives UPC `029054022066` and says replaces SCO5. | Kidde chemistry; pack and retailer reviewed variant; current/historical overlap; governed tier. |
+| `STRONG_CANDIDATE` | [SMCO100V-AC / 1046778](https://www.firstalert.com/products/interconnect-hardwire-2-in-1-smoke-co-alarm-with-battery-backup-voice-alerts?variant=51390590583058) | [30CUAR-V](https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery-and-voice-alerts) | Combo, hardwire, replaceable AA backup, interconnect, voice. FA lists 30CUAR-V as similar and says replaces SC7010BV. | Kidde chemistry; selected variant UPC (FA page repeats specs with two UPCs); retailer pack/review identity; effective period. |
+| `NEEDS_REVIEW` | [SMCO110V-AC / 1046790](https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts) | [30CUA10-V](https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-10-year-backup-battery-and-voice-alerts) | Combo, hardwire, sealed 10-year backup, voice/interconnect. FA page says replaces SC7010LBLV and UPC `029054022189`; only photoelectric smoke sensor named there. | CO sensor specification on FA page; Kidde chemistry; exact pack and reviewed variant; effective period. |
+| `NEEDS_REVIEW` | [SC2-B10](https://www.firstalert.com/products/10-year-battery-combination-smoke-carbon-monoxide-alarm) | [30CUD10](https://www.kidde.com/products/combo-alarms/10-year-battery-powered-combo-alarm) | Combo, standalone sealed 10-year battery. FA photoelectric/electrochemical; FA says replaces SMICO110. | FA page contains multiple variant UPCs; choose sellable SKU/pack; Kidde chemistry; launch/effective period; source review identity. |
+| `NEEDS_REVIEW` | [CO710](https://www.firstalert.com/products/carbon-monoxide-alarm-with-10-year-battery-and-digital-temperature-display?variant=51390589534482) | [COBD10](https://www.kidde.com/products/carbon-monoxide-alarms/carbon-monoxide-alarm-10-year-battery-powered-cobd10) | CO-only, sealed 10-year battery, digital display. FA electrochemical and names legacy Kidde C3010-D as similar. | Selected UPC/pack (FA page repeats several variant UPCs); Kidde sensor; generation/currentness; reviewed listing. |
+
+The predecessor/replacement phrases above are manufacturer assertions, not approved V2 relationships. Kidde's [i5000 page](https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty) explicitly says replace with 20SAR; [KN-COSM-BA](https://www.kidde.com/products/combo-alarms/battery-combo-alarm-with-hush) says 30CUDR; [P3010CU](https://www.kidde.com/products/combo-alarms/worry-free-combo-alarm-with-10-year-battery) says 30CUD10-V. These can enter a separate directional relationship review only after effective periods, model identities, and compatibility are checked. No relationship is inferred from naming.
+
+The companion JSON records **seven** directional manufacturer replacement candidates (`predecessor_model → successor_model`): four First Alert and three Kidde. Each has its exact source URL, a paraphrased manufacturer assertion, `effective_period=null`, and `approved=false`. `EVIDENCE_READY` refers to the replacement wording alone; it does not establish launch timing, backwards compatibility, or an approved V2 relationship. The V2 serving contract uses a different orientation for its `predecessor` link (current → previous), so any eventual approved assertion must be translated and cycle-checked before persistence.
+
+## Eight catalog class conflicts and Ring block
+
+The exact source Product IDs and observation counts are in [the companion JSON](../exports/monday_competitor_governance_2026-10-03.json). The class decision below concerns only the physical model; it does not settle whether a particular Bazaarvoice Product ID is the correct reviewed variant.
+
+| Source Product ID(s) | Model | Existing proposed class vs catalog category | Manufacturer evidence | Status |
+| --- | --- | --- | --- | --- |
+| `21007582` | i5000 | Smoke vs CO | [Kidde](https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty) states ionization smoke alarm. | `EVIDENCE_READY` for Smoke class; catalog category needs correction/review. |
+| `30CUAR-W` | 30CUAR-W | CO vs Combination | [Kidde](https://www.kidde.com/products/smart/smart-combo-smoke-co-alarm-hardwired-aa-backup-battery) states smart smoke + CO. | `EVIDENCE_READY` for Combo class; V1/proposal class needs review. |
+| `4`, `900-0102-02` | KN-COSM-BA | Combo vs CO | [Kidde](https://www.kidde.com/products/combo-alarms/battery-combo-alarm-with-hush) states combo. | `EVIDENCE_READY` for Combo class; both source IDs need variant review. |
+| `90` | i12010SCO | Combo vs CO | [Kidde](https://www.kidde.com/products/combo-alarms/worry-free-hardwired-combo-alarm-with-10-year-battery-backup) states combo. | `EVIDENCE_READY` for Combo class; source category needs review. |
+| `P3010CU` | P3010CU | Combo vs Smoke | [Kidde](https://www.kidde.com/products/combo-alarms/worry-free-combo-alarm-with-10-year-battery) states combo. | `EVIDENCE_READY` for Combo class; source category needs review. |
+| `21028057`, `P4010ACLEDSCO-2` | P4010ACLEDSCO-2 | Smoke vs Combination | [Kidde product page](https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-strobe) has combo title/category but smoke-only copy and a different model in prose; [warranty page](https://www.kidde.com/warranty-information) lists it as combo. | `NEEDS_REVIEW`; request product sheet or source owner confirmation before class or variant correction. |
+| `RGCUDR-RW` | RGCUDR-RW | CO vs Combination; August spelling `RGUCDR-RW` | [Kidde](https://www.kidde.com/products/smart/ring-smart-smoke-co-alarm-aa-battery-powered) supports RGCUDR-RW as combo. | `BLOCKED` until source owner resolves August spelling and V1 class. |
+
+## Legitimate bounded acquisition check
+
+Lowe's [1046796 listing](https://www.lowes.com/pd/First-Alert-FA-10YR-BATT-PHOTO-COMBO-8E/5014520243) is item 5473105, one alarm, and shows 319 reviews. Some visible reviews explicitly originate from a two-pack. Its page lacks a per-review stable native ID in the public rendering. Lowe's [1046778 listing](https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371) is item 9155348, shows 124 reviews, and contains a visibly off-topic review. These are listing and quality leads, not eligible distinct-row counts.
+
+Walmart [item 5430022239](https://www.walmart.com/ip/5430022239) now presents an SM210 title and 17 ratings / 13 reviews. Earlier local metadata called it 1046731. The public rendering repeats one token beside multiple review cards, so it cannot establish a stable individual review ID. The exact model/SKU relationship and reviewed variant need live verification. A bounded Home Depot search gave no stable exact listing and no captured reviews. We made no hidden endpoint calls, access-control workarounds, or new local review capture.
+
+**Next human decisions:** confirm the five comparable groups and period/variant rules; correct or reject the six class annotations and adjudicate P4010ACLEDSCO-2; resolve Ring source code/class; then authorize a source-specific review pilot only where stable native IDs, originating variant, pack, pagination, rights, and historical dates can all be proven.

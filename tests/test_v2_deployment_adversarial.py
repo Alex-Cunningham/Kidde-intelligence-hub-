@@ -3,6 +3,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import MagicMock,patch
 from scripts.deploy_native_v2_candidates import packet,verified_sql_text,validate_connected_target,stage_candidate_transaction,assert_release_baseline
+from scripts.deploy_v2_identity_serving_migrations import assert_new_targets_absent
 
 class DeploymentAdversarialTests(unittest.TestCase):
  def setUp(self):self.settings=SimpleNamespace(azure_sql_server='kidde-intelligence-sql.database.windows.net',azure_sql_database='Kidde-Intelligence')
@@ -72,4 +73,16 @@ class DeploymentAdversarialTests(unittest.TestCase):
     return original(path)
    with patch.object(Path,'read_bytes',read):rows,plan=packet(p)
    self.assertEqual(len(reads),1);self.assertEqual(rows[0]['rating'],'5')
+ def test_migration_zero_reuse_guard_rejects_named_target_collision(self):
+  root=Path(__file__).resolve().parents[1]/'sql';foundation=(root/'011_v2_product_identity_foundation.sql').read_text();serving=(root/'012_v2_rating_first_serving.sql').read_text()
+  for collision in ('dbo.product_models','dbo.vw_v2_review_explorer'):
+   cur=MagicMock()
+   def execute(sql,name):
+    answer=MagicMock();answer.fetchval.return_value=42 if name==collision else None;return answer
+   cur.execute.side_effect=execute
+   with self.assertRaisesRegex(ValueError,'zero-reuse release refused'):assert_new_targets_absent(cur,foundation,serving)
+  cur=MagicMock();cur.execute.return_value.fetchval.return_value=None
+  tables,views=assert_new_targets_absent(cur,foundation,serving)
+  self.assertEqual((len(tables),len(views),len(set(views))),(12,8,8))
+  with self.assertRaisesRegex(ValueError,'inventory differs'):assert_new_targets_absent(cur,'CREATE TABLE dbo.x (id int);',serving)
 if __name__=='__main__':unittest.main()

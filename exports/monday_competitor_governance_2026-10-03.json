@@ -1,0 +1,1404 @@
+{
+  "approved": false,
+  "as_of": "2026-10-03",
+  "catalog_class_conflicts": [
+    {
+      "archive_observations": 5,
+      "candidate_model_key": "Kidde|I5000",
+      "candidate_product_class": "Smoke Alarm",
+      "catalog_category": "Carbon Monoxide Alarms",
+      "catalog_model_number": "i5000",
+      "catalog_row_sha256": "5d112cb19058eb989797c9716231da7a79e1c27cd715da59fd5f55e1c49d1246",
+      "manufacturer_class": "Smoke Alarm",
+      "manufacturer_evidence_url": "https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty",
+      "mapping_approved": false,
+      "native_observations": 0,
+      "source_product_id": "21007582",
+      "status": "EVIDENCE_READY"
+    },
+    {
+      "archive_observations": 2,
+      "candidate_model_key": "Kidde|P4010ACLEDSCO-2",
+      "candidate_product_class": "Smoke Alarm",
+      "catalog_category": "Combination Alarms",
+      "catalog_model_number": "P4010ACLEDSCO-2",
+      "catalog_row_sha256": "f62c391925b7e0d1005bd663ff8b349f8a87bc6518ed0144eba351526d029d56",
+      "manufacturer_class": null,
+      "manufacturer_evidence_url": "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-strobe",
+      "mapping_approved": false,
+      "native_observations": 0,
+      "source_product_id": "21028057",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "archive_observations": 0,
+      "candidate_model_key": "Kidde|30CUAR-W",
+      "candidate_product_class": "Carbon Monoxide Alarm",
+      "catalog_category": "Combination Alarms",
+      "catalog_model_number": "30CUAR-W",
+      "catalog_row_sha256": "20a9a064d584244d591690a55bd89afd2dfbc3a93fd38a00f974ac967a9eb244",
+      "manufacturer_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "manufacturer_evidence_url": "https://www.kidde.com/products/smart/smart-combo-smoke-co-alarm-hardwired-aa-backup-battery",
+      "mapping_approved": false,
+      "native_observations": 43,
+      "source_product_id": "30CUAR-W",
+      "status": "EVIDENCE_READY"
+    },
+    {
+      "archive_observations": 119,
+      "candidate_model_key": "Kidde|KN-COSM-BA",
+      "candidate_product_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "catalog_category": "Carbon Monoxide Alarms",
+      "catalog_model_number": "KN-COSM-BA",
+      "catalog_row_sha256": "81adf587aef2f369286900e52b76e702b92f59109044793877b90cfa5b795b4b",
+      "manufacturer_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "manufacturer_evidence_url": "https://www.kidde.com/products/combo-alarms/battery-combo-alarm-with-hush",
+      "mapping_approved": false,
+      "native_observations": 0,
+      "source_product_id": "4",
+      "status": "EVIDENCE_READY"
+    },
+    {
+      "archive_observations": 49,
+      "candidate_model_key": "Kidde|I12010SCO",
+      "candidate_product_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "catalog_category": "Carbon Monoxide Alarms",
+      "catalog_model_number": "i12010SCO",
+      "catalog_row_sha256": "36719e5d8168ccf5aa361502bb6d4a0ba23fa143dcab3e5dfc6c255bb31c5ebc",
+      "manufacturer_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "manufacturer_evidence_url": "https://www.kidde.com/products/combo-alarms/worry-free-hardwired-combo-alarm-with-10-year-battery-backup",
+      "mapping_approved": false,
+      "native_observations": 0,
+      "source_product_id": "90",
+      "status": "EVIDENCE_READY"
+    },
+    {
+      "archive_observations": 3,
+      "candidate_model_key": "Kidde|KN-COSM-BA",
+      "candidate_product_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "catalog_category": "Carbon Monoxide Alarms",
+      "catalog_model_number": "KN-COSM-BA",
+      "catalog_row_sha256": "36391fae612b91ce54704678b36f87fce530167926c756d868153524df431414",
+      "manufacturer_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "manufacturer_evidence_url": "https://www.kidde.com/products/combo-alarms/battery-combo-alarm-with-hush",
+      "mapping_approved": false,
+      "native_observations": 0,
+      "source_product_id": "900-0102-02",
+      "status": "EVIDENCE_READY"
+    },
+    {
+      "archive_observations": 96,
+      "candidate_model_key": "Kidde|P3010CU",
+      "candidate_product_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "catalog_category": "Smoke Alarms",
+      "catalog_model_number": "P3010CU",
+      "catalog_row_sha256": "e8cbe1f3de150e2310437ffb523f8251edbc99567b5047ec981e0df6d9102db0",
+      "manufacturer_class": "Smoke + Carbon Monoxide Combo Alarm",
+      "manufacturer_evidence_url": "https://www.kidde.com/products/combo-alarms/worry-free-combo-alarm-with-10-year-battery",
+      "mapping_approved": false,
+      "native_observations": 73,
+      "source_product_id": "P3010CU",
+      "status": "EVIDENCE_READY"
+    },
+    {
+      "archive_observations": 33,
+      "candidate_model_key": "Kidde|P4010ACLEDSCO-2",
+      "candidate_product_class": "Smoke Alarm",
+      "catalog_category": "Combination Alarms",
+      "catalog_model_number": "p4010acledsco-2",
+      "catalog_row_sha256": "c8e8a59e93d15d314b8e2936a716e0aa63973fe070a893f395db14a187dbdfb5",
+      "manufacturer_class": null,
+      "manufacturer_evidence_url": "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-strobe",
+      "mapping_approved": false,
+      "native_observations": 10,
+      "source_product_id": "P4010ACLEDSCO-2",
+      "status": "NEEDS_REVIEW"
+    }
+  ],
+  "counts": {
+    "catalog_conflicts": 8,
+    "class_evidence_ready_rows": 6,
+    "class_needs_review_rows": 2,
+    "first_alert_pairs": 5,
+    "new_qualified_review_rows": 0,
+    "new_verified_review_ids": 0,
+    "ring_blocked_rows": 1,
+    "strong_candidate_model_keys": 98,
+    "strong_candidate_rows": 160
+  },
+  "executable_crosswalk": false,
+  "first_alert_pairs": [
+    {
+      "approval_gaps": [
+        "exact manufacturer SKU and pack where null",
+        "retailer listing and reviewed variant",
+        "effective historical period",
+        "source review identity and syndication",
+        "sensor/feature parity where unknown"
+      ],
+      "evidence_urls": [
+        "https://www.firstalert.com/products/battery-operated-2-in-1-smoke-carbon-monoxide-alarm?variant=51388206612754",
+        "https://www.kidde.com/products/combo-alarms/aa-battery-powered-combo-alarm"
+      ],
+      "first_alert_model": "SMCO100",
+      "first_alert_replaces": "SCO5",
+      "first_alert_sku": "1046776",
+      "first_alert_upc": "029054022066",
+      "kidde_model": "30CUDR",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "approval_gaps": [
+        "exact manufacturer SKU and pack where null",
+        "retailer listing and reviewed variant",
+        "effective historical period",
+        "source review identity and syndication",
+        "sensor/feature parity where unknown"
+      ],
+      "evidence_urls": [
+        "https://www.firstalert.com/products/interconnect-hardwire-2-in-1-smoke-co-alarm-with-battery-backup-voice-alerts?variant=51390590583058",
+        "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery-and-voice-alerts"
+      ],
+      "first_alert_model": "SMCO100V-AC",
+      "first_alert_replaces": "SC7010BV",
+      "first_alert_sku": "1046778",
+      "first_alert_upc": null,
+      "kidde_model": "30CUAR-V",
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "approval_gaps": [
+        "exact manufacturer SKU and pack where null",
+        "retailer listing and reviewed variant",
+        "effective historical period",
+        "source review identity and syndication",
+        "sensor/feature parity where unknown"
+      ],
+      "evidence_urls": [
+        "https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts",
+        "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-10-year-backup-battery-and-voice-alerts"
+      ],
+      "first_alert_model": "SMCO110V-AC",
+      "first_alert_replaces": "SC7010LBLV",
+      "first_alert_sku": "1046790",
+      "first_alert_upc": "029054022189",
+      "kidde_model": "30CUA10-V",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "approval_gaps": [
+        "exact manufacturer SKU and pack where null",
+        "retailer listing and reviewed variant",
+        "effective historical period",
+        "source review identity and syndication",
+        "sensor/feature parity where unknown"
+      ],
+      "evidence_urls": [
+        "https://www.firstalert.com/products/10-year-battery-combination-smoke-carbon-monoxide-alarm",
+        "https://www.kidde.com/products/combo-alarms/10-year-battery-powered-combo-alarm"
+      ],
+      "first_alert_model": "SC2-B10",
+      "first_alert_replaces": "SMICO110",
+      "first_alert_sku": null,
+      "first_alert_upc": null,
+      "kidde_model": "30CUD10",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "approval_gaps": [
+        "exact manufacturer SKU and pack where null",
+        "retailer listing and reviewed variant",
+        "effective historical period",
+        "source review identity and syndication",
+        "sensor/feature parity where unknown"
+      ],
+      "evidence_urls": [
+        "https://www.firstalert.com/products/carbon-monoxide-alarm-with-10-year-battery-and-digital-temperature-display?variant=51390589534482",
+        "https://www.kidde.com/products/carbon-monoxide-alarms/carbon-monoxide-alarm-10-year-battery-powered-cobd10"
+      ],
+      "first_alert_model": "CO710",
+      "first_alert_replaces": null,
+      "first_alert_sku": null,
+      "first_alert_upc": null,
+      "kidde_model": "COBD10",
+      "status": "NEEDS_REVIEW"
+    }
+  ],
+  "input_receipt": "exports/v2_product_source_candidates_2026-10-03.json",
+  "input_sha256": {
+    "data/manual/v2_product_identity_candidate_proposal_2026-10-02.json": "a9d77dccca042cf46b3752003db0bf11f840cabb5f2973a499c26d424ee78570",
+    "data/raw/bazaarvoice_ui_products/full_2026-10-03/enrichment.jsonl": "d2b53c852e3c50094c5ec6cda98a0adeb01cb9f0400c68481a915e307156f079",
+    "data/raw/bazaarvoice_ui_products/full_2026-10-03/raw/catalog.csv": "2762e963b036941b4ab00cb9a6c792b815c420b44349c6208c4a8ed524fd2bf8",
+    "data/raw/bazaarvoice_ui_products_archive/pre2024_full_2026-10-03/enrichment.jsonl": "ae025c2caab5c34ff1b8e60253b49ad81532c40b7a3b147b8a59bb36c5d6fa76",
+    "data/raw/unified_v2_integration/full_v2_2026-10-03/ProductUPCCandidates.csv": "d8d3645075173744440f7f62628688ee62d0e4c17329966ca0d9f38b5c0d1eee",
+    "data/raw/unified_v2_integration/full_v2_2026-10-03/SourceProduct.csv": "b73fd4cca686cc9d78a6284f3aa556c2b051b240d9864132718dfac8d9ceb968"
+  },
+  "limits": [
+    "No review text or reviewer data included",
+    "Class evidence is not source-product mapping approval",
+    "Aggregate reviews are not eligible distinct row counts"
+  ],
+  "production_write_enabled": false,
+  "predecessor_candidate_relationships": [
+    {
+      "predecessor_model": "First Alert SCO5",
+      "successor_model": "First Alert SMCO100",
+      "evidence_url": "https://www.firstalert.com/products/battery-operated-2-in-1-smoke-carbon-monoxide-alarm?variant=51388206612754",
+      "manufacturer_assertion": "SMCO100 specifications identify SCO5 as the model it replaces.",
+      "effective_period": null,
+      "status": "EVIDENCE_READY",
+      "approved": false
+    },
+    {
+      "predecessor_model": "First Alert SC7010BV",
+      "successor_model": "First Alert SMCO100V-AC",
+      "evidence_url": "https://www.firstalert.com/products/interconnect-hardwire-2-in-1-smoke-co-alarm-with-battery-backup-voice-alerts?variant=51390590583058",
+      "manufacturer_assertion": "SMCO100V-AC specifications identify SC7010BV as the model it replaces.",
+      "effective_period": null,
+      "status": "EVIDENCE_READY",
+      "approved": false
+    },
+    {
+      "predecessor_model": "First Alert SC7010LBLV",
+      "successor_model": "First Alert SMCO110V-AC",
+      "evidence_url": "https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts",
+      "manufacturer_assertion": "SMCO110V-AC specifications identify SC7010LBLV as the model it replaces.",
+      "effective_period": null,
+      "status": "EVIDENCE_READY",
+      "approved": false
+    },
+    {
+      "predecessor_model": "First Alert SMICO110",
+      "successor_model": "First Alert SC2-B10",
+      "evidence_url": "https://www.firstalert.com/products/10-year-battery-combination-smoke-carbon-monoxide-alarm",
+      "manufacturer_assertion": "SC2-B10 specifications identify SMICO110 as the model it replaces.",
+      "effective_period": null,
+      "status": "EVIDENCE_READY",
+      "approved": false
+    },
+    {
+      "predecessor_model": "Kidde i5000",
+      "successor_model": "Kidde 20SAR",
+      "evidence_url": "https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty",
+      "manufacturer_assertion": "Kidde's i5000 page directs an upgrade to 20SAR.",
+      "effective_period": null,
+      "status": "EVIDENCE_READY",
+      "approved": false
+    },
+    {
+      "predecessor_model": "Kidde KN-COSM-BA",
+      "successor_model": "Kidde 30CUDR",
+      "evidence_url": "https://www.kidde.com/products/combo-alarms/battery-combo-alarm-with-hush",
+      "manufacturer_assertion": "Kidde's KN-COSM-BA page directs replacement with 30CUDR.",
+      "effective_period": null,
+      "status": "EVIDENCE_READY",
+      "approved": false
+    },
+    {
+      "predecessor_model": "Kidde P3010CU",
+      "successor_model": "Kidde 30CUD10-V",
+      "evidence_url": "https://www.kidde.com/products/combo-alarms/worry-free-combo-alarm-with-10-year-battery",
+      "manufacturer_assertion": "Kidde's P3010CU page directs replacement with 30CUD10-V.",
+      "effective_period": null,
+      "status": "EVIDENCE_READY",
+      "approved": false
+    }
+  ],
+  "retailer_checks": [
+    {
+      "gap": "two-pack origin visible on single-unit page; no native per-review ID visible",
+      "listing_id": "5014520243",
+      "model": "1046796",
+      "qualified_rows": 0,
+      "retailer": "Lowes",
+      "url": "https://www.lowes.com/pd/First-Alert-FA-10YR-BATT-PHOTO-COMBO-8E/5014520243",
+      "visible_reviews": 319
+    },
+    {
+      "gap": "off-topic visible review; no native per-review ID visible",
+      "listing_id": "5019242371",
+      "model": "1046778",
+      "qualified_rows": 0,
+      "retailer": "Lowes",
+      "url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371",
+      "visible_reviews": 124
+    },
+    {
+      "current_title_model": "SM210",
+      "earlier_local_identifier": "1046731",
+      "gap": "variant identity needs check; rendered token repeats across cards",
+      "listing_id": "5430022239",
+      "qualified_rows": 0,
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/5430022239",
+      "visible_ratings": 17,
+      "visible_reviews": 13
+    },
+    {
+      "gap": "bounded exact listing search inconclusive",
+      "listing_id": null,
+      "qualified_rows": 0,
+      "retailer": "Home Depot",
+      "url": null
+    }
+  ],
+  "ring_conflict": {
+    "august_spelling": "RGUCDR-RW",
+    "candidate_model_key": "Kidde|RGCUDR-RW",
+    "candidate_product_class": "Carbon Monoxide Alarm",
+    "catalog_category": "Combination Alarms",
+    "gap": "source owner must reconcile August spelling and V1 class",
+    "manufacturer_class": "Smoke + Carbon Monoxide Combo Alarm",
+    "manufacturer_evidence_url": "https://www.kidde.com/products/smart/ring-smart-smoke-co-alarm-aa-battery-powered",
+    "mapping_approved": false,
+    "native_observations": 38,
+    "source_product_id": "RGCUDR-RW",
+    "status": "BLOCKED"
+  },
+  "role": "supplemental_human_review_only",
+  "schema_version": 1,
+  "strong_candidate_model_groups": [
+    {
+      "candidate_model_key": "Kidde|001015",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "60"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|001166",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "62"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|001796",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "001796",
+        "67"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|001859",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "001844",
+        "001859"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|001860",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "001860"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|10SDR",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "10SDR"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20-9003",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20-9003"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20SA10",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20SA10"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20SA10-V",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20SA10-V"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20SAR",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20SAR"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20SAR-W",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20SAR-W"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20SD10",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20SD10"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20SD10-V",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20SD10-V"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|20SDR",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20SDR"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|2HS",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "2HS"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|30CUA10-V",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "30CUA10-V"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|30CUD10",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "30CUD10"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|900-CUAR",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "900-CUAR"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|900-CUAR-V",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21032082"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|900-CUDR",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21032243",
+        "900-CUDR"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|900-CUDR-V",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21032089",
+        "21032090"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|C3010",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "81",
+        "C3010"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|C3010D",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "80",
+        "C3010D"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COB",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COB"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COB10",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COB10"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COBD",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COBD"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COBD10",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COBD10"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COBDL",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COBDL"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COBDL10",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COBDL10"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COP",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COP"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COPD",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COPD"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COPDLG",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COPDLG"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|COPDW",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "COPDW"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|FA110G",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "32",
+        "FA110G"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|FX340GW-2",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "FX340GW-2"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I1040",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "i1040"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I12010S",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21010407-A",
+        "89",
+        "i12010S"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I12010SCO",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21010408-N"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I12040",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21006378",
+        "56",
+        "i12040"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I12060",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21006376",
+        "33",
+        "i12060"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I12080",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "20",
+        "21006379",
+        "i12080"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I5000",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "86",
+        "i5000"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I9010",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "48",
+        "900-0136-003",
+        "i9010"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I9030",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "i9030"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I9040",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "i9040"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I9050",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "i9050"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I9060",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "5",
+        "i9060"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I9070",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "110",
+        "i9070"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|I9080",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "8",
+        "i9080"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KAP-14K",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "KAP-14K"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KL-2S",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "25",
+        "KL-2S"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KL-3S",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "26",
+        "KL-3S"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COB-B-LP",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "KN-COB-B-LP"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COB-DP-LS",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "10",
+        "KN-COB-DP-LS"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COB-DP2",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21025763",
+        "43",
+        "KN-COB-DP2"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COB-IC",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21006406",
+        "23",
+        "KN-COB-IC"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COEG-3",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21006677",
+        "22",
+        "KN-COEG-3"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COP-DP-10YB",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "116",
+        "KN-COP-DP-10YB"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COP-DP-10YL",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "118",
+        "21026350",
+        "KN-COP-DP-10YL"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COP-DP-10YL-AQ-WF",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "KN-COP-DP-10YL-AQ-WF"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COP-DP-B",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "120",
+        "KN-COP-DP-B"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COP-DP-LS",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "34"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COP-IC",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "24",
+        "KN-COP-IC"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COPE-D",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "KN-COPE-D"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COPF-I",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "7"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COPP-3",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "KN-COPP-3"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COPP-B-LPM",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "27",
+        "KN-COPP-B-LPM"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COSM-BA",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "KN-COSM-BA"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COSM-XTR-BA",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "46",
+        "KN-COSM-XTR-BA"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|KN-COU-B",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "KN-COU-B"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|M10G",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "115"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|M5G",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "M5G"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P12040",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21006371",
+        "82",
+        "P12040"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P3010B",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "P3010B"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P3010H",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "51",
+        "P3010H"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P3010L",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21027434",
+        "53",
+        "P3010L"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010ACLEDS-2",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "P4010ACLEDS-2"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010ACS-W",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21027320",
+        "236",
+        "P4010ACS-W"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010ACS-WF",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "654755297",
+        "P4010ACS-WF"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010ACSAQ-WF",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "P4010ACSAQ-WF"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010ACSCO-W",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "235",
+        "P4010ACSCO-W"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010DCS-W",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21027308",
+        "233",
+        "P4010DCS-W"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010DCSCO-W",
+      "candidate_rows": 4,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21027311",
+        "220",
+        "231",
+        "P4010DCSCO-W"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010LACS-W",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21027326",
+        "237",
+        "P4010LACS-W"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P4010LDCS-W",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21027314",
+        "P4010LDCS-W"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P9040",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "P9040"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|P9050",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "9",
+        "P9050"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|PI2010",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "87",
+        "Pi2010"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|PI9010",
+      "candidate_rows": 3,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "106",
+        "21026062-N",
+        "Pi9010"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|PRO-10MP-1",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "PRO-10MP-1"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|PRO-4MP-1",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "PRO-4MP-1"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|PRO-5MP-1",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "PRO-5MP-1"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|RESSP",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "21008746MTL",
+        "85"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|RF-SM-ACDC",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "42",
+        "RF-SM-ACDC"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|RF-SM-DC",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "41",
+        "RF-SM-DC"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|RGSAR-RW",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "RGSAR-RW"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|RGSDR-RW",
+      "candidate_rows": 1,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "RGSDR-RW"
+      ],
+      "status": "STRONG_CANDIDATE"
+    },
+    {
+      "candidate_model_key": "Kidde|SM120X",
+      "candidate_rows": 2,
+      "mapping_approved": false,
+      "review_identity_link_inferred": false,
+      "source_product_ids": [
+        "104",
+        "SM120X"
+      ],
+      "status": "STRONG_CANDIDATE"
+    }
+  ]
+}

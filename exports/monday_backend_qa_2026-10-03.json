@@ -1,0 +1,166 @@
+{
+  "artifact_role": "aggregate_only_backend_and_structural_qa",
+  "august_bridge": {
+    "benchmark_date_basis": "review_posted_date",
+    "benchmark_total": 991,
+    "outside_benchmark_canadian_tire_connections_ui_entries": 37,
+    "outside_benchmark_canadian_tire_csv_submission_observations": 37,
+    "outside_benchmark_canadian_tire_publish_observations": 34,
+    "production_diagnostic_as_of_2026_10_02": {
+      "benchmark_comparable": false,
+      "distinct_benchmark_retailer_rows": 31
+    },
+    "reported_product_subtotal": 989,
+    "reported_star_subtotal": 990,
+    "retailer_rows": [
+      {
+        "benchmark_posted_aggregate": 358,
+        "connections_ui_date_range_entries": 352,
+        "network_content_publish_filter_observations": 358,
+        "network_csv_submission_month_observations": 353,
+        "retailer": "Home Depot US",
+        "validated_covered_count": null
+      },
+      {
+        "benchmark_posted_aggregate": 109,
+        "connections_ui_date_range_entries": 116,
+        "network_content_publish_filter_observations": 115,
+        "network_csv_submission_month_observations": 114,
+        "retailer": "Walmart",
+        "validated_covered_count": null
+      },
+      {
+        "benchmark_posted_aggregate": 4,
+        "connections_ui_date_range_entries": null,
+        "network_content_publish_filter_observations": null,
+        "network_csv_submission_month_observations": null,
+        "retailer": "Costco US",
+        "validated_covered_count": null
+      },
+      {
+        "benchmark_posted_aggregate": 9,
+        "connections_ui_date_range_entries": 9,
+        "network_content_publish_filter_observations": 9,
+        "network_csv_submission_month_observations": 9,
+        "retailer": "Home Depot CA",
+        "validated_covered_count": null
+      },
+      {
+        "benchmark_posted_aggregate": 10,
+        "connections_ui_date_range_entries": null,
+        "network_content_publish_filter_observations": null,
+        "network_csv_submission_month_observations": null,
+        "retailer": "Costco CA",
+        "validated_covered_count": null
+      },
+      {
+        "benchmark_posted_aggregate": 19,
+        "connections_ui_date_range_entries": null,
+        "native_ui_posted_month_observations": 19,
+        "network_content_publish_filter_observations": null,
+        "network_csv_submission_month_observations": null,
+        "retailer": "Kidde.com",
+        "validated_covered_count": null
+      },
+      {
+        "benchmark_posted_aggregate": 0,
+        "connections_ui_date_range_entries": 0,
+        "network_content_publish_filter_observations": null,
+        "network_csv_submission_month_observations": null,
+        "retailer": "Target",
+        "validated_covered_count": null
+      },
+      {
+        "benchmark_posted_aggregate": 482,
+        "connections_ui_date_range_entries": null,
+        "network_content_publish_filter_observations": null,
+        "network_csv_submission_month_observations": null,
+        "retailer": "Amazon",
+        "validated_covered_count": null
+      }
+    ],
+    "subtotal_status": "preserved reported discrepancy; not repaired or used as denominator",
+    "validated_coverage_percentage": null,
+    "validated_covered_total": null
+  },
+  "cloud_upload_executed": false,
+  "connections_ui": {
+    "additional_canonical_reviews_proven": 0,
+    "all_date_displayed_reviews": 56848,
+    "august_destination_cells_reconcile": true,
+    "august_displayed_entries": 514,
+    "date_basis": "Connections UI Date Range; underlying timestamp and timezone not proven",
+    "jan_2024_present_destination_cells_reconcile": true,
+    "jan_2024_present_displayed_entries": 15507,
+    "powerbi_service_report_is_local_v2": false
+  },
+  "deployment": {
+    "dependency_files_verified": 10,
+    "expected_existing_canonical_reviews": 765,
+    "expected_new_approved_canonical_reviews": 0,
+    "identity_tables_proposed": 12,
+    "network_rows_authorized_for_azure": 0,
+    "package_files_verified": 5,
+    "package_manifest_sha256": "a3fe0a2c8cec5d3e453d0e5c58c82bef97cedc77f8aab3d69c356858c86028fb",
+    "package_path": "exports/v2_production_package_2026-10-03_v5",
+    "separate_approvals_present": false,
+    "serving_views_proposed": 8,
+    "status": "HUMAN_REQUIRED",
+    "zero_reuse_named_target_guard": true
+  },
+  "input_sha256": {
+    "data/raw/unified_v2_integration/full_v2_2026-10-03/manifest.json": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
+    "data/reference/v2_evidence/rr_historical_benchmarks_2026.json": "fa50d8f494b3c7958ab8167ce94f458261144c087f26e45e7f41317d1501f38f",
+    "data/templates/august_2026_rr_benchmark.json": "1818047b7dd9a4c7fe50837cb1a604a5d23c441a7956aa2d31a4b939ed6ae0b7",
+    "exports/monday_browser_qa_2026-10-03.json": "fe0a9f5b4c57ea7e339831743ef425e3ab335ccba246471becc6f5505ef2821f",
+    "exports/network_canonicalization_2026-10-03.json": "207579cb7a2301a05fef16d4096e4491a440ce82ad47afd7f6583fbc1f61dade",
+    "exports/powerbi_backend_schema_2026-10-03.json": "1b00f3c0e7d842c8789040a5657a6d251e55526504b6b64e07890845db47d57e",
+    "exports/v2_august_2026_live_reconciliation_2026-10-02.json": "552a5b4b2a5e5bfdd3faa087f47623ff1b1bb23493d8aad6fecef0475d77826b",
+    "exports/v2_production_package_2026-10-03_v5/package_files_sha256.json": "a3fe0a2c8cec5d3e453d0e5c58c82bef97cedc77f8aab3d69c356858c86028fb",
+    "powerbi/KiddeV2UnifiedLocal/BUILD_RECEIPT.json": "c854caa706bdbe8183f31911b73e96aac981b27411dba18974675bdf842e7fbd",
+    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.SemanticModel/definition/relationships.tmdl": "ed6eb213a5646fd570470e32bcd0fdcf4f048d5a755019caf03fb0c13edf05c2"
+  },
+  "network_identity": {
+    "distinct_network_ids": 909,
+    "exact_native_network_id_string_overlap": 0,
+    "native_archive_separate": 4470,
+    "native_primary": 4450,
+    "network_destination_observations": 909,
+    "string_id_equality_is_not_origin_approval": true,
+    "unresolved_network_rows": 909,
+    "verified_network_only_canonical_reviews": 0
+  },
+  "powerbi_structure": {
+    "archive_rows_in_default_fact": 0,
+    "native_date_basis": "UI displayed Posted date within submission-filtered source cohort",
+    "native_fact_rows": 4450,
+    "native_rating_counts": {
+      "1": 2309,
+      "2": 159,
+      "3": 106,
+      "4": 225,
+      "5": 1651
+    },
+    "native_rating_sum": 12100,
+    "native_source_identity_keys": 4450,
+    "network_canonical_review_links": 0,
+    "network_date_basis": "CSV Review Submission Date",
+    "network_fact_rows": 909,
+    "one_direction_relationships": 4,
+    "pages": [
+      "Review Performance",
+      "Product Comparison",
+      "Product Explorer",
+      "Customer Voice",
+      "Review Explorer",
+      "Insights & Opportunities"
+    ],
+    "relationships": 4,
+    "runtime_interactions_verified": false,
+    "runtime_render_verified": false,
+    "source_product_dimension_keys": 325,
+    "visuals": 72
+  },
+  "production_write_executed": false,
+  "schema_version": 1
+}

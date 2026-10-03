@@ -40,4 +40,18 @@ class ProductionPackageTests(unittest.TestCase):
    with self.assertRaises(ValueError):verified_rows(p)
    (p/'manifest.json').write_text(json.dumps({'files_sha256':{'../ReviewExplorer.csv':'x'}}))
    with self.assertRaises(ValueError):verified_rows(p)
+ def test_v5_release_hashes_and_zero_reuse_inventory(self):
+  root=Path(__file__).resolve().parents[1];package=root/'exports/v2_production_package_2026-10-03_v5'
+  if not package.is_dir():self.skipTest('local v5 review package unavailable')
+  hashes=json.loads((package/'package_files_sha256.json').read_text())
+  self.assertEqual(len(hashes),5)
+  for name,expected in hashes.items():self.assertEqual(sha(package/name),expected)
+  release=json.loads((package/'release.json').read_text())
+  self.assertEqual(len(release['artifacts_sha256']),10)
+  for name,expected in release['artifacts_sha256'].items():self.assertEqual(sha(root/name),expected)
+  self.assertEqual(len(set(release['serving_views'])),8)
+  self.assertEqual((release['expected_create_reuse']['migration011']['reuse_tables'],release['expected_create_reuse']['migration012']['replace_existing_views']),(0,0))
+  self.assertEqual(release['status'],'HUMAN_REQUIRED')
+  self.assertFalse(json.loads((package/'migration_approval_TEMPLATE.json').read_text())['approved'])
+  self.assertFalse(json.loads((package/'candidate_approval_TEMPLATE.json').read_text())['approved'])
 if __name__=='__main__':unittest.main()

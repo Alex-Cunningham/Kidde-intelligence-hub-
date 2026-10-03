@@ -24,6 +24,16 @@ def persist_receipt(path,receipt):
  temporary.write_text(json.dumps(receipt,indent=2)+'\n')
  temporary.replace(path)
 
+def assert_new_targets_absent(cur,foundation_sql,serving_sql):
+ tables=re.findall(r'CREATE TABLE dbo\.([A-Za-z_][A-Za-z0-9_]*)',foundation_sql,re.I)
+ views=re.findall(r'CREATE OR ALTER VIEW dbo\.([A-Za-z_][A-Za-z0-9_]*)',serving_sql,re.I)
+ if len(tables)!=12 or len(set(tables))!=12 or len(views)!=8 or len(set(views))!=8:raise ValueError('release target inventory differs from approved zero-reuse plan')
+ for name in tables:
+  if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+name).fetchval() is not None:raise ValueError('identity target already exists; zero-reuse release refused: '+name)
+ for name in views:
+  if cur.execute("SELECT OBJECT_ID(?,N'V')",'dbo.'+name).fetchval() is not None:raise ValueError('serving view already exists; zero-reuse release refused: '+name)
+ return tables,views
+
 def execute_recorded_step(cur,sql,entry,receipt,path,postflight):
  step={'filename':entry['filename'],'sha256':entry['sha256'],'execution_status':'execution_started','postflight_status':'not_started','applied':None}
  receipt['steps'].append(step)
@@ -60,36 +70,37 @@ def main():
  from config.settings import Settings
  from src.database.connection import AzureSqlConnectionFactory
  settings=Settings.from_env();approved(settings,json.loads(a.approval.read_text()),plan)
+ from scripts.deploy_native_v2_candidates import verified_sql_text
+ sql_by_name={entry['filename']:verified_sql_text(ROOT/'sql'/entry['filename'],entry['sha256']) for entry in plan['migrations']}
  receipt={'plan':plan,'steps':[],'prior_views':[]}
  with AzureSqlConnectionFactory(settings).connect() as conn:
   # Each SQL migration owns its explicit TRY/TRANSACTION/CATCH; avoid an outer implicit transaction.
   conn.autocommit=True;cur=conn.cursor()
-  from scripts.deploy_native_v2_candidates import validate_connected_target,verified_sql_text,assert_release_baseline
+  from scripts.deploy_native_v2_candidates import validate_connected_target,assert_release_baseline
   validate_connected_target(cur,settings)
   assert_release_baseline(cur,plan['expected_baseline'])
+  identity_tables,serving_views=assert_new_targets_absent(cur,sql_by_name[FILES[0]],sql_by_name[FILES[1]])
   for name in ('reviews','product_skus','product_families'):
    if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+name).fetchval() is None:raise ValueError('migration prerequisite absent '+name)
   receipt['database']=cur.execute('SELECT DB_NAME()').fetchval()
   if receipt['database']!=settings.azure_sql_database:raise ValueError('connected database differs from approval')
   receipt['baseline_review_count']=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.reviews').fetchval())
   receipt['baseline_taxonomy_count']=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.review_taxonomy_terms').fetchval())
-  identity_tables=re.findall(r'CREATE TABLE dbo\.([A-Za-z_][A-Za-z0-9_]*)',(ROOT/'sql'/FILES[0]).read_text())
   receipt['baseline_identity_counts']={table:(int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.'+table).fetchval()) if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+table).fetchval() else 0) for table in identity_tables}
   receipt['prior_views']=[{'name':r[0],'definition':r[1]} for r in cur.execute("SELECT o.name,m.definition FROM sys.objects o JOIN sys.sql_modules m ON m.object_id=o.object_id WHERE o.name LIKE 'vw_v2_%'").fetchall()]
   persist_receipt(a.receipt,receipt)
   for entry in plan['migrations']:
-   path=ROOT/'sql'/entry['filename']
-   sql=verified_sql_text(path,entry['sha256'])
+   sql=sql_by_name[entry['filename']]
    before=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.reviews').fetchval())
    def postflight():
     after=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.reviews').fetchval())
     if after!=before or after!=receipt['baseline_review_count']:raise ValueError('unexpected canonical review change; stop and inspect receipt')
     if int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.review_taxonomy_terms').fetchval())!=receipt['baseline_taxonomy_count']:raise ValueError('unexpected taxonomy population change')
     if entry['filename'].startswith('011'):
-     for table in re.findall(r'CREATE TABLE dbo\.([A-Za-z_][A-Za-z0-9_]*)',path.read_text()):
+     for table in identity_tables:
       if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+table).fetchval() is None:raise ValueError('missing identity foundation '+table)
     else:
-     for view in re.findall(r'CREATE OR ALTER VIEW dbo\.([A-Za-z_][A-Za-z0-9_]*)',path.read_text()):
+     for view in serving_views:
       if cur.execute("SELECT OBJECT_ID(?,N'V')",'dbo.'+view).fetchval() is None:raise ValueError('missing serving view '+view)
      from scripts.deploy_native_v2_candidates import validate_prerequisites
      validate_prerequisites(cur)

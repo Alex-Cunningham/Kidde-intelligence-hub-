@@ -27,7 +27,7 @@ class IdentityTests(unittest.TestCase):
     def test_exact_id_overlap_is_counted_without_promoting_network_candidates(self):
         result = analysis.identity_analysis([native("A")], [network("A")])
         self.assertEqual(result["NATIVE_NETWORK_OVERLAP"]["exact_review_id_count"], 1)
-        self.assertEqual(result["CANONICAL_NETWORK_ONLY_REVIEWS"]["candidate_count_with_distinct_network_review_ids"], 0)
+        self.assertEqual(result["CANONICAL_NETWORK_ONLY_REVIEWS"]["candidate_count_with_distinct_network_review_ids"], 1)
         self.assertEqual(result["CANONICAL_NETWORK_ONLY_REVIEWS"]["verified_count"], 0)
 
     def test_same_content_different_ids_remains_unresolved(self):

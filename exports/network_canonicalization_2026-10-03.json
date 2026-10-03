@@ -55,7 +55,7 @@
   },
   "CANONICAL_NETWORK_ONLY_REVIEWS": {
     "candidate_count_with_distinct_network_review_ids": 909,
-    "reason": "No original/syndication identity or approved cross-source equivalence in retained export",
+    "reason": "Distinct network Review ID strings are candidates only; even equal native ID strings cannot establish original identity or a cross-source link",
     "verified_count": 0
   },
   "NATIVE_NETWORK_OVERLAP": {

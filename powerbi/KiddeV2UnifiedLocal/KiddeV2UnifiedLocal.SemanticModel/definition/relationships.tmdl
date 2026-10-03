@@ -1,15 +1,19 @@
 relationship 'Native UI Posted date'
 	fromColumn: CanonicalReview.ui_displayed_posted_date
 	toColumn: NativeDate.date
+	crossFilteringBehavior: oneDirection
 
 relationship 'Network CSV Submission date'
 	fromColumn: ReviewDestination.review_submission_date
 	toColumn: NetworkDate.date
+	crossFilteringBehavior: oneDirection
 
 relationship 'Native source product'
 	fromColumn: CanonicalReview.source_product_key
 	toColumn: SourceProduct.source_product_key
+	crossFilteringBehavior: oneDirection
 
 relationship 'Network source product'
 	fromColumn: ReviewDestination.source_product_key
 	toColumn: SourceProduct.source_product_key
+	crossFilteringBehavior: oneDirection

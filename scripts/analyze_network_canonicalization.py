@@ -105,8 +105,8 @@ def identity_analysis(native: list[dict], network: list[dict]) -> dict:
         },
         "CANONICAL_NETWORK_ONLY_REVIEWS": {
             "verified_count": 0,
-            "candidate_count_with_distinct_network_review_ids": len(set(network_ids)) - exact_id_overlap,
-            "reason": "No original/syndication identity or approved cross-source equivalence in retained export",
+            "candidate_count_with_distinct_network_review_ids": len(set(network_ids)),
+            "reason": "Distinct network Review ID strings are candidates only; even equal native ID strings cannot establish original identity or a cross-source link",
         },
         "NETWORK_DESTINATION_OBSERVATIONS": {
             "rows": len(network),
