@@ -1,0 +1,31 @@
+{
+  "source_bundle_path": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/data/raw/unified_v2_integration/full_v2_2026-10-03",
+  "source_bundle_manifest_sha256": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
+  "source_csv_sha256": {
+    "CanonicalReview.csv": "3b3caee91280ad1a58f1588fe77c63bf897e788fa323ab9fffd0953a4ca606a8",
+    "ReviewDestination.csv": "4f25e40f427ffb35c4eca9d941eb11e1a2904c3fe3b3b2553f6078a5bcb69ad2",
+    "NativeDate.csv": "77e926de20063df4b4520ca667fdca54705ea53e6ff5d1e1692b4c2721357890",
+    "NetworkDate.csv": "bf75923f05c649d301c1408a912fc69ae60916e84d6bbb4cf9aeeff21e144781",
+    "SourceProduct.csv": "b73fd4cca686cc9d78a6284f3aa556c2b051b240d9864132718dfac8d9ceb968",
+    "Coverage.csv": "90d1399a0ad278ec066840cdfa656beb8b74e200852d71416341f4337055b9c1"
+  },
+  "pages": [
+    "Review Performance",
+    "Product Comparison",
+    "Product Explorer",
+    "Customer Voice",
+    "Review Explorer",
+    "Insights & Opportunities"
+  ],
+  "visual_counts": {
+    "Review Performance": 15,
+    "Product Comparison": 11,
+    "Product Explorer": 11,
+    "Customer Voice": 9,
+    "Review Explorer": 14,
+    "Insights & Opportunities": 10
+  },
+  "native_customer_identity_claim": "native_source_candidate_only",
+  "network_destination_observations_separate": true,
+  "runtime_render_verified": false
+}

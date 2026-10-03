@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "910c0ea22417752f9a53",
+  "position": {
+    "x": 20,
+    "y": 515,
+    "z": 1200,
+    "height": 125,
+    "width": 1240,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "external_review_id"
+                }
+              },
+              "queryRef": "ReviewDestination.external_review_id",
+              "nativeQueryRef": "external_review_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "destination_instance"
+                }
+              },
+              "queryRef": "ReviewDestination.destination_instance",
+              "nativeQueryRef": "destination_instance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "ReviewDestination.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "review_submission_date"
+                }
+              },
+              "queryRef": "ReviewDestination.review_submission_date",
+              "nativeQueryRef": "review_submission_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "rating"
+                }
+              },
+              "queryRef": "ReviewDestination.rating",
+              "nativeQueryRef": "rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "review_title"
+                }
+              },
+              "queryRef": "ReviewDestination.review_title",
+              "nativeQueryRef": "review_title"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "review_text"
+                }
+              },
+              "queryRef": "ReviewDestination.review_text",
+              "nativeQueryRef": "review_text"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "canonical_link_status"
+                }
+              },
+              "queryRef": "ReviewDestination.canonical_link_status",
+              "nativeQueryRef": "canonical_link_status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "evidence_lineage_json"
+                }
+              },
+              "queryRef": "ReviewDestination.evidence_lineage_json",
+              "nativeQueryRef": "evidence_lineage_json"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

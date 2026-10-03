@@ -1,0 +1,221 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSectiondd3640871c6143ba5aeb628a",
+  "displayName": "Review Explorer",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter561bb1cc6589d8eb3e9534c5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_product_id"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter58c9687a96e9beacec692913",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "rating"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter47ffa5dc88f1a417512f9347",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "retailer"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter8f85091393371f9e99cb0f28",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NativeDate"
+              }
+            },
+            "Property": "month_start"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter7d2b3f9e0ea7565424f64267",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ReviewDestination"
+              }
+            },
+            "Property": "source_product_id"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filterb2ba2445547d42fd31c15596",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ReviewDestination"
+              }
+            },
+            "Property": "destination_instance"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filterc2d9dc10cc3bf4ff8691f22a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NetworkDate"
+              }
+            },
+            "Property": "date"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "Pod",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "Param_Filter561bb1cc6589d8eb3e9534c5",
+        "boundFilter": "Filter561bb1cc6589d8eb3e9534c5",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_product_id"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter58c9687a96e9beacec692913",
+        "boundFilter": "Filter58c9687a96e9beacec692913",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "rating"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter47ffa5dc88f1a417512f9347",
+        "boundFilter": "Filter47ffa5dc88f1a417512f9347",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "retailer"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter8f85091393371f9e99cb0f28",
+        "boundFilter": "Filter8f85091393371f9e99cb0f28",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NativeDate"
+              }
+            },
+            "Property": "month_start"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter7d2b3f9e0ea7565424f64267",
+        "boundFilter": "Filter7d2b3f9e0ea7565424f64267",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ReviewDestination"
+              }
+            },
+            "Property": "source_product_id"
+          }
+        }
+      },
+      {
+        "name": "Param_Filterb2ba2445547d42fd31c15596",
+        "boundFilter": "Filterb2ba2445547d42fd31c15596",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ReviewDestination"
+              }
+            },
+            "Property": "destination_instance"
+          }
+        }
+      },
+      {
+        "name": "Param_Filterc2d9dc10cc3bf4ff8691f22a",
+        "boundFilter": "Filterc2d9dc10cc3bf4ff8691f22a",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NetworkDate"
+              }
+            },
+            "Property": "date"
+          }
+        }
+      }
+    ]
+  }
+}

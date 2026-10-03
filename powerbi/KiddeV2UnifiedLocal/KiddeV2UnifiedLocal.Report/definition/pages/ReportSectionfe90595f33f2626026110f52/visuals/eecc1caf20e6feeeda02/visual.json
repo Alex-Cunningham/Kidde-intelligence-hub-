@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "eecc1caf20e6feeeda02",
+  "position": {
+    "x": 20,
+    "y": 255,
+    "z": 1000,
+    "height": 175,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "CanonicalReview.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "source_brand"
+                }
+              },
+              "queryRef": "CanonicalReview.source_brand",
+              "nativeQueryRef": "source_brand"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "source_product_class"
+                }
+              },
+              "queryRef": "CanonicalReview.source_product_class",
+              "nativeQueryRef": "source_product_class"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "Review Volume"
+                }
+              },
+              "queryRef": "CanonicalReview.Review Volume",
+              "nativeQueryRef": "Review Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "Average Rating"
+                }
+              },
+              "queryRef": "CanonicalReview.Average Rating",
+              "nativeQueryRef": "Average Rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

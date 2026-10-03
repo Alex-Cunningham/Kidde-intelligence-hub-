@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "ffea63dff8a7615f356f",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "z": 1000,
+    "height": 100,
+    "width": 930,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "Average Rating"
+                }
+              },
+              "queryRef": "CanonicalReview.Average Rating",
+              "nativeQueryRef": "Average Rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "Review Volume"
+                }
+              },
+              "queryRef": "CanonicalReview.Review Volume",
+              "nativeQueryRef": "Review Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "Retailers Represented"
+                }
+              },
+              "queryRef": "CanonicalReview.Retailers Represented",
+              "nativeQueryRef": "Retailers Represented"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

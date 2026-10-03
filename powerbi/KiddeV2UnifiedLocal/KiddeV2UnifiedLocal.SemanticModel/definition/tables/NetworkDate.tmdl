@@ -1,0 +1,22 @@
+table NetworkDate
+	column date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: date
+		formatString: yyyy-MM-dd
+	column month_start
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: month_start
+		formatString: yyyy-MM-dd
+	partition NetworkDate = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents(CSVRoot & "/NetworkDate.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Headers, {"date", "month_start"}),
+			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
+			    Typed = Table.TransformColumnTypes(Normalized, {{"date", type date}, {"month_start", type date}}, "en-US")
+			in
+			    Typed

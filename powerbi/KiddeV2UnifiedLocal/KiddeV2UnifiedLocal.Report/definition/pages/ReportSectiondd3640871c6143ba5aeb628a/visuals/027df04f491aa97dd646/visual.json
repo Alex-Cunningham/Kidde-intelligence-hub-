@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "027df04f491aa97dd646",
+  "position": {
+    "x": 20,
+    "y": 210,
+    "z": 800,
+    "height": 70,
+    "width": 290,
+    "tabOrder": 800
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "NetworkDate"
+                    }
+                  },
+                  "Property": "date"
+                }
+              },
+              "queryRef": "NetworkDate.date",
+              "nativeQueryRef": "date"
+            }
+          ]
+        }
+      }
+    },
+    "syncGroup": {
+      "groupName": "KiddeUnified_NetworkDate_date",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
+  }
+}

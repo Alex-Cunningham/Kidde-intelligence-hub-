@@ -1,0 +1,114 @@
+"""Static acceptance checks for the unpublished unified Power BI candidate."""
+import csv
+import hashlib
+import json
+import pathlib
+import re
+import unittest
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+PROJECT = ROOT / 'powerbi/KiddeV2UnifiedLocal'
+REPORT = PROJECT / 'KiddeV2UnifiedLocal.Report/definition'
+MODEL = PROJECT / 'KiddeV2UnifiedLocal.SemanticModel/definition'
+BUNDLE = ROOT / 'data/raw/unified_v2_integration/full_v2_2026-10-03'
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+class UnifiedLocalPowerBITests(unittest.TestCase):
+    def setUp(self):
+        if not (PROJECT / 'BUILD_RECEIPT.json').is_file():
+            self.skipTest('local PBIP candidate unavailable')
+        self.receipt = json.loads((PROJECT / 'BUILD_RECEIPT.json').read_text())
+        self.pages = {json.loads(path.read_text())['displayName']: path.parent for path in (REPORT / 'pages').glob('*/page.json')}
+
+    def test_six_pages_and_distinct_fact_date_relationships(self):
+        self.assertEqual(set(self.pages), {'Review Performance', 'Product Comparison', 'Product Explorer', 'Customer Voice', 'Review Explorer', 'Insights & Opportunities'})
+        relationships = (MODEL / 'relationships.tmdl').read_text()
+        self.assertIn('CanonicalReview.ui_displayed_posted_date\n\ttoColumn: NativeDate.date', relationships)
+        self.assertIn('ReviewDestination.review_submission_date\n\ttoColumn: NetworkDate.date', relationships)
+        self.assertNotIn('ReviewDestination.canonical_review_key', relationships)
+        self.assertNotIn('CanonicalReview.review_submission_date', relationships)
+
+    def test_visual_fields_exist_and_grains_are_not_summed(self):
+        table_text = {path.stem: path.read_text() for path in (MODEL / 'tables').glob('*.tmdl')}
+        referenced = []
+        for path in (REPORT / 'pages').rglob('visual.json'):
+            visual = json.loads(path.read_text())
+            for state in visual.get('visual', {}).get('query', {}).get('queryState', {}).values():
+                for projection in state.get('projections', []):
+                    for kind, field in projection['field'].items():
+                        table = field['Expression']['SourceRef']['Entity']
+                        column = field['Property']
+                        referenced.append((table, column, kind))
+                        self.assertIn(table, table_text)
+                        marker = '\tmeasure ' if kind == 'Measure' else '\tcolumn '
+                        self.assertTrue(marker + column in table_text[table] or marker + "'" + column + "'" in table_text[table])
+        self.assertGreater(len(referenced), 60)
+        self.assertIn(('NativeDate', 'month_start', 'Column'), referenced)
+        self.assertIn(('ReviewDestination', 'destination_instance', 'Column'), referenced)
+        native = table_text['CanonicalReview']
+        network = table_text['ReviewDestination']
+        self.assertIn('DISTINCTCOUNT(CanonicalReview[canonical_review_key])', native)
+        self.assertIn('DISTINCTCOUNT(ReviewDestination[destination_observation_key])', network)
+        self.assertNotRegex(native + network, r'\[Review Volume\]\s*\+\s*\[Network Destination Observations\]')
+        self.assertEqual(sum(self.receipt['visual_counts'].values()), len(list((REPORT / 'pages').rglob('visual.json'))))
+
+    def test_prepost_metrics_and_drillthrough(self):
+        page = self.pages['Insights & Opportunities']
+        found = False
+        for path in page.rglob('visual.json'):
+            visual = json.loads(path.read_text())
+            fields = [(kind, item['Property']) for state in visual.get('visual', {}).get('query', {}).get('queryState', {}).values() for projection in state.get('projections', []) for kind, item in projection['field'].items()]
+            if ('Column', 'boundary_period') in fields:
+                self.assertTrue({('Measure', 'Review Volume'), ('Measure', 'Average Rating'), ('Measure', '1–2 Star %'), ('Measure', '4–5 Star %')} <= set(fields))
+                found = True
+        self.assertTrue(found)
+        page = json.loads((self.pages['Review Explorer'] / 'page.json').read_text())
+        field = page['pageBinding']['parameters'][0]['fieldExpr']['Column']
+        self.assertEqual(field['Expression']['SourceRef']['Entity'], 'CanonicalReview')
+        self.assertEqual(field['Property'], 'source_product_id')
+
+    def test_page_one_comparison_and_explorer_source_ids(self):
+        page_one = list((self.pages['Review Performance'] / 'visuals').rglob('visual.json'))
+        fields = []
+        for path in page_one:
+            visual = json.loads(path.read_text())
+            for state in visual.get('visual', {}).get('query', {}).get('queryState', {}).values():
+                for projection in state.get('projections', []):
+                    fields.extend((kind, value['Property']) for kind, value in projection['field'].items())
+        self.assertIn(('Column', 'Compare by'), fields)
+        self.assertIn(('Measure', 'Selected Metric Value'), fields)
+        explorer = list((self.pages['Review Explorer'] / 'visuals').rglob('visual.json'))
+        source_ids = set()
+        for path in explorer:
+            visual = json.loads(path.read_text())
+            for state in visual.get('visual', {}).get('query', {}).get('queryState', {}).values():
+                for projection in state.get('projections', []):
+                    for value in projection['field'].values():
+                        if value['Property'] == 'external_review_id':
+                            source_ids.add(value['Expression']['SourceRef']['Entity'])
+        self.assertEqual(source_ids, {'CanonicalReview', 'ReviewDestination'})
+        self.assertTrue(any('NetworkDate' in path.read_text() for path in explorer))
+        self.assertTrue(any('ReviewDestination' in path.read_text() and 'rating' in path.read_text() for path in explorer))
+
+    def test_sealed_bundle_receipt_and_counts(self):
+        if not (BUNDLE / 'manifest.json').is_file():
+            self.skipTest('ignored local source bundle unavailable')
+        self.assertEqual(sha(BUNDLE / 'manifest.json'), self.receipt['source_bundle_manifest_sha256'])
+        for filename, digest in self.receipt['source_csv_sha256'].items():
+            self.assertEqual(sha(BUNDLE / filename), digest)
+        for table, expected, key in [('CanonicalReview', 4450, 'canonical_review_key'), ('ReviewDestination', 909, 'destination_observation_key')]:
+            with (BUNDLE / (table + '.csv')).open(encoding='utf-8-sig', newline='') as handle:
+                rows = list(csv.DictReader(handle))
+            self.assertEqual(len(rows), expected)
+            self.assertEqual(len({row[key] for row in rows}), expected)
+            if table == 'ReviewDestination':
+                self.assertTrue(all(not row['canonical_review_key'] for row in rows))
+        self.assertFalse(self.receipt['runtime_render_verified'])
+
+
+if __name__ == '__main__':
+    unittest.main()

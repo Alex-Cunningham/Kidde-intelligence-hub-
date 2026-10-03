@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "d0f442c2850ce37e981e",
+  "position": {
+    "x": 330,
+    "y": 210,
+    "z": 850,
+    "height": 70,
+    "width": 290,
+    "tabOrder": 850
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "rating"
+                }
+              },
+              "queryRef": "ReviewDestination.rating",
+              "nativeQueryRef": "rating"
+            }
+          ]
+        }
+      }
+    },
+    "syncGroup": {
+      "groupName": "KiddeUnified_ReviewDestination_rating",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
+  }
+}

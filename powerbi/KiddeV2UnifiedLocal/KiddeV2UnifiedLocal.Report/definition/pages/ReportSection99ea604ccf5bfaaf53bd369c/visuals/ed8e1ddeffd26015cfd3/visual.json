@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "ed8e1ddeffd26015cfd3",
+  "position": {
+    "x": 20,
+    "y": 490,
+    "z": 1300,
+    "height": 70,
+    "width": 300,
+    "tabOrder": 1300
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Compare by"
+                    }
+                  },
+                  "Property": "Compare by"
+                }
+              },
+              "queryRef": "Compare by.Compare by",
+              "nativeQueryRef": "Compare by"
+            }
+          ]
+        }
+      }
+    },
+    "syncGroup": {
+      "groupName": "KiddeUnified_CompareBy",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
+  }
+}

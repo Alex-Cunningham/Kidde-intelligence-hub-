@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "beebd96e4d72f7d09dac",
+  "position": {
+    "x": 20,
+    "y": 220,
+    "z": 950,
+    "height": 170,
+    "width": 1240,
+    "tabOrder": 950
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "rating"
+                }
+              },
+              "queryRef": "CanonicalReview.rating",
+              "nativeQueryRef": "rating"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "Review Volume"
+                }
+              },
+              "queryRef": "CanonicalReview.Review Volume",
+              "nativeQueryRef": "Review Volume"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

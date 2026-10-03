@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "aa3e78a2faf58a5a7522",
+  "position": {
+    "x": 20,
+    "y": 475,
+    "z": 1200,
+    "height": 165,
+    "width": 1240,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "destination_instance"
+                }
+              },
+              "queryRef": "ReviewDestination.destination_instance",
+              "nativeQueryRef": "destination_instance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "ReviewDestination.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "Network Destination Observations"
+                }
+              },
+              "queryRef": "ReviewDestination.Network Destination Observations",
+              "nativeQueryRef": "Network Destination Observations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "Network Average Rating"
+                }
+              },
+              "queryRef": "ReviewDestination.Network Average Rating",
+              "nativeQueryRef": "Network Average Rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

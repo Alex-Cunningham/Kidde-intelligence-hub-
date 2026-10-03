@@ -1,0 +1,48 @@
+table SourceProduct
+	column source_product_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_key
+	column source_kind
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_kind
+	column destination_instance
+		dataType: string
+		summarizeBy: none
+		sourceColumn: destination_instance
+	column source_product_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_id
+	column source_brand
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_brand
+	column source_product_class
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_product_class
+	column model_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model_id
+	column generation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: generation
+	column identity_approval
+		dataType: string
+		summarizeBy: none
+		sourceColumn: identity_approval
+	partition SourceProduct = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents(CSVRoot & "/SourceProduct.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Headers, {"source_product_key", "source_kind", "destination_instance", "source_product_id", "source_brand", "source_product_class", "model_id", "generation", "identity_approval"}),
+			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
+			    Typed = Table.TransformColumnTypes(Normalized, {{"source_product_key", type text}, {"source_kind", type text}, {"destination_instance", type text}, {"source_product_id", type text}, {"source_brand", type text}, {"source_product_class", type text}, {"model_id", type text}, {"generation", type text}, {"identity_approval", type text}}, "en-US")
+			in
+			    Typed
