@@ -1,0 +1,44 @@
+{
+  "status": "AWAITING_RECIPIENT_AUTHORIZATION",
+  "execution_performed": false,
+  "recipient": "kiddeteam@truepointagency.com",
+  "data_disclosed_if_approved": [
+    "review text",
+    "Review ID",
+    "Product ID",
+    "rating",
+    "title",
+    "source dates",
+    "destination metadata"
+  ],
+  "scope": "Network only; monthly content-publish-filter windows Jan 1 2024 through Oct 3 2026; this is not verified submission-date completeness",
+  "pilot": "One August 2026 network CSV to test benchmark scope and required fields; do not rerun completed exports or pending jobs",
+  "required_fields": [
+    "Review ID",
+    "Network Destination / Destination Instance",
+    "Product ID",
+    "Product Name",
+    "Review Submission Date",
+    "Review First Moderated Date",
+    "content publish date if exposed",
+    "Overall Rating",
+    "Review Title",
+    "Review Text",
+    "original review / syndication identity if exposed"
+  ],
+  "batch_policy": "One month at a time; split only if limits require it; checkpoint report ID, exact filters, status and download hash. Reuse completed files. Stop a failed batch without repeating Generate; investigate supported routes.",
+  "validation": [
+    "Require stable destination-scoped Review ID and deterministic duplicate handling",
+    "Preserve source timestamps and distinguish window filter from per-row dates",
+    "Hash original bytes and manifest; timestamp each collection and retain page/batch provenance",
+    "Deduplicate across batches by validated source/destination identity; quarantine contradictory rows",
+    "Never merge native/network on text, UPC or product model alone",
+    "Do not mark a month complete until source totals and pagination/export limits reconcile"
+  ],
+  "all_dates_extension": "After pilot, obtain account-supported export capability, earliest exact date, population definition and original-identity fields from source owner. UI total 56847 is not a promised obtainable canonical total. Pre2024 network scope remains separate.",
+  "august_source_owner_questions": [
+    "Obtain the existing August report/source workbook and benchmark eligibility/date definition",
+    "Obtain Amazon 482 row-level source plus eligible ASIN/marketplace/variant roster and usage rights",
+    "Resolve Walmart difference, Costco US4/Canada10 missing rows and RGUCDR-RW spelling before claiming coverage"
+  ]
+}

@@ -13,10 +13,10 @@ def migration_packet():
   if re.search(r'(?im)^\s*GO\s*$',text):raise ValueError('unsupported SQL batch separator')
   if re.search(r'(?i)\b(?:DELETE|TRUNCATE|DROP TABLE|INSERT INTO dbo.reviews)\b',text):raise ValueError('destructive or review population SQL forbidden')
   entries.append({'filename':name,'sha256':hashlib.sha256(raw).hexdigest()})
- return {'action':'deploy_v2_migrations_011_012','migrations':entries,'order':list(FILES),'canonical_review_delta':0,'taxonomy_population_delta':0,'identity_population_delta':0,'production_write_executed':False,'status':'HUMAN_REQUIRED'}
+ return {'action':'deploy_v2_migrations_011_012','migrations':entries,'order':list(FILES),'canonical_review_delta':0,'taxonomy_population_delta':0,'identity_population_delta':0,'production_write_executed':False,'status':'HUMAN_REQUIRED','expected_baseline':{'reviews':765,'taxonomy_terms':21,'tables':56,'views':24}}
 def approved(settings,approval,plan):
  if settings.allow_azure_sql_writes is not True:raise ValueError('repository write guard disabled')
- for key,value in {'action':plan['action'],'migrations':plan['migrations'],'server':settings.azure_sql_server,'database':settings.azure_sql_database}.items():
+ for key,value in {'action':plan['action'],'migrations':plan['migrations'],'server':settings.azure_sql_server,'database':settings.azure_sql_database,'expected_baseline':plan['expected_baseline']}.items():
   if approval.get(key)!=value:raise ValueError('approval target/hash mismatch')
  if approval.get('approved') is not True or not approval.get('approved_by'):raise ValueError('explicit human approval required')
 def persist_receipt(path,receipt):
@@ -64,35 +64,41 @@ def main():
  with AzureSqlConnectionFactory(settings).connect() as conn:
   # Each SQL migration owns its explicit TRY/TRANSACTION/CATCH; avoid an outer implicit transaction.
   conn.autocommit=True;cur=conn.cursor()
+  from scripts.deploy_native_v2_candidates import validate_connected_target,verified_sql_text,assert_release_baseline
+  validate_connected_target(cur,settings)
+  assert_release_baseline(cur,plan['expected_baseline'])
   for name in ('reviews','product_skus','product_families'):
    if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+name).fetchval() is None:raise ValueError('migration prerequisite absent '+name)
   receipt['database']=cur.execute('SELECT DB_NAME()').fetchval()
   if receipt['database']!=settings.azure_sql_database:raise ValueError('connected database differs from approval')
   receipt['baseline_review_count']=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.reviews').fetchval())
   receipt['baseline_taxonomy_count']=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.review_taxonomy_terms').fetchval())
-  identity_tables=re.findall(r'CREATE TABLE dbo\.([A-Za-z_]+)',(ROOT/'sql'/FILES[0]).read_text())
+  identity_tables=re.findall(r'CREATE TABLE dbo\.([A-Za-z_][A-Za-z0-9_]*)',(ROOT/'sql'/FILES[0]).read_text())
   receipt['baseline_identity_counts']={table:(int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.'+table).fetchval()) if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+table).fetchval() else 0) for table in identity_tables}
   receipt['prior_views']=[{'name':r[0],'definition':r[1]} for r in cur.execute("SELECT o.name,m.definition FROM sys.objects o JOIN sys.sql_modules m ON m.object_id=o.object_id WHERE o.name LIKE 'vw_v2_%'").fetchall()]
   persist_receipt(a.receipt,receipt)
   for entry in plan['migrations']:
    path=ROOT/'sql'/entry['filename']
-   if hashlib.sha256(path.read_bytes()).hexdigest()!=entry['sha256']:raise ValueError('SQL changed after approval validation')
+   sql=verified_sql_text(path,entry['sha256'])
    before=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.reviews').fetchval())
    def postflight():
     after=int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.reviews').fetchval())
     if after!=before or after!=receipt['baseline_review_count']:raise ValueError('unexpected canonical review change; stop and inspect receipt')
     if int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.review_taxonomy_terms').fetchval())!=receipt['baseline_taxonomy_count']:raise ValueError('unexpected taxonomy population change')
     if entry['filename'].startswith('011'):
-     for table in re.findall(r'CREATE TABLE dbo\.([A-Za-z_]+)',path.read_text()):
+     for table in re.findall(r'CREATE TABLE dbo\.([A-Za-z_][A-Za-z0-9_]*)',path.read_text()):
       if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+table).fetchval() is None:raise ValueError('missing identity foundation '+table)
     else:
-     for view in re.findall(r'CREATE OR ALTER VIEW dbo\.([A-Za-z_]+)',path.read_text()):
+     for view in re.findall(r'CREATE OR ALTER VIEW dbo\.([A-Za-z_][A-Za-z0-9_]*)',path.read_text()):
       if cur.execute("SELECT OBJECT_ID(?,N'V')",'dbo.'+view).fetchval() is None:raise ValueError('missing serving view '+view)
      from scripts.deploy_native_v2_candidates import validate_prerequisites
      validate_prerequisites(cur)
+     for view in ('vw_v2_review_explorer','vw_v2_review_performance'):
+      actual=cur.execute('SELECT COUNT_BIG(*),COUNT(DISTINCT review_id) FROM dbo.'+view).fetchone()
+      if tuple(actual)!=(before,before):raise ValueError('serving row grain differs from canonical baseline')
     for table,count in receipt['baseline_identity_counts'].items():
      if int(cur.execute('SELECT COUNT_BIG(*) FROM dbo.'+table).fetchval())!=count:raise ValueError('unexpected identity foundation population change')
     return {'review_count':after}
-   execute_recorded_step(cur,path.read_text(),entry,receipt,a.receipt,postflight)
+   execute_recorded_step(cur,sql,entry,receipt,a.receipt,postflight)
  receipt['status']='MIGRATIONS_APPLIED_NO_POPULATION';receipt['production_write_executed']=True;persist_receipt(a.receipt,receipt);print(json.dumps({'status':receipt['status'],'canonical_review_delta':0,'taxonomy_population_delta':0}))
 if __name__=='__main__':main()

@@ -17,13 +17,19 @@ class ProductionPackageTests(unittest.TestCase):
   from types import SimpleNamespace
   from scripts.deploy_v2_identity_serving_migrations import migration_packet,approved
   from scripts.deploy_native_v2_candidates import require_write_approval
-  settings=SimpleNamespace(allow_azure_sql_writes=True,azure_sql_server='target',azure_sql_database='database');m=migration_packet();common=dict(approved=False,approved_by=None,server='target',database='database');migration={**common,'action':m['action'],'migrations':m['migrations']}
+  settings=SimpleNamespace(allow_azure_sql_writes=True,azure_sql_server='target',azure_sql_database='database');m=migration_packet();common=dict(approved=False,approved_by=None,server='target',database='database');migration={**common,'action':m['action'],'migrations':m['migrations'],'expected_baseline':m['expected_baseline']}
   with self.assertRaises(ValueError):approved(settings,migration,m)
   approved(settings,{**migration,'approved':True,'approved_by':'test-only'},m)
-  plan={'batch_sha256':'a'*64,'migration_sha256':{'011.sql':'b'*64}};candidate={**common,'action':'stage_native_v2_candidates',**plan}
+  plan={'batch_sha256':'a'*64,'migration_sha256':{'011.sql':'b'*64},'expected_baseline':{'reviews':765}} ;candidate={**common,'action':'stage_native_v2_candidates',**plan}
   with self.assertRaises(ValueError):require_write_approval(settings,candidate,plan)
   require_write_approval(settings,{**candidate,'approved':True,'approved_by':'test-only'},plan)
   with self.assertRaises(ValueError):require_write_approval(settings,{**candidate,'approved':True,'approved_by':'test-only','database':'wrong'},plan)
+ def test_serving_view_names_preserve_numeric_identifiers(self):
+  import re
+  root=Path(__file__).resolve().parents[1]
+  expected={'vw_v2_review_explorer','vw_v2_review_performance','vw_v2_rating_distribution','vw_v2_review_trend','vw_v2_product_model_hierarchy','vw_v2_retailer_sku_hierarchy','vw_v2_generation_comparison','vw_v2_competitive_comparison'}
+  for name in ('scripts/build_v2_production_package.py','scripts/deploy_v2_identity_serving_migrations.py'):
+   source=(root/name).read_text();match=re.search(r"re.findall\(r'([^']*CREATE OR ALTER VIEW[^']*)'",source);self.assertIsNotNone(match);names=re.findall(match.group(1),(root/'sql/012_v2_rating_first_serving.sql').read_text());self.assertEqual(set(names),expected);self.assertEqual(len(names),8)
  def test_bundle_tamper_and_unsafe_filename_failclosed(self):
   with tempfile.TemporaryDirectory() as tmp:
    p=Path(tmp);f=p/'ReviewExplorer.csv'

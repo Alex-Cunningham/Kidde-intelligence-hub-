@@ -1,0 +1,33 @@
+{
+  "generated_at_utc": "2026-10-03T17:49:48.951992+00:00",
+  "baseline": "docs/MONDAY_INTERNAL_REVIEW_CANDIDATE_2026-10-03.md",
+  "artifact_sha256": {
+    "docs/V2_SAFE_SOURCE_EXPANSION_DELTA_2026-10-03.md": "f78f55f906a2e3b530bf12d104bf17a256c272f948d5c0d76a673d58ef1ec7c8",
+    "exports/network_acquisition_next_action_2026-10-03.json": "4acbf3c243ba3f1448fabc5581761181ea89b0e896916e0ec08a82646a274304",
+    "exports/bazaarvoice_network_route_probe_2026-10-03.json": "7818ac089bf7b7a466490055a9c4bd085c1780128b7ae7262d22f2a160bdc8a0",
+    "exports/network_existing_report_273812_2026-10-03.json": "65039cbcd1bedc08230b35593fb3082960505c8cee01d9e698e97b240b4bc66d",
+    "exports/v2_product_source_candidates_2026-10-03.json": "820cc767af763f7182769ed9a4ae0b3045439cf8830dffdbcea8ffd355782db6",
+    "docs/AMAZON_FIRST_ALERT_SOURCE_PLAN_2026-10-03.md": "5d5303e0013901356c2438e2e2e77aa2eca8bc5a3078a3a0b422852bcfdd2d98",
+    "exports/amazon_first_alert_source_plan_2026-10-03.json": "e7cff6e3536e04779680ec2e63c325b3fd8187fb6b46edaa310c57093acafb5c",
+    "exports/v2_production_package_2026-10-03_v4/package_files_sha256.json": "58b89003cc47b49b443aacd5de80f7f5bbe0ae54d75181fabca310736ad4de6e",
+    "exports/v2_production_package_adversarial_acceptance_v4_2026-10-03.json": "27f64a9dfd01bcb1242526e6161e22e39126a49020e6ce47d7463f759197dce7"
+  },
+  "root_verified": {
+    "unchanged_pinned_powerbi_files": 103,
+    "package_files_hashes": true,
+    "dependency_hashes": 10,
+    "exact_distinct_serving_views": 8
+  },
+  "tests": {
+    "full_suite_worker_passed": 557,
+    "live_sql_execution_verified": false
+  },
+  "new_canonical_review_ids": 0,
+  "all_mappings_unapproved": true,
+  "production_writes": 0,
+  "powerbi_publish": false,
+  "cloud_upload": false,
+  "email_sent": false,
+  "source_acquisition_limits": "No ready stable-identity full-population route found; recipient authorization and source identity evidence required.",
+  "independent_deployment_review": "evidence_qa final v4 PASS"
+}

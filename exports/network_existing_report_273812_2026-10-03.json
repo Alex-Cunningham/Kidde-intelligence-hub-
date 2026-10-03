@@ -1,0 +1,37 @@
+{
+  "report_id": "273812",
+  "acquisition": "Existing Download latest; no Generate or outbound email",
+  "source_sha256": "4871db301152127a87d9e403d38db061cf8cd9b317759e9419082f2e501470bb",
+  "raw_rows": 124,
+  "columns": [
+    "Network Destination (Destination Instance)",
+    "Product Name",
+    "Review First Moderated Date",
+    "Overall Rating",
+    "Review Title",
+    "Review Text",
+    "Reviewer Display Name",
+    "Response Submission Date",
+    "Response Text",
+    "# Days To Respond",
+    "Responder Portal User Name"
+  ],
+  "stable_review_id_present": false,
+  "unique_review_count": null,
+  "added_to_canonical_model": 0,
+  "added_to_existing_destination_model": 0,
+  "scope": "Workbook reports custom date range without exact boundaries; run date Sep28 2026",
+  "destination_counts": {
+    "homedepot": 90,
+    "homedepot-canada": 6,
+    "walmart": 28
+  },
+  "collection_timestamp_utc": "2026-10-03T17:39:56.138113+00:00",
+  "content_correspondence_to_909_by_candidate_multiplicity": {
+    "1": 119,
+    "0": 3,
+    "2": 2
+  },
+  "text_correspondence_used_to_merge": false,
+  "new_verified_stable_ids": 0
+}

@@ -1,0 +1,86 @@
+{
+  "azure_connection_executed": false,
+  "checks": {
+    "candidate_baseline_approval_tamper_rejected": true,
+    "candidate_contract_accepts_exact_shape_without_execution": true,
+    "candidate_false_template_rejected": true,
+    "dependency_hashes": true,
+    "eight_exact_distinct_serving_view_names": true,
+    "migration_baseline_approval_tamper_rejected": true,
+    "migration_contract_accepts_exact_shape_without_execution": true,
+    "migration_false_template_rejected": true,
+    "package_files_hashes": true
+  },
+  "files_sha256": {
+    "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md": "86a168b94a5f38aca9800c6b5ba13fb830dda9f7d5ac4ac69c86c40847e3c725",
+    "scripts/build_v2_production_package.py": "4a34a12879755ff12b2e9b73967b784c5718be02874d5edd236ac52e2e925594",
+    "scripts/deploy_native_v2_candidates.py": "91efb16a6d1a9a8762d5131c586a3df8214d6cf10069ab1bdaaad169c0a6dc1a",
+    "scripts/deploy_v2_identity_serving_migrations.py": "1993bad94f84b7e23fd1c2d870ab1ddc44008e73f75a4d1c8e72704c472c3e55",
+    "tests/test_v2_deployment_adversarial.py": "3c0e90e8d71156184fee1c4a49da7ca75abee299a2d0e7f4e1fd864ff6096136",
+    "tests/test_v2_production_package.py": "b54beff51d8ed5315302e2e0ce2aa9fb347695eee176d3fbaf357281cd9b0eec"
+  },
+  "findings_fixed": [
+    {
+      "id": "D1",
+      "issue": "Approved SQL and CSV hashes were followed by separate file reads",
+      "resolution": "Execute/parse the same captured validated bytes"
+    },
+    {
+      "id": "D2",
+      "issue": "Connected target not fully verified by both runners",
+      "resolution": "Read-only server/database check before DDL"
+    },
+    {
+      "id": "D3",
+      "issue": "Candidate payload could contain submitted/published values and duplicate source identities",
+      "resolution": "Fail closed before connection"
+    },
+    {
+      "id": "D4",
+      "issue": "Candidate commit did not check unchanged canonical/taxonomy count",
+      "resolution": "Compare before commit and rollback mismatch"
+    },
+    {
+      "id": "D5",
+      "issue": "Existing candidate targets could be reused without full schema validation",
+      "resolution": "First-release plan now requires both targets absent; separate reviewed reuse plan required"
+    },
+    {
+      "id": "D6",
+      "issue": "Approved package baseline was not enforced during execution",
+      "resolution": "Expected counts included in approval and compared live before DDL"
+    },
+    {
+      "id": "D7",
+      "issue": "012 runner postflight checked object/column existence but not row grain",
+      "resolution": "Compare explorer/performance row and distinct counts; preserve completed-SQL status on failure"
+    },
+    {
+      "id": "D8",
+      "issue": "SQL view identifier parsing truncated vw_v2 identifiers at digit2 in package and migration runner",
+      "resolution": "Full SQL identifier token retained; regression requires eight exact distinct serving views"
+    }
+  ],
+  "independent_reviewer": "evidence_qa final v4 PASS: eight exact distinct SQL view names and package/release hashes verified; root independently verified all package and ten dependency hashes",
+  "package_manifest_sha256": "58b89003cc47b49b443aacd5de80f7f5bbe0ae54d75181fabca310736ad4de6e",
+  "package_path": "exports/v2_production_package_2026-10-03_v4",
+  "powerbi_artifact_modified": false,
+  "production_write_executed": false,
+  "release_sha256": "c67339c7cbb51a9c233c1da2ca3078f29e605c4a093b2287dfc6abe3ee36fe39",
+  "remaining_gates": [
+    "Exact human approval for migrations and separately candidates",
+    "Fresh target schema/constraint/trigger/index review; count checks alone are not full schema equality",
+    "Disposable SQL Server/live execution not performed; transaction tests mocked",
+    "Canonical model/date/identity population remains ineligible",
+    "PowerBI runtime and cloud transfer approval remain separate"
+  ],
+  "review_type": "renewed_adversarial_execution_review",
+  "status": "HUMAN_REQUIRED",
+  "tests": {
+    "complete_suite_pass": 557,
+    "complete_suite_seconds": 4.548,
+    "exact_view_identifier_regression": 1,
+    "focused_pass": 21,
+    "new_adversarial_tests": 9
+  }
+}

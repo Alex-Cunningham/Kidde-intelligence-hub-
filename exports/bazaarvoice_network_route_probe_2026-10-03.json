@@ -1,0 +1,38 @@
+{
+  "observed_at_utc": "2026-10-03T17:42:44.718329+00:00",
+  "connections_all_date_displayed_reviews": 56847,
+  "connections_displayed_questions": 7625,
+  "connections_review_filter_total_content": 64472,
+  "connections_date_filter_2024_01_01_to_2026_10_03_displayed_entries": 15506,
+  "connections_date_basis": "UI Date Range; equivalence to submission/publish/first-moderated dates not proven",
+  "historical_oldest_relative_date": "19 years ago",
+  "exact_earliest_network_date": null,
+  "older_ui_card_observations_captured": 50,
+  "older_ui_cards_stable_review_ids_available": false,
+  "older_ui_cards_exact_dates_available": false,
+  "new_canonical_eligible_rows": 0,
+  "verified_network_destination_count_unchanged": 909,
+  "network_scope_includes": [
+    "smoke alarms",
+    "CO alarms",
+    "combination alarms",
+    "fire extinguishers",
+    "escape ladders",
+    "accessories"
+  ],
+  "existing_saved_reports_inventory_count": 59,
+  "old_report_download_findings": "All34 reports on pages2 and3 inspected;31show no last run;3completed scheduled reports are aggregate metrics/productcatalog. August269533actions Generate/Duplicate/Delete only; no download. Existing273812downloaded successfully.",
+  "ui_filter_limitation": "BestBuy and CanadianTire primary-date filter attempts produced empty UI without authoritative zero; do not infer zero population.",
+  "report_generation_executed": false,
+  "external_email_sent": false,
+  "source_file_sha256": {
+    "reports-page2.txt": "a48353e12a52f57d1938e19ef57e6895e9dcead0b364bcd19322658f420022b2",
+    "reports-page3.txt": "4608f1950ab767b007acf35b58b17cb11f12b6a30d6d39975f8d19fbb9b8b1f9",
+    "network-oldest-pilot.json": "2be9cc3758a2f3c4966db9b2d11632f5ead2e4e21096cb86a89f2e7aadbb5461",
+    "connections-home.txt": "e0a74e2e57c1a600a24cfbcf11129e2968dc07a473e664993a834f7f51d84e6f",
+    "primary-bestbuy.txt": "354c2105b2b015d42b8819abd391ef49bdcecad761b05c321ea53f17aeae3790",
+    "connections-oldest.txt": "49abae1c537ab6763fa7bda6966d2343b866b1e0098c6134f1cdb55423def592",
+    "connections-primary.txt": "96966b89fa009d8528114518737dc11d716a857339234582fda21a3d8f347eea"
+  },
+  "next_authorized_acquisition_route": "Generate bounded Network reviews & responses exports with stable Review ID, exact dates and Product ID after explicit recipient authorization; current completed report273812 lacks ReviewID and is retained separately."
+}

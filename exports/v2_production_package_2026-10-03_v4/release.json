@@ -1,0 +1,153 @@
+{
+  "artifacts_sha256": {
+    "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md": "86a168b94a5f38aca9800c6b5ba13fb830dda9f7d5ac4ac69c86c40847e3c725",
+    "scripts/build_v2_production_package.py": "4a34a12879755ff12b2e9b73967b784c5718be02874d5edd236ac52e2e925594",
+    "scripts/deploy_native_v2_candidates.py": "91efb16a6d1a9a8762d5131c586a3df8214d6cf10069ab1bdaaad169c0a6dc1a",
+    "scripts/deploy_v2_identity_serving_migrations.py": "1993bad94f84b7e23fd1c2d870ab1ddc44008e73f75a4d1c8e72704c472c3e55",
+    "sql/011_v2_product_identity_foundation.sql": "149abcb4add0d2ae441e9672227f0a208f76f0116f682048ac24b98e2107a3f5",
+    "sql/012_v2_rating_first_serving.sql": "c02302d60a0bac842008e753a65d7c734c429a3ce25566fb180fd863c0aa58ae",
+    "sql/native_v2_candidate_staging.sql": "2e7839aa24d7437a770d7e3c127907a610439521dfaa184224fc953cc46ab5c5",
+    "sql/native_v2_candidate_withdrawal.sql": "1bd05e2144a96855fb749022d5fb8470e62623df016a2bf61dc76abc6c8ac713",
+    "sql/native_v2_deployment_postflight.sql": "4b34f2e7c2dd293c607a03e3fbfa04c7bedba7b38269cebee89b20c22c829560",
+    "sql/native_v2_deployment_preflight.sql": "1e9529cc8c714cd36ff97d04ba68bde2cbeed99ff71b7c92a501fab9285b0f38"
+  },
+  "blocked_population_steps": {
+    "approved_product_identity_population": "0 eligible; source catalog matches are descriptive evidence, not approval",
+    "archive_population": "4470 archive retained separately; no archive rows in this release",
+    "canonical_historical_review_population": "0 eligible under current release; native submitted dates/model governance unresolved, network original identity unresolved",
+    "network_destination_population": "909 retained locally; no Azure destination adapter or approval in this package"
+  },
+  "candidate_plan": {
+    "batch_sha256": "e2683891f7f72dbd858a2b79ece226174bd0fde789ec20e715a832bfaccf6d41",
+    "canonical_reviews_inserted": 0,
+    "expected_baseline": {
+      "reviews": 765,
+      "tables": 68,
+      "taxonomy_terms": 21,
+      "views": 32
+    },
+    "expected_candidate_rows": 4450,
+    "expected_rating_sum": 12100,
+    "migration_sha256": {
+      "011_v2_product_identity_foundation.sql": "149abcb4add0d2ae441e9672227f0a208f76f0116f682048ac24b98e2107a3f5",
+      "012_v2_rating_first_serving.sql": "c02302d60a0bac842008e753a65d7c734c429a3ce25566fb180fd863c0aa58ae",
+      "native_v2_candidate_staging.sql": "2e7839aa24d7437a770d7e3c127907a610439521dfaa184224fc953cc46ab5c5"
+    },
+    "production_write_executed": false,
+    "status": "HUMAN_REQUIRED"
+  },
+  "counts": {
+    "approved_model_or_generation_rows": 0,
+    "archive_candidate_rows_in_release": 0,
+    "global_unique_canonical_review_count": null,
+    "network_canonical_only_eligible_rows": 0,
+    "network_canonical_only_unique_count": null,
+    "network_destination_observations_local": 909,
+    "network_destination_rows_authorized_for_azure": 0,
+    "new_approved_canonical_review_rows": 0,
+    "primary_native_source_candidates": 4450,
+    "primary_rating_sum": 12100,
+    "primary_source_products": 182
+  },
+  "expected_create_reuse": {
+    "migration011": {
+      "create_explicit_indexes": 12,
+      "create_tables": 12,
+      "identity_rows_inserted": 0,
+      "reuse_tables": 0,
+      "tables_after": 68
+    },
+    "migration012": {
+      "create_views": 8,
+      "existing_canonical_reviews_served_expected": 765,
+      "materialized_rows_inserted": 0,
+      "rated_reviews_served": null,
+      "replace_existing_views": 0,
+      "serving_count_status": "conditional_acceptance_target_not_live_verified",
+      "views_after": 32
+    },
+    "native_candidate_step": {
+      "batch_rows_inserted": 1,
+      "create_tables": 2,
+      "reuse_tables": 0,
+      "review_candidates_inserted": 4450,
+      "review_candidates_reused": 0,
+      "tables_after": 70,
+      "views_after": 32
+    },
+    "production_canonical_reviews_after": 765,
+    "production_canonical_reviews_before": 765,
+    "taxonomy_terms_before_and_after": 21
+  },
+  "identity_tables": [
+    "product_models",
+    "product_model_sku_memberships",
+    "retailer_skus",
+    "retailer_sku_model_mappings",
+    "product_generations",
+    "product_generation_memberships",
+    "product_model_relationships",
+    "comparable_product_groups",
+    "comparable_group_models",
+    "review_origins",
+    "review_origin_observations",
+    "review_retailer_attributions"
+  ],
+  "migration_plan": {
+    "action": "deploy_v2_migrations_011_012",
+    "canonical_review_delta": 0,
+    "expected_baseline": {
+      "reviews": 765,
+      "tables": 56,
+      "taxonomy_terms": 21,
+      "views": 24
+    },
+    "identity_population_delta": 0,
+    "migrations": [
+      {
+        "filename": "011_v2_product_identity_foundation.sql",
+        "sha256": "149abcb4add0d2ae441e9672227f0a208f76f0116f682048ac24b98e2107a3f5"
+      },
+      {
+        "filename": "012_v2_rating_first_serving.sql",
+        "sha256": "c02302d60a0bac842008e753a65d7c734c429a3ce25566fb180fd863c0aa58ae"
+      }
+    ],
+    "order": [
+      "011_v2_product_identity_foundation.sql",
+      "012_v2_rating_first_serving.sql"
+    ],
+    "production_write_executed": false,
+    "status": "HUMAN_REQUIRED",
+    "taxonomy_population_delta": 0
+  },
+  "package_builder_connects_to_azure": false,
+  "preflight": {
+    "must_recheck_at_execution": true,
+    "observed_utc": "2026-10-03T15:10:53.278753+00:00",
+    "path": "exports/azure_read_only_retry_2026-10-03.json",
+    "sha256": "f9ad848d70e476aad578b56b0b2cee07fe4e1f19bbb5a21378e23f088e6a52dd"
+  },
+  "production_write_executed": false,
+  "release_boundary": "Migrations and isolated candidates require separate exact-hash approvals. The package does not promote candidates or repoint Power BI.",
+  "schema_version": 1,
+  "serving_views": [
+    "vw_v2_review_explorer",
+    "vw_v2_review_performance",
+    "vw_v2_rating_distribution",
+    "vw_v2_review_trend",
+    "vw_v2_product_model_hierarchy",
+    "vw_v2_retailer_sku_hierarchy",
+    "vw_v2_generation_comparison",
+    "vw_v2_competitive_comparison"
+  ],
+  "source_bundles": {
+    "native_manifest_sha256": "e2683891f7f72dbd858a2b79ece226174bd0fde789ec20e715a832bfaccf6d41",
+    "network_manifest_sha256": "ea30103eb2b69204c2ffcee5837044e54fdc5ee7c30552de1538cbf257c5821e"
+  },
+  "status": "HUMAN_REQUIRED",
+  "target": {
+    "database": "Kidde-Intelligence",
+    "server": "kidde-intelligence-sql.database.windows.net"
+  }
+}

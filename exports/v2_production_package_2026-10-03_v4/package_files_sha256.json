@@ -1,0 +1,7 @@
+{
+  "candidate_approval_TEMPLATE.json": "962fe40aeeac16dd676ee70eba9fee6c2990086de5dd3bcf6d4a7ef1366bcd28",
+  "migration_approval_TEMPLATE.json": "347b486d63ea34b7f606fc5cf65cb21546c68f60f27bc6643c38e7870d687dab",
+  "postflight_candidates_SELECT_ONLY.sql": "ef292b76e26b3ddf5ba640ae3059ece3d5b31c397b11880fb7adc802b554535f",
+  "postflight_migrations_SELECT_ONLY.sql": "f1ae07e01c16a276ba2ab2846ccb939f04e3263695e52bf91945ee8aa932ff5b",
+  "release.json": "c67339c7cbb51a9c233c1da2ca3078f29e605c4a093b2287dfc6abe3ee36fe39"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-10-03",
+  "source_kind": "read_only_public_source_and_local_manifest_assessment",
+  "amazon": {
+    "trusted_august_2026_benchmark": 482,
+    "verified_amazon_review_rows": 0,
+    "verified_source_scoped_asins": 1,
+    "verified_asin": "B0G1CNQG7F",
+    "source_scoped_model_code": "COPDLG",
+    "eligible_asin_roster_proven": false,
+    "row_export_owner_proven": false,
+    "review_id_date_text_export_proven": false,
+    "historical_january_2024_coverage_proven": false,
+    "analytical_use_rights_proven": false,
+    "official_routes_checked": {
+      "customer_feedback_api": "review_topic_and_trend_insights; no verified row-level review facts",
+      "vendor_analytics_data_kiosk_customerReviews": "ASIN_and_browse_node_topic_metrics_with_selected_snippets; no review_ID_rating_full_body_or_posting_date_field_in_metric_group",
+      "vendor_analytics_data_kiosk_query_lookback": "startDate_no_more_than_two_years_ago"
+    },
+    "decision": "ROW_LEVEL_BACKFILL_NOT_READY"
+  },
+  "first_alert": {
+    "offline_candidate_pair_count": 5,
+    "approved_v2_comparable_pair_count": 0,
+    "pairs": [
+      {"first_alert_model": "SMCO100", "kidde_model": "30CUDR", "class": "smoke_co_combo", "power": "replaceable_2_AA", "status": "CANDIDATE_SENSOR_PARITY_UNKNOWN"},
+      {"first_alert_model": "SMCO100V-AC", "kidde_model": "30CUAR-V", "class": "smoke_co_combo", "power": "hardwire_replaceable_AA_backup", "status": "CANDIDATE_MANUFACTURER_SIMILAR_MODEL_LEAD"},
+      {"first_alert_model": "SMCO110V-AC", "kidde_model": "30CUA10-V", "class": "smoke_co_combo", "power": "hardwire_10_year_backup", "status": "CANDIDATE_SENSOR_PARITY_UNKNOWN"},
+      {"first_alert_model": "SC2-B10", "kidde_model": "30CUD10", "class": "smoke_co_combo", "power": "sealed_10_year_battery", "status": "CANDIDATE_GENERATION_EFFECTIVE_DATE_UNKNOWN"},
+      {"first_alert_model": "CO710", "kidde_model": "COBD10", "class": "carbon_monoxide_alarm", "power": "sealed_10_year_battery", "status": "CANDIDATE_SENSOR_PARITY_UNKNOWN"}
+    ],
+    "excluded_smoke_only_pair": {"first_alert_model": "SMI100", "kidde_model": "20SDR", "reason": "9V_ionization_vs_AA_and_unverified_Kidde_sensor"},
+    "approved_review_acquisition_targets_from_this_assessment": 0
+  },
+  "official_evidence_urls": [
+    "https://www.amazon.com/dp/B0G1CNQG7F",
+    "https://github.com/amzn/selling-partner-api-models/blob/main/schemas/data-kiosk/analytics_vendorAnalytics_2024_09_30.graphql",
+    "https://developer-docs.amazon.com/sp-api/docs/customer-feedback-api",
+    "https://www.firstalert.com/products/interconnect-hardwire-2-in-1-smoke-co-alarm-with-battery-backup-voice-alerts?variant=51390590583058",
+    "https://www.firstalert.com/products/battery-operated-2-in-1-smoke-carbon-monoxide-alarm?variant=51388206612754",
+    "https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts",
+    "https://www.firstalert.com/products/10-year-battery-combination-smoke-carbon-monoxide-alarm",
+    "https://www.firstalert.com/products/carbon-monoxide-alarm-with-10-year-battery-and-digital-temperature-display?variant=51390589534482"
+  ],
+  "local_input_sha256": {
+    "data/reference/amazon_asin_candidates_2026-10-03.json": "b40800645f717daef6ddfc18e78468c4afd6a9f062ee64ab7ea62a7232f3fb55",
+    "data/manifests/v2/first_alert_known_baseline_catalog_manifest.json": "6d5eca160dadd7186dedb2575bf92a22254750a95aff55c629c59297c1b1a2fb",
+    "data/manifests/v2/kidde_core_catalog_manifest.json": "3192c8a051855a0e068dd60b51f4cb4f8051d73c497be0e68ecd419a85f6dd3c",
+    "docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md": "109ca2e157094abe936adfde4d3c196852910e0ef7d99d19607d9aa6bbd95481"
+  },
+  "external_messages_sent": 0,
+  "provider_purchase_or_payment": false,
+  "production_write_executed": false,
+  "report_files_modified": false
+}
