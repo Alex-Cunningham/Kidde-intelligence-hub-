@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T05:30:01.721304+00:00",
+  "updated_at": "2026-10-03T05:34:55.712968+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -225,6 +225,19 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1",
       "claimed_at": "2026-10-03T05:30:01.721304+00:00"
+    },
+    {
+      "id": "CODEX-BV-013",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Validate and seal visible native UI review captures",
+      "instructions": "Validate a direct UI pilot against visible submission-date filter, review IDs, complete text, rating, date labels and retained native CSV overlaps. Build source-specific offline staging only if provenance and identity/date requirements hold; preserve missing product IDs as unresolved, no catalog-name approval. Keep UI corpus separate from native CSV corpus and quantify overlap before any merge. No browser control, production, exports by email, or raw Git commits.",
+      "done_when": "Pilot readiness and executable sealed UI staging are tested; all acquired pages have stable range/identity checks, manifests, source-date lineage, explicit incomplete/mapping states and safe aggregate output.",
+      "depends_on": [
+        "WORK-SOURCE-012"
+      ],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T05:34:55.712968+00:00"
     }
   ]
 }
