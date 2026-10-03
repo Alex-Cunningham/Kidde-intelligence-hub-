@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T03:35:09.373693Z",
+  "updated_at": "2026-10-03T03:38:22.345359Z",
   "rules": {
     "statuses": [
       "ready",
@@ -89,6 +89,20 @@
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md",
         "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md"
+      ]
+    },
+    {
+      "id": "WORK-BV-004",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Prepare unsent one page Bazaarvoice integration discussion brief",
+      "depends_on": [],
+      "instructions": "Prepare the user requested one page discussion brief offline. Do not send.",
+      "done_when": "One page document rendered and visually verified, with integration entitlement, history, incremental updates, coverage, identity, dates, identifiers, syndication, metadata, cost and recommendation questions.",
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T03:38:22.345359Z",
+      "evidence": [
+        "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
       ]
     }
   ]
