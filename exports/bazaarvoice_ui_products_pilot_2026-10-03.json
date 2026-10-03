@@ -1,0 +1,2039 @@
+{
+  "aggregate_checks": {
+    "all_captured_raw_product_drillthroughs_verified": true,
+    "monthly_partition_total": true,
+    "no_approved_model_join": true,
+    "no_submitted_date_inference": true,
+    "one_row_per_base_review": true,
+    "rating_bucket_total": true,
+    "status_partition_total": true
+  },
+  "build": {
+    "all_declared_ui_product_dialogs_captured": false,
+    "approved_v2_mappings": 0,
+    "base_review_count": 4450,
+    "base_ui_manifest_sha256": "f224cc28e9ce1f30cd5c49f4cb6f9786671e19420b706e90582b19c887fc1334",
+    "base_ui_run_id": "full_2026-10-03",
+    "binding_status_counts": {
+      "MISSING_PRODUCT_CAPTURE": 4425,
+      "VISIBLE_SOURCE_PRODUCT_ID": 25
+    },
+    "capture_observed_at_utc_max": "2026-10-03T06:04:56.447Z",
+    "capture_observed_at_utc_min": "2026-10-03T06:04:56.447Z",
+    "catalog_binding_counts": {
+      "EXACT_SOURCE_CATALOG_ID": 25,
+      "NO_SOURCE_PRODUCT_ID": 4425
+    },
+    "client_or_historical_completeness_proven": false,
+    "corpora_merged": false,
+    "distinct_visible_product_ids": 15,
+    "expected_product_pages": 178,
+    "moderation_scope": "ALL_RECORDED_STATUSES_NOT_PUBLISHED_POPULATION",
+    "product_capture_observations": 25,
+    "product_capture_pages": 1,
+    "production_write_executed": false,
+    "quarantine_reason_counts": {
+      "product_dialog_not_captured": 4425
+    },
+    "source_moderation_counts": {
+      "Approved": 4270,
+      "Pending": 1,
+      "Rejected": 179
+    },
+    "submitted_date_quarantine_count": 4450
+  },
+  "limits": [
+    "All recorded moderation statuses by default; not a published review population",
+    "UI Posted date is not proven equivalent to submitted or published date",
+    "Source product/brand/category labels are not approved V2 taxonomy",
+    "Product dimension summaries cover captured eligible dialogs only",
+    "No CSV corpus merge; no client completeness claim"
+  ],
+  "manifest_sha256": "7cf3f08ca0685cbbe7f99a536dbebd6fc15ff45909b4acd29b15dc2de5048d42",
+  "monthly_displayed_posted_date": [
+    {
+      "average_rating": "5",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-02-01",
+      "five_star_percentage": "100",
+      "four_five_star_percentage": "100",
+      "observed_review_volume": 1,
+      "one_star_percentage": "0",
+      "one_two_star_percentage": "0",
+      "source_moderation_counts": {
+        "Approved": 1
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "star_percentages": {
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "5": "100"
+      },
+      "start": "2024-01-01"
+    },
+    {
+      "average_rating": "4.826086956521739130434782609",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-03-01",
+      "five_star_percentage": "88.40579710144927536231884058",
+      "four_five_star_percentage": "97.10144927536231884057971014",
+      "observed_review_volume": 69,
+      "one_star_percentage": "1.449275362318840579710144928",
+      "one_two_star_percentage": "1.449275362318840579710144928",
+      "source_moderation_counts": {
+        "Approved": 69
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 6,
+        "5": 61
+      },
+      "star_percentages": {
+        "1": "1.449275362318840579710144928",
+        "2": "0",
+        "3": "1.449275362318840579710144928",
+        "4": "8.695652173913043478260869565",
+        "5": "88.40579710144927536231884058"
+      },
+      "start": "2024-02-01"
+    },
+    {
+      "average_rating": "4.271739130434782608695652174",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-04-01",
+      "five_star_percentage": "74.45652173913043478260869565",
+      "four_five_star_percentage": "82.33695652173913043478260870",
+      "observed_review_volume": 368,
+      "one_star_percentage": "13.85869565217391304347826087",
+      "one_two_star_percentage": "15.76086956521739130434782609",
+      "source_moderation_counts": {
+        "Approved": 361,
+        "Rejected": 7
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 51,
+        "2": 7,
+        "3": 7,
+        "4": 29,
+        "5": 274
+      },
+      "star_percentages": {
+        "1": "13.85869565217391304347826087",
+        "2": "1.902173913043478260869565217",
+        "3": "1.902173913043478260869565217",
+        "4": "7.880434782608695652173913043",
+        "5": "74.45652173913043478260869565"
+      },
+      "start": "2024-03-01"
+    },
+    {
+      "average_rating": "4.122340425531914893617021277",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-05-01",
+      "five_star_percentage": "68.61702127659574468085106383",
+      "four_five_star_percentage": "78.98936170212765957446808511",
+      "observed_review_volume": 376,
+      "one_star_percentage": "16.75531914893617021276595745",
+      "one_two_star_percentage": "18.61702127659574468085106383",
+      "source_moderation_counts": {
+        "Approved": 370,
+        "Rejected": 6
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 63,
+        "2": 7,
+        "3": 9,
+        "4": 39,
+        "5": 258
+      },
+      "star_percentages": {
+        "1": "16.75531914893617021276595745",
+        "2": "1.861702127659574468085106383",
+        "3": "2.393617021276595744680851064",
+        "4": "10.37234042553191489361702128",
+        "5": "68.61702127659574468085106383"
+      },
+      "start": "2024-04-01"
+    },
+    {
+      "average_rating": "1.871559633027522935779816514",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-06-01",
+      "five_star_percentage": "15.59633027522935779816513761",
+      "four_five_star_percentage": "19.26605504587155963302752294",
+      "observed_review_volume": 109,
+      "one_star_percentage": "70.64220183486238532110091743",
+      "one_two_star_percentage": "77.06422018348623853211009174",
+      "source_moderation_counts": {
+        "Approved": 99,
+        "Rejected": 10
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 77,
+        "2": 7,
+        "3": 4,
+        "4": 4,
+        "5": 17
+      },
+      "star_percentages": {
+        "1": "70.64220183486238532110091743",
+        "2": "6.422018348623853211009174312",
+        "3": "3.669724770642201834862385321",
+        "4": "3.669724770642201834862385321",
+        "5": "15.59633027522935779816513761"
+      },
+      "start": "2024-05-01"
+    },
+    {
+      "average_rating": "1.385416666666666666666666667",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-07-01",
+      "five_star_percentage": "6.25",
+      "four_five_star_percentage": "8.333333333333333333333333333",
+      "observed_review_volume": 96,
+      "one_star_percentage": "86.45833333333333333333333333",
+      "one_two_star_percentage": "89.58333333333333333333333333",
+      "source_moderation_counts": {
+        "Approved": 92,
+        "Rejected": 4
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 83,
+        "2": 3,
+        "3": 2,
+        "4": 2,
+        "5": 6
+      },
+      "star_percentages": {
+        "1": "86.45833333333333333333333333",
+        "2": "3.125",
+        "3": "2.083333333333333333333333333",
+        "4": "2.083333333333333333333333333",
+        "5": "6.25"
+      },
+      "start": "2024-06-01"
+    },
+    {
+      "average_rating": "1.304878048780487804878048780",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-08-01",
+      "five_star_percentage": "5.487804878048780487804878049",
+      "four_five_star_percentage": "7.317073170731707317073170732",
+      "observed_review_volume": 164,
+      "one_star_percentage": "89.63414634146341463414634146",
+      "one_two_star_percentage": "92.68292682926829268292682927",
+      "source_moderation_counts": {
+        "Approved": 158,
+        "Rejected": 6
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 147,
+        "2": 5,
+        "3": 0,
+        "4": 3,
+        "5": 9
+      },
+      "star_percentages": {
+        "1": "89.63414634146341463414634146",
+        "2": "3.048780487804878048780487805",
+        "3": "0",
+        "4": "1.829268292682926829268292683",
+        "5": "5.487804878048780487804878049"
+      },
+      "start": "2024-07-01"
+    },
+    {
+      "average_rating": "1.156976744186046511627906977",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-09-01",
+      "five_star_percentage": "1.162790697674418604651162791",
+      "four_five_star_percentage": "2.325581395348837209302325581",
+      "observed_review_volume": 172,
+      "one_star_percentage": "90.69767441860465116279069767",
+      "one_two_star_percentage": "97.09302325581395348837209302",
+      "source_moderation_counts": {
+        "Approved": 167,
+        "Rejected": 5
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 156,
+        "2": 11,
+        "3": 1,
+        "4": 2,
+        "5": 2
+      },
+      "star_percentages": {
+        "1": "90.69767441860465116279069767",
+        "2": "6.395348837209302325581395349",
+        "3": "0.5813953488372093023255813953",
+        "4": "1.162790697674418604651162791",
+        "5": "1.162790697674418604651162791"
+      },
+      "start": "2024-08-01"
+    },
+    {
+      "average_rating": "1.547945205479452054794520548",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-10-01",
+      "five_star_percentage": "10.04566210045662100456621005",
+      "four_five_star_percentage": "11.41552511415525114155251142",
+      "observed_review_volume": 219,
+      "one_star_percentage": "81.27853881278538812785388128",
+      "one_two_star_percentage": "85.38812785388127853881278539",
+      "source_moderation_counts": {
+        "Approved": 209,
+        "Rejected": 10
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 178,
+        "2": 9,
+        "3": 7,
+        "4": 3,
+        "5": 22
+      },
+      "star_percentages": {
+        "1": "81.27853881278538812785388128",
+        "2": "4.109589041095890410958904110",
+        "3": "3.196347031963470319634703196",
+        "4": "1.369863013698630136986301370",
+        "5": "10.04566210045662100456621005"
+      },
+      "start": "2024-09-01"
+    },
+    {
+      "average_rating": "2.206185567010309278350515464",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-11-01",
+      "five_star_percentage": "23.19587628865979381443298969",
+      "four_five_star_percentage": "28.86597938144329896907216495",
+      "observed_review_volume": 194,
+      "one_star_percentage": "64.43298969072164948453608247",
+      "one_two_star_percentage": "67.01030927835051546391752577",
+      "source_moderation_counts": {
+        "Approved": 185,
+        "Rejected": 9
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 125,
+        "2": 5,
+        "3": 8,
+        "4": 11,
+        "5": 45
+      },
+      "star_percentages": {
+        "1": "64.43298969072164948453608247",
+        "2": "2.577319587628865979381443299",
+        "3": "4.123711340206185567010309278",
+        "4": "5.670103092783505154639175258",
+        "5": "23.19587628865979381443298969"
+      },
+      "start": "2024-10-01"
+    },
+    {
+      "average_rating": "1.571428571428571428571428571",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2024-12-01",
+      "five_star_percentage": "11.18012422360248447204968944",
+      "four_five_star_percentage": "11.80124223602484472049689441",
+      "observed_review_volume": 161,
+      "one_star_percentage": "80.12422360248447204968944099",
+      "one_two_star_percentage": "85.71428571428571428571428571",
+      "source_moderation_counts": {
+        "Approved": 156,
+        "Rejected": 5
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 129,
+        "2": 9,
+        "3": 4,
+        "4": 1,
+        "5": 18
+      },
+      "star_percentages": {
+        "1": "80.12422360248447204968944099",
+        "2": "5.590062111801242236024844720",
+        "3": "2.484472049689440993788819876",
+        "4": "0.6211180124223602484472049689",
+        "5": "11.18012422360248447204968944"
+      },
+      "start": "2024-11-01"
+    },
+    {
+      "average_rating": "1.482456140350877192982456140",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-01-01",
+      "five_star_percentage": "10.52631578947368421052631579",
+      "four_five_star_percentage": "11.40350877192982456140350877",
+      "observed_review_volume": 114,
+      "one_star_percentage": "85.08771929824561403508771930",
+      "one_two_star_percentage": "88.59649122807017543859649123",
+      "source_moderation_counts": {
+        "Approved": 106,
+        "Rejected": 8
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 97,
+        "2": 4,
+        "3": 0,
+        "4": 1,
+        "5": 12
+      },
+      "star_percentages": {
+        "1": "85.08771929824561403508771930",
+        "2": "3.508771929824561403508771930",
+        "3": "0",
+        "4": "0.8771929824561403508771929825",
+        "5": "10.52631578947368421052631579"
+      },
+      "start": "2024-12-01"
+    },
+    {
+      "average_rating": "1.696",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-02-01",
+      "five_star_percentage": "13.6",
+      "four_five_star_percentage": "15.2",
+      "observed_review_volume": 125,
+      "one_star_percentage": "75.2",
+      "one_two_star_percentage": "84",
+      "source_moderation_counts": {
+        "Approved": 117,
+        "Rejected": 8
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 94,
+        "2": 11,
+        "3": 1,
+        "4": 2,
+        "5": 17
+      },
+      "star_percentages": {
+        "1": "75.2",
+        "2": "8.8",
+        "3": "0.8",
+        "4": "1.6",
+        "5": "13.6"
+      },
+      "start": "2025-01-01"
+    },
+    {
+      "average_rating": "1.629921259842519685039370079",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-03-01",
+      "five_star_percentage": "11.02362204724409448818897638",
+      "four_five_star_percentage": "14.17322834645669291338582677",
+      "observed_review_volume": 127,
+      "one_star_percentage": "78.74015748031496062992125984",
+      "one_two_star_percentage": "83.46456692913385826771653543",
+      "source_moderation_counts": {
+        "Approved": 111,
+        "Rejected": 16
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 100,
+        "2": 6,
+        "3": 3,
+        "4": 4,
+        "5": 14
+      },
+      "star_percentages": {
+        "1": "78.74015748031496062992125984",
+        "2": "4.724409448818897637795275591",
+        "3": "2.362204724409448818897637795",
+        "4": "3.149606299212598425196850394",
+        "5": "11.02362204724409448818897638"
+      },
+      "start": "2025-02-01"
+    },
+    {
+      "average_rating": "1.577777777777777777777777778",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-04-01",
+      "five_star_percentage": "8.148148148148148148148148148",
+      "four_five_star_percentage": "11.11111111111111111111111111",
+      "observed_review_volume": 135,
+      "one_star_percentage": "77.03703703703703703703703704",
+      "one_two_star_percentage": "84.44444444444444444444444444",
+      "source_moderation_counts": {
+        "Approved": 130,
+        "Rejected": 5
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 104,
+        "2": 10,
+        "3": 6,
+        "4": 4,
+        "5": 11
+      },
+      "star_percentages": {
+        "1": "77.03703703703703703703703704",
+        "2": "7.407407407407407407407407407",
+        "3": "4.444444444444444444444444444",
+        "4": "2.962962962962962962962962963",
+        "5": "8.148148148148148148148148148"
+      },
+      "start": "2025-03-01"
+    },
+    {
+      "average_rating": "3.362694300518134715025906736",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-05-01",
+      "five_star_percentage": "52.33160621761658031088082902",
+      "four_five_star_percentage": "60.10362694300518134715025907",
+      "observed_review_volume": 193,
+      "one_star_percentage": "37.82383419689119170984455959",
+      "one_two_star_percentage": "38.34196891191709844559585492",
+      "source_moderation_counts": {
+        "Approved": 186,
+        "Rejected": 7
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 73,
+        "2": 1,
+        "3": 3,
+        "4": 15,
+        "5": 101
+      },
+      "star_percentages": {
+        "1": "37.82383419689119170984455959",
+        "2": "0.5181347150259067357512953368",
+        "3": "1.554404145077720207253886010",
+        "4": "7.772020725388601036269430052",
+        "5": "52.33160621761658031088082902"
+      },
+      "start": "2025-04-01"
+    },
+    {
+      "average_rating": "2.424836601307189542483660131",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-06-01",
+      "five_star_percentage": "29.41176470588235294117647059",
+      "four_five_star_percentage": "33.98692810457516339869281046",
+      "observed_review_volume": 153,
+      "one_star_percentage": "58.82352941176470588235294118",
+      "one_two_star_percentage": "62.09150326797385620915032680",
+      "source_moderation_counts": {
+        "Approved": 146,
+        "Rejected": 7
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 90,
+        "2": 5,
+        "3": 6,
+        "4": 7,
+        "5": 45
+      },
+      "star_percentages": {
+        "1": "58.82352941176470588235294118",
+        "2": "3.267973856209150326797385621",
+        "3": "3.921568627450980392156862745",
+        "4": "4.575163398692810457516339869",
+        "5": "29.41176470588235294117647059"
+      },
+      "start": "2025-05-01"
+    },
+    {
+      "average_rating": "1.83125",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-07-01",
+      "five_star_percentage": "14.375",
+      "four_five_star_percentage": "18.125",
+      "observed_review_volume": 160,
+      "one_star_percentage": "70.625",
+      "one_two_star_percentage": "78.75",
+      "source_moderation_counts": {
+        "Approved": 152,
+        "Rejected": 8
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 113,
+        "2": 13,
+        "3": 5,
+        "4": 6,
+        "5": 23
+      },
+      "star_percentages": {
+        "1": "70.625",
+        "2": "8.125",
+        "3": "3.125",
+        "4": "3.75",
+        "5": "14.375"
+      },
+      "start": "2025-06-01"
+    },
+    {
+      "average_rating": "1.4375",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-08-01",
+      "five_star_percentage": "6.25",
+      "four_five_star_percentage": "7.386363636363636363636363636",
+      "observed_review_volume": 176,
+      "one_star_percentage": "82.95454545454545454545454545",
+      "one_two_star_percentage": "86.93181818181818181818181818",
+      "source_moderation_counts": {
+        "Approved": 165,
+        "Rejected": 11
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 146,
+        "2": 7,
+        "3": 10,
+        "4": 2,
+        "5": 11
+      },
+      "star_percentages": {
+        "1": "82.95454545454545454545454545",
+        "2": "3.977272727272727272727272727",
+        "3": "5.681818181818181818181818182",
+        "4": "1.136363636363636363636363636",
+        "5": "6.25"
+      },
+      "start": "2025-07-01"
+    },
+    {
+      "average_rating": "1.449367088607594936708860759",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-09-01",
+      "five_star_percentage": "7.594936708860759493670886076",
+      "four_five_star_percentage": "10.75949367088607594936708861",
+      "observed_review_volume": 158,
+      "one_star_percentage": "84.81012658227848101265822785",
+      "one_two_star_percentage": "88.60759493670886075949367089",
+      "source_moderation_counts": {
+        "Approved": 154,
+        "Rejected": 4
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 134,
+        "2": 6,
+        "3": 1,
+        "4": 5,
+        "5": 12
+      },
+      "star_percentages": {
+        "1": "84.81012658227848101265822785",
+        "2": "3.797468354430379746835443038",
+        "3": "0.6329113924050632911392405063",
+        "4": "3.164556962025316455696202532",
+        "5": "7.594936708860759493670886076"
+      },
+      "start": "2025-08-01"
+    },
+    {
+      "average_rating": "2.189024390243902439024390244",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-10-01",
+      "five_star_percentage": "25",
+      "four_five_star_percentage": "28.65853658536585365853658537",
+      "observed_review_volume": 164,
+      "one_star_percentage": "64.63414634146341463414634146",
+      "one_two_star_percentage": "70.12195121951219512195121951",
+      "source_moderation_counts": {
+        "Approved": 155,
+        "Rejected": 9
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 106,
+        "2": 9,
+        "3": 2,
+        "4": 6,
+        "5": 41
+      },
+      "star_percentages": {
+        "1": "64.63414634146341463414634146",
+        "2": "5.487804878048780487804878049",
+        "3": "1.219512195121951219512195122",
+        "4": "3.658536585365853658536585366",
+        "5": "25"
+      },
+      "start": "2025-09-01"
+    },
+    {
+      "average_rating": "2.229050279329608938547486034",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-11-01",
+      "five_star_percentage": "27.37430167597765363128491620",
+      "four_five_star_percentage": "29.60893854748603351955307263",
+      "observed_review_volume": 179,
+      "one_star_percentage": "65.36312849162011173184357542",
+      "one_two_star_percentage": "68.71508379888268156424581006",
+      "source_moderation_counts": {
+        "Approved": 169,
+        "Rejected": 10
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 117,
+        "2": 6,
+        "3": 3,
+        "4": 4,
+        "5": 49
+      },
+      "star_percentages": {
+        "1": "65.36312849162011173184357542",
+        "2": "3.351955307262569832402234637",
+        "3": "1.675977653631284916201117318",
+        "4": "2.234636871508379888268156425",
+        "5": "27.37430167597765363128491620"
+      },
+      "start": "2025-10-01"
+    },
+    {
+      "average_rating": "1.809523809523809523809523810",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2025-12-01",
+      "five_star_percentage": "18.09523809523809523809523810",
+      "four_five_star_percentage": "19.04761904761904761904761905",
+      "observed_review_volume": 105,
+      "one_star_percentage": "75.23809523809523809523809524",
+      "one_two_star_percentage": "80.95238095238095238095238095",
+      "source_moderation_counts": {
+        "Approved": 100,
+        "Rejected": 5
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 79,
+        "2": 6,
+        "3": 0,
+        "4": 1,
+        "5": 19
+      },
+      "star_percentages": {
+        "1": "75.23809523809523809523809524",
+        "2": "5.714285714285714285714285714",
+        "3": "0",
+        "4": "0.9523809523809523809523809524",
+        "5": "18.09523809523809523809523810"
+      },
+      "start": "2025-11-01"
+    },
+    {
+      "average_rating": "2.045454545454545454545454545",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-01-01",
+      "five_star_percentage": "20.45454545454545454545454545",
+      "four_five_star_percentage": "20.45454545454545454545454545",
+      "observed_review_volume": 44,
+      "one_star_percentage": "63.63636363636363636363636364",
+      "one_two_star_percentage": "72.72727272727272727272727273",
+      "source_moderation_counts": {
+        "Approved": 43,
+        "Rejected": 1
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 28,
+        "2": 4,
+        "3": 3,
+        "4": 0,
+        "5": 9
+      },
+      "star_percentages": {
+        "1": "63.63636363636363636363636364",
+        "2": "9.090909090909090909090909091",
+        "3": "6.818181818181818181818181818",
+        "4": "0",
+        "5": "20.45454545454545454545454545"
+      },
+      "start": "2025-12-01"
+    },
+    {
+      "average_rating": "2.333333333333333333333333333",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-02-01",
+      "five_star_percentage": "33.33333333333333333333333333",
+      "four_five_star_percentage": "33.33333333333333333333333333",
+      "observed_review_volume": 3,
+      "one_star_percentage": "66.66666666666666666666666667",
+      "one_two_star_percentage": "66.66666666666666666666666667",
+      "source_moderation_counts": {
+        "Approved": 3
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "star_percentages": {
+        "1": "66.66666666666666666666666667",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "5": "33.33333333333333333333333333"
+      },
+      "start": "2026-01-01"
+    },
+    {
+      "average_rating": "2.333333333333333333333333333",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-03-01",
+      "five_star_percentage": "33.33333333333333333333333333",
+      "four_five_star_percentage": "33.33333333333333333333333333",
+      "observed_review_volume": 3,
+      "one_star_percentage": "66.66666666666666666666666667",
+      "one_two_star_percentage": "66.66666666666666666666666667",
+      "source_moderation_counts": {
+        "Approved": 3
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "star_percentages": {
+        "1": "66.66666666666666666666666667",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "5": "33.33333333333333333333333333"
+      },
+      "start": "2026-02-01"
+    },
+    {
+      "average_rating": "4.679245283018867924528301887",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-04-01",
+      "five_star_percentage": "84.90566037735849056603773585",
+      "four_five_star_percentage": "90.56603773584905660377358491",
+      "observed_review_volume": 53,
+      "one_star_percentage": "3.773584905660377358490566038",
+      "one_two_star_percentage": "3.773584905660377358490566038",
+      "source_moderation_counts": {
+        "Approved": 52,
+        "Rejected": 1
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 3,
+        "4": 3,
+        "5": 45
+      },
+      "star_percentages": {
+        "1": "3.773584905660377358490566038",
+        "2": "0",
+        "3": "5.660377358490566037735849057",
+        "4": "5.660377358490566037735849057",
+        "5": "84.90566037735849056603773585"
+      },
+      "start": "2026-03-01"
+    },
+    {
+      "average_rating": "4.779761904761904761904761905",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-05-01",
+      "five_star_percentage": "86.90476190476190476190476190",
+      "four_five_star_percentage": "94.64285714285714285714285714",
+      "observed_review_volume": 168,
+      "one_star_percentage": "1.785714285714285714285714286",
+      "one_two_star_percentage": "1.785714285714285714285714286",
+      "source_moderation_counts": {
+        "Approved": 163,
+        "Rejected": 5
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 3,
+        "2": 0,
+        "3": 6,
+        "4": 13,
+        "5": 146
+      },
+      "star_percentages": {
+        "1": "1.785714285714285714285714286",
+        "2": "0",
+        "3": "3.571428571428571428571428571",
+        "4": "7.738095238095238095238095238",
+        "5": "86.90476190476190476190476190"
+      },
+      "start": "2026-04-01"
+    },
+    {
+      "average_rating": "4.778378378378378378378378378",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-06-01",
+      "five_star_percentage": "87.56756756756756756756756757",
+      "four_five_star_percentage": "94.59459459459459459459459459",
+      "observed_review_volume": 185,
+      "one_star_percentage": "1.621621621621621621621621622",
+      "one_two_star_percentage": "2.702702702702702702702702703",
+      "source_moderation_counts": {
+        "Approved": 179,
+        "Rejected": 6
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 3,
+        "2": 2,
+        "3": 5,
+        "4": 13,
+        "5": 162
+      },
+      "star_percentages": {
+        "1": "1.621621621621621621621621622",
+        "2": "1.081081081081081081081081081",
+        "3": "2.702702702702702702702702703",
+        "4": "7.027027027027027027027027027",
+        "5": "87.56756756756756756756756757"
+      },
+      "start": "2026-05-01"
+    },
+    {
+      "average_rating": "4.819277108433734939759036145",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-07-01",
+      "five_star_percentage": "84.33734939759036144578313253",
+      "four_five_star_percentage": "98.19277108433734939759036145",
+      "observed_review_volume": 166,
+      "one_star_percentage": "0",
+      "one_two_star_percentage": "0.6024096385542168674698795181",
+      "source_moderation_counts": {
+        "Approved": 164,
+        "Rejected": 2
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 23,
+        "5": 140
+      },
+      "star_percentages": {
+        "1": "0",
+        "2": "0.6024096385542168674698795181",
+        "3": "1.204819277108433734939759036",
+        "4": "13.85542168674698795180722892",
+        "5": "84.33734939759036144578313253"
+      },
+      "start": "2026-06-01"
+    },
+    {
+      "average_rating": "4.604938271604938271604938272",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-08-01",
+      "five_star_percentage": "74.07407407407407407407407407",
+      "four_five_star_percentage": "93.82716049382716049382716049",
+      "observed_review_volume": 81,
+      "one_star_percentage": "2.469135802469135802469135802",
+      "one_two_star_percentage": "4.938271604938271604938271605",
+      "source_moderation_counts": {
+        "Approved": 78,
+        "Rejected": 3
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 16,
+        "5": 60
+      },
+      "star_percentages": {
+        "1": "2.469135802469135802469135802",
+        "2": "2.469135802469135802469135802",
+        "3": "1.234567901234567901234567901",
+        "4": "19.75308641975308641975308642",
+        "5": "74.07407407407407407407407407"
+      },
+      "start": "2026-07-01"
+    },
+    {
+      "average_rating": "4.263157894736842105263157895",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-09-01",
+      "five_star_percentage": "73.68421052631578947368421053",
+      "four_five_star_percentage": "73.68421052631578947368421053",
+      "observed_review_volume": 19,
+      "one_star_percentage": "10.52631578947368421052631579",
+      "one_two_star_percentage": "10.52631578947368421052631579",
+      "source_moderation_counts": {
+        "Approved": 19
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 15,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 3,
+        "4": 0,
+        "5": 14
+      },
+      "star_percentages": {
+        "1": "10.52631578947368421052631579",
+        "2": "0",
+        "3": "15.78947368421052631578947368",
+        "4": "0",
+        "5": "73.68421052631578947368421053"
+      },
+      "start": "2026-08-01"
+    },
+    {
+      "average_rating": "3.3",
+      "complete": false,
+      "coverage": "observed_only",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-10-01",
+      "five_star_percentage": "50",
+      "four_five_star_percentage": "50",
+      "observed_review_volume": 10,
+      "one_star_percentage": "20",
+      "one_two_star_percentage": "50",
+      "source_moderation_counts": {
+        "Approved": 8,
+        "Pending": 1,
+        "Rejected": 1
+      },
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 10,
+      "star_counts": {
+        "1": 2,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 5
+      },
+      "star_percentages": {
+        "1": "20",
+        "2": "30",
+        "3": "0",
+        "4": "0",
+        "5": "50"
+      },
+      "start": "2026-09-01"
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unobserved_null",
+      "date_basis": "ui_displayed_posted_date_if_filtered",
+      "end_exclusive": "2026-10-04",
+      "five_star_percentage": null,
+      "four_five_star_percentage": null,
+      "observed_review_volume": null,
+      "one_star_percentage": null,
+      "one_two_star_percentage": null,
+      "source_moderation_counts": {},
+      "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+      "source_product_eligible_volume": 0,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-10-01"
+    }
+  ],
+  "overall_all_recorded_statuses": {
+    "average_rating": "2.719101123595505617977528090",
+    "complete": false,
+    "coverage": "observed_only",
+    "date_basis": "ui_displayed_posted_date_if_filtered",
+    "five_star_percentage": "37.10112359550561797752808989",
+    "four_five_star_percentage": "42.15730337078651685393258427",
+    "observed_review_volume": 4450,
+    "one_star_percentage": "51.88764044943820224719101124",
+    "one_two_star_percentage": "55.46067415730337078651685393",
+    "source_moderation_counts": {
+      "Approved": 4270,
+      "Pending": 1,
+      "Rejected": 179
+    },
+    "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+    "source_product_eligible_volume": 25,
+    "star_counts": {
+      "1": 2309,
+      "2": 159,
+      "3": 106,
+      "4": 225,
+      "5": 1651
+    },
+    "star_percentages": {
+      "1": "51.88764044943820224719101124",
+      "2": "3.573033707865168539325842697",
+      "3": "2.382022471910112359550561798",
+      "4": "5.056179775280898876404494382",
+      "5": "37.10112359550561797752808989"
+    }
+  },
+  "period": {
+    "date_basis": "ui_displayed_posted_date",
+    "end_exclusive": "2026-10-04",
+    "start": "2024-01-01"
+  },
+  "raw_product_drillthrough_verified_count": 25,
+  "run_id": "pilot_v2_2026-10-03",
+  "september_2024_boundary": {
+    "interpretation": "descriptive_only_no_causality",
+    "periods": [
+      {
+        "average_rating": "3.107011070110701107011070111",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "end_exclusive": "2024-09-01",
+        "five_star_percentage": "46.34686346863468634686346863",
+        "four_five_star_percentage": "52.61992619926199261992619926",
+        "observed_review_volume": 1355,
+        "one_star_percentage": "42.65682656826568265682656827",
+        "one_two_star_percentage": "45.60885608856088560885608856",
+        "source_moderation_counts": {
+          "Approved": 1317,
+          "Rejected": 38
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 0,
+        "star_counts": {
+          "1": 578,
+          "2": 40,
+          "3": 24,
+          "4": 85,
+          "5": 628
+        },
+        "star_percentages": {
+          "1": "42.65682656826568265682656827",
+          "2": "2.952029520295202952029520295",
+          "3": "1.771217712177121771217712177",
+          "4": "6.273062730627306273062730627",
+          "5": "46.34686346863468634686346863"
+        },
+        "start": "2024-01-01"
+      },
+      {
+        "average_rating": "2.549273021001615508885298869",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "end_exclusive": "2026-10-04",
+        "five_star_percentage": "33.05331179321486268174474960",
+        "four_five_star_percentage": "37.57673667205169628432956381",
+        "observed_review_volume": 3095,
+        "one_star_percentage": "55.92891760904684975767366721",
+        "one_two_star_percentage": "59.77382875605815831987075929",
+        "source_moderation_counts": {
+          "Approved": 2953,
+          "Pending": 1,
+          "Rejected": 141
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 25,
+        "star_counts": {
+          "1": 1731,
+          "2": 119,
+          "3": 82,
+          "4": 140,
+          "5": 1023
+        },
+        "star_percentages": {
+          "1": "55.92891760904684975767366721",
+          "2": "3.844911147011308562197092084",
+          "3": "2.649434571890145395799676898",
+          "4": "4.523424878836833602584814216",
+          "5": "33.05331179321486268174474960"
+        },
+        "start": "2024-09-01"
+      }
+    ]
+  },
+  "source_groups": {
+    "source_brand": [
+      {
+        "average_rating": "3.956521739130434782608695652",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "65.21739130434782608695652174",
+        "four_five_star_percentage": "65.21739130434782608695652174",
+        "observed_review_volume": 23,
+        "one_star_percentage": "13.04347826086956521739130435",
+        "one_two_star_percentage": "21.73913043478260869565217391",
+        "source_moderation_counts": {
+          "Approved": 21,
+          "Pending": 1,
+          "Rejected": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 23,
+        "star_counts": {
+          "1": 3,
+          "2": 2,
+          "3": 3,
+          "4": 0,
+          "5": 15
+        },
+        "star_percentages": {
+          "1": "13.04347826086956521739130435",
+          "2": "8.695652173913043478260869565",
+          "3": "13.04347826086956521739130435",
+          "4": "0",
+          "5": "65.21739130434782608695652174"
+        },
+        "value": "Kidde"
+      },
+      {
+        "average_rating": "2",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Approved": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "100",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "Kidde Canada"
+      }
+    ],
+    "source_category": [
+      {
+        "average_rating": "1.5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 2,
+        "one_star_percentage": "50",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Approved": 2
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 2,
+        "star_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "50",
+          "2": "50",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "Accessories"
+      },
+      {
+        "average_rating": "4.666666666666666666666666667",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "83.33333333333333333333333333",
+        "four_five_star_percentage": "83.33333333333333333333333333",
+        "observed_review_volume": 6,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 5,
+          "Rejected": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 6,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 5
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "16.66666666666666666666666667",
+          "4": "0",
+          "5": "83.33333333333333333333333333"
+        },
+        "value": "Carbon Monoxide Alarms"
+      },
+      {
+        "average_rating": "4",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "71.42857142857142857142857143",
+        "four_five_star_percentage": "71.42857142857142857142857143",
+        "observed_review_volume": 7,
+        "one_star_percentage": "14.28571428571428571428571429",
+        "one_two_star_percentage": "28.57142857142857142857142857",
+        "source_moderation_counts": {
+          "Approved": 7
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 7,
+        "star_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 5
+        },
+        "star_percentages": {
+          "1": "14.28571428571428571428571429",
+          "2": "14.28571428571428571428571429",
+          "3": "0",
+          "4": "0",
+          "5": "71.42857142857142857142857143"
+        },
+        "value": "Combination Alarms"
+      },
+      {
+        "average_rating": "3.777777777777777777777777778",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "55.55555555555555555555555556",
+        "four_five_star_percentage": "55.55555555555555555555555556",
+        "observed_review_volume": 9,
+        "one_star_percentage": "11.11111111111111111111111111",
+        "one_two_star_percentage": "22.22222222222222222222222222",
+        "source_moderation_counts": {
+          "Approved": 8,
+          "Pending": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 9,
+        "star_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 2,
+          "4": 0,
+          "5": 5
+        },
+        "star_percentages": {
+          "1": "11.11111111111111111111111111",
+          "2": "11.11111111111111111111111111",
+          "3": "22.22222222222222222222222222",
+          "4": "0",
+          "5": "55.55555555555555555555555556"
+        },
+        "value": "Smoke Alarms"
+      }
+    ],
+    "source_moderation_status": [
+      {
+        "average_rating": "2.742857142857142857142857143",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "37.72833723653395784543325527",
+        "four_five_star_percentage": "42.74004683840749414519906323",
+        "observed_review_volume": 4270,
+        "one_star_percentage": "51.28805620608899297423887588",
+        "one_two_star_percentage": "54.89461358313817330210772834",
+        "source_moderation_counts": {
+          "Approved": 4270
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 23,
+        "star_counts": {
+          "1": 2190,
+          "2": 154,
+          "3": 101,
+          "4": 214,
+          "5": 1611
+        },
+        "star_percentages": {
+          "1": "51.28805620608899297423887588",
+          "2": "3.606557377049180327868852459",
+          "3": "2.365339578454332552693208431",
+          "4": "5.011709601873536299765807963",
+          "5": "37.72833723653395784543325527"
+        },
+        "value": "Approved"
+      },
+      {
+        "average_rating": "2",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Pending": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "100",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "Pending"
+      },
+      {
+        "average_rating": "2.156424581005586592178770950",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "22.34636871508379888268156425",
+        "four_five_star_percentage": "28.49162011173184357541899441",
+        "observed_review_volume": 179,
+        "one_star_percentage": "66.48044692737430167597765363",
+        "one_two_star_percentage": "68.71508379888268156424581006",
+        "source_moderation_counts": {
+          "Rejected": 179
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 119,
+          "2": 4,
+          "3": 5,
+          "4": 11,
+          "5": 40
+        },
+        "star_percentages": {
+          "1": "66.48044692737430167597765363",
+          "2": "2.234636871508379888268156425",
+          "3": "2.793296089385474860335195531",
+          "4": "6.145251396648044692737430168",
+          "5": "22.34636871508379888268156425"
+        },
+        "value": "Rejected"
+      }
+    ],
+    "source_product_id": [
+      {
+        "average_rating": "1",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "100",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Approved": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "100",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "20-9003"
+      },
+      {
+        "average_rating": "4.5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "75",
+        "four_five_star_percentage": "75",
+        "observed_review_volume": 4,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 4
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 4,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 3
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "25",
+          "4": "0",
+          "5": "75"
+        },
+        "value": "20SAR-VRF"
+      },
+      {
+        "average_rating": "4.333333333333333333333333333",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "66.66666666666666666666666667",
+        "four_five_star_percentage": "66.66666666666666666666666667",
+        "observed_review_volume": 3,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 3
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 3,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 2
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "33.33333333333333333333333333",
+          "4": "0",
+          "5": "66.66666666666666666666666667"
+        },
+        "value": "20SDR-VRF"
+      },
+      {
+        "average_rating": "5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "100",
+        "four_five_star_percentage": "100",
+        "observed_review_volume": 2,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 2
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 2,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "100"
+        },
+        "value": "30CUAR-VRF"
+      },
+      {
+        "average_rating": "1.5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 2,
+        "one_star_percentage": "50",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Approved": 2
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 2,
+        "star_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "50",
+          "2": "50",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "30CUD10-V"
+      },
+      {
+        "average_rating": "5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "100",
+        "four_five_star_percentage": "100",
+        "observed_review_volume": 2,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 2
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 2,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "100"
+        },
+        "value": "30CUDR-VRF"
+      },
+      {
+        "average_rating": "1",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "100",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Approved": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "100",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "380-P4010ACLEDSCOCA"
+      },
+      {
+        "average_rating": "2",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Approved": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "100",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "60WLDR-WCA"
+      },
+      {
+        "average_rating": "5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "100",
+        "four_five_star_percentage": "100",
+        "observed_review_volume": 1,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Rejected": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "100"
+        },
+        "value": "COBD10"
+      },
+      {
+        "average_rating": "5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "100",
+        "four_five_star_percentage": "100",
+        "observed_review_volume": 2,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 2
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 2,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "100"
+        },
+        "value": "COBDL"
+      },
+      {
+        "average_rating": "5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "100",
+        "four_five_star_percentage": "100",
+        "observed_review_volume": 2,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 2
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 2,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 2
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "100"
+        },
+        "value": "COBDL10"
+      },
+      {
+        "average_rating": "3",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "100",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "KN-COPP-B-LPM"
+      },
+      {
+        "average_rating": "2",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Pending": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "100",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "Pi9010"
+      },
+      {
+        "average_rating": "5",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "100",
+        "four_five_star_percentage": "100",
+        "observed_review_volume": 1,
+        "one_star_percentage": "0",
+        "one_two_star_percentage": "0",
+        "source_moderation_counts": {
+          "Approved": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        },
+        "star_percentages": {
+          "1": "0",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "100"
+        },
+        "value": "RGCUDR-RW"
+      },
+      {
+        "average_rating": "1",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "five_star_percentage": "0",
+        "four_five_star_percentage": "0",
+        "observed_review_volume": 1,
+        "one_star_percentage": "100",
+        "one_two_star_percentage": "100",
+        "source_moderation_counts": {
+          "Approved": 1
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1,
+        "star_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "star_percentages": {
+          "1": "100",
+          "2": "0",
+          "3": "0",
+          "4": "0",
+          "5": "0"
+        },
+        "value": "i9010"
+      }
+    ]
+  }
+}

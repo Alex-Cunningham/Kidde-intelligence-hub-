@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T06:06:16.439367+00:00",
+  "updated_at": "2026-10-03T06:36:31.313421+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -268,7 +268,7 @@
     {
       "id": "WORK-SOURCE-015",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Enrich captured native reviews with visible source Product IDs",
       "instructions": "Use each review card product popover to bind actual source Product ID, category and brand to its visible Review ID. Read-only UI only; verify against immutable page capture identities. No inferred name joins, model approvals, report submissions or production writes. Preserve new local evidence separately.",
       "done_when": "Every attempted page has per-review product provenance and explicit unresolved fields; separate enrichment seal and focused validation verify identity binding.",
@@ -276,7 +276,10 @@
         "WORK-SOURCE-012"
       ],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T06:02:48.446417+00:00"
+      "claimed_at": "2026-10-03T06:02:48.446417+00:00",
+      "completed_at": "2026-10-03T06:36:31.313421+00:00",
+      "handoff_id": "astra-2026-10-03-native-product-enrichment",
+      "result": "All 178 pages and 4450 reviews bound to 182 visible source Product IDs, all exact source catalog matches. Full seal, every raw product drillthrough, seven aggregate checks and independent QA pass. Source dates and V2 mapping approvals remain unresolved."
     }
   ]
 }

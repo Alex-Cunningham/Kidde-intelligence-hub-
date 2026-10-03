@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-10-03",
-  "phase": "offline_serving_available_acquisition_incomplete",
+  "phase": "native_ui_offline_pipeline_verified_client_release_blocked",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
@@ -13,8 +13,10 @@
     "power_bi_v2": "not_ready",
     "bazaarvoice_native_acquisition": "ready_with_conditions_remaining_batches_recipient_approval_required",
     "offline_bazaarvoice_serving": "verified_155_source_identities_not_client_ready",
-    "native_ui_history": "4450_declared_population_captured_submission_date_unresolved_product_enrichment_in_progress",
-    "walmart_local_history": "345_verified_retained_observations_separate_from_bazaarvoice"
+    "native_ui_history": "4450_declared_population_captured_enriched_verified_submission_date_unresolved",
+    "walmart_local_history": "345_verified_retained_observations_separate_from_bazaarvoice",
+    "native_ui_source_catalog_binding": "4450_exact_source_catalog_links_182_source_product_ids_no_approved_v2_mapping",
+    "migration_structural_preflight": "prior_2026_10_02_pass_with_conditions_not_production_deployment"
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
@@ -49,9 +51,17 @@
     "docs/WALMART_LOCAL_HISTORY_2026-10-03.md",
     "exports/walmart_local_history_2026-10-03.json",
     "exports/walmart_local_history_2026-10-03.sha256",
-    "exports/alternate_historical_route_findings_2026-10-03.json"
+    "exports/alternate_historical_route_findings_2026-10-03.json",
+    "src/processing/bazaarvoice_staging/ui_products.py",
+    "scripts/stage_bazaarvoice_ui_products.py",
+    "tests/test_bazaarvoice_ui_products.py",
+    "docs/BAZAARVOICE_UI_PRODUCT_ENRICHMENT_2026-10-03.md",
+    "exports/bazaarvoice_ui_products_full_2026-10-03.json",
+    "exports/bazaarvoice_ui_products_manifest_2026-10-03.json",
+    "exports/bazaarvoice_ui_products_pilot_2026-10-03.json",
+    "docs/ASTRA_SPRINT_RESULT_2026-10-03.md"
   ],
-  "next_work_task": "WORK-SOURCE-015",
+  "next_work_task": "WORK-BV-005",
   "next_codex_task": "CODEX-TAXONOMY-001",
   "human_decisions": [
     "Approve any production Azure write or migration separately",
@@ -60,7 +70,7 @@
     "Authorize outbound support/client messages separately",
     "Explicitly approve native review-level export delivery to existing KiddeTeam mailbox before new report execution"
   ],
-  "updated_at": "2026-10-03T06:06:16.439367+00:00",
+  "updated_at": "2026-10-03T06:36:31.313421+00:00",
   "source_coverage": {
     "native_offline_distinct": 22,
     "native_catalog_joined": 22,
@@ -85,6 +95,22 @@
     "native_ui_csv_date_disagreements": 5,
     "walmart_retained_since_2024": 345,
     "walmart_proven_complete_months": 0,
-    "connections_declared_filtered_reviews": 15501
+    "connections_declared_filtered_reviews": 15501,
+    "native_ui_product_bound_reviews": 4450,
+    "native_ui_distinct_product_ids": 182,
+    "native_ui_exact_catalog_matches": 4450,
+    "native_ui_moderation_counts": {
+      "Approved": 4270,
+      "Rejected": 179,
+      "Pending": 1
+    },
+    "native_ui_source_catalog_activity_counts": {
+      "Active": 3999,
+      "Inactive": 451
+    },
+    "native_ui_submission_date_quarantined": 4450,
+    "native_ui_declared_population_fully_captured": true,
+    "client_history_complete": false,
+    "approved_v2_mappings_in_enrichment": 0
   }
 }

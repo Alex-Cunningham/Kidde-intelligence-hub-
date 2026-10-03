@@ -1,57 +1,40 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-03-native-ui-history",
-  "created_at": "2026-10-03T06:06:16.439367+00:00",
+  "handoff_id": "astra-2026-10-03-native-product-enrichment",
+  "created_at": "2026-10-03T06:36:31.313421+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
     "work",
     "codex",
     "human"
   ],
-  "task_id": "CODEX-BV-013",
-  "outcome": "verified_offline_progress_acquisition_incomplete",
-  "summary": "All 4450 native UI reviews captured and independently sealed. Separate Walmart history has345 verified retained observations. Product popover enrichment underway; client and retailer historical completeness remain unproven.",
+  "task_id": "WORK-SOURCE-015",
+  "outcome": "verified_native_ui_offline_pipeline_client_release_blocked",
+  "summary": "Supported direct UI fallback captured and sealed all 4450 native reviews, exact source product and catalog bindings, moderation scope, rating analytics and raw drillthrough. Native CSV155-source-identity database and separate Walmart345-observation slice retained. Client release remains blocked by source coverage, date meaning and governance.",
   "artifacts": [
-    "src/processing/bazaarvoice_staging/ui_stage.py",
-    "scripts/stage_bazaarvoice_ui.py",
-    "tests/test_bazaarvoice_ui_stage.py",
-    "docs/BAZAARVOICE_NATIVE_UI_STAGE_2026-10-03.md",
-    "exports/bazaarvoice_native_ui_pilot_2026-10-03.json",
-    "exports/bazaarvoice_native_ui_full_2026-10-03.json",
-    "exports/bazaarvoice_native_ui_manifest_2026-10-03.json",
-    "scripts/build_walmart_local_history.py",
-    "data/reference/walmart_local_history_source_spec_2026-10-03.json",
-    "tests/test_walmart_local_history.py",
-    "docs/WALMART_LOCAL_HISTORY_2026-10-03.md",
-    "exports/walmart_local_history_2026-10-03.json",
-    "exports/walmart_local_history_2026-10-03.sha256",
-    "exports/alternate_historical_route_findings_2026-10-03.json"
+    "src/processing/bazaarvoice_staging/ui_products.py",
+    "scripts/stage_bazaarvoice_ui_products.py",
+    "tests/test_bazaarvoice_ui_products.py",
+    "docs/BAZAARVOICE_UI_PRODUCT_ENRICHMENT_2026-10-03.md",
+    "exports/bazaarvoice_ui_products_full_2026-10-03.json",
+    "exports/bazaarvoice_ui_products_manifest_2026-10-03.json",
+    "exports/bazaarvoice_ui_products_pilot_2026-10-03.json",
+    "docs/ASTRA_SPRINT_RESULT_2026-10-03.md"
   ],
   "artifact_sha256": {
-    "src/processing/bazaarvoice_staging/ui_stage.py": "8e018d9368dade9a536c9d1332148e75c5930b458d8fce8a806474b23b63c548",
-    "scripts/stage_bazaarvoice_ui.py": "d68dd2def89c5fa8c0d633650de427f02582794752015d8cfd780275a6ae3481",
-    "tests/test_bazaarvoice_ui_stage.py": "bce8c708804e3d372635ae46fc59575783986d8f655281747d98d951f3867eea",
-    "docs/BAZAARVOICE_NATIVE_UI_STAGE_2026-10-03.md": "6058682b478b8e848ff7f6b21d490955b25693632db1d208fd18410d267329c4",
-    "exports/bazaarvoice_native_ui_pilot_2026-10-03.json": "93fa0ddde5c5d0f6389db5a5ca33f23b504216c4f18cc82423da5143834bc012",
-    "exports/bazaarvoice_native_ui_full_2026-10-03.json": "59b21a94cd619a8f18ca8fedc9200c45a6dc585ae81c1312e551e262589fc595",
-    "exports/bazaarvoice_native_ui_manifest_2026-10-03.json": "f224cc28e9ce1f30cd5c49f4cb6f9786671e19420b706e90582b19c887fc1334",
-    "scripts/build_walmart_local_history.py": "9375ccf95017ecdb5a6dd0a01948896dcbb4720ed648dda6d7e16cfd8568ea7d",
-    "data/reference/walmart_local_history_source_spec_2026-10-03.json": "503308e8c1d51486f86c195f11c41e4e579546f43c583cec6c935944669e7d5a",
-    "tests/test_walmart_local_history.py": "9c1ebc124bdb8c3840b59fecb929b5e82142b5b4e34aba35df708ea1061eb804",
-    "docs/WALMART_LOCAL_HISTORY_2026-10-03.md": "4aa7b34db9aaa5ff090ed82b8028c2c1b216891b23bd9c224f4531462bf11298",
-    "exports/walmart_local_history_2026-10-03.json": "872e13f4d009a6c76b471b9e5e5c269683e8993f9667c150cadd6e669592a434",
-    "exports/walmart_local_history_2026-10-03.sha256": "7b26b034c9ea82a802604fad5ac8737ed5ff0e743a07e8ff3e3e478421385a1f",
-    "exports/alternate_historical_route_findings_2026-10-03.json": "db7b12e8811697970f316efa94b672de96171659861f05f416bb04807160e00c"
+    "src/processing/bazaarvoice_staging/ui_products.py": "9232f23c9f1d547d7125d21413d46b0e1b03dc4b66cd07c50d73333aae015935",
+    "scripts/stage_bazaarvoice_ui_products.py": "ef2fc0ba6ebdd02e1e4dd4ac4a557a3bbda6c1f3c0ee73283e04b333fc994b4c",
+    "tests/test_bazaarvoice_ui_products.py": "d1f761a4bef0b9ad4fdd42719c64bdd4b856b8241d07c5827d2c3bd6d8ba1d4e",
+    "docs/BAZAARVOICE_UI_PRODUCT_ENRICHMENT_2026-10-03.md": "8b4f95f892bca9b519c6a5f5e5a3866775cc62ee37a8347ebc652702723f9257",
+    "exports/bazaarvoice_ui_products_full_2026-10-03.json": "5afa3a859f2850900752457bb0b354a372cc07918548d2e1739540fa8f174e09",
+    "exports/bazaarvoice_ui_products_manifest_2026-10-03.json": "49ed5df0c8f962df8435a6413a3ccdb3695c980f7278200bfba47613e2a2ee03",
+    "exports/bazaarvoice_ui_products_pilot_2026-10-03.json": "64d3c07dce2abe86c0950877580ad0fe7ba5cb394f23f63445f2dff3ab2db771",
+    "docs/ASTRA_SPRINT_RESULT_2026-10-03.md": "86a3aa3faf804d6296adb7356f74d2dea88e39f841e57cd89a127ba735fe959d"
   },
   "completed_tasks": [
-    "CODEX-SOURCE-010",
-    "CODEX-SOURCE-011",
-    "WORK-SOURCE-012",
-    "CODEX-BV-013",
-    "WORK-SOURCE-014"
+    "WORK-SOURCE-015"
   ],
   "in_progress_tasks": [
-    "WORK-SOURCE-015",
     "CODEX-TAXONOMY-001"
   ],
   "source_coverage": {
@@ -78,27 +61,46 @@
     "native_ui_csv_date_disagreements": 5,
     "walmart_retained_since_2024": 345,
     "walmart_proven_complete_months": 0,
-    "connections_declared_filtered_reviews": 15501
+    "connections_declared_filtered_reviews": 15501,
+    "native_ui_product_bound_reviews": 4450,
+    "native_ui_distinct_product_ids": 182,
+    "native_ui_exact_catalog_matches": 4450,
+    "native_ui_moderation_counts": {
+      "Approved": 4270,
+      "Rejected": 179,
+      "Pending": 1
+    },
+    "native_ui_source_catalog_activity_counts": {
+      "Active": 3999,
+      "Inactive": 451
+    },
+    "native_ui_submission_date_quarantined": 4450,
+    "native_ui_declared_population_fully_captured": true,
+    "client_history_complete": false,
+    "approved_v2_mappings_in_enrichment": 0
   },
   "tests": {
-    "focused_bazaarvoice": 34,
+    "focused_bazaarvoice": 44,
     "walmart_local_history": 3,
-    "native_ui_ids_verified": 4450,
-    "walmart_raw_drillthroughs_verified": 368,
-    "independent_qa": "accepted"
+    "all_raw_product_drillthroughs": 4450,
+    "enriched_aggregate_acceptance_checks": 7,
+    "independent_qa": "two reviewers accepted; parent verified full seal and final tests"
   },
   "blockers": [
-    "Additional export recipient approval pending",
-    "Four network reports remain unavailable",
-    "Amazon row-level source unresolved",
-    "64 monthly source batches unavailable and no complete month proven",
-    "V2 taxonomy/comparison relationships unapproved"
+    "Network reports 274797\u2013274800 unavailable at latest refresh",
+    "Amazon row-level source, eligible roster, date definition and rights unresolved",
+    "UI Posted versus submission dates/timezone and client eligibility not approved",
+    "Native source-catalog IDs do not approve V2 model, generation or competitor relationships",
+    "New emailed review exports require explicit recipient-specific approval",
+    "Production deployment and Power BI changes require separate authorization"
   ],
   "next_actions": [
-    "Complete per-review source Product ID capture and separate sealed enrichment",
-    "Resolve source Posted versus submission date semantics",
-    "Stage network exports when available",
-    "Resolve Amazon source and governed model/generation approvals before client release"
+    "Download and stage existing network reports when completed; do not resubmit",
+    "Resolve source date, timezone, moderation and client reporting scope using authoritative source evidence",
+    "Obtain Amazon source export/roster and usage evidence; do not send outreach without approval",
+    "Review existing taxonomy candidate package under its current owner",
+    "If approved, execute remaining native CSV batches to obtain source submission timestamps",
+    "Reconcile August scope and then request scoped production release authorization"
   ],
   "production_write_executed": false,
   "power_bi_modified": false,
@@ -106,5 +108,5 @@
   "new_reports_submitted": 0,
   "client_ready": false,
   "overall_client_readiness_percentage": null,
-  "percentage_reason": "No governed scoring rubric; historical complete batches0/68, production comparableAugustbaseline31/991 unchanged."
+  "percentage_reason": "No governed scoring rubric; 100% capture is limited to declared native UI population. Production comparable August baseline remains31/991=3.13%. No approved client history completion."
 }
