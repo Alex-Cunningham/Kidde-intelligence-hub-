@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "d52ebcff8341b795a596",
+  "position": {
+    "x": 20,
+    "y": 345,
+    "z": 1050,
+    "height": 40,
+    "width": 1240,
+    "tabOrder": 1050
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Pre-TruePoint: Jan 1–Aug 31, 2024. TruePoint period: Sep 1, 2024–present. Descriptive only. Star % denominator: rated native reviews in the current filter.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "13pt",
+                      "color": "#233047"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

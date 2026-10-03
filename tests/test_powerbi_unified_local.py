@@ -194,5 +194,71 @@ class UnifiedLocalPowerBITests(unittest.TestCase):
         self.assertNotIn('CanonicalReview.canonical_review_key\n\ttoColumn: ReviewDestination', relationships)
 
 
+    def test_rating_first_selector_and_parameter_expansion(self):
+        native = (MODEL / 'tables/CanonicalReview.tmdl').read_text()
+        self.assertIn('SELECTEDVALUE(MetricSelector[Metric],"Average Rating")', native)
+        for title in ['Review Performance', 'Product Comparison']:
+            visuals = [json.loads(p.read_text())['visual'] for p in self.pages[title].rglob('visual.json')]
+            selectors = [v for v in visuals if v['visualType'] == 'slicer' and 'MetricSelector' in json.dumps(v)]
+            self.assertEqual(len(selectors), 1)
+            self.assertIn("'Average Rating'", json.dumps(selectors[0]))
+            self.assertIn('singleSelect', selectors[0]['objects']['selection'][0]['properties'])
+            for v in visuals:
+                if v['visualType'] not in {'lineChart', 'clusteredBarChart'}:
+                    continue
+                state = v['query']['queryState']
+                self.assertEqual(state['Y']['projections'][0]['field']['Measure']['Property'], 'Selected Metric Value')
+                role = 'Series' if v['visualType'] == 'lineChart' else 'Category'
+                self.assertEqual(state[role]['fieldParameters'][0]['parameterExpr']['Column']['Property'], 'Compare by')
+                self.assertEqual(state[role]['projections'][0]['field']['Column']['Property'], 'source_brand')
+                if role == 'Series':
+                    self.assertEqual(v['query']['sortDefinition']['sort'][0]['direction'], 'Ascending')
+
+    def test_status_sync_and_native_evidence_grain(self):
+        groups = []
+        for page in self.pages.values():
+            for p in page.rglob('visual.json'):
+                v = json.loads(p.read_text())['visual']
+                if v['visualType'] == 'slicer' and 'source_moderation_status' in json.dumps(v):
+                    groups.append(v['syncGroup']['groupName'])
+        self.assertEqual(len(groups), 6)
+        self.assertEqual(len(set(groups)), 1)
+        for title in ['Customer Voice', 'Review Explorer']:
+            found = False
+            for p in self.pages[title].rglob('visual.json'):
+                v = json.loads(p.read_text())['visual']
+                if v['visualType'] == 'tableEx' and 'CanonicalReview' in json.dumps(v) and 'review_text' in json.dumps(v):
+                    self.assertIn('external_review_id', json.dumps(v)); found = True
+            self.assertTrue(found)
+        page = json.loads((self.pages['Review Explorer'] / 'page.json').read_text())
+        fields = {p['fieldExpr']['Column']['Property'] for p in page['pageBinding']['parameters']}
+        self.assertTrue({'source_brand', 'source_product_class', 'source_moderation_status', 'boundary_period', 'month_start', 'source_product_id'} <= fields)
+
+    def test_page_bounds_and_source_field_parameters(self):
+        tables = {p.stem: p.read_text() for p in (MODEL / 'tables').glob('*.tmdl')}
+        for page in self.pages.values():
+            spec = json.loads((page / 'page.json').read_text())
+            for p in page.rglob('visual.json'):
+                v = json.loads(p.read_text()); pos = v['position']
+                self.assertGreaterEqual(pos['x'], 0); self.assertGreaterEqual(pos['y'], 0)
+                self.assertLessEqual(pos['x'] + pos['width'], spec['width'])
+                self.assertLessEqual(pos['y'] + pos['height'], spec['height'])
+                for state in v['visual'].get('query', {}).get('queryState', {}).values():
+                    for param in state.get('fieldParameters', []):
+                        col = param['parameterExpr']['Column']; t = col['Expression']['SourceRef']['Entity']
+                        self.assertIn('ParameterMetadata', tables[t]); self.assertIn('groupByColumn', tables[t])
+        comparison = tables['Compare by']
+        self.assertNotIn('Generation', comparison); self.assertNotIn('NAMEOF(CanonicalReview[model', comparison)
+
+
+    def test_qa_receipt_bound_to_current_build(self):
+        qa = json.loads((PROJECT / 'QA_RECEIPT.json').read_text())
+        self.assertEqual(qa['build_receipt_sha256'], sha(PROJECT / 'BUILD_RECEIPT.json'))
+        self.assertEqual(qa['visual_inventory_sha256'], sha(PROJECT / 'VISUAL_INVENTORY.json'))
+        self.assertEqual(qa['project_visuals'], len(list((REPORT / 'pages').rglob('visual.json'))))
+        self.assertFalse(qa['desktop_render_verified'])
+        text = '\n'.join(p.read_text() for p in self.pages['Insights & Opportunities'].rglob('visual.json'))
+        self.assertIn('not affected by slicers', text)
+
 if __name__ == '__main__':
     unittest.main()

@@ -1,8 +1,37 @@
 {
   "source_manifest_sha256": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
-  "visual_count": 72,
+  "visual_count": 80,
   "actual_visual_inspection": false,
   "visuals": [
+    {
+      "page": "Review Performance",
+      "visual_id": "0597098570b0d40bdc97",
+      "type": "clusteredBarChart",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Category",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        },
+        {
+          "role": "Y",
+          "table": "CanonicalReview",
+          "field": "Selected Metric Value",
+          "kind": "Measure"
+        }
+      ],
+      "position": {
+        "x": 340,
+        "y": 490,
+        "z": 1400,
+        "height": 150,
+        "width": 920,
+        "tabOrder": 1400
+      },
+      "actual_visual_inspection": false
+    },
     {
       "page": "Review Performance",
       "visual_id": "1e793ffd8b0a3524ba2f",
@@ -28,40 +57,121 @@
     },
     {
       "page": "Review Performance",
-      "visual_id": "356297f71b1f80f46415",
-      "type": "textbox",
-      "title_or_text": "Native trend and comparison. Star % = rated native reviews in the filter. Sep 1, 2024 is descriptive; network counts remain separate.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 565,
-        "z": 1500,
-        "height": 75,
-        "width": 300,
-        "tabOrder": 1500
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Review Performance",
-      "visual_id": "4239b9fd156e6975f0df",
+      "visual_id": "2139f778cf1589498cab",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
           "table": "CanonicalReview",
-          "field": "source_brand",
+          "field": "retailer",
           "kind": "Column"
         }
       ],
       "position": {
-        "x": 330,
+        "x": 516,
         "y": 125,
-        "z": 301,
+        "z": 302,
         "height": 80,
-        "width": 290,
-        "tabOrder": 301
+        "width": 228,
+        "tabOrder": 302
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Performance",
+      "visual_id": "26b4c5e5d097c15eca26",
+      "type": "lineChart",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Category",
+          "table": "NativeDate",
+          "field": "month_start",
+          "kind": "Column"
+        },
+        {
+          "role": "Series",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        },
+        {
+          "role": "Y",
+          "table": "CanonicalReview",
+          "field": "Selected Metric Value",
+          "kind": "Measure"
+        }
+      ],
+      "position": {
+        "x": 340,
+        "y": 325,
+        "z": 1200,
+        "height": 160,
+        "width": 920,
+        "tabOrder": 1200
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Performance",
+      "visual_id": "2a3b52a43bb1ad4cb565",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_moderation_status",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 1012,
+        "y": 125,
+        "z": 304,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 304
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Performance",
+      "visual_id": "32c1f0d08408d4274185",
+      "type": "textbox",
+      "title_or_text": "Native filters affect native metrics only. Product classes are source labels. Model/Generation need approval; native retailer has one value. Network dates are not governed analytical dates.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 665,
+        "z": 9900,
+        "height": 42,
+        "width": 1240,
+        "tabOrder": 9900
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Performance",
+      "visual_id": "3945a913bb12b7d7afc9",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_product_class",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 764,
+        "y": 125,
+        "z": 303,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 303
       },
       "actual_visual_inspection": false
     },
@@ -102,82 +212,17 @@
     },
     {
       "page": "Review Performance",
-      "visual_id": "4b63cdda6d3cbf1977fa",
-      "type": "clusteredBarChart",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Category",
-          "table": "Compare by",
-          "field": "Compare by",
-          "kind": "Column"
-        },
-        {
-          "role": "Y",
-          "table": "CanonicalReview",
-          "field": "Review Volume",
-          "kind": "Measure"
-        }
-      ],
+      "visual_id": "551f36ea6727c9b99196",
+      "type": "textbox",
+      "title_or_text": "Native trend and comparison. Star % = rated native reviews in the filter. Sep 1, 2024 is a descriptive reference, not causal. Select a month then use Review Explorer for evidence.",
+      "fields": [],
       "position": {
-        "x": 340,
-        "y": 490,
-        "z": 1400,
-        "height": 150,
-        "width": 920,
-        "tabOrder": 1400
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Review Performance",
-      "visual_id": "6f399515e0568a82fe26",
-      "type": "slicer",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Values",
-          "table": "CanonicalReview",
-          "field": "source_product_class",
-          "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 950,
-        "y": 125,
-        "z": 303,
-        "height": 80,
-        "width": 290,
-        "tabOrder": 303
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Review Performance",
-      "visual_id": "6f686e06655845354647",
-      "type": "lineChart",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Category",
-          "table": "NativeDate",
-          "field": "month_start",
-          "kind": "Column"
-        },
-        {
-          "role": "Y",
-          "table": "CanonicalReview",
-          "field": "Selected Metric Value",
-          "kind": "Measure"
-        }
-      ],
-      "position": {
-        "x": 340,
-        "y": 325,
-        "z": 1200,
-        "height": 160,
-        "width": 920,
-        "tabOrder": 1200
+        "x": 20,
+        "y": 565,
+        "z": 1500,
+        "height": 75,
+        "width": 300,
+        "tabOrder": 1500
       },
       "actual_visual_inspection": false
     },
@@ -228,16 +273,39 @@
         "y": 125,
         "z": 300,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 300
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Review Performance",
-      "visual_id": "a5bb4aab357cbbf9f429",
+      "visual_id": "985e88e84fa2939dc870",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 268,
+        "y": 125,
+        "z": 301,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 301
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Performance",
+      "visual_id": "a4b60451913269cf00c1",
       "type": "textbox",
-      "title_or_text": "Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
+      "title_or_text": "Base native cohort: 4,450 reviews, Jan 2024–present, all statuses; current selections may reduce it. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
       "fields": [],
       "position": {
         "x": 20,
@@ -246,22 +314,6 @@
         "height": 45,
         "width": 1240,
         "tabOrder": 200
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Review Performance",
-      "visual_id": "c1d028395245eda8ab3d",
-      "type": "textbox",
-      "title_or_text": "Native filters apply to native metrics only. Network observations retain a separate date and destination grain. Model and Generation remain unavailable.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 665,
-        "z": 9900,
-        "height": 42,
-        "width": 1240,
-        "tabOrder": 9900
       },
       "actual_visual_inspection": false
     },
@@ -299,29 +351,6 @@
     },
     {
       "page": "Review Performance",
-      "visual_id": "e856f1d3b48845efc0ea",
-      "type": "slicer",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Values",
-          "table": "CanonicalReview",
-          "field": "retailer",
-          "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 640,
-        "y": 125,
-        "z": 302,
-        "height": 80,
-        "width": 290,
-        "tabOrder": 302
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Review Performance",
       "visual_id": "ed8e1ddeffd26015cfd3",
       "type": "slicer",
       "title_or_text": null,
@@ -345,46 +374,69 @@
     },
     {
       "page": "Product Comparison",
-      "visual_id": "4239b9fd156e6975f0df",
+      "visual_id": "2139f778cf1589498cab",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
           "table": "CanonicalReview",
-          "field": "source_brand",
+          "field": "retailer",
           "kind": "Column"
         }
       ],
       "position": {
-        "x": 330,
+        "x": 516,
         "y": 125,
-        "z": 301,
+        "z": 302,
         "height": 80,
-        "width": 290,
-        "tabOrder": 301
+        "width": 228,
+        "tabOrder": 302
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Product Comparison",
-      "visual_id": "51e51d172ff9df411488",
+      "visual_id": "2a3b52a43bb1ad4cb565",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_moderation_status",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 1012,
+        "y": 125,
+        "z": 304,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 304
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Product Comparison",
+      "visual_id": "32c1f0d08408d4274185",
       "type": "textbox",
-      "title_or_text": "Upper chart: native Brand, Retailer or Class. Lower table: network destination volume and average rating by retailer. Separate populations; no combined review count.",
+      "title_or_text": "Native filters affect native metrics only. Product classes are source labels. Model/Generation need approval; native retailer has one value. Network dates are not governed analytical dates.",
       "fields": [],
       "position": {
         "x": 20,
-        "y": 330,
-        "z": 1200,
-        "height": 250,
-        "width": 300,
-        "tabOrder": 1200
+        "y": 665,
+        "z": 9900,
+        "height": 42,
+        "width": 1240,
+        "tabOrder": 9900
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Product Comparison",
-      "visual_id": "6f399515e0568a82fe26",
+      "visual_id": "3945a913bb12b7d7afc9",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
@@ -396,11 +448,11 @@
         }
       ],
       "position": {
-        "x": 950,
+        "x": 764,
         "y": 125,
         "z": 303,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 303
       },
       "actual_visual_inspection": false
@@ -423,37 +475,47 @@
         "y": 125,
         "z": 300,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 300
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Product Comparison",
-      "visual_id": "78f04b26c7723a6779f7",
-      "type": "clusteredBarChart",
+      "visual_id": "9162e4bb1afcdd7764f1",
+      "type": "textbox",
+      "title_or_text": "Upper chart: selected native metric by Brand, Retailer or Class. Lower table: network destination volume and average rating by retailer. Native retailer has one value; no cross-retailer ranking. Classes are source labels. Separate populations; no combined count.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 330,
+        "z": 1200,
+        "height": 230,
+        "width": 300,
+        "tabOrder": 1200
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Product Comparison",
+      "visual_id": "985e88e84fa2939dc870",
+      "type": "slicer",
       "title_or_text": null,
       "fields": [
         {
-          "role": "Category",
-          "table": "Compare by",
-          "field": "Compare by",
-          "kind": "Column"
-        },
-        {
-          "role": "Y",
+          "role": "Values",
           "table": "CanonicalReview",
-          "field": "Review Volume",
-          "kind": "Measure"
+          "field": "source_brand",
+          "kind": "Column"
         }
       ],
       "position": {
-        "x": 340,
-        "y": 220,
-        "z": 1100,
-        "height": 205,
-        "width": 920,
-        "tabOrder": 1100
+        "x": 268,
+        "y": 125,
+        "z": 301,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 301
       },
       "actual_visual_inspection": false
     },
@@ -498,9 +560,32 @@
     },
     {
       "page": "Product Comparison",
-      "visual_id": "a5bb4aab357cbbf9f429",
+      "visual_id": "a449eedd571a6559394d",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "MetricSelector",
+          "field": "Metric",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 20,
+        "y": 570,
+        "z": 1600,
+        "height": 70,
+        "width": 300,
+        "tabOrder": 1600
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Product Comparison",
+      "visual_id": "a4b60451913269cf00c1",
       "type": "textbox",
-      "title_or_text": "Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
+      "title_or_text": "Base native cohort: 4,450 reviews, Jan 2024–present, all statuses; current selections may reduce it. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
       "fields": [],
       "position": {
         "x": 20,
@@ -509,45 +594,6 @@
         "height": 45,
         "width": 1240,
         "tabOrder": 200
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Product Comparison",
-      "visual_id": "c1d028395245eda8ab3d",
-      "type": "textbox",
-      "title_or_text": "Native filters apply to native metrics only. Network observations retain a separate date and destination grain. Model and Generation remain unavailable.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 665,
-        "z": 9900,
-        "height": 42,
-        "width": 1240,
-        "tabOrder": 9900
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Product Comparison",
-      "visual_id": "e856f1d3b48845efc0ea",
-      "type": "slicer",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Values",
-          "table": "CanonicalReview",
-          "field": "retailer",
-          "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 640,
-        "y": 125,
-        "z": 302,
-        "height": 80,
-        "width": 290,
-        "tabOrder": 302
       },
       "actual_visual_inspection": false
     },
@@ -587,6 +633,35 @@
       "actual_visual_inspection": false
     },
     {
+      "page": "Product Comparison",
+      "visual_id": "fcd2a803c6ab17dfd868",
+      "type": "clusteredBarChart",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Category",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        },
+        {
+          "role": "Y",
+          "table": "CanonicalReview",
+          "field": "Selected Metric Value",
+          "kind": "Measure"
+        }
+      ],
+      "position": {
+        "x": 340,
+        "y": 220,
+        "z": 1100,
+        "height": 205,
+        "width": 920,
+        "tabOrder": 1100
+      },
+      "actual_visual_inspection": false
+    },
+    {
       "page": "Product Explorer",
       "visual_id": "043374c0a7b440b3c5a7",
       "type": "textbox",
@@ -604,30 +679,69 @@
     },
     {
       "page": "Product Explorer",
-      "visual_id": "4239b9fd156e6975f0df",
+      "visual_id": "2139f778cf1589498cab",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
           "table": "CanonicalReview",
-          "field": "source_brand",
+          "field": "retailer",
           "kind": "Column"
         }
       ],
       "position": {
-        "x": 330,
+        "x": 516,
         "y": 125,
-        "z": 301,
+        "z": 302,
         "height": 80,
-        "width": 290,
-        "tabOrder": 301
+        "width": 228,
+        "tabOrder": 302
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Product Explorer",
-      "visual_id": "6f399515e0568a82fe26",
+      "visual_id": "2a3b52a43bb1ad4cb565",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_moderation_status",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 1012,
+        "y": 125,
+        "z": 304,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 304
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Product Explorer",
+      "visual_id": "32c1f0d08408d4274185",
+      "type": "textbox",
+      "title_or_text": "Native filters affect native metrics only. Product classes are source labels. Model/Generation need approval; native retailer has one value. Network dates are not governed analytical dates.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 665,
+        "z": 9900,
+        "height": 42,
+        "width": 1240,
+        "tabOrder": 9900
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Product Explorer",
+      "visual_id": "3945a913bb12b7d7afc9",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
@@ -639,11 +753,11 @@
         }
       ],
       "position": {
-        "x": 950,
+        "x": 764,
         "y": 125,
         "z": 303,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 303
       },
       "actual_visual_inspection": false
@@ -666,16 +780,39 @@
         "y": 125,
         "z": 300,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 300
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Product Explorer",
-      "visual_id": "a5bb4aab357cbbf9f429",
+      "visual_id": "985e88e84fa2939dc870",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 268,
+        "y": 125,
+        "z": 301,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 301
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Product Explorer",
+      "visual_id": "a4b60451913269cf00c1",
       "type": "textbox",
-      "title_or_text": "Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
+      "title_or_text": "Base native cohort: 4,450 reviews, Jan 2024–present, all statuses; current selections may reduce it. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
       "fields": [],
       "position": {
         "x": 20,
@@ -746,45 +883,6 @@
     },
     {
       "page": "Product Explorer",
-      "visual_id": "c1d028395245eda8ab3d",
-      "type": "textbox",
-      "title_or_text": "Native filters apply to native metrics only. Network observations retain a separate date and destination grain. Model and Generation remain unavailable.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 665,
-        "z": 9900,
-        "height": 42,
-        "width": 1240,
-        "tabOrder": 9900
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Product Explorer",
-      "visual_id": "e856f1d3b48845efc0ea",
-      "type": "slicer",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Values",
-          "table": "CanonicalReview",
-          "field": "retailer",
-          "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 640,
-        "y": 125,
-        "z": 302,
-        "height": 80,
-        "width": 290,
-        "tabOrder": 302
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Product Explorer",
       "visual_id": "eecc1caf20e6feeeda02",
       "type": "tableEx",
       "title_or_text": null,
@@ -848,30 +946,69 @@
     },
     {
       "page": "Customer Voice",
-      "visual_id": "4239b9fd156e6975f0df",
+      "visual_id": "2139f778cf1589498cab",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
           "table": "CanonicalReview",
-          "field": "source_brand",
+          "field": "retailer",
           "kind": "Column"
         }
       ],
       "position": {
-        "x": 330,
+        "x": 516,
         "y": 125,
-        "z": 301,
+        "z": 302,
         "height": 80,
-        "width": 290,
-        "tabOrder": 301
+        "width": 228,
+        "tabOrder": 302
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Customer Voice",
-      "visual_id": "6f399515e0568a82fe26",
+      "visual_id": "2a3b52a43bb1ad4cb565",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_moderation_status",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 1012,
+        "y": 125,
+        "z": 304,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 304
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Customer Voice",
+      "visual_id": "32c1f0d08408d4274185",
+      "type": "textbox",
+      "title_or_text": "Native filters affect native metrics only. Product classes are source labels. Model/Generation need approval; native retailer has one value. Network dates are not governed analytical dates.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 665,
+        "z": 9900,
+        "height": 42,
+        "width": 1240,
+        "tabOrder": 9900
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Customer Voice",
+      "visual_id": "3945a913bb12b7d7afc9",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
@@ -883,44 +1020,33 @@
         }
       ],
       "position": {
-        "x": 950,
+        "x": 764,
         "y": 125,
         "z": 303,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 303
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Customer Voice",
-      "visual_id": "7738370db99fb76277a5",
-      "type": "slicer",
+      "visual_id": "526ee99643f408edcb7c",
+      "type": "tableEx",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
-          "table": "NativeDate",
-          "field": "date",
+          "table": "CanonicalReview",
+          "field": "external_review_id",
           "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 20,
-        "y": 125,
-        "z": 300,
-        "height": 80,
-        "width": 290,
-        "tabOrder": 300
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Customer Voice",
-      "visual_id": "93e39eb9ba1ed1150179",
-      "type": "tableEx",
-      "title_or_text": null,
-      "fields": [
+        },
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_product_id",
+          "kind": "Column"
+        },
         {
           "role": "Values",
           "table": "CanonicalReview",
@@ -964,9 +1090,55 @@
     },
     {
       "page": "Customer Voice",
-      "visual_id": "a5bb4aab357cbbf9f429",
+      "visual_id": "7738370db99fb76277a5",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "NativeDate",
+          "field": "date",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 20,
+        "y": 125,
+        "z": 300,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 300
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Customer Voice",
+      "visual_id": "985e88e84fa2939dc870",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 268,
+        "y": 125,
+        "z": 301,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 301
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Customer Voice",
+      "visual_id": "a4b60451913269cf00c1",
       "type": "textbox",
-      "title_or_text": "Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
+      "title_or_text": "Base native cohort: 4,450 reviews, Jan 2024–present, all statuses; current selections may reduce it. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
       "fields": [],
       "position": {
         "x": 20,
@@ -1009,22 +1181,6 @@
     },
     {
       "page": "Customer Voice",
-      "visual_id": "c1d028395245eda8ab3d",
-      "type": "textbox",
-      "title_or_text": "Native filters apply to native metrics only. Network observations retain a separate date and destination grain. Model and Generation remain unavailable.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 665,
-        "z": 9900,
-        "height": 42,
-        "width": 1240,
-        "tabOrder": 9900
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Customer Voice",
       "visual_id": "e6199c4262d3468a59a4",
       "type": "textbox",
       "title_or_text": "Customer Voice",
@@ -1036,29 +1192,6 @@
         "height": 50,
         "width": 1200,
         "tabOrder": 100
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Customer Voice",
-      "visual_id": "e856f1d3b48845efc0ea",
-      "type": "slicer",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Values",
-          "table": "CanonicalReview",
-          "field": "retailer",
-          "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 640,
-        "y": 125,
-        "z": 302,
-        "height": 80,
-        "width": 290,
-        "tabOrder": 302
       },
       "actual_visual_inspection": false
     },
@@ -1087,24 +1220,86 @@
     },
     {
       "page": "Review Explorer",
-      "visual_id": "4239b9fd156e6975f0df",
+      "visual_id": "2139f778cf1589498cab",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
           "table": "CanonicalReview",
-          "field": "source_brand",
+          "field": "retailer",
           "kind": "Column"
         }
       ],
       "position": {
-        "x": 330,
+        "x": 516,
         "y": 125,
-        "z": 301,
+        "z": 302,
         "height": 80,
-        "width": 290,
-        "tabOrder": 301
+        "width": 228,
+        "tabOrder": 302
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Explorer",
+      "visual_id": "2a3b52a43bb1ad4cb565",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_moderation_status",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 1012,
+        "y": 125,
+        "z": 304,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 304
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Explorer",
+      "visual_id": "32c1f0d08408d4274185",
+      "type": "textbox",
+      "title_or_text": "Native filters affect native metrics only. Product classes are source labels. Model/Generation need approval; native retailer has one value. Network dates are not governed analytical dates.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 665,
+        "z": 9900,
+        "height": 42,
+        "width": 1240,
+        "tabOrder": 9900
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Explorer",
+      "visual_id": "3945a913bb12b7d7afc9",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_product_class",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 764,
+        "y": 125,
+        "z": 303,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 303
       },
       "actual_visual_inspection": false
     },
@@ -1169,29 +1364,6 @@
     },
     {
       "page": "Review Explorer",
-      "visual_id": "6f399515e0568a82fe26",
-      "type": "slicer",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Values",
-          "table": "CanonicalReview",
-          "field": "source_product_class",
-          "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 950,
-        "y": 125,
-        "z": 303,
-        "height": 80,
-        "width": 290,
-        "tabOrder": 303
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Review Explorer",
       "visual_id": "7738370db99fb76277a5",
       "type": "slicer",
       "title_or_text": null,
@@ -1208,7 +1380,7 @@
         "y": 125,
         "z": 300,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 300
       },
       "actual_visual_inspection": false
@@ -1302,9 +1474,32 @@
     },
     {
       "page": "Review Explorer",
-      "visual_id": "a5bb4aab357cbbf9f429",
+      "visual_id": "985e88e84fa2939dc870",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 268,
+        "y": 125,
+        "z": 301,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 301
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Review Explorer",
+      "visual_id": "a4b60451913269cf00c1",
       "type": "textbox",
-      "title_or_text": "Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
+      "title_or_text": "Base native cohort: 4,450 reviews, Jan 2024–present, all statuses; current selections may reduce it. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
       "fields": [],
       "position": {
         "x": 20,
@@ -1350,22 +1545,6 @@
     },
     {
       "page": "Review Explorer",
-      "visual_id": "c1d028395245eda8ab3d",
-      "type": "textbox",
-      "title_or_text": "Native filters apply to native metrics only. Network observations retain a separate date and destination grain. Model and Generation remain unavailable.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 665,
-        "z": 9900,
-        "height": 42,
-        "width": 1240,
-        "tabOrder": 9900
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Review Explorer",
       "visual_id": "d0f442c2850ce37e981e",
       "type": "slicer",
       "title_or_text": null,
@@ -1404,8 +1583,24 @@
       "actual_visual_inspection": false
     },
     {
-      "page": "Review Explorer",
-      "visual_id": "e856f1d3b48845efc0ea",
+      "page": "Insights & Opportunities",
+      "visual_id": "02e2d589d1e8a306762a",
+      "type": "textbox",
+      "title_or_text": "Fixed full-period sensitivity (not affected by slicers): Approved-only early/later averages differ by −0.552 stars (1,317 / 2,953 reviews). UI Posted dates; descriptive, not causal. Action: inspect product mix and exact low-star evidence before choosing remediation. Keyword matches are leads, not validated complaint prevalence.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 475,
+        "z": 1125,
+        "height": 90,
+        "width": 1240,
+        "tabOrder": 1125
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Insights & Opportunities",
+      "visual_id": "2139f778cf1589498cab",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
@@ -1417,136 +1612,57 @@
         }
       ],
       "position": {
-        "x": 640,
+        "x": 516,
         "y": 125,
         "z": 302,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 302
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Insights & Opportunities",
-      "visual_id": "0f8ceec32388578f14ad",
-      "type": "tableEx",
-      "title_or_text": null,
-      "fields": [
-        {
-          "role": "Values",
-          "table": "Coverage",
-          "field": "scope",
-          "kind": "Column"
-        },
-        {
-          "role": "Values",
-          "table": "Coverage",
-          "field": "observed_count",
-          "kind": "Column"
-        },
-        {
-          "role": "Values",
-          "table": "Coverage",
-          "field": "canonical_customer_count",
-          "kind": "Column"
-        },
-        {
-          "role": "Values",
-          "table": "Coverage",
-          "field": "complete",
-          "kind": "Column"
-        },
-        {
-          "role": "Values",
-          "table": "Coverage",
-          "field": "date_basis",
-          "kind": "Column"
-        }
-      ],
-      "position": {
-        "x": 20,
-        "y": 430,
-        "z": 1100,
-        "height": 125,
-        "width": 1240,
-        "tabOrder": 1100
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Insights & Opportunities",
-      "visual_id": "31a627dcfd794df32c7a",
-      "type": "textbox",
-      "title_or_text": "Amazon row history unavailable. Walmart: 345 retained observations, excluded; historical completeness unproven. Other retailers unverified. Connections 56,846 is not ingested review volume.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 605,
-        "z": 1200,
-        "height": 50,
-        "width": 1240,
-        "tabOrder": 1200
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Insights & Opportunities",
-      "visual_id": "4239b9fd156e6975f0df",
+      "visual_id": "2a3b52a43bb1ad4cb565",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
           "table": "CanonicalReview",
-          "field": "source_brand",
+          "field": "source_moderation_status",
           "kind": "Column"
         }
       ],
       "position": {
-        "x": 330,
+        "x": 1012,
         "y": 125,
-        "z": 301,
+        "z": 304,
         "height": 80,
-        "width": 290,
-        "tabOrder": 301
+        "width": 228,
+        "tabOrder": 304
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Insights & Opportunities",
-      "visual_id": "5c86dd69cbe48ea963a1",
+      "visual_id": "32c1f0d08408d4274185",
       "type": "textbox",
-      "title_or_text": "Primary native cohort: 4,450 (4,270 Approved, 179 Rejected, 1 Pending). Historical native archive: 4,470 pre-2024 reviews, excluded. Network: 909 partial, unlinked destination observations.",
+      "title_or_text": "Native filters affect native metrics only. Product classes are source labels. Model/Generation need approval; native retailer has one value. Network dates are not governed analytical dates.",
       "fields": [],
       "position": {
         "x": 20,
-        "y": 560,
-        "z": 1150,
+        "y": 665,
+        "z": 9900,
         "height": 42,
         "width": 1240,
-        "tabOrder": 1150
+        "tabOrder": 9900
       },
       "actual_visual_inspection": false
     },
     {
       "page": "Insights & Opportunities",
-      "visual_id": "606a8eb5ffd5cc028f0f",
-      "type": "textbox",
-      "title_or_text": "Pre-TruePoint: Jan 1–Aug 31, 2024. TruePoint period: Sep 1, 2024–present. Descriptive only. Star % denominator: rated native reviews in the current filter.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 375,
-        "z": 1050,
-        "height": 50,
-        "width": 1240,
-        "tabOrder": 1050
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Insights & Opportunities",
-      "visual_id": "6f399515e0568a82fe26",
+      "visual_id": "3945a913bb12b7d7afc9",
       "type": "slicer",
       "title_or_text": null,
       "fields": [
@@ -1558,12 +1674,44 @@
         }
       ],
       "position": {
-        "x": 950,
+        "x": 764,
         "y": 125,
         "z": 303,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 303
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Insights & Opportunities",
+      "visual_id": "3dc4d6bbed11ae24d381",
+      "type": "textbox",
+      "title_or_text": "Amazon row history unavailable. Walmart: 345 retained observations, excluded; historical completeness unproven. Other retailers unverified. Connections counts are context only; network identity/date clarification is deferred.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 610,
+        "z": 1200,
+        "height": 45,
+        "width": 1240,
+        "tabOrder": 1200
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Insights & Opportunities",
+      "visual_id": "3ee4fea2072311560775",
+      "type": "textbox",
+      "title_or_text": "Primary native cohort: 4,450 (4,270 Approved, 179 Rejected, 1 Pending). Historical native archive: 4,470 pre-2024 reviews, excluded. Network: 909 partial, unlinked destination observations.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 570,
+        "z": 1150,
+        "height": 35,
+        "width": 1240,
+        "tabOrder": 1150
       },
       "actual_visual_inspection": false
     },
@@ -1585,7 +1733,7 @@
         "y": 125,
         "z": 300,
         "height": 80,
-        "width": 290,
+        "width": 228,
         "tabOrder": 300
       },
       "actual_visual_inspection": false
@@ -1631,7 +1779,7 @@
         "x": 20,
         "y": 220,
         "z": 1000,
-        "height": 150,
+        "height": 120,
         "width": 1240,
         "tabOrder": 1000
       },
@@ -1639,9 +1787,32 @@
     },
     {
       "page": "Insights & Opportunities",
-      "visual_id": "a5bb4aab357cbbf9f429",
+      "visual_id": "985e88e84fa2939dc870",
+      "type": "slicer",
+      "title_or_text": null,
+      "fields": [
+        {
+          "role": "Values",
+          "table": "CanonicalReview",
+          "field": "source_brand",
+          "kind": "Column"
+        }
+      ],
+      "position": {
+        "x": 268,
+        "y": 125,
+        "z": 301,
+        "height": 80,
+        "width": 228,
+        "tabOrder": 301
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Insights & Opportunities",
+      "visual_id": "a4b60451913269cf00c1",
       "type": "textbox",
-      "title_or_text": "Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
+      "title_or_text": "Base native cohort: 4,450 reviews, Jan 2024–present, all statuses; current selections may reduce it. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
       "fields": [],
       "position": {
         "x": 20,
@@ -1650,22 +1821,6 @@
         "height": 45,
         "width": 1240,
         "tabOrder": 200
-      },
-      "actual_visual_inspection": false
-    },
-    {
-      "page": "Insights & Opportunities",
-      "visual_id": "c1d028395245eda8ab3d",
-      "type": "textbox",
-      "title_or_text": "Native filters apply to native metrics only. Network observations retain a separate date and destination grain. Model and Generation remain unavailable.",
-      "fields": [],
-      "position": {
-        "x": 20,
-        "y": 665,
-        "z": 9900,
-        "height": 42,
-        "width": 1240,
-        "tabOrder": 9900
       },
       "actual_visual_inspection": false
     },
@@ -1687,24 +1842,64 @@
     },
     {
       "page": "Insights & Opportunities",
-      "visual_id": "e856f1d3b48845efc0ea",
-      "type": "slicer",
+      "visual_id": "d52ebcff8341b795a596",
+      "type": "textbox",
+      "title_or_text": "Pre-TruePoint: Jan 1–Aug 31, 2024. TruePoint period: Sep 1, 2024–present. Descriptive only. Star % denominator: rated native reviews in the current filter.",
+      "fields": [],
+      "position": {
+        "x": 20,
+        "y": 345,
+        "z": 1050,
+        "height": 40,
+        "width": 1240,
+        "tabOrder": 1050
+      },
+      "actual_visual_inspection": false
+    },
+    {
+      "page": "Insights & Opportunities",
+      "visual_id": "e7be6960fcc3be752fd4",
+      "type": "tableEx",
       "title_or_text": null,
       "fields": [
         {
           "role": "Values",
-          "table": "CanonicalReview",
-          "field": "retailer",
+          "table": "Coverage",
+          "field": "scope",
+          "kind": "Column"
+        },
+        {
+          "role": "Values",
+          "table": "Coverage",
+          "field": "observed_count",
+          "kind": "Column"
+        },
+        {
+          "role": "Values",
+          "table": "Coverage",
+          "field": "canonical_customer_count",
+          "kind": "Column"
+        },
+        {
+          "role": "Values",
+          "table": "Coverage",
+          "field": "complete",
+          "kind": "Column"
+        },
+        {
+          "role": "Values",
+          "table": "Coverage",
+          "field": "date_basis",
           "kind": "Column"
         }
       ],
       "position": {
-        "x": 640,
-        "y": 125,
-        "z": 302,
+        "x": 20,
+        "y": 390,
+        "z": 1100,
         "height": 80,
-        "width": 290,
-        "tabOrder": 302
+        "width": 1240,
+        "tabOrder": 1100
       },
       "actual_visual_inspection": false
     }

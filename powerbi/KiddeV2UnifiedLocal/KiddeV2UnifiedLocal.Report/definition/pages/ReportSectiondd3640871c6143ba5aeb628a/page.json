@@ -53,6 +53,66 @@
         "howCreated": "Drillthrough"
       },
       {
+        "name": "Filter0bc56ce5a657b6e7da3f65dd",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_brand"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter4addd9438b78c3364c933cd4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_product_class"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filter47ac38c2e596084fc8afe446",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_moderation_status"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "Filterd7a72173c70338c48f2ae436",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NativeDate"
+              }
+            },
+            "Property": "boundary_period"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
         "name": "Filter8f85091393371f9e99cb0f28",
         "field": {
           "Column": {
@@ -157,6 +217,62 @@
               }
             },
             "Property": "retailer"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter0bc56ce5a657b6e7da3f65dd",
+        "boundFilter": "Filter0bc56ce5a657b6e7da3f65dd",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_brand"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter4addd9438b78c3364c933cd4",
+        "boundFilter": "Filter4addd9438b78c3364c933cd4",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_product_class"
+          }
+        }
+      },
+      {
+        "name": "Param_Filter47ac38c2e596084fc8afe446",
+        "boundFilter": "Filter47ac38c2e596084fc8afe446",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CanonicalReview"
+              }
+            },
+            "Property": "source_moderation_status"
+          }
+        }
+      },
+      {
+        "name": "Param_Filterd7a72173c70338c48f2ae436",
+        "boundFilter": "Filterd7a72173c70338c48f2ae436",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "NativeDate"
+              }
+            },
+            "Property": "boundary_period"
           }
         }
       },

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "526ee99643f408edcb7c",
+  "position": {
+    "x": 20,
+    "y": 405,
+    "z": 1000,
+    "height": 235,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "external_review_id"
+                }
+              },
+              "queryRef": "CanonicalReview.external_review_id",
+              "nativeQueryRef": "external_review_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "source_product_id"
+                }
+              },
+              "queryRef": "CanonicalReview.source_product_id",
+              "nativeQueryRef": "source_product_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "ui_displayed_posted_date"
+                }
+              },
+              "queryRef": "CanonicalReview.ui_displayed_posted_date",
+              "nativeQueryRef": "ui_displayed_posted_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "rating"
+                }
+              },
+              "queryRef": "CanonicalReview.rating",
+              "nativeQueryRef": "rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "review_title"
+                }
+              },
+              "queryRef": "CanonicalReview.review_title",
+              "nativeQueryRef": "review_title"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "review_text"
+                }
+              },
+              "queryRef": "CanonicalReview.review_text",
+              "nativeQueryRef": "review_text"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "source_moderation_status"
+                }
+              },
+              "queryRef": "CanonicalReview.source_moderation_status",
+              "nativeQueryRef": "source_moderation_status"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

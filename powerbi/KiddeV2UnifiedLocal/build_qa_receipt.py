@@ -48,7 +48,8 @@ assert (periods['pre_truepoint']['review_volume'], periods['truepoint_period']['
 inventory_path = PROJECT / 'VISUAL_INVENTORY.json'
 inventory = json.loads(inventory_path.read_text())
 visuals = inventory['visuals']
-assert len(visuals) == sum(receipt['visual_counts'].values()) == 72
+assert len(visuals) == sum(receipt['visual_counts'].values()) == len(list(REPORT.rglob('visual.json')))
+assert len(receipt['pages']) == 6
 assert all(not visual['actual_visual_inspection'] for visual in visuals)
 out_of_bounds = 0
 overlap_pairs = 0
@@ -92,6 +93,8 @@ qa = {
     'project_pages': len(receipt['pages']),
     'project_visuals': len(visuals),
     'visual_field_references': sum(len(visual['fields']) for visual in visuals),
+    'extended_reference_audit': 'exports/monday_powerbi_structure_2026-10-03.json',
+    'schema_validation_receipt': 'exports/powerbi_monday_autonomous_schema_2026-10-03.json',
     'actual_visual_inspection': False,
     'desktop_render_verified': False,
     'qa_pdf_path': None,

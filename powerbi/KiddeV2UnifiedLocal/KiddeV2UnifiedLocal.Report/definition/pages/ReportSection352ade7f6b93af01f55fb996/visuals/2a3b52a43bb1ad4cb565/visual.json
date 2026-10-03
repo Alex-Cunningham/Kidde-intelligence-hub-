@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "2a3b52a43bb1ad4cb565",
+  "position": {
+    "x": 1012,
+    "y": 125,
+    "z": 304,
+    "height": 80,
+    "width": 228,
+    "tabOrder": 304
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CanonicalReview"
+                    }
+                  },
+                  "Property": "source_moderation_status"
+                }
+              },
+              "queryRef": "CanonicalReview.source_moderation_status",
+              "nativeQueryRef": "source_moderation_status"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Moderation status'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "syncGroup": {
+      "groupName": "KiddeUnified_CanonicalReview_source_moderation_status",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
+  }
+}

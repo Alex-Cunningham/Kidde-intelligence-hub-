@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "02e2d589d1e8a306762a",
+  "position": {
+    "x": 20,
+    "y": 475,
+    "z": 1125,
+    "height": 90,
+    "width": 1240,
+    "tabOrder": 1125
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Fixed full-period sensitivity (not affected by slicers): Approved-only early/later averages differ by −0.552 stars (1,317 / 2,953 reviews). UI Posted dates; descriptive, not causal. Action: inspect product mix and exact low-star evidence before choosing remediation. Keyword matches are leads, not validated complaint prevalence.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "13pt",
+                      "color": "#233047"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

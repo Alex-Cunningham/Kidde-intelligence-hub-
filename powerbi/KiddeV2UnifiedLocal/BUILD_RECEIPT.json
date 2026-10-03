@@ -18,12 +18,12 @@
     "Insights & Opportunities"
   ],
   "visual_counts": {
-    "Review Performance": 15,
-    "Product Comparison": 11,
-    "Product Explorer": 11,
-    "Customer Voice": 9,
-    "Review Explorer": 14,
-    "Insights & Opportunities": 12
+    "Review Performance": 16,
+    "Product Comparison": 13,
+    "Product Explorer": 12,
+    "Customer Voice": 10,
+    "Review Explorer": 15,
+    "Insights & Opportunities": 14
   },
   "native_customer_identity_claim": "native_source_candidate_only",
   "network_destination_observations_separate": true,

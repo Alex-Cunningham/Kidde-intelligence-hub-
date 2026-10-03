@@ -1,3 +1,5 @@
+> Superseded historical snapshot. Current demo flow defers network clarification/export, uses80visuals, and deployment v6. Do not use the earlier next-action or v5 current-hash statements below. See MONDAY_INTERNAL_DEMO_FLOW_2026-10-03.md and the latest autonomous handoff.
+
 # Hostile QA of Monday Customer Voice package — 2026-10-03
 
 This is a read-only, skeptical-client audit of `scripts/build_monday_intelligence.py`, `exports/monday_intelligence_2026-10-03.json`, `docs/MONDAY_INTELLIGENCE_2026-10-03.md`, and the quarantined native source CSV. No source rows, review IDs, customer text, model mappings, Power BI, production data, or approvals are changed here.

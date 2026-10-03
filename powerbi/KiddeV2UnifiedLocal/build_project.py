@@ -67,7 +67,7 @@ NATIVE_MEASURES = [
     ('1–2 Star %', 'DIVIDE(COALESCE(CALCULATE([Rated Review Volume],KEEPFILTERS(CanonicalReview[rating] IN {1,2})),0),[Rated Review Volume])', '0.0%'),
     ('4–5 Star %', 'DIVIDE(COALESCE(CALCULATE([Rated Review Volume],KEEPFILTERS(CanonicalReview[rating] IN {4,5})),0),[Rated Review Volume])', '0.0%'),
     ('5-Star %', 'DIVIDE(COALESCE(CALCULATE([Rated Review Volume],KEEPFILTERS(CanonicalReview[rating]=5)),0),[Rated Review Volume])', '0.0%'),
-    ('Selected Metric Value', 'SWITCH(SELECTEDVALUE(MetricSelector[Metric],"Review Volume"),"Average Rating",[Average Rating],"Review Volume",[Review Volume],"1-Star %",[1-Star %],"1–2 Star %",[1–2 Star %],"4–5 Star %",[4–5 Star %],"5-Star %",[5-Star %],BLANK())', '0.00'),
+    ('Selected Metric Value', 'SWITCH(SELECTEDVALUE(MetricSelector[Metric],"Average Rating"),"Average Rating",[Average Rating],"Review Volume",[Review Volume],"1-Star %",[1-Star %],"1–2 Star %",[1–2 Star %],"4–5 Star %",[4–5 Star %],"5-Star %",[5-Star %],BLANK())', '0.00'),
 ]
 NETWORK_MEASURES = [('Network Destination Observations', 'IF(COUNTROWS(ReviewDestination)=0,BLANK(),DISTINCTCOUNT(ReviewDestination[destination_observation_key]))', '#,##0'), ('Network Destinations Represented', 'CALCULATE(DISTINCTCOUNT(ReviewDestination[destination_instance]),KEEPFILTERS(NOT ISBLANK(ReviewDestination[destination_instance])))', '#,##0'), ('Network Average Rating', 'AVERAGE(ReviewDestination[rating])', '0.00')]
 for table in TABLES:
@@ -87,7 +87,7 @@ in
     for name, formula, fmt in NATIVE_MEASURES if table == 'CanonicalReview' else NETWORK_MEASURES if table == 'ReviewDestination' else []:
         lines.append("\tmeasure '" + name + "' = " + formula)
         if name == 'Selected Metric Value':
-            lines.append('\t\tformatStringDefinition = IF(SELECTEDVALUE(MetricSelector[Metric]) IN {"1-Star %","1–2 Star %","4–5 Star %","5-Star %"},"0.0%",IF(SELECTEDVALUE(MetricSelector[Metric])="Average Rating","0.00","#,##0"))')
+            lines.append('\t\tformatStringDefinition = IF(SELECTEDVALUE(MetricSelector[Metric]) IN {"1-Star %","1–2 Star %","4–5 Star %","5-Star %"},"0.0%",IF(SELECTEDVALUE(MetricSelector[Metric],"Average Rating")="Average Rating","0.00","#,##0"))')
         else:
             lines.append('\t\tformatString: ' + fmt)
     for column in cols:
@@ -184,6 +184,10 @@ for title, page in zip(PAGES, page_ids):
             ('CanonicalReview', 'source_product_id'),
             ('CanonicalReview', 'rating'),
             ('CanonicalReview', 'retailer'),
+            ('CanonicalReview', 'source_brand'),
+            ('CanonicalReview', 'source_product_class'),
+            ('CanonicalReview', 'source_moderation_status'),
+            ('NativeDate', 'boundary_period'),
             ('NativeDate', 'month_start'),
             ('ReviewDestination', 'source_product_id'),
             ('ReviewDestination', 'destination_instance'),
@@ -200,38 +204,38 @@ for title, page in zip(PAGES, page_ids):
         page_json['pageBinding'] = {'name': 'Pod', 'type': 'Drillthrough', 'parameters': parameters}
     write_json(REPORT + f'pages/{page}/page.json', page_json)
     add(page, textbox(title, 20, 15, 1200, 50, 100))
-    add(page, textbox('Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.', 20, 70, 1240, 45, 200))
-    filters = [('NativeDate', 'date', 'Native UI Posted date'), ('CanonicalReview', 'source_brand', 'Brand'), ('CanonicalReview', 'retailer', 'Native retailer'), ('CanonicalReview', 'source_product_class', 'Product class')]
+    add(page, textbox('Base native cohort: 4,450 reviews, Jan 2024–present, all statuses; current selections may reduce it. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.', 20, 70, 1240, 45, 200))
+    filters = [('NativeDate', 'date', 'Native UI Posted date'), ('CanonicalReview', 'source_brand', 'Brand'), ('CanonicalReview', 'retailer', 'Native retailer'), ('CanonicalReview', 'source_product_class', 'Product class'), ('CanonicalReview', 'source_moderation_status', 'Moderation status')]
     for index, (table, column, label) in enumerate(filters):
-        item = visual('slicer', {'Values': [(table, column)]}, 20 + index * 310, 125, 290, 80, 300 + index)
+        item = visual('slicer', {'Values': [(table, column)]}, 20 + index * 248, 125, 228, 80, 300 + index)
         mode = "'Between'" if column == 'date' else "'Dropdown'"
         item['visual']['objects'] = {'data': [{'properties': {'mode': {'expr': {'Literal': {'Value': mode}}}}}], 'header': [{'properties': {'show': {'expr': {'Literal': {'Value': 'true'}}}, 'text': {'expr': {'Literal': {'Value': "'" + label + "'"}}}}}]}
         item['visual']['syncGroup'] = {'groupName': 'KiddeUnified_' + table + '_' + column, 'fieldChanges': True, 'filterChanges': True}
         add(page, item)
-    add(page, textbox('Native filters apply to native metrics only. Network observations retain a separate date and destination grain. Model and Generation remain unavailable.', 20, 665, 1240, 42, 9900))
+    add(page, textbox('Native filters affect native metrics only. Product classes are source labels. Model/Generation need approval; native retailer has one value. Network dates are not governed analytical dates.', 20, 665, 1240, 42, 9900))
 
 on('Review Performance', visual('cardVisual', {'Data': [('CanonicalReview', 'Average Rating', 'Measure'), ('CanonicalReview', 'Review Volume', 'Measure'), ('CanonicalReview', 'Native Retailers Represented', 'Measure')]}, 20, 220, 930, 100, 1000))
 on('Review Performance', textbox('Models Represented: unavailable pending approved identity mapping', 970, 220, 290, 100, 1050))
 on('Review Performance', visual('slicer', {'Values': [('MetricSelector', 'Metric')]}, 20, 325, 300, 70, 1100))
-on('Review Performance', visual('lineChart', {'Category': [('NativeDate', 'month_start')], 'Y': [('CanonicalReview', 'Selected Metric Value', 'Measure')]}, 340, 325, 920, 160, 1200))
+on('Review Performance', visual('lineChart', {'Category': [('NativeDate', 'month_start')], 'Series': [('Compare by', 'Compare by')], 'Y': [('CanonicalReview', 'Selected Metric Value', 'Measure')]}, 340, 325, 920, 160, 1200))
 on('Review Performance', visual('cardVisual', {'Data': [('ReviewDestination', 'Network Destination Observations', 'Measure'), ('ReviewDestination', 'Network Destinations Represented', 'Measure')]}, 20, 400, 300, 80, 1250))
 comparison_page1 = visual('slicer', {'Values': [('Compare by', 'Compare by')]}, 20, 490, 300, 70, 1300)
 comparison_page1['visual']['syncGroup'] = {'groupName': 'KiddeUnified_CompareBy', 'fieldChanges': True, 'filterChanges': True}
 on('Review Performance', comparison_page1)
-on('Review Performance', visual('clusteredBarChart', {'Category': [('Compare by', 'Compare by')], 'Y': [('CanonicalReview', 'Review Volume', 'Measure')]}, 340, 490, 920, 150, 1400))
-on('Review Performance', textbox('Native trend and comparison. Star % = rated native reviews in the filter. Sep 1, 2024 is descriptive; network counts remain separate.', 20, 565, 300, 75, 1500))
+on('Review Performance', visual('clusteredBarChart', {'Category': [('Compare by', 'Compare by')], 'Y': [('CanonicalReview', 'Selected Metric Value', 'Measure')]}, 340, 490, 920, 150, 1400))
+on('Review Performance', textbox('Native trend and comparison. Star % = rated native reviews in the filter. Sep 1, 2024 is a descriptive reference, not causal. Select a month then use Review Explorer for evidence.', 20, 565, 300, 75, 1500))
 comparison_page2 = visual('slicer', {'Values': [('Compare by', 'Compare by')]}, 20, 220, 300, 80, 1000)
 comparison_page2['visual']['syncGroup'] = {'groupName': 'KiddeUnified_CompareBy', 'fieldChanges': True, 'filterChanges': True}
 on('Product Comparison', comparison_page2)
-on('Product Comparison', visual('clusteredBarChart', {'Category': [('Compare by', 'Compare by')], 'Y': [('CanonicalReview', 'Review Volume', 'Measure')]}, 340, 220, 920, 205, 1100))
+on('Product Comparison', visual('clusteredBarChart', {'Category': [('Compare by', 'Compare by')], 'Y': [('CanonicalReview', 'Selected Metric Value', 'Measure')]}, 340, 220, 920, 205, 1100))
 on('Product Comparison', visual('tableEx', {'Values': [('ReviewDestination', 'destination_instance'), ('ReviewDestination', 'Network Destination Observations', 'Measure'), ('ReviewDestination', 'Network Average Rating', 'Measure')]}, 340, 440, 920, 200, 1150))
-on('Product Comparison', textbox('Upper chart: native Brand, Retailer or Class. Lower table: network destination volume and average rating by retailer. Separate populations; no combined review count.', 20, 330, 300, 250, 1200))
+on('Product Comparison', textbox('Upper chart: selected native metric by Brand, Retailer or Class. Lower table: network destination volume and average rating by retailer. Native retailer has one value; no cross-retailer ranking. Classes are source labels. Separate populations; no combined count.', 20, 330, 300, 230, 1200))
 on('Product Explorer', textbox('Native source Product IDs (not approved Models/SKUs) — review volume and average rating', 20, 220, 1240, 35, 900))
 on('Product Explorer', visual('tableEx', {'Values': [('CanonicalReview', 'source_product_id'), ('CanonicalReview', 'source_brand'), ('CanonicalReview', 'source_product_class'), ('CanonicalReview', 'Review Volume', 'Measure'), ('CanonicalReview', 'Average Rating', 'Measure')]}, 20, 255, 1240, 175, 1000))
 on('Product Explorer', textbox('Network source Product IDs (not approved Models/SKUs) — destination observations; no approved native link', 20, 435, 1240, 35, 1100))
 on('Product Explorer', visual('tableEx', {'Values': [('ReviewDestination', 'destination_instance'), ('ReviewDestination', 'source_product_id'), ('ReviewDestination', 'Network Destination Observations', 'Measure'), ('ReviewDestination', 'Network Average Rating', 'Measure')]}, 20, 475, 1240, 165, 1200))
 on('Customer Voice', visual('clusteredColumnChart', {'Category': [('CanonicalReview', 'rating')], 'Y': [('CanonicalReview', 'Review Volume', 'Measure')]}, 20, 220, 1240, 170, 950))
-on('Customer Voice', visual('tableEx', {'Values': [('CanonicalReview', 'ui_displayed_posted_date'), ('CanonicalReview', 'rating'), ('CanonicalReview', 'review_title'), ('CanonicalReview', 'review_text'), ('CanonicalReview', 'source_moderation_status')]}, 20, 405, 1240, 235, 1000))
+on('Customer Voice', visual('tableEx', {'Values': [('CanonicalReview', 'external_review_id'), ('CanonicalReview', 'source_product_id'), ('CanonicalReview', 'ui_displayed_posted_date'), ('CanonicalReview', 'rating'), ('CanonicalReview', 'review_title'), ('CanonicalReview', 'review_text'), ('CanonicalReview', 'source_moderation_status')]}, 20, 405, 1240, 235, 1000))
 network_date_filter = visual('slicer', {'Values': [('NetworkDate', 'date')]}, 20, 210, 290, 70, 800)
 network_date_filter['visual']['syncGroup'] = {'groupName': 'KiddeUnified_NetworkDate_date', 'fieldChanges': True, 'filterChanges': True}
 on('Review Explorer', network_date_filter)
@@ -243,11 +247,45 @@ on('Review Explorer', textbox('Native review evidence — source Review ID; revi
 on('Review Explorer', visual('tableEx', {'Values': [('CanonicalReview', 'external_review_id'), ('CanonicalReview', 'source_product_id'), ('CanonicalReview', 'ui_displayed_posted_date'), ('CanonicalReview', 'rating'), ('CanonicalReview', 'review_title'), ('CanonicalReview', 'review_text'), ('CanonicalReview', 'source_record_sha256')]}, 20, 325, 1240, 150, 1000))
 on('Review Explorer', textbox('Network destination evidence — source Review ID; no approved canonical link', 20, 480, 1240, 30, 1100))
 on('Review Explorer', visual('tableEx', {'Values': [('ReviewDestination', 'external_review_id'), ('ReviewDestination', 'destination_instance'), ('ReviewDestination', 'source_product_id'), ('ReviewDestination', 'review_submission_date'), ('ReviewDestination', 'rating'), ('ReviewDestination', 'review_title'), ('ReviewDestination', 'review_text'), ('ReviewDestination', 'canonical_link_status'), ('ReviewDestination', 'evidence_lineage_json')]}, 20, 515, 1240, 125, 1200))
-on('Insights & Opportunities', visual('tableEx', {'Values': [('NativeDate', 'boundary_period'), ('CanonicalReview', 'Review Volume', 'Measure'), ('CanonicalReview', 'Average Rating', 'Measure'), ('CanonicalReview', '1–2 Star %', 'Measure'), ('CanonicalReview', '4–5 Star %', 'Measure')]}, 20, 220, 1240, 150, 1000))
-on('Insights & Opportunities', textbox('Pre-TruePoint: Jan 1–Aug 31, 2024. TruePoint period: Sep 1, 2024–present. Descriptive only. Star % denominator: rated native reviews in the current filter.', 20, 375, 1240, 50, 1050))
-on('Insights & Opportunities', visual('tableEx', {'Values': [('Coverage', 'scope'), ('Coverage', 'observed_count'), ('Coverage', 'canonical_customer_count'), ('Coverage', 'complete'), ('Coverage', 'date_basis')]}, 20, 430, 1240, 125, 1100))
-on('Insights & Opportunities', textbox('Primary native cohort: 4,450 (4,270 Approved, 179 Rejected, 1 Pending). Historical native archive: 4,470 pre-2024 reviews, excluded. Network: 909 partial, unlinked destination observations.', 20, 560, 1240, 42, 1150))
-on('Insights & Opportunities', textbox('Amazon row history unavailable. Walmart: 345 retained observations, excluded; historical completeness unproven. Other retailers unverified. Connections 56,846 is not ingested review volume.', 20, 605, 1240, 50, 1200))
+on('Insights & Opportunities', visual('tableEx', {'Values': [('NativeDate', 'boundary_period'), ('CanonicalReview', 'Review Volume', 'Measure'), ('CanonicalReview', 'Average Rating', 'Measure'), ('CanonicalReview', '1–2 Star %', 'Measure'), ('CanonicalReview', '4–5 Star %', 'Measure')]}, 20, 220, 1240, 120, 1000))
+on('Insights & Opportunities', textbox('Pre-TruePoint: Jan 1–Aug 31, 2024. TruePoint period: Sep 1, 2024–present. Descriptive only. Star % denominator: rated native reviews in the current filter.', 20, 345, 1240, 40, 1050))
+on('Insights & Opportunities', visual('tableEx', {'Values': [('Coverage', 'scope'), ('Coverage', 'observed_count'), ('Coverage', 'canonical_customer_count'), ('Coverage', 'complete'), ('Coverage', 'date_basis')]}, 20, 390, 1240, 80, 1100))
+on('Insights & Opportunities', textbox('Primary native cohort: 4,450 (4,270 Approved, 179 Rejected, 1 Pending). Historical native archive: 4,470 pre-2024 reviews, excluded. Network: 909 partial, unlinked destination observations.', 20, 570, 1240, 35, 1150))
+on('Insights & Opportunities', textbox('Amazon row history unavailable. Walmart: 345 retained observations, excluded; historical completeness unproven. Other retailers unverified. Connections counts are context only; network identity/date clarification is deferred.', 20, 610, 1240, 45, 1200))
+
+on('Insights & Opportunities', textbox('Fixed full-period sensitivity (not affected by slicers): Approved-only early/later averages differ by −0.552 stars (1,317 / 2,953 reviews). UI Posted dates; descriptive, not causal. Action: inspect product mix and exact low-star evidence before choosing remediation. Keyword matches are leads, not validated complaint prevalence.', 20, 475, 1240, 90, 1125))
+
+# Persist actual selector defaults and field-parameter bindings, not only labels.
+def literal(value):
+    return {'expr': {'Literal': {'Value': value}}}
+
+def selector_state(table, column, selected):
+    return {'selection': [{'properties': {'singleSelect': literal('true')}}],
+            'general': [{'properties': {'filter': {'filter': {'Version': 2,
+                'From': [{'Name': 's', 'Entity': table, 'Type': 0}],
+                'Where': [{'Condition': {'In': {'Expressions': [{'Column': {'Expression': {'SourceRef': {'Source': 's'}}, 'Property': column}}],
+                                             'Values': [[{'Literal': {'Value': "'" + selected + "'"}}]]}}}]}}}}]}
+
+# The comparison page must have its own synchronized metric control.
+metric_page2 = visual('slicer', {'Values': [('MetricSelector', 'Metric')]}, 20, 570, 300, 70, 1600)
+on('Product Comparison', metric_page2)
+for path in (OUT / REPORT / 'pages').rglob('visual.json'):
+    item = json.loads(path.read_text()); v = item['visual']; query = v.get('query', {}); states = query.get('queryState', {})
+    for role, state in states.items():
+        for proj in state.get('projections', []):
+            field = proj['field'].get('Column', {}); table = field.get('Expression', {}).get('SourceRef', {}).get('Entity'); column = field.get('Property')
+            if v['visualType'] == 'slicer' and table in {'MetricSelector', 'Compare by'}:
+                v.setdefault('objects', {}).update(selector_state(table, column, 'Average Rating' if table == 'MetricSelector' else 'Brand'))
+                v['syncGroup'] = {'groupName': 'KiddeUnified_' + table, 'fieldChanges': True, 'filterChanges': True}
+            elif table == 'Compare by':
+                state['fieldParameters'] = [{'parameterExpr': projection('Compare by', 'Compare by')['field'], 'index': 0, 'length': 1}]
+                state['projections'] = [projection('CanonicalReview', 'source_brand')]
+    if v['visualType'] == 'lineChart':
+        query['sortDefinition'] = {'sort': [{'field': projection('NativeDate', 'month_start')['field'], 'direction': 'Ascending'}], 'isDefaultSort': True}
+    if v['visualType'] == 'slicer' and any(p.get('field', {}).get('Column', {}).get('Property') == 'date' for st in states.values() for p in st.get('projections', [])):
+        # Native source/date tables contain only the primary period, so unfiltered default is Jan2024-present.
+        v.setdefault('objects', {}).setdefault('data', [{'properties': {'mode': literal("'Between'")}}])
+    path.write_text(json.dumps(item, ensure_ascii=False, indent=2) + '\n')
 
 receipt = {
     'source_bundle_path': str(DATA),

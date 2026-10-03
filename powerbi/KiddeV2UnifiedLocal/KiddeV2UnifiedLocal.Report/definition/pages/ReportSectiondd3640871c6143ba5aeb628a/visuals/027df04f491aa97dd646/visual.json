@@ -37,6 +37,21 @@
       "groupName": "KiddeUnified_NetworkDate_date",
       "fieldChanges": true,
       "filterChanges": true
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Between'"
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }
