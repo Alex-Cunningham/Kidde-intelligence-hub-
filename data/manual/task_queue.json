@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T15:03:38.947891+00:00",
+  "updated_at": "2026-10-03T15:03:40.310550+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -403,6 +403,18 @@
       "evidence": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T15:03:38.947891+00:00"
+    },
+    {
+      "id": "CODEX-PBI-023",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Consolidated six-page Power BI V2",
+      "instructions": "Build one local six-page project from unified source contract; verify schemas, metrics, drillthrough and actual render availability without cloud-upload bypass.",
+      "done_when": "Reproducible consolidated project, validation and explicit runtime evidence or blocker.",
+      "depends_on": [],
+      "evidence": [],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T15:03:40.310550+00:00"
     }
   ]
 }
