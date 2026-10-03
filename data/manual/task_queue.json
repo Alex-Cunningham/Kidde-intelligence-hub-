@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T05:48:11.271793+00:00",
+  "updated_at": "2026-10-03T06:02:48.446417+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -249,6 +249,19 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
       "claimed_at": "2026-10-03T05:48:11.271793+00:00"
+    },
+    {
+      "id": "WORK-SOURCE-015",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Enrich captured native reviews with visible source Product IDs",
+      "instructions": "Use each review card product popover to bind actual source Product ID, category and brand to its visible Review ID. Read-only UI only; verify against immutable page capture identities. No inferred name joins, model approvals, report submissions or production writes. Preserve new local evidence separately.",
+      "done_when": "Every attempted page has per-review product provenance and explicit unresolved fields; separate enrichment seal and focused validation verify identity binding.",
+      "depends_on": [
+        "WORK-SOURCE-012"
+      ],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T06:02:48.446417+00:00"
     }
   ]
 }
