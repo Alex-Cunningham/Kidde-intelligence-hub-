@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T03:38:22.345359Z",
+  "updated_at": "2026-10-03T03:44:38.375982Z",
   "rules": {
     "statuses": [
       "ready",
@@ -101,6 +101,20 @@
       "done_when": "One page document rendered and visually verified, with integration entitlement, history, incremental updates, coverage, identity, dates, identifiers, syndication, metadata, cost and recommendation questions.",
       "claimed_by": "astra-master-01a0ffd1",
       "claimed_at": "2026-10-03T03:38:22.345359Z",
+      "evidence": [
+        "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
+      ]
+    },
+    {
+      "id": "WORK-BV-005",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Validate native historical route and execute controlled backfill when ready",
+      "depends_on": [],
+      "instructions": "User explicitly authorizes source-specific historical acquisition Jan2024 onward once READY_WITH_CONDITIONS. Assess native independently, capture exact filters and source dates, preserve originals and metadata, stage locally, never claim source completeness from row count. Do not alter or resubmit pending network reports.",
+      "done_when": "Every attempted native batch has source/report scope, status and evidence metadata; delivered files have verified offline stages and explicit gaps. Unavailable batches remain blocked.",
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T03:44:38.375982Z",
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
       ]
