@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T13:14:25.114704+00:00",
+  "updated_at": "2026-10-03T13:14:26.277251+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -313,6 +313,17 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T13:14:25.114704+00:00"
+    },
+    {
+      "id": "WORK-AMAZON-019",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Find existing Amazon reporting workflow evidence",
+      "instructions": "Focused read-only review of authorized existing files/mailbox for Amazon482 reporting source, provider, roster, historical export or row sample. Avoid repeating exhausted searches; no contact or access bypass.",
+      "done_when": "Concrete new source evidence or exact external dependency with searched evidence recorded.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T13:14:26.277251+00:00"
     }
   ]
 }
