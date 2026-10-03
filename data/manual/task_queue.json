@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T16:52:08.889943+00:00",
+  "updated_at": "2026-10-03T17:32:35.933328+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -514,6 +514,18 @@
       "result": "Authorized local work exhausted: report fixes complete; 545 tests and 84 schemas pass. Network identity and unexecuted deployment package verified.",
       "blocker": "No authorized Windows Power BI runtime available; actual rendering, interactions and QA PDF remain unverified. Named OneDrive transfer approval remains pending.",
       "next_action": "Provide an existing authorized Windows Power BI environment; refresh local PBIP and complete all 72-visual and interaction checks."
+    },
+    {
+      "id": "WORK-SOURCE-027",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Safe source expansion and release hardening",
+      "instructions": "Preserve PBIP and Monday QA; continue supported network acquisition, native/network identity, August reconciliation, Amazon discovery, deterministic product evidence, First Alert planning and independent deployment QA. No Windows retries, emails, cloud uploads, publication, production writes or ambiguous mapping approval.",
+      "done_when": "Material deltas verified and safe work exhausted; exact remaining source or governance human action recorded.",
+      "depends_on": [],
+      "evidence": [],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T17:32:35.933328+00:00"
     }
   ]
 }
