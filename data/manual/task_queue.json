@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T22:00:19.767401+00:00",
+  "updated_at": "2026-10-03T22:18:05.983364+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -609,6 +609,22 @@
       "completed_at": "2026-10-03T22:00:19.767401+00:00",
       "result": "One-page clarification and email prepared, unsent; competitor and moderation evidence verified; 578 tests pass.",
       "handoff_id": "astra-2026-10-03-semantics-review-package"
+    },
+    {
+      "id": "WORK-MONDAY-031",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Close autonomous Monday readiness gaps with network governance frozen",
+      "depends_on": [
+        "WORK-SEMANTICS-030"
+      ],
+      "instructions": "Implement and validate safe local report improvements, reconcile analytics, validate Voice and prepare human governance/deployment/demo packets. External BV clarification deferred; no send, production writes, publication or mapping approvals.",
+      "done_when": "Meaningful safe work completed and exact unresolved human/runtime gates handed off.",
+      "evidence": [
+        "exports/network_semantics_package_2026-10-03.json"
+      ],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T22:18:05.983364+00:00"
     }
   ]
 }
