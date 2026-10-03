@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T05:25:08.267549+00:00",
+  "updated_at": "2026-10-03T05:27:42.042293+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -203,6 +203,17 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
       "claimed_at": "2026-10-03T05:18:41.446102+00:00"
+    },
+    {
+      "id": "CODEX-SOURCE-011",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Check retained Home Depot and Lowes evidence for alternate historical coverage",
+      "instructions": "Bounded read-only verification of at most two strongest governed local source batches and postflights; identify source-native identity, Jan2024-present dates and current raw-hash integrity. No new acquisition, production writes or inferred identity/date equivalence.",
+      "done_when": "Exact reusable source paths and verified counts or concrete integrity/date/identity blocker recorded.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T05:27:42.042293+00:00"
     }
   ]
 }
