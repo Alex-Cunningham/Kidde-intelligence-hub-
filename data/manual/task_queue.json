@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T05:27:42.042293+00:00",
+  "updated_at": "2026-10-03T05:30:01.721304+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -214,6 +214,17 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
       "claimed_at": "2026-10-03T05:27:42.042293+00:00"
+    },
+    {
+      "id": "WORK-SOURCE-012",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Validate direct visible native review history as an acquisition fallback",
+      "instructions": "Read-only native review-management UI: inspect stableID, visibledate semantics, productreferences and supported pagination/export. No hidden APIs, credentials, access bypass, email submission or bulk action. Only preserve local evidence if required source fields validate.",
+      "done_when": "Direct UI route supported fields and scalable safe method are evidenced, or precise missing-field/access limitation recorded.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T05:30:01.721304+00:00"
     }
   ]
 }
