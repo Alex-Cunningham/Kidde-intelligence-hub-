@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T15:58:23.717080+00:00",
+  "updated_at": "2026-10-03T16:34:52.624547+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -481,6 +481,22 @@
       "completed_at": "2026-10-03T15:32:09.581288+00:00",
       "result": "CurrentSELECTpreflightpassed:765reviews56tables24views826tablecolumns unchanged; dependenciespresent, no011/012namecollisions.24viewdefinitions saved. NoSQLwrites.",
       "handoff_id": "astra-2026-10-03-unified-ready-archive-running"
+    },
+    {
+      "id": "WORK-QA-026",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Monday internal review candidate validation",
+      "instructions": "Continue existing six-page PBIP; verify available Power BI runtime, fix local trust defects, independently reconcile network and August evidence, prepare exact unexecuted production package. No upload, publishing, production writes, or mapping approvals.",
+      "done_when": "Safe work exhausted with evidence for each internal-review gate, exact counts and production package, and explicit runtime blockers.",
+      "depends_on": [
+        "CODEX-PBI-023",
+        "CODEX-V2-022",
+        "WORK-AZURE-025"
+      ],
+      "evidence": [],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T16:34:52.624547+00:00"
     }
   ]
 }
