@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-03-unified-ready-archive-running",
-  "created_at": "2026-10-03T15:32:09.581288+00:00",
+  "handoff_id": "astra-2026-10-03-full-native-archive-verified",
+  "created_at": "2026-10-03T15:58:23.717080+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
     "work",
@@ -9,15 +9,15 @@
     "human"
   ],
   "task_id": "WORK-BV-024",
-  "outcome": "critical_path_local_build_verified_archive_running",
-  "summary": "Azure currentSELECTpreflight passed; unified local source/destination model and one6page70visualPBIP verified. Nativepre2024 archive4470acquiring independently. No cloud or production execution.",
+  "outcome": "full_native_archive_and_local_unified_build_verified_release_gated",
+  "summary": "Captured all 4,470 pre-2024 native reviews across 179 pages, separate from the 4,450 primary reviews. All archive Product IDs join exactly to the retained catalog. Azure SELECT-only preflight and consolidated six-page local Power BI checks passed. Actual Power BI runtime and client release remain gated.",
   "completed_tasks": [
     "CODEX-V2-022",
     "CODEX-PBI-023",
-    "WORK-AZURE-025"
+    "WORK-AZURE-025",
+    "WORK-BV-024"
   ],
   "in_progress_tasks": [
-    "WORK-BV-024",
     "CODEX-TAXONOMY-001"
   ],
   "artifacts": [
@@ -27,31 +27,55 @@
     "exports/powerbi_unified_acceptance_2026-10-03.json",
     "exports/bazaarvoice_connections_population_2026-10-03.json",
     "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip",
-    "powerbi/KiddeV2UnifiedLocal/README.md"
+    "powerbi/KiddeV2UnifiedLocal/README.md",
+    "docs/ASTRA_V2_ARCHIVE_CONTINUATION_RESULT_2026-10-03.md",
+    "exports/bazaarvoice_archive_acceptance_2026-10-03.json",
+    "exports/bazaarvoice_archive_independent_qa_2026-10-03.json",
+    "exports/bazaarvoice_archive_full_2026-10-03.json",
+    "exports/bazaarvoice_archive_products_full_2026-10-03.json"
   ],
   "artifact_sha256": {
     "exports/azure_read_only_retry_2026-10-03.json": "f9ad848d70e476aad578b56b0b2cee07fe4e1f19bbb5a21378e23f088e6a52dd",
     "exports/unified_v2_acceptance_2026-10-03.json": "7e29ca169e586a63f453c2a34d83377d2d22fe114efc9bd44719b4dd44e6f07a",
     "exports/unified_v2_independent_qa_2026-10-03.json": "3fc26af42a2976255dbe11bff576b857968221424e3afa4d0a679d82e081f021",
     "exports/powerbi_unified_acceptance_2026-10-03.json": "323005398fa4e3654fac7eea886244a77bec0e8c216c8f3f168e6e9f0ebee565",
-    "exports/bazaarvoice_connections_population_2026-10-03.json": "c86ffb452b7d947b688358772fc3ee543f803f8d5bebc00f2c27a79b5abfd19a",
+    "exports/bazaarvoice_connections_population_2026-10-03.json": "c0b4b3f532518b0f2cb4c1dfe68fcde764781e81463476818fd8b301168e8dfa",
     "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip": "46bd3a08e3cc4f8674bbf0589bf28583c57bb0c5b290f147ba48d3ebae652334",
-    "powerbi/KiddeV2UnifiedLocal/README.md": "639a6e2c4095e38369074cb0506bb80c312450a92b4251de056d22b020370be6"
+    "powerbi/KiddeV2UnifiedLocal/README.md": "639a6e2c4095e38369074cb0506bb80c312450a92b4251de056d22b020370be6",
+    "docs/ASTRA_V2_ARCHIVE_CONTINUATION_RESULT_2026-10-03.md": "6a4d13dcbd08fd7847a08e950d76f443d9896eeab9acfab8dfbbc1fd64adeb24",
+    "exports/bazaarvoice_archive_acceptance_2026-10-03.json": "387efb62b722d9ff0e9ccfabc9d9c2e90242729ead42651e4b26a683df80b136",
+    "exports/bazaarvoice_archive_independent_qa_2026-10-03.json": "9fe6b666dbc36615da6c407432e2bd62a858bbe2949f5f7fcb1f22c8b9bdcc3b",
+    "exports/bazaarvoice_archive_full_2026-10-03.json": "6b2f32e3b62bd25eb3c1de25900b94eff199afdd2549a1686e8439b6b857bf11",
+    "exports/bazaarvoice_archive_products_full_2026-10-03.json": "21e294478c9442e7d20fcae6e99b747b7c1e2ba8e82047a99c30341212befc82"
   },
   "implementation_commits": [
     "dd663bd",
-    "d10e2e7"
+    "d10e2e7",
+    "a6a660a"
   ],
   "blockers": [
-    "PowerBI actualruntime unavailable and namedOneDriveuploadapproval pending",
-    "Productionreleaseauthorization and date/model governance unresolved",
-    "Networkfullhistory/Amazonrowlevel gaps remain"
+    "Actual Power BI refresh, render and interaction QA remain unverified; named OneDrive upload approval is pending.",
+    "Production release authorization and source date/model governance remain unresolved.",
+    "Full network history and Amazon review rows remain unavailable; compatible August coverage is unestablished."
   ],
   "next_actions": [
-    "Finish/seal4470archive separately",
-    "Run actualPowerBIQA in authorized runtime after destination gate",
-    "Continue existing taxonomyowner work without transferringownership"
+    "Open the consolidated PBIP in an authorized Windows Power BI environment and verify refresh, rendering, filters and drillthrough.",
+    "Keep the archive excluded from the primary client model unless its scope is explicitly expanded.",
+    "Continue the existing taxonomy owner work without transferring ownership; resolve source coverage and governance before client release."
   ],
   "production_sql_writes_executed": false,
-  "power_bi_published": false
+  "power_bi_published": false,
+  "native_population": {
+    "all_dates_distinct_source_review_ids": 8920,
+    "primary_since_2024": 4450,
+    "archive_pre2024": 4470,
+    "primary_archive_overlap": 0,
+    "earliest_submission_filter_calendar_day": "2011-01-09",
+    "individual_submission_timestamps_available": false,
+    "archive_product_ids": 214,
+    "archive_exact_catalog_joins": 4470,
+    "connections_displayed_reviews": 56846,
+    "network_destination_observations": 909,
+    "global_canonical_review_count": null
+  }
 }

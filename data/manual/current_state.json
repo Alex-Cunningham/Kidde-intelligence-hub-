@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-10-03",
-  "phase": "unified_local_v2_verified_archive_acquisition_in_progress",
+  "phase": "full_native_archive_and_unified_local_v2_verified_release_gated",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
@@ -11,7 +11,7 @@
     "review_date_semantics": "native_UI_Posted_not_verified_submission_network_CSV_submission_separate_from_publish_filter_timezone_and_client_scope_unresolved",
     "generation_and_competitor_mappings": "requires_evidence_review",
     "power_bi_v2": "one_consolidated_six_page_70visual_local_project_82schemas_pass_actual_runtime_unverified",
-    "bazaarvoice_native_acquisition": "ready_with_conditions_remaining_batches_recipient_approval_required",
+    "bazaarvoice_native_acquisition": "All 8,920 currently exposed native source IDs captured in disjoint primary and archive scopes; per-review submission and first-moderation dates remain unverified.",
     "offline_bazaarvoice_serving": "verified_155_source_identities_not_client_ready",
     "native_ui_history": "4450_declared_population_captured_enriched_verified_submission_date_unresolved",
     "walmart_local_history": "345_verified_retained_observations_separate_from_bazaarvoice",
@@ -22,7 +22,7 @@
     "network_v2_integration": "909_distinct_observed_network_fact_verified_no_native_union",
     "bazaarvoice_network_history": "partial_Jul_Sep_observations_full_Jan2024_history_missing_new_email_exports_approval_required",
     "unified_review_grain": "4450native_candidates_909destination_observations_no_approved_links_globalcanonical_count_unknown",
-    "native_pre2024_archive": "4470_declared_179pages_acquisition_and_product_bindings_in_progress_separate_scope"
+    "native_pre2024_archive": "Complete: 4,470 reviews, 179 pages, 214 Product IDs, 4,470 exact catalog joins; separate from primary scope."
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
@@ -94,7 +94,12 @@
     "exports/powerbi_unified_acceptance_2026-10-03.json",
     "exports/bazaarvoice_connections_population_2026-10-03.json",
     "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip",
-    "powerbi/KiddeV2UnifiedLocal/README.md"
+    "powerbi/KiddeV2UnifiedLocal/README.md",
+    "docs/ASTRA_V2_ARCHIVE_CONTINUATION_RESULT_2026-10-03.md",
+    "exports/bazaarvoice_archive_acceptance_2026-10-03.json",
+    "exports/bazaarvoice_archive_independent_qa_2026-10-03.json",
+    "exports/bazaarvoice_archive_full_2026-10-03.json",
+    "exports/bazaarvoice_archive_products_full_2026-10-03.json"
   ],
   "next_work_task": "WORK-PBI-017",
   "next_codex_task": "CODEX-TAXONOMY-001",
@@ -105,7 +110,7 @@
     "Govern source date meaning, product identity and client comparison eligibility before canonical/client release",
     "Authorize any external source-owner outreach and existing client-report publication separately"
   ],
-  "updated_at": "2026-10-03T15:32:09.581288+00:00",
+  "updated_at": "2026-10-03T15:58:23.717080+00:00",
   "source_coverage": {
     "native_offline_distinct": 22,
     "native_catalog_joined": 22,
@@ -162,6 +167,22 @@
     "canonical_promotions_this_sprint": 0,
     "native_network_combined": false,
     "served_source_identities_scope": "155 describes retained legacy native22/network133 CSV database only; newer native4450 and network909 models are separate",
-    "network_unmapped_product_count_scope": "Legacy field name counts unmapped review rows, not distinct products; distinct destination/product keys143"
+    "network_unmapped_product_count_scope": "Legacy field name counts unmapped review rows, not distinct products; distinct destination/product keys143",
+    "native_all_dates_distinct_source_ids": 8920,
+    "native_archive_distinct_source_ids": 4470,
+    "native_archive_pages": 179,
+    "native_archive_product_ids": 214,
+    "native_archive_exact_catalog_matches": 4470,
+    "native_primary_archive_overlap": 0,
+    "native_earliest_submission_filter_day": "2011-01-09",
+    "connections_current_all_date_reviews": 56846,
+    "connections_current_questions": 7624,
+    "global_canonical_customer_review_count": null,
+    "archive_in_primary_model": false,
+    "full_workspace_tests_passed": 533,
+    "consolidated_powerbi_pages": 6,
+    "consolidated_powerbi_visuals": 70,
+    "consolidated_powerbi_schema_checks_passed": 82,
+    "actual_powerbi_runtime_verified": false
   }
 }
