@@ -1,0 +1,148 @@
+{
+  "cohort_n": 4450,
+  "concepts": [
+    {
+      "concept": "nuisance alarms",
+      "mention_average_rating": 1.6727,
+      "mention_match_n": 165,
+      "mention_rating_sum": 276,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "nuisance_false_alarm",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "bounded_audit": {
+        "independent_blind_subset_n": 30,
+        "independent_exact_agreement_n": 28,
+        "provisional_ambiguous_n": 4,
+        "provisional_false_positive_n": 10,
+        "provisional_true_positive_n": 106,
+        "sample_n": 120,
+        "validated_population_n": null
+      },
+      "concept": "false alarms",
+      "mention_average_rating": 1.31,
+      "mention_match_n": 829,
+      "mention_rating_sum": 1086,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "nuisance_false_alarm",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "installation",
+      "mention_average_rating": 3.4181,
+      "mention_match_n": 1820,
+      "mention_rating_sum": 6221,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "install_setup",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "setup",
+      "mention_average_rating": 4.5635,
+      "mention_match_n": 323,
+      "mention_rating_sum": 1474,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "install_setup",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "battery",
+      "mention_average_rating": 3.2773,
+      "mention_match_n": 1641,
+      "mention_rating_sum": 5378,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "battery_chirping",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "chirping",
+      "mention_average_rating": 2.0571,
+      "mention_match_n": 788,
+      "mention_rating_sum": 1621,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "battery_chirping",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "connectivity",
+      "mention_average_rating": 3.3356,
+      "mention_match_n": 441,
+      "mention_rating_sum": 1471,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "connectivity",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "replacement",
+      "mention_average_rating": 2.1027,
+      "mention_match_n": 1188,
+      "mention_rating_sum": 2498,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "replacement",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "reliability",
+      "mention_average_rating": 2.2988,
+      "mention_match_n": 656,
+      "mention_rating_sum": 1508,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "reliability",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "ease of use",
+      "mention_average_rating": 4.6182,
+      "mention_match_n": 1341,
+      "mention_rating_sum": 6193,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "ease_of_use",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "instructions",
+      "mention_average_rating": 3.3856,
+      "mention_match_n": 319,
+      "mention_rating_sum": 1080,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "instructions",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "support",
+      "mention_average_rating": 1.4012,
+      "mention_match_n": 162,
+      "mention_rating_sum": 227,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "support",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    },
+    {
+      "concept": "longevity",
+      "mention_average_rating": 2.2034,
+      "mention_match_n": 757,
+      "mention_rating_sum": 1668,
+      "source_product_identity": "source Product IDs only; approved Model mapping unavailable",
+      "theme_group": "longevity",
+      "validated_theme_n": null,
+      "validated_theme_status": "unknown; population-level context/polarity/recall not adjudicated"
+    }
+  ],
+  "meaning": "Mention match is a lexical retrieval count. Validated-theme population counts remain unknown/null, including false alarms. The 120-review audit is provisional sampled evidence only.",
+  "privacy": "No Review IDs or customer text in this aggregate.",
+  "schema_version": 1,
+  "source_csv_sha256": "3b3caee91280ad1a58f1588fe77c63bf897e788fa323ab9fffd0953a4ca606a8"
+}

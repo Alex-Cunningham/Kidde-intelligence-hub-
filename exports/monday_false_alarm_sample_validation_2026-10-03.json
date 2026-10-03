@@ -1,0 +1,115 @@
+{
+  "annotation": {
+    "confidence_warning": "Wilson interval reflects random sampling conditional on these single-pass labels; it does not capture annotation error or ambiguity and is not a validated population prevalence interval.",
+    "counts": {
+      "ambiguous": 4,
+      "false_positive": 10,
+      "true_positive": 106
+    },
+    "determinate_precision_pct": 91.38,
+    "determinate_wilson_95_pct": [
+      84.86,
+      95.25
+    ],
+    "method": "single AI-assisted manual reading of all 120 full sampled title/body records; not independently adjudicated and not ground truth",
+    "rubric": {
+      "ambiguous": "Text does not establish actual experience or activation type, or reviewed-device attribution is unclear.",
+      "false_positive": "Phrase describes explicit absence/reduction, feature claim, another person/device, a real alarm, or only a fault/chirp rather than a false emergency activation.",
+      "true_positive": "Review text reports an experienced false or unexplained emergency alarm activation in the reviewed-device context."
+    },
+    "true_or_ambiguous_share_all_sample_pct": 91.67,
+    "true_share_all_sample_pct": 88.33
+  },
+  "independent_review": {
+    "adjudication_status": "pending; do not promote sample labels to validated population count",
+    "disagreements": [
+      {
+        "first_label": "ambiguous",
+        "sample_index": 14,
+        "second_label": "false_positive",
+        "second_rationale_code": "hypothetical_not_experienced"
+      },
+      {
+        "first_label": "true_positive",
+        "sample_index": 18,
+        "second_label": "ambiguous",
+        "second_rationale_code": "incident_not_explicit_in_body"
+      }
+    ],
+    "exact_agreement_n": 28,
+    "exact_agreement_pct": 93.33,
+    "first_counts": {
+      "ambiguous": 2,
+      "false_positive": 2,
+      "true_positive": 26
+    },
+    "scope": "blind second AI-assisted labeling of first 30 sampled reviews; no human ground truth",
+    "second_counts": {
+      "ambiguous": 2,
+      "false_positive": 3,
+      "true_positive": 25
+    },
+    "subset_n": 30
+  },
+  "limitations": [
+    "This estimates precision among explicit lexical matches, not recall or prevalence across all 4450 reviews.",
+    "One AI-assisted annotation pass is provisional; independent blind adjudication is required before client-facing validated-theme claims.",
+    "Review statements are reported experience, not independently verified device behavior.",
+    "Sampled Review IDs/text and label rationales remain in ignored private files.",
+    "Source Posted dates are proxies; product identity and moderation-public visibility remain governed separately."
+  ],
+  "population": "829 explicit false-alarm/false-alert lexical mentions in the 4450 native client-period cohort",
+  "sample_vs_frame": {
+    "frame_moderation_counts": {
+      "Approved": 790,
+      "Rejected": 39
+    },
+    "frame_star_counts": {
+      "1": 742,
+      "2": 22,
+      "3": 5,
+      "4": 15,
+      "5": 45
+    },
+    "labels_by_star": {
+      "1": {
+        "ambiguous": 4,
+        "false_positive": 1,
+        "true_positive": 100
+      },
+      "2": {
+        "true_positive": 6
+      },
+      "3": {
+        "false_positive": 1
+      },
+      "4": {
+        "false_positive": 2
+      },
+      "5": {
+        "false_positive": 6
+      }
+    },
+    "sample_moderation_counts": {
+      "Approved": 113,
+      "Rejected": 7
+    },
+    "sample_star_counts": {
+      "1": 105,
+      "2": 6,
+      "3": 1,
+      "4": 2,
+      "5": 6
+    }
+  },
+  "sampling": {
+    "frame_n": 829,
+    "method": "simple random sample without replacement from lexically matched frame sorted by Review ID",
+    "sample_n": 120,
+    "sample_review_ids_and_text": "private ignored data/raw only",
+    "sampling_fraction_pct": 14.48,
+    "seed": 20261003
+  },
+  "schema_version": 1,
+  "source_csv_sha256": "3b3caee91280ad1a58f1588fe77c63bf897e788fa323ab9fffd0953a4ca606a8"
+}
