@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-03",
+  "role": "supplemental_official_evidence_delta_only",
+  "approved": false,
+  "production_write_enabled": false,
+  "changes_from_competitor_governance": {
+    "p4010_source_class_conflicts_with_decisive_physical_class_evidence": 2,
+    "p4010_source_review_mappings_approved": 0,
+    "first_alert_model_level_sensor_gaps_filled": 1,
+    "first_alert_sku_pack_gaps_closed": 0,
+    "effective_periods_proven": 0
+  },
+  "official_sources": [
+    {
+      "id": "KIDDE-P4010-PDS",
+      "url": "https://brand.kidde.com/m/32dd66f0b17f715f/original/PDS_P4010ACLEDSCO-2.pdf",
+      "document": "Kidde P4010ACLEDSCO-2 product data sheet",
+      "document_revision": "06-2018",
+      "supports": ["model_class", "sensors", "power", "strobe", "ordering_number", "upc", "pack_configuration"]
+    },
+    {
+      "id": "KIDDE-P4010-GUIDE",
+      "url": "https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf",
+      "document": "Kidde P4010ACLEDSCO-2 user guide",
+      "supports": ["model_class", "power", "strobe"]
+    },
+    {
+      "id": "RESIDEO-SMCO110V",
+      "url": "https://customer.resideo.com/en-US/Pages/Product.aspx?asc=1&cat=HonECC%2520Catalog&category=Smoke%2520and%2520CO%2520Combination%2520Alarm&catpath=1.2.15.3&pid=1046791&rank=78&v1=ChildProducts.Product.Rank",
+      "document": "Resideo product catalog item 1046791 for model SMCO110V-AC",
+      "supports": ["model_level_sensor_types", "model_class", "power", "backup"]
+    }
+  ],
+  "p4010_class_resolution": {
+    "model": "P4010ACLEDSCO-2",
+    "manufacturer_class": "Combination Smoke and Carbon Monoxide Alarm with LED Strobe",
+    "smoke_sensor": "Photoelectric",
+    "co_sensor": "Electrochemical",
+    "power": "120V AC hardwire with 10-year sealed battery backup for smoke/CO alarm portion; strobe requires AC",
+    "ordering_number": "21028057",
+    "upc": "0-47871-28057-5",
+    "ordering_configuration": "Single",
+    "pack_quantity": 3,
+    "pack_quantity_interpretation": "Manufacturer ordering carton quantity; not evidence of a consumer three-pack. Data sheet says individual-unit sales are not available.",
+    "source_product_ids": [
+      {
+        "source_product_id": "21028057",
+        "source_id_relation": "same string as manufacturer ordering number",
+        "manufacturer_class_evidence_status": "EVIDENCE_READY",
+        "review_source_join_status": "NEEDS_REVIEW",
+        "mapping_approved": false
+      },
+      {
+        "source_product_id": "P4010ACLEDSCO-2",
+        "source_id_relation": "same string as manufacturer model",
+        "manufacturer_class_evidence_status": "EVIDENCE_READY",
+        "review_source_join_status": "NEEDS_REVIEW",
+        "mapping_approved": false
+      }
+    ],
+    "catalog_conflict": "Both candidate source rows are labeled Smoke Alarm while the manufacturer calls the physical model a combination smoke/CO alarm. Preserve the raw category and flag it for a reviewed correction; do not silently rewrite source history.",
+    "evidence_source_ids": ["KIDDE-P4010-PDS", "KIDDE-P4010-GUIDE"],
+    "effective_period": null,
+    "period_note": "The 06-2018 data-sheet revision proves document vintage, not model availability dates or review-generation boundaries."
+  },
+  "first_alert_sensor_delta": {
+    "model": "SMCO110V-AC",
+    "candidate_sku_in_base_package": "1046790",
+    "official_catalog_sku": "1046791",
+    "smoke_sensor": "Photoelectric",
+    "co_sensor": "Electrochemical",
+    "sensor_evidence_status": "EVIDENCE_READY_MODEL_LEVEL",
+    "sku_specific_1046790_sensor_assertion_status": "NEEDS_REVIEW",
+    "reason": "The official catalog identifies the same model under a different SKU; it supports the model's two sensor types but does not establish that SKU 1046790 has the same pack or reviewed variant.",
+    "pack_for_1046790": null,
+    "effective_period": null,
+    "evidence_source_ids": ["RESIDEO-SMCO110V"]
+  },
+  "remaining_gaps": [
+    "Bazaarvoice or retailer source Product ID to physical P4010 unit/review identity binding",
+    "FA 1046790 exact sellable pack and reviewed variant",
+    "FA SC2-B10 and CO710 exact SKU/UPC/pack selection for candidate comparison",
+    "model-generation effective periods and historically applicable product versions"
+  ]
+}

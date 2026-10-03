@@ -1,0 +1,2504 @@
+{
+  "baseline_public_json_sha256": "331edebc55486883556c16ff1ed6da6440d2e202f9179f6a5db9cb7ae9672146",
+  "date_axis": "UI displayed Posted proxy; individual submission dates unverified",
+  "limitations": [
+    "All-status 4450 remains the user-designated client-period population; Approved-only is sensitivity analysis, not a changed default.",
+    "Lexical candidates are multi-label and unvalidated for meaning, polarity and product relevance.",
+    "Moderation status is observed at capture; its timing and relationship to public visibility are unverified.",
+    "Posted date is a proxy, not verified individual Review Submission Date.",
+    "Source Product IDs remain unmapped to approved models; network observations are excluded."
+  ],
+  "monthly": [
+    {
+      "all_statuses": {
+        "average_rating": 5.0,
+        "four_five_star_n": 1,
+        "four_five_star_pct": 100.0,
+        "n": 1,
+        "one_two_star_n": 0,
+        "one_two_star_pct": 0.0,
+        "rating_sum": 5,
+        "star_share_pct": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 100.0
+        },
+        "stars": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        }
+      },
+      "approved_minus_all_average_rating": 0.0,
+      "approved_only": {
+        "average_rating": 5.0,
+        "four_five_star_n": 1,
+        "four_five_star_pct": 100.0,
+        "n": 1,
+        "one_two_star_n": 0,
+        "one_two_star_pct": 0.0,
+        "rating_sum": 5,
+        "star_share_pct": {
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 100.0
+        },
+        "stars": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        }
+      },
+      "ui_posted_proxy_month": "2024-01"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.8261,
+        "four_five_star_n": 67,
+        "four_five_star_pct": 97.1014,
+        "n": 69,
+        "one_two_star_n": 1,
+        "one_two_star_pct": 1.4493,
+        "rating_sum": 333,
+        "star_share_pct": {
+          "1": 1.4493,
+          "2": 0.0,
+          "3": 1.4493,
+          "4": 8.6957,
+          "5": 88.4058
+        },
+        "stars": {
+          "1": 1,
+          "2": 0,
+          "3": 1,
+          "4": 6,
+          "5": 61
+        }
+      },
+      "approved_minus_all_average_rating": 0.0,
+      "approved_only": {
+        "average_rating": 4.8261,
+        "four_five_star_n": 67,
+        "four_five_star_pct": 97.1014,
+        "n": 69,
+        "one_two_star_n": 1,
+        "one_two_star_pct": 1.4493,
+        "rating_sum": 333,
+        "star_share_pct": {
+          "1": 1.4493,
+          "2": 0.0,
+          "3": 1.4493,
+          "4": 8.6957,
+          "5": 88.4058
+        },
+        "stars": {
+          "1": 1,
+          "2": 0,
+          "3": 1,
+          "4": 6,
+          "5": 61
+        }
+      },
+      "ui_posted_proxy_month": "2024-02"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.2717,
+        "four_five_star_n": 303,
+        "four_five_star_pct": 82.337,
+        "n": 368,
+        "one_two_star_n": 58,
+        "one_two_star_pct": 15.7609,
+        "rating_sum": 1572,
+        "star_share_pct": {
+          "1": 13.8587,
+          "2": 1.9022,
+          "3": 1.9022,
+          "4": 7.8804,
+          "5": 74.4565
+        },
+        "stars": {
+          "1": 51,
+          "2": 7,
+          "3": 7,
+          "4": 29,
+          "5": 274
+        }
+      },
+      "approved_minus_all_average_rating": -0.003,
+      "approved_only": {
+        "average_rating": 4.2687,
+        "four_five_star_n": 297,
+        "four_five_star_pct": 82.2715,
+        "n": 361,
+        "one_two_star_n": 57,
+        "one_two_star_pct": 15.7895,
+        "rating_sum": 1541,
+        "star_share_pct": {
+          "1": 13.8504,
+          "2": 1.9391,
+          "3": 1.9391,
+          "4": 8.0332,
+          "5": 74.2382
+        },
+        "stars": {
+          "1": 50,
+          "2": 7,
+          "3": 7,
+          "4": 29,
+          "5": 268
+        }
+      },
+      "ui_posted_proxy_month": "2024-03"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.1223,
+        "four_five_star_n": 297,
+        "four_five_star_pct": 78.9894,
+        "n": 376,
+        "one_two_star_n": 70,
+        "one_two_star_pct": 18.617,
+        "rating_sum": 1550,
+        "star_share_pct": {
+          "1": 16.7553,
+          "2": 1.8617,
+          "3": 2.3936,
+          "4": 10.3723,
+          "5": 68.617
+        },
+        "stars": {
+          "1": 63,
+          "2": 7,
+          "3": 9,
+          "4": 39,
+          "5": 258
+        }
+      },
+      "approved_minus_all_average_rating": -0.0142,
+      "approved_only": {
+        "average_rating": 4.1081,
+        "four_five_star_n": 291,
+        "four_five_star_pct": 78.6486,
+        "n": 370,
+        "one_two_star_n": 70,
+        "one_two_star_pct": 18.9189,
+        "rating_sum": 1520,
+        "star_share_pct": {
+          "1": 17.027,
+          "2": 1.8919,
+          "3": 2.4324,
+          "4": 10.5405,
+          "5": 68.1081
+        },
+        "stars": {
+          "1": 63,
+          "2": 7,
+          "3": 9,
+          "4": 39,
+          "5": 252
+        }
+      },
+      "ui_posted_proxy_month": "2024-04"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.8716,
+        "four_five_star_n": 21,
+        "four_five_star_pct": 19.2661,
+        "n": 109,
+        "one_two_star_n": 84,
+        "one_two_star_pct": 77.0642,
+        "rating_sum": 204,
+        "star_share_pct": {
+          "1": 70.6422,
+          "2": 6.422,
+          "3": 3.6697,
+          "4": 3.6697,
+          "5": 15.5963
+        },
+        "stars": {
+          "1": 77,
+          "2": 7,
+          "3": 4,
+          "4": 4,
+          "5": 17
+        }
+      },
+      "approved_minus_all_average_rating": 0.0072,
+      "approved_only": {
+        "average_rating": 1.8788,
+        "four_five_star_n": 19,
+        "four_five_star_pct": 19.1919,
+        "n": 99,
+        "one_two_star_n": 76,
+        "one_two_star_pct": 76.7677,
+        "rating_sum": 186,
+        "star_share_pct": {
+          "1": 69.697,
+          "2": 7.0707,
+          "3": 4.0404,
+          "4": 4.0404,
+          "5": 15.1515
+        },
+        "stars": {
+          "1": 69,
+          "2": 7,
+          "3": 4,
+          "4": 4,
+          "5": 15
+        }
+      },
+      "ui_posted_proxy_month": "2024-05"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.3854,
+        "four_five_star_n": 8,
+        "four_five_star_pct": 8.3333,
+        "n": 96,
+        "one_two_star_n": 86,
+        "one_two_star_pct": 89.5833,
+        "rating_sum": 133,
+        "star_share_pct": {
+          "1": 86.4583,
+          "2": 3.125,
+          "3": 2.0833,
+          "4": 2.0833,
+          "5": 6.25
+        },
+        "stars": {
+          "1": 83,
+          "2": 3,
+          "3": 2,
+          "4": 2,
+          "5": 6
+        }
+      },
+      "approved_minus_all_average_rating": 0.0168,
+      "approved_only": {
+        "average_rating": 1.4022,
+        "four_five_star_n": 8,
+        "four_five_star_pct": 8.6957,
+        "n": 92,
+        "one_two_star_n": 82,
+        "one_two_star_pct": 89.1304,
+        "rating_sum": 129,
+        "star_share_pct": {
+          "1": 85.8696,
+          "2": 3.2609,
+          "3": 2.1739,
+          "4": 2.1739,
+          "5": 6.5217
+        },
+        "stars": {
+          "1": 79,
+          "2": 3,
+          "3": 2,
+          "4": 2,
+          "5": 6
+        }
+      },
+      "ui_posted_proxy_month": "2024-06"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.3049,
+        "four_five_star_n": 12,
+        "four_five_star_pct": 7.3171,
+        "n": 164,
+        "one_two_star_n": 152,
+        "one_two_star_pct": 92.6829,
+        "rating_sum": 214,
+        "star_share_pct": {
+          "1": 89.6341,
+          "2": 3.0488,
+          "3": 0.0,
+          "4": 1.8293,
+          "5": 5.4878
+        },
+        "stars": {
+          "1": 147,
+          "2": 5,
+          "3": 0,
+          "4": 3,
+          "5": 9
+        }
+      },
+      "approved_minus_all_average_rating": 0.0052,
+      "approved_only": {
+        "average_rating": 1.3101,
+        "four_five_star_n": 12,
+        "four_five_star_pct": 7.5949,
+        "n": 158,
+        "one_two_star_n": 146,
+        "one_two_star_pct": 92.4051,
+        "rating_sum": 207,
+        "star_share_pct": {
+          "1": 89.8734,
+          "2": 2.5316,
+          "3": 0.0,
+          "4": 1.8987,
+          "5": 5.6962
+        },
+        "stars": {
+          "1": 142,
+          "2": 4,
+          "3": 0,
+          "4": 3,
+          "5": 9
+        }
+      },
+      "ui_posted_proxy_month": "2024-07"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.157,
+        "four_five_star_n": 4,
+        "four_five_star_pct": 2.3256,
+        "n": 172,
+        "one_two_star_n": 167,
+        "one_two_star_pct": 97.093,
+        "rating_sum": 199,
+        "star_share_pct": {
+          "1": 90.6977,
+          "2": 6.3953,
+          "3": 0.5814,
+          "4": 1.1628,
+          "5": 1.1628
+        },
+        "stars": {
+          "1": 156,
+          "2": 11,
+          "3": 1,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "approved_minus_all_average_rating": 0.0047,
+      "approved_only": {
+        "average_rating": 1.1617,
+        "four_five_star_n": 4,
+        "four_five_star_pct": 2.3952,
+        "n": 167,
+        "one_two_star_n": 162,
+        "one_two_star_pct": 97.006,
+        "rating_sum": 194,
+        "star_share_pct": {
+          "1": 90.4192,
+          "2": 6.5868,
+          "3": 0.5988,
+          "4": 1.1976,
+          "5": 1.1976
+        },
+        "stars": {
+          "1": 151,
+          "2": 11,
+          "3": 1,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "ui_posted_proxy_month": "2024-08"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.5479,
+        "four_five_star_n": 25,
+        "four_five_star_pct": 11.4155,
+        "n": 219,
+        "one_two_star_n": 187,
+        "one_two_star_pct": 85.3881,
+        "rating_sum": 339,
+        "star_share_pct": {
+          "1": 81.2785,
+          "2": 4.1096,
+          "3": 3.1963,
+          "4": 1.3699,
+          "5": 10.0457
+        },
+        "stars": {
+          "1": 178,
+          "2": 9,
+          "3": 7,
+          "4": 3,
+          "5": 22
+        }
+      },
+      "approved_minus_all_average_rating": -0.012,
+      "approved_only": {
+        "average_rating": 1.5359,
+        "four_five_star_n": 23,
+        "four_five_star_pct": 11.0048,
+        "n": 209,
+        "one_two_star_n": 179,
+        "one_two_star_pct": 85.6459,
+        "rating_sum": 321,
+        "star_share_pct": {
+          "1": 81.3397,
+          "2": 4.3062,
+          "3": 3.3493,
+          "4": 1.4354,
+          "5": 9.5694
+        },
+        "stars": {
+          "1": 170,
+          "2": 9,
+          "3": 7,
+          "4": 3,
+          "5": 20
+        }
+      },
+      "ui_posted_proxy_month": "2024-09"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 2.2062,
+        "four_five_star_n": 56,
+        "four_five_star_pct": 28.866,
+        "n": 194,
+        "one_two_star_n": 130,
+        "one_two_star_pct": 67.0103,
+        "rating_sum": 428,
+        "star_share_pct": {
+          "1": 64.433,
+          "2": 2.5773,
+          "3": 4.1237,
+          "4": 5.6701,
+          "5": 23.1959
+        },
+        "stars": {
+          "1": 125,
+          "2": 5,
+          "3": 8,
+          "4": 11,
+          "5": 45
+        }
+      },
+      "approved_minus_all_average_rating": 0.0154,
+      "approved_only": {
+        "average_rating": 2.2216,
+        "four_five_star_n": 54,
+        "four_five_star_pct": 29.1892,
+        "n": 185,
+        "one_two_star_n": 124,
+        "one_two_star_pct": 67.027,
+        "rating_sum": 411,
+        "star_share_pct": {
+          "1": 64.3243,
+          "2": 2.7027,
+          "3": 3.7838,
+          "4": 4.8649,
+          "5": 24.3243
+        },
+        "stars": {
+          "1": 119,
+          "2": 5,
+          "3": 7,
+          "4": 9,
+          "5": 45
+        }
+      },
+      "ui_posted_proxy_month": "2024-10"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.5714,
+        "four_five_star_n": 19,
+        "four_five_star_pct": 11.8012,
+        "n": 161,
+        "one_two_star_n": 138,
+        "one_two_star_pct": 85.7143,
+        "rating_sum": 253,
+        "star_share_pct": {
+          "1": 80.1242,
+          "2": 5.5901,
+          "3": 2.4845,
+          "4": 0.6211,
+          "5": 11.1801
+        },
+        "stars": {
+          "1": 129,
+          "2": 9,
+          "3": 4,
+          "4": 1,
+          "5": 18
+        }
+      },
+      "approved_minus_all_average_rating": -0.0073,
+      "approved_only": {
+        "average_rating": 1.5641,
+        "four_five_star_n": 18,
+        "four_five_star_pct": 11.5385,
+        "n": 156,
+        "one_two_star_n": 134,
+        "one_two_star_pct": 85.8974,
+        "rating_sum": 244,
+        "star_share_pct": {
+          "1": 80.1282,
+          "2": 5.7692,
+          "3": 2.5641,
+          "4": 0.641,
+          "5": 10.8974
+        },
+        "stars": {
+          "1": 125,
+          "2": 9,
+          "3": 4,
+          "4": 1,
+          "5": 17
+        }
+      },
+      "ui_posted_proxy_month": "2024-11"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.4825,
+        "four_five_star_n": 13,
+        "four_five_star_pct": 11.4035,
+        "n": 114,
+        "one_two_star_n": 101,
+        "one_two_star_pct": 88.5965,
+        "rating_sum": 169,
+        "star_share_pct": {
+          "1": 85.0877,
+          "2": 3.5088,
+          "3": 0.0,
+          "4": 0.8772,
+          "5": 10.5263
+        },
+        "stars": {
+          "1": 97,
+          "2": 4,
+          "3": 0,
+          "4": 1,
+          "5": 12
+        }
+      },
+      "approved_minus_all_average_rating": 0.0364,
+      "approved_only": {
+        "average_rating": 1.5189,
+        "four_five_star_n": 13,
+        "four_five_star_pct": 12.2642,
+        "n": 106,
+        "one_two_star_n": 93,
+        "one_two_star_pct": 87.7358,
+        "rating_sum": 161,
+        "star_share_pct": {
+          "1": 83.9623,
+          "2": 3.7736,
+          "3": 0.0,
+          "4": 0.9434,
+          "5": 11.3208
+        },
+        "stars": {
+          "1": 89,
+          "2": 4,
+          "3": 0,
+          "4": 1,
+          "5": 12
+        }
+      },
+      "ui_posted_proxy_month": "2024-12"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.696,
+        "four_five_star_n": 19,
+        "four_five_star_pct": 15.2,
+        "n": 125,
+        "one_two_star_n": 105,
+        "one_two_star_pct": 84.0,
+        "rating_sum": 212,
+        "star_share_pct": {
+          "1": 75.2,
+          "2": 8.8,
+          "3": 0.8,
+          "4": 1.6,
+          "5": 13.6
+        },
+        "stars": {
+          "1": 94,
+          "2": 11,
+          "3": 1,
+          "4": 2,
+          "5": 17
+        }
+      },
+      "approved_minus_all_average_rating": 0.0134,
+      "approved_only": {
+        "average_rating": 1.7094,
+        "four_five_star_n": 18,
+        "four_five_star_pct": 15.3846,
+        "n": 117,
+        "one_two_star_n": 98,
+        "one_two_star_pct": 83.7607,
+        "rating_sum": 200,
+        "star_share_pct": {
+          "1": 74.359,
+          "2": 9.4017,
+          "3": 0.8547,
+          "4": 1.7094,
+          "5": 13.6752
+        },
+        "stars": {
+          "1": 87,
+          "2": 11,
+          "3": 1,
+          "4": 2,
+          "5": 16
+        }
+      },
+      "ui_posted_proxy_month": "2025-01"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.6299,
+        "four_five_star_n": 18,
+        "four_five_star_pct": 14.1732,
+        "n": 127,
+        "one_two_star_n": 106,
+        "one_two_star_pct": 83.4646,
+        "rating_sum": 207,
+        "star_share_pct": {
+          "1": 78.7402,
+          "2": 4.7244,
+          "3": 2.3622,
+          "4": 3.1496,
+          "5": 11.0236
+        },
+        "stars": {
+          "1": 100,
+          "2": 6,
+          "3": 3,
+          "4": 4,
+          "5": 14
+        }
+      },
+      "approved_minus_all_average_rating": 0.0187,
+      "approved_only": {
+        "average_rating": 1.6486,
+        "four_five_star_n": 16,
+        "four_five_star_pct": 14.4144,
+        "n": 111,
+        "one_two_star_n": 93,
+        "one_two_star_pct": 83.7838,
+        "rating_sum": 183,
+        "star_share_pct": {
+          "1": 78.3784,
+          "2": 5.4054,
+          "3": 1.8018,
+          "4": 1.8018,
+          "5": 12.6126
+        },
+        "stars": {
+          "1": 87,
+          "2": 6,
+          "3": 2,
+          "4": 2,
+          "5": 14
+        }
+      },
+      "ui_posted_proxy_month": "2025-02"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.5778,
+        "four_five_star_n": 15,
+        "four_five_star_pct": 11.1111,
+        "n": 135,
+        "one_two_star_n": 114,
+        "one_two_star_pct": 84.4444,
+        "rating_sum": 213,
+        "star_share_pct": {
+          "1": 77.037,
+          "2": 7.4074,
+          "3": 4.4444,
+          "4": 2.963,
+          "5": 8.1481
+        },
+        "stars": {
+          "1": 104,
+          "2": 10,
+          "3": 6,
+          "4": 4,
+          "5": 11
+        }
+      },
+      "approved_minus_all_average_rating": -0.024,
+      "approved_only": {
+        "average_rating": 1.5538,
+        "four_five_star_n": 14,
+        "four_five_star_pct": 10.7692,
+        "n": 130,
+        "one_two_star_n": 111,
+        "one_two_star_pct": 85.3846,
+        "rating_sum": 202,
+        "star_share_pct": {
+          "1": 77.6923,
+          "2": 7.6923,
+          "3": 3.8462,
+          "4": 3.0769,
+          "5": 7.6923
+        },
+        "stars": {
+          "1": 101,
+          "2": 10,
+          "3": 5,
+          "4": 4,
+          "5": 10
+        }
+      },
+      "ui_posted_proxy_month": "2025-03"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 3.3627,
+        "four_five_star_n": 116,
+        "four_five_star_pct": 60.1036,
+        "n": 193,
+        "one_two_star_n": 74,
+        "one_two_star_pct": 38.342,
+        "rating_sum": 649,
+        "star_share_pct": {
+          "1": 37.8238,
+          "2": 0.5181,
+          "3": 1.5544,
+          "4": 7.772,
+          "5": 52.3316
+        },
+        "stars": {
+          "1": 73,
+          "2": 1,
+          "3": 3,
+          "4": 15,
+          "5": 101
+        }
+      },
+      "approved_minus_all_average_rating": 0.0244,
+      "approved_only": {
+        "average_rating": 3.3871,
+        "four_five_star_n": 113,
+        "four_five_star_pct": 60.7527,
+        "n": 186,
+        "one_two_star_n": 70,
+        "one_two_star_pct": 37.6344,
+        "rating_sum": 630,
+        "star_share_pct": {
+          "1": 37.0968,
+          "2": 0.5376,
+          "3": 1.6129,
+          "4": 8.0645,
+          "5": 52.6882
+        },
+        "stars": {
+          "1": 69,
+          "2": 1,
+          "3": 3,
+          "4": 15,
+          "5": 98
+        }
+      },
+      "ui_posted_proxy_month": "2025-04"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 2.4248,
+        "four_five_star_n": 52,
+        "four_five_star_pct": 33.9869,
+        "n": 153,
+        "one_two_star_n": 95,
+        "one_two_star_pct": 62.0915,
+        "rating_sum": 371,
+        "star_share_pct": {
+          "1": 58.8235,
+          "2": 3.268,
+          "3": 3.9216,
+          "4": 4.5752,
+          "5": 29.4118
+        },
+        "stars": {
+          "1": 90,
+          "2": 5,
+          "3": 6,
+          "4": 7,
+          "5": 45
+        }
+      },
+      "approved_minus_all_average_rating": -0.0344,
+      "approved_only": {
+        "average_rating": 2.3904,
+        "four_five_star_n": 48,
+        "four_five_star_pct": 32.8767,
+        "n": 146,
+        "one_two_star_n": 92,
+        "one_two_star_pct": 63.0137,
+        "rating_sum": 349,
+        "star_share_pct": {
+          "1": 59.589,
+          "2": 3.4247,
+          "3": 4.1096,
+          "4": 4.1096,
+          "5": 28.7671
+        },
+        "stars": {
+          "1": 87,
+          "2": 5,
+          "3": 6,
+          "4": 6,
+          "5": 42
+        }
+      },
+      "ui_posted_proxy_month": "2025-05"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.8313,
+        "four_five_star_n": 29,
+        "four_five_star_pct": 18.125,
+        "n": 160,
+        "one_two_star_n": 126,
+        "one_two_star_pct": 78.75,
+        "rating_sum": 293,
+        "star_share_pct": {
+          "1": 70.625,
+          "2": 8.125,
+          "3": 3.125,
+          "4": 3.75,
+          "5": 14.375
+        },
+        "stars": {
+          "1": 113,
+          "2": 13,
+          "3": 5,
+          "4": 6,
+          "5": 23
+        }
+      },
+      "approved_minus_all_average_rating": -0.0352,
+      "approved_only": {
+        "average_rating": 1.7961,
+        "four_five_star_n": 26,
+        "four_five_star_pct": 17.1053,
+        "n": 152,
+        "one_two_star_n": 122,
+        "one_two_star_pct": 80.2632,
+        "rating_sum": 273,
+        "star_share_pct": {
+          "1": 71.7105,
+          "2": 8.5526,
+          "3": 2.6316,
+          "4": 2.6316,
+          "5": 14.4737
+        },
+        "stars": {
+          "1": 109,
+          "2": 13,
+          "3": 4,
+          "4": 4,
+          "5": 22
+        }
+      },
+      "ui_posted_proxy_month": "2025-06"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.4375,
+        "four_five_star_n": 13,
+        "four_five_star_pct": 7.3864,
+        "n": 176,
+        "one_two_star_n": 153,
+        "one_two_star_pct": 86.9318,
+        "rating_sum": 253,
+        "star_share_pct": {
+          "1": 82.9545,
+          "2": 3.9773,
+          "3": 5.6818,
+          "4": 1.1364,
+          "5": 6.25
+        },
+        "stars": {
+          "1": 146,
+          "2": 7,
+          "3": 10,
+          "4": 2,
+          "5": 11
+        }
+      },
+      "approved_minus_all_average_rating": 0.017,
+      "approved_only": {
+        "average_rating": 1.4545,
+        "four_five_star_n": 13,
+        "four_five_star_pct": 7.8788,
+        "n": 165,
+        "one_two_star_n": 143,
+        "one_two_star_pct": 86.6667,
+        "rating_sum": 240,
+        "star_share_pct": {
+          "1": 82.4242,
+          "2": 4.2424,
+          "3": 5.4545,
+          "4": 1.2121,
+          "5": 6.6667
+        },
+        "stars": {
+          "1": 136,
+          "2": 7,
+          "3": 9,
+          "4": 2,
+          "5": 11
+        }
+      },
+      "ui_posted_proxy_month": "2025-07"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.4494,
+        "four_five_star_n": 17,
+        "four_five_star_pct": 10.7595,
+        "n": 158,
+        "one_two_star_n": 140,
+        "one_two_star_pct": 88.6076,
+        "rating_sum": 229,
+        "star_share_pct": {
+          "1": 84.8101,
+          "2": 3.7975,
+          "3": 0.6329,
+          "4": 3.1646,
+          "5": 7.5949
+        },
+        "stars": {
+          "1": 134,
+          "2": 6,
+          "3": 1,
+          "4": 5,
+          "5": 12
+        }
+      },
+      "approved_minus_all_average_rating": 0.0116,
+      "approved_only": {
+        "average_rating": 1.461,
+        "four_five_star_n": 17,
+        "four_five_star_pct": 11.039,
+        "n": 154,
+        "one_two_star_n": 136,
+        "one_two_star_pct": 88.3117,
+        "rating_sum": 225,
+        "star_share_pct": {
+          "1": 84.4156,
+          "2": 3.8961,
+          "3": 0.6494,
+          "4": 3.2468,
+          "5": 7.7922
+        },
+        "stars": {
+          "1": 130,
+          "2": 6,
+          "3": 1,
+          "4": 5,
+          "5": 12
+        }
+      },
+      "ui_posted_proxy_month": "2025-08"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 2.189,
+        "four_five_star_n": 47,
+        "four_five_star_pct": 28.6585,
+        "n": 164,
+        "one_two_star_n": 115,
+        "one_two_star_pct": 70.122,
+        "rating_sum": 359,
+        "star_share_pct": {
+          "1": 64.6341,
+          "2": 5.4878,
+          "3": 1.2195,
+          "4": 3.6585,
+          "5": 25.0
+        },
+        "stars": {
+          "1": 106,
+          "2": 9,
+          "3": 2,
+          "4": 6,
+          "5": 41
+        }
+      },
+      "approved_minus_all_average_rating": 0.0497,
+      "approved_only": {
+        "average_rating": 2.2387,
+        "four_five_star_n": 46,
+        "four_five_star_pct": 29.6774,
+        "n": 155,
+        "one_two_star_n": 107,
+        "one_two_star_pct": 69.0323,
+        "rating_sum": 347,
+        "star_share_pct": {
+          "1": 63.2258,
+          "2": 5.8065,
+          "3": 1.2903,
+          "4": 3.2258,
+          "5": 26.4516
+        },
+        "stars": {
+          "1": 98,
+          "2": 9,
+          "3": 2,
+          "4": 5,
+          "5": 41
+        }
+      },
+      "ui_posted_proxy_month": "2025-09"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 2.2291,
+        "four_five_star_n": 53,
+        "four_five_star_pct": 29.6089,
+        "n": 179,
+        "one_two_star_n": 123,
+        "one_two_star_pct": 68.7151,
+        "rating_sum": 399,
+        "star_share_pct": {
+          "1": 65.3631,
+          "2": 3.352,
+          "3": 1.676,
+          "4": 2.2346,
+          "5": 27.3743
+        },
+        "stars": {
+          "1": 117,
+          "2": 6,
+          "3": 3,
+          "4": 4,
+          "5": 49
+        }
+      },
+      "approved_minus_all_average_rating": 0.0608,
+      "approved_only": {
+        "average_rating": 2.2899,
+        "four_five_star_n": 53,
+        "four_five_star_pct": 31.3609,
+        "n": 169,
+        "one_two_star_n": 113,
+        "one_two_star_pct": 66.8639,
+        "rating_sum": 387,
+        "star_share_pct": {
+          "1": 64.497,
+          "2": 2.3669,
+          "3": 1.7751,
+          "4": 2.3669,
+          "5": 28.9941
+        },
+        "stars": {
+          "1": 109,
+          "2": 4,
+          "3": 3,
+          "4": 4,
+          "5": 49
+        }
+      },
+      "ui_posted_proxy_month": "2025-10"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 1.8095,
+        "four_five_star_n": 20,
+        "four_five_star_pct": 19.0476,
+        "n": 105,
+        "one_two_star_n": 85,
+        "one_two_star_pct": 80.9524,
+        "rating_sum": 190,
+        "star_share_pct": {
+          "1": 75.2381,
+          "2": 5.7143,
+          "3": 0.0,
+          "4": 0.9524,
+          "5": 18.0952
+        },
+        "stars": {
+          "1": 79,
+          "2": 6,
+          "3": 0,
+          "4": 1,
+          "5": 19
+        }
+      },
+      "approved_minus_all_average_rating": 0.0005,
+      "approved_only": {
+        "average_rating": 1.81,
+        "four_five_star_n": 19,
+        "four_five_star_pct": 19.0,
+        "n": 100,
+        "one_two_star_n": 81,
+        "one_two_star_pct": 81.0,
+        "rating_sum": 181,
+        "star_share_pct": {
+          "1": 75.0,
+          "2": 6.0,
+          "3": 0.0,
+          "4": 1.0,
+          "5": 18.0
+        },
+        "stars": {
+          "1": 75,
+          "2": 6,
+          "3": 0,
+          "4": 1,
+          "5": 18
+        }
+      },
+      "ui_posted_proxy_month": "2025-11"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 2.0455,
+        "four_five_star_n": 9,
+        "four_five_star_pct": 20.4545,
+        "n": 44,
+        "one_two_star_n": 32,
+        "one_two_star_pct": 72.7273,
+        "rating_sum": 90,
+        "star_share_pct": {
+          "1": 63.6364,
+          "2": 9.0909,
+          "3": 6.8182,
+          "4": 0.0,
+          "5": 20.4545
+        },
+        "stars": {
+          "1": 28,
+          "2": 4,
+          "3": 3,
+          "4": 0,
+          "5": 9
+        }
+      },
+      "approved_minus_all_average_rating": 0.0243,
+      "approved_only": {
+        "average_rating": 2.0698,
+        "four_five_star_n": 9,
+        "four_five_star_pct": 20.9302,
+        "n": 43,
+        "one_two_star_n": 31,
+        "one_two_star_pct": 72.093,
+        "rating_sum": 89,
+        "star_share_pct": {
+          "1": 62.7907,
+          "2": 9.3023,
+          "3": 6.9767,
+          "4": 0.0,
+          "5": 20.9302
+        },
+        "stars": {
+          "1": 27,
+          "2": 4,
+          "3": 3,
+          "4": 0,
+          "5": 9
+        }
+      },
+      "ui_posted_proxy_month": "2025-12"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 2.3333,
+        "four_five_star_n": 1,
+        "four_five_star_pct": 33.3333,
+        "n": 3,
+        "one_two_star_n": 2,
+        "one_two_star_pct": 66.6667,
+        "rating_sum": 7,
+        "star_share_pct": {
+          "1": 66.6667,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 33.3333
+        },
+        "stars": {
+          "1": 2,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        }
+      },
+      "approved_minus_all_average_rating": 0.0,
+      "approved_only": {
+        "average_rating": 2.3333,
+        "four_five_star_n": 1,
+        "four_five_star_pct": 33.3333,
+        "n": 3,
+        "one_two_star_n": 2,
+        "one_two_star_pct": 66.6667,
+        "rating_sum": 7,
+        "star_share_pct": {
+          "1": 66.6667,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 33.3333
+        },
+        "stars": {
+          "1": 2,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        }
+      },
+      "ui_posted_proxy_month": "2026-01"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 2.3333,
+        "four_five_star_n": 1,
+        "four_five_star_pct": 33.3333,
+        "n": 3,
+        "one_two_star_n": 2,
+        "one_two_star_pct": 66.6667,
+        "rating_sum": 7,
+        "star_share_pct": {
+          "1": 66.6667,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 33.3333
+        },
+        "stars": {
+          "1": 2,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        }
+      },
+      "approved_minus_all_average_rating": 0.0,
+      "approved_only": {
+        "average_rating": 2.3333,
+        "four_five_star_n": 1,
+        "four_five_star_pct": 33.3333,
+        "n": 3,
+        "one_two_star_n": 2,
+        "one_two_star_pct": 66.6667,
+        "rating_sum": 7,
+        "star_share_pct": {
+          "1": 66.6667,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 33.3333
+        },
+        "stars": {
+          "1": 2,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        }
+      },
+      "ui_posted_proxy_month": "2026-02"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.6792,
+        "four_five_star_n": 48,
+        "four_five_star_pct": 90.566,
+        "n": 53,
+        "one_two_star_n": 2,
+        "one_two_star_pct": 3.7736,
+        "rating_sum": 248,
+        "star_share_pct": {
+          "1": 3.7736,
+          "2": 0.0,
+          "3": 5.6604,
+          "4": 5.6604,
+          "5": 84.9057
+        },
+        "stars": {
+          "1": 2,
+          "2": 0,
+          "3": 3,
+          "4": 3,
+          "5": 45
+        }
+      },
+      "approved_minus_all_average_rating": 0.0708,
+      "approved_only": {
+        "average_rating": 4.75,
+        "four_five_star_n": 48,
+        "four_five_star_pct": 92.3077,
+        "n": 52,
+        "one_two_star_n": 1,
+        "one_two_star_pct": 1.9231,
+        "rating_sum": 247,
+        "star_share_pct": {
+          "1": 1.9231,
+          "2": 0.0,
+          "3": 5.7692,
+          "4": 5.7692,
+          "5": 86.5385
+        },
+        "stars": {
+          "1": 1,
+          "2": 0,
+          "3": 3,
+          "4": 3,
+          "5": 45
+        }
+      },
+      "ui_posted_proxy_month": "2026-03"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.7798,
+        "four_five_star_n": 159,
+        "four_five_star_pct": 94.6429,
+        "n": 168,
+        "one_two_star_n": 3,
+        "one_two_star_pct": 1.7857,
+        "rating_sum": 803,
+        "star_share_pct": {
+          "1": 1.7857,
+          "2": 0.0,
+          "3": 3.5714,
+          "4": 7.7381,
+          "5": 86.9048
+        },
+        "stars": {
+          "1": 3,
+          "2": 0,
+          "3": 6,
+          "4": 13,
+          "5": 146
+        }
+      },
+      "approved_minus_all_average_rating": -0.0007,
+      "approved_only": {
+        "average_rating": 4.7791,
+        "four_five_star_n": 154,
+        "four_five_star_pct": 94.4785,
+        "n": 163,
+        "one_two_star_n": 3,
+        "one_two_star_pct": 1.8405,
+        "rating_sum": 779,
+        "star_share_pct": {
+          "1": 1.8405,
+          "2": 0.0,
+          "3": 3.681,
+          "4": 7.362,
+          "5": 87.1166
+        },
+        "stars": {
+          "1": 3,
+          "2": 0,
+          "3": 6,
+          "4": 12,
+          "5": 142
+        }
+      },
+      "ui_posted_proxy_month": "2026-04"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.7784,
+        "four_five_star_n": 175,
+        "four_five_star_pct": 94.5946,
+        "n": 185,
+        "one_two_star_n": 5,
+        "one_two_star_pct": 2.7027,
+        "rating_sum": 884,
+        "star_share_pct": {
+          "1": 1.6216,
+          "2": 1.0811,
+          "3": 2.7027,
+          "4": 7.027,
+          "5": 87.5676
+        },
+        "stars": {
+          "1": 3,
+          "2": 2,
+          "3": 5,
+          "4": 13,
+          "5": 162
+        }
+      },
+      "approved_minus_all_average_rating": -0.0019,
+      "approved_only": {
+        "average_rating": 4.7765,
+        "four_five_star_n": 169,
+        "four_five_star_pct": 94.4134,
+        "n": 179,
+        "one_two_star_n": 5,
+        "one_two_star_pct": 2.7933,
+        "rating_sum": 855,
+        "star_share_pct": {
+          "1": 1.676,
+          "2": 1.1173,
+          "3": 2.7933,
+          "4": 6.7039,
+          "5": 87.7095
+        },
+        "stars": {
+          "1": 3,
+          "2": 2,
+          "3": 5,
+          "4": 12,
+          "5": 157
+        }
+      },
+      "ui_posted_proxy_month": "2026-05"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.8193,
+        "four_five_star_n": 163,
+        "four_five_star_pct": 98.1928,
+        "n": 166,
+        "one_two_star_n": 1,
+        "one_two_star_pct": 0.6024,
+        "rating_sum": 800,
+        "star_share_pct": {
+          "1": 0.0,
+          "2": 0.6024,
+          "3": 1.2048,
+          "4": 13.8554,
+          "5": 84.3373
+        },
+        "stars": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 23,
+          "5": 140
+        }
+      },
+      "approved_minus_all_average_rating": 0.0039,
+      "approved_only": {
+        "average_rating": 4.8232,
+        "four_five_star_n": 161,
+        "four_five_star_pct": 98.1707,
+        "n": 164,
+        "one_two_star_n": 1,
+        "one_two_star_pct": 0.6098,
+        "rating_sum": 791,
+        "star_share_pct": {
+          "1": 0.0,
+          "2": 0.6098,
+          "3": 1.2195,
+          "4": 13.4146,
+          "5": 84.7561
+        },
+        "stars": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 22,
+          "5": 139
+        }
+      },
+      "ui_posted_proxy_month": "2026-06"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.6049,
+        "four_five_star_n": 76,
+        "four_five_star_pct": 93.8272,
+        "n": 81,
+        "one_two_star_n": 4,
+        "one_two_star_pct": 4.9383,
+        "rating_sum": 373,
+        "star_share_pct": {
+          "1": 2.4691,
+          "2": 2.4691,
+          "3": 1.2346,
+          "4": 19.7531,
+          "5": 74.0741
+        },
+        "stars": {
+          "1": 2,
+          "2": 2,
+          "3": 1,
+          "4": 16,
+          "5": 60
+        }
+      },
+      "approved_minus_all_average_rating": 0.0233,
+      "approved_only": {
+        "average_rating": 4.6282,
+        "four_five_star_n": 74,
+        "four_five_star_pct": 94.8718,
+        "n": 78,
+        "one_two_star_n": 3,
+        "one_two_star_pct": 3.8462,
+        "rating_sum": 361,
+        "star_share_pct": {
+          "1": 2.5641,
+          "2": 1.2821,
+          "3": 1.2821,
+          "4": 20.5128,
+          "5": 74.359
+        },
+        "stars": {
+          "1": 2,
+          "2": 1,
+          "3": 1,
+          "4": 16,
+          "5": 58
+        }
+      },
+      "ui_posted_proxy_month": "2026-07"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 4.2632,
+        "four_five_star_n": 14,
+        "four_five_star_pct": 73.6842,
+        "n": 19,
+        "one_two_star_n": 2,
+        "one_two_star_pct": 10.5263,
+        "rating_sum": 81,
+        "star_share_pct": {
+          "1": 10.5263,
+          "2": 0.0,
+          "3": 15.7895,
+          "4": 0.0,
+          "5": 73.6842
+        },
+        "stars": {
+          "1": 2,
+          "2": 0,
+          "3": 3,
+          "4": 0,
+          "5": 14
+        }
+      },
+      "approved_minus_all_average_rating": 0.0,
+      "approved_only": {
+        "average_rating": 4.2632,
+        "four_five_star_n": 14,
+        "four_five_star_pct": 73.6842,
+        "n": 19,
+        "one_two_star_n": 2,
+        "one_two_star_pct": 10.5263,
+        "rating_sum": 81,
+        "star_share_pct": {
+          "1": 10.5263,
+          "2": 0.0,
+          "3": 15.7895,
+          "4": 0.0,
+          "5": 73.6842
+        },
+        "stars": {
+          "1": 2,
+          "2": 0,
+          "3": 3,
+          "4": 0,
+          "5": 14
+        }
+      },
+      "ui_posted_proxy_month": "2026-08"
+    },
+    {
+      "all_statuses": {
+        "average_rating": 3.3,
+        "four_five_star_n": 5,
+        "four_five_star_pct": 50.0,
+        "n": 10,
+        "one_two_star_n": 5,
+        "one_two_star_pct": 50.0,
+        "rating_sum": 33,
+        "star_share_pct": {
+          "1": 20.0,
+          "2": 30.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 50.0
+        },
+        "stars": {
+          "1": 2,
+          "2": 3,
+          "3": 0,
+          "4": 0,
+          "5": 5
+        }
+      },
+      "approved_minus_all_average_rating": -0.05,
+      "approved_only": {
+        "average_rating": 3.25,
+        "four_five_star_n": 4,
+        "four_five_star_pct": 50.0,
+        "n": 8,
+        "one_two_star_n": 4,
+        "one_two_star_pct": 50.0,
+        "rating_sum": 26,
+        "star_share_pct": {
+          "1": 25.0,
+          "2": 25.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 50.0
+        },
+        "stars": {
+          "1": 2,
+          "2": 2,
+          "3": 0,
+          "4": 0,
+          "5": 4
+        }
+      },
+      "ui_posted_proxy_month": "2026-09"
+    }
+  ],
+  "overall": {
+    "all_statuses": {
+      "average_rating": 2.7191,
+      "four_five_star_n": 1876,
+      "four_five_star_pct": 42.1573,
+      "n": 4450,
+      "one_two_star_n": 2468,
+      "one_two_star_pct": 55.4607,
+      "rating_sum": 12100,
+      "star_share_pct": {
+        "1": 51.8876,
+        "2": 3.573,
+        "3": 2.382,
+        "4": 5.0562,
+        "5": 37.1011
+      },
+      "stars": {
+        "1": 2309,
+        "2": 159,
+        "3": 106,
+        "4": 225,
+        "5": 1651
+      }
+    },
+    "approved_minus_all_average_rating": 0.0238,
+    "approved_minus_all_one_two_star_share_points": -0.5661,
+    "approved_only": {
+      "average_rating": 2.7429,
+      "four_five_star_n": 1825,
+      "four_five_star_pct": 42.74,
+      "n": 4270,
+      "one_two_star_n": 2344,
+      "one_two_star_pct": 54.8946,
+      "rating_sum": 11712,
+      "star_share_pct": {
+        "1": 51.2881,
+        "2": 3.6066,
+        "3": 2.3653,
+        "4": 5.0117,
+        "5": 37.7283
+      },
+      "stars": {
+        "1": 2190,
+        "2": 154,
+        "3": 101,
+        "4": 214,
+        "5": 1611
+      }
+    },
+    "excluded_nonapproved": {
+      "average_rating": 2.1556,
+      "four_five_star_n": 51,
+      "four_five_star_pct": 28.3333,
+      "n": 180,
+      "one_two_star_n": 124,
+      "one_two_star_pct": 68.8889,
+      "rating_sum": 388,
+      "star_share_pct": {
+        "1": 66.1111,
+        "2": 2.7778,
+        "3": 2.7778,
+        "4": 6.1111,
+        "5": 22.2222
+      },
+      "stars": {
+        "1": 119,
+        "2": 5,
+        "3": 5,
+        "4": 11,
+        "5": 40
+      }
+    },
+    "excluded_status_counts": {
+      "Pending": 1,
+      "Rejected": 179
+    }
+  },
+  "period_comparison": {
+    "difference_in_period_gap_approved_minus_all": 0.0058,
+    "interpretation": "descriptive only; different moderation mixes and review selection; no causal inference",
+    "later_minus_earlier_average_all_statuses": -0.5577,
+    "later_minus_earlier_average_approved_only": -0.5519
+  },
+  "periods": {
+    "jan_aug_2024": {
+      "all_statuses": {
+        "average_rating": 3.107,
+        "four_five_star_n": 713,
+        "four_five_star_pct": 52.6199,
+        "n": 1355,
+        "one_two_star_n": 618,
+        "one_two_star_pct": 45.6089,
+        "rating_sum": 4210,
+        "star_share_pct": {
+          "1": 42.6568,
+          "2": 2.952,
+          "3": 1.7712,
+          "4": 6.2731,
+          "5": 46.3469
+        },
+        "stars": {
+          "1": 578,
+          "2": 40,
+          "3": 24,
+          "4": 85,
+          "5": 628
+        }
+      },
+      "approved_minus_all_average_rating": 0.0175,
+      "approved_minus_all_four_five_star_share_points": 0.4553,
+      "approved_minus_all_one_two_star_share_points": -0.5064,
+      "approved_only": {
+        "average_rating": 3.1245,
+        "four_five_star_n": 699,
+        "four_five_star_pct": 53.0752,
+        "n": 1317,
+        "one_two_star_n": 594,
+        "one_two_star_pct": 45.1025,
+        "rating_sum": 4115,
+        "star_share_pct": {
+          "1": 42.1412,
+          "2": 2.9613,
+          "3": 1.8223,
+          "4": 6.4541,
+          "5": 46.6211
+        },
+        "stars": {
+          "1": 555,
+          "2": 39,
+          "3": 24,
+          "4": 85,
+          "5": 614
+        }
+      },
+      "excluded_nonapproved": {
+        "average_rating": 2.5,
+        "four_five_star_n": 14,
+        "four_five_star_pct": 36.8421,
+        "n": 38,
+        "one_two_star_n": 24,
+        "one_two_star_pct": 63.1579,
+        "rating_sum": 95,
+        "star_share_pct": {
+          "1": 60.5263,
+          "2": 2.6316,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 36.8421
+        },
+        "stars": {
+          "1": 23,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "5": 14
+        }
+      }
+    },
+    "sep_2024_present": {
+      "all_statuses": {
+        "average_rating": 2.5493,
+        "four_five_star_n": 1163,
+        "four_five_star_pct": 37.5767,
+        "n": 3095,
+        "one_two_star_n": 1850,
+        "one_two_star_pct": 59.7738,
+        "rating_sum": 7890,
+        "star_share_pct": {
+          "1": 55.9289,
+          "2": 3.8449,
+          "3": 2.6494,
+          "4": 4.5234,
+          "5": 33.0533
+        },
+        "stars": {
+          "1": 1731,
+          "2": 119,
+          "3": 82,
+          "4": 140,
+          "5": 1023
+        }
+      },
+      "approved_minus_all_average_rating": 0.0233,
+      "approved_minus_all_four_five_star_share_points": 0.554,
+      "approved_minus_all_one_two_star_share_points": -0.512,
+      "approved_only": {
+        "average_rating": 2.5726,
+        "four_five_star_n": 1126,
+        "four_five_star_pct": 38.1307,
+        "n": 2953,
+        "one_two_star_n": 1750,
+        "one_two_star_pct": 59.2618,
+        "rating_sum": 7597,
+        "star_share_pct": {
+          "1": 55.3674,
+          "2": 3.8943,
+          "3": 2.6075,
+          "4": 4.3684,
+          "5": 33.7623
+        },
+        "stars": {
+          "1": 1635,
+          "2": 115,
+          "3": 77,
+          "4": 129,
+          "5": 997
+        }
+      },
+      "excluded_nonapproved": {
+        "average_rating": 2.0634,
+        "four_five_star_n": 37,
+        "four_five_star_pct": 26.0563,
+        "n": 142,
+        "one_two_star_n": 100,
+        "one_two_star_pct": 70.4225,
+        "rating_sum": 293,
+        "star_share_pct": {
+          "1": 67.6056,
+          "2": 2.8169,
+          "3": 3.5211,
+          "4": 7.7465,
+          "5": 18.3099
+        },
+        "stars": {
+          "1": 96,
+          "2": 4,
+          "3": 5,
+          "4": 11,
+          "5": 26
+        }
+      }
+    }
+  },
+  "purpose": "moderation-status sensitivity of the user-designated 4450 native client-period cohort; not a population replacement",
+  "requested_concepts": [
+    {
+      "concept": "nuisance alarms",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 4.1328,
+          "term_match_n": 56
+        },
+        "approved_minus_all_share_points": -0.1085,
+        "approved_only": {
+          "review_share_pct": 4.0243,
+          "term_match_n": 53
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 3.7079,
+          "term_match_n": 165
+        },
+        "approved_minus_all_share_points": 0.0392,
+        "approved_only": {
+          "review_share_pct": 3.7471,
+          "term_match_n": 160
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 3.5218,
+          "term_match_n": 109
+        },
+        "approved_minus_all_share_points": 0.1016,
+        "approved_only": {
+          "review_share_pct": 3.6234,
+          "term_match_n": 107
+        }
+      },
+      "theme_group": "nuisance_false_alarm"
+    },
+    {
+      "concept": "false alarms",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 16.9742,
+          "term_match_n": 230
+        },
+        "approved_minus_all_share_points": -0.3455,
+        "approved_only": {
+          "review_share_pct": 16.6287,
+          "term_match_n": 219
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 18.6292,
+          "term_match_n": 829
+        },
+        "approved_minus_all_share_points": -0.128,
+        "approved_only": {
+          "review_share_pct": 18.5012,
+          "term_match_n": 790
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 19.3538,
+          "term_match_n": 599
+        },
+        "approved_minus_all_share_points": -0.0175,
+        "approved_only": {
+          "review_share_pct": 19.3363,
+          "term_match_n": 571
+        }
+      },
+      "theme_group": "nuisance_false_alarm"
+    },
+    {
+      "concept": "installation",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 49.5203,
+          "term_match_n": 671
+        },
+        "approved_minus_all_share_points": 0.4417,
+        "approved_only": {
+          "review_share_pct": 49.962,
+          "term_match_n": 658
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 40.8989,
+          "term_match_n": 1820
+        },
+        "approved_minus_all_share_points": 0.7639,
+        "approved_only": {
+          "review_share_pct": 41.6628,
+          "term_match_n": 1779
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 37.1244,
+          "term_match_n": 1149
+        },
+        "approved_minus_all_share_points": 0.837,
+        "approved_only": {
+          "review_share_pct": 37.9614,
+          "term_match_n": 1121
+        }
+      },
+      "theme_group": "install_setup"
+    },
+    {
+      "concept": "setup",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 4.1328,
+          "term_match_n": 56
+        },
+        "approved_minus_all_share_points": 0.1193,
+        "approved_only": {
+          "review_share_pct": 4.2521,
+          "term_match_n": 56
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 7.2584,
+          "term_match_n": 323
+        },
+        "approved_minus_all_share_points": 0.1186,
+        "approved_only": {
+          "review_share_pct": 7.377,
+          "term_match_n": 315
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 8.6268,
+          "term_match_n": 267
+        },
+        "approved_minus_all_share_points": 0.1439,
+        "approved_only": {
+          "review_share_pct": 8.7707,
+          "term_match_n": 259
+        }
+      },
+      "theme_group": "install_setup"
+    },
+    {
+      "concept": "battery",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 46.1255,
+          "term_match_n": 625
+        },
+        "approved_minus_all_share_points": 0.1919,
+        "approved_only": {
+          "review_share_pct": 46.3174,
+          "term_match_n": 610
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 36.8764,
+          "term_match_n": 1641
+        },
+        "approved_minus_all_share_points": 0.5943,
+        "approved_only": {
+          "review_share_pct": 37.4707,
+          "term_match_n": 1600
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 32.8271,
+          "term_match_n": 1016
+        },
+        "approved_minus_all_share_points": 0.6981,
+        "approved_only": {
+          "review_share_pct": 33.5252,
+          "term_match_n": 990
+        }
+      },
+      "theme_group": "battery_chirping"
+    },
+    {
+      "concept": "chirping",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 17.3432,
+          "term_match_n": 235
+        },
+        "approved_minus_all_share_points": 0.1207,
+        "approved_only": {
+          "review_share_pct": 17.4639,
+          "term_match_n": 230
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 17.7079,
+          "term_match_n": 788
+        },
+        "approved_minus_all_share_points": 0.0907,
+        "approved_only": {
+          "review_share_pct": 17.7986,
+          "term_match_n": 760
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 17.8675,
+          "term_match_n": 553
+        },
+        "approved_minus_all_share_points": 0.0803,
+        "approved_only": {
+          "review_share_pct": 17.9478,
+          "term_match_n": 530
+        }
+      },
+      "theme_group": "battery_chirping"
+    },
+    {
+      "concept": "connectivity",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 5.3875,
+          "term_match_n": 73
+        },
+        "approved_minus_all_share_points": 0.0035,
+        "approved_only": {
+          "review_share_pct": 5.391,
+          "term_match_n": 71
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 9.9101,
+          "term_match_n": 441
+        },
+        "approved_minus_all_share_points": -0.0506,
+        "approved_only": {
+          "review_share_pct": 9.8595,
+          "term_match_n": 421
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 11.8901,
+          "term_match_n": 368
+        },
+        "approved_minus_all_share_points": -0.0377,
+        "approved_only": {
+          "review_share_pct": 11.8524,
+          "term_match_n": 350
+        }
+      },
+      "theme_group": "connectivity"
+    },
+    {
+      "concept": "replacement",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 25.6089,
+          "term_match_n": 347
+        },
+        "approved_minus_all_share_points": 0.2073,
+        "approved_only": {
+          "review_share_pct": 25.8162,
+          "term_match_n": 340
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 26.6966,
+          "term_match_n": 1188
+        },
+        "approved_minus_all_share_points": 0.2121,
+        "approved_only": {
+          "review_share_pct": 26.9087,
+          "term_match_n": 1149
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 27.1729,
+          "term_match_n": 841
+        },
+        "approved_minus_all_share_points": 0.223,
+        "approved_only": {
+          "review_share_pct": 27.3959,
+          "term_match_n": 809
+        }
+      },
+      "theme_group": "replacement"
+    },
+    {
+      "concept": "reliability",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 10.8487,
+          "term_match_n": 147
+        },
+        "approved_minus_all_share_points": 0.0852,
+        "approved_only": {
+          "review_share_pct": 10.9339,
+          "term_match_n": 144
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 14.7416,
+          "term_match_n": 656
+        },
+        "approved_minus_all_share_points": 0.0125,
+        "approved_only": {
+          "review_share_pct": 14.7541,
+          "term_match_n": 630
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 16.4459,
+          "term_match_n": 509
+        },
+        "approved_minus_all_share_points": 0.0119,
+        "approved_only": {
+          "review_share_pct": 16.4578,
+          "term_match_n": 486
+        }
+      },
+      "theme_group": "reliability"
+    },
+    {
+      "concept": "ease of use",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 36.0886,
+          "term_match_n": 489
+        },
+        "approved_minus_all_share_points": 0.3579,
+        "approved_only": {
+          "review_share_pct": 36.4465,
+          "term_match_n": 480
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 30.1348,
+          "term_match_n": 1341
+        },
+        "approved_minus_all_share_points": 0.6146,
+        "approved_only": {
+          "review_share_pct": 30.7494,
+          "term_match_n": 1313
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 27.5283,
+          "term_match_n": 852
+        },
+        "approved_minus_all_share_points": 0.6803,
+        "approved_only": {
+          "review_share_pct": 28.2086,
+          "term_match_n": 833
+        }
+      },
+      "theme_group": "ease_of_use"
+    },
+    {
+      "concept": "instructions",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 7.0111,
+          "term_match_n": 95
+        },
+        "approved_minus_all_share_points": 0.0504,
+        "approved_only": {
+          "review_share_pct": 7.0615,
+          "term_match_n": 93
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 7.1685,
+          "term_match_n": 319
+        },
+        "approved_minus_all_share_points": 0.1617,
+        "approved_only": {
+          "review_share_pct": 7.3302,
+          "term_match_n": 313
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 7.2375,
+          "term_match_n": 224
+        },
+        "approved_minus_all_share_points": 0.2126,
+        "approved_only": {
+          "review_share_pct": 7.4501,
+          "term_match_n": 220
+        }
+      },
+      "theme_group": "instructions"
+    },
+    {
+      "concept": "support",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 2.3616,
+          "term_match_n": 32
+        },
+        "approved_minus_all_share_points": -0.0837,
+        "approved_only": {
+          "review_share_pct": 2.2779,
+          "term_match_n": 30
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 3.6404,
+          "term_match_n": 162
+        },
+        "approved_minus_all_share_points": -0.1275,
+        "approved_only": {
+          "review_share_pct": 3.5129,
+          "term_match_n": 150
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 4.2003,
+          "term_match_n": 130
+        },
+        "approved_minus_all_share_points": -0.1366,
+        "approved_only": {
+          "review_share_pct": 4.0637,
+          "term_match_n": 120
+        }
+      },
+      "theme_group": "support"
+    },
+    {
+      "concept": "longevity",
+      "jan_aug_2024": {
+        "all_statuses": {
+          "review_share_pct": 18.7454,
+          "term_match_n": 254
+        },
+        "approved_minus_all_share_points": 0.0853,
+        "approved_only": {
+          "review_share_pct": 18.8307,
+          "term_match_n": 248
+        }
+      },
+      "overall": {
+        "all_statuses": {
+          "review_share_pct": 17.0112,
+          "term_match_n": 757
+        },
+        "approved_minus_all_share_points": 0.2019,
+        "approved_only": {
+          "review_share_pct": 17.2131,
+          "term_match_n": 735
+        }
+      },
+      "sep_2024_present": {
+        "all_statuses": {
+          "review_share_pct": 16.252,
+          "term_match_n": 503
+        },
+        "approved_minus_all_share_points": 0.2397,
+        "approved_only": {
+          "review_share_pct": 16.4917,
+          "term_match_n": 487
+        }
+      },
+      "theme_group": "longevity"
+    }
+  ],
+  "schema_version": 1,
+  "source_csv_sha256": "3b3caee91280ad1a58f1588fe77c63bf897e788fa323ab9fffd0953a4ca606a8",
+  "theme_groups": [
+    {
+      "all_statuses": {
+        "review_share_pct": 21.573,
+        "term_match_n": 960
+      },
+      "approved_minus_all_share_points": -0.121,
+      "approved_only": {
+        "review_share_pct": 21.452,
+        "term_match_n": 916
+      },
+      "theme_group": "nuisance_false_alarm"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 44.6517,
+        "term_match_n": 1987
+      },
+      "approved_minus_all_share_points": 0.805,
+      "approved_only": {
+        "review_share_pct": 45.4567,
+        "term_match_n": 1941
+      },
+      "theme_group": "install_setup"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 44.0674,
+        "term_match_n": 1961
+      },
+      "approved_minus_all_share_points": 0.6164,
+      "approved_only": {
+        "review_share_pct": 44.6838,
+        "term_match_n": 1908
+      },
+      "theme_group": "battery_chirping"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 9.9101,
+        "term_match_n": 441
+      },
+      "approved_minus_all_share_points": -0.0506,
+      "approved_only": {
+        "review_share_pct": 9.8595,
+        "term_match_n": 421
+      },
+      "theme_group": "connectivity"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 26.6966,
+        "term_match_n": 1188
+      },
+      "approved_minus_all_share_points": 0.2121,
+      "approved_only": {
+        "review_share_pct": 26.9087,
+        "term_match_n": 1149
+      },
+      "theme_group": "replacement"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 14.7416,
+        "term_match_n": 656
+      },
+      "approved_minus_all_share_points": 0.0125,
+      "approved_only": {
+        "review_share_pct": 14.7541,
+        "term_match_n": 630
+      },
+      "theme_group": "reliability"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 30.1348,
+        "term_match_n": 1341
+      },
+      "approved_minus_all_share_points": 0.6146,
+      "approved_only": {
+        "review_share_pct": 30.7494,
+        "term_match_n": 1313
+      },
+      "theme_group": "ease_of_use"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 7.1685,
+        "term_match_n": 319
+      },
+      "approved_minus_all_share_points": 0.1617,
+      "approved_only": {
+        "review_share_pct": 7.3302,
+        "term_match_n": 313
+      },
+      "theme_group": "instructions"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 3.6404,
+        "term_match_n": 162
+      },
+      "approved_minus_all_share_points": -0.1275,
+      "approved_only": {
+        "review_share_pct": 3.5129,
+        "term_match_n": 150
+      },
+      "theme_group": "support"
+    },
+    {
+      "all_statuses": {
+        "review_share_pct": 17.0112,
+        "term_match_n": 757
+      },
+      "approved_minus_all_share_points": 0.2019,
+      "approved_only": {
+        "review_share_pct": 17.2131,
+        "term_match_n": 735
+      },
+      "theme_group": "longevity"
+    }
+  ]
+}

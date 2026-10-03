@@ -1,0 +1,14 @@
+DRAFT — HUMAN REVIEW ONLY — DO NOT SEND
+
+Subject: Kidde report 274808 — review identity, dates and Connections count clarification
+
+Hello Bazaarvoice team,
+
+We completed a bounded validation of Kidde network report 274808. The CSV contains 516 destination observations versus 514 August Connections UI entries. Original-review identity and date semantics remain unresolved, including moderation/response timestamps preceding exported submission dates.
+
+The attached one-page question sheet asks for the field definitions, supported identity joins and UI/export filter rules needed for defensible historical reporting. Could you route it to the appropriate technical reporting or syndication specialist and provide documentation plus a redacted example?
+
+We are requesting technical clarification only, not a larger export.
+
+Thank you,
+TruePoint team

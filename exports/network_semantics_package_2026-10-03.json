@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-10-03T21:59:09.108922+00:00",
+  "task_id": "WORK-SEMANTICS-030",
+  "document_pages": 1,
+  "visual_review_passed": true,
+  "email_sent": false,
+  "larger_export_requested": false,
+  "network_canonical_added": 0,
+  "network_analytical_submission_date_governed": false,
+  "independent_qa": "Native sensitivity recomputed; network fact separate; deployment HUMAN_REQUIRED unchanged",
+  "artifacts": {
+    "exports/Bazaarvoice_technical_questions_274808.docx": "8491ceb7574d132a8d091c5e9a4c18bd200367dd205dc5cb685cdf2828d1fe4e",
+    "exports/Bazaarvoice_email_draft_274808.txt": "abee812f51b047f000c3009ab227c80c2e350c228c30d61f6d071fbdc284f3cc",
+    "docs/NETWORK_SEMANTICS_MONDAY_DELTA_2026-10-03.md": "23e69e72fd657e8d6a48d1a89577771fe0043959688b4181b5b6be5d1e1a3b1e",
+    "docs/MONDAY_COMPETITOR_EVIDENCE_DELTA_2026-10-03.md": "27039aec6087987fce987581f961f6efea80aefb7e3dd4809cd25497225990db",
+    "exports/monday_competitor_evidence_delta_2026-10-03.json": "4baab0b065c1e3385888ad172d237a7a6cc9c124db3ba1545e27ffdcc85be0a8",
+    "docs/MONDAY_MODERATION_SENSITIVITY_2026-10-03.md": "1b2bd6aaf3a70342b8602ca2f53895f941a1546c5e0de0dac327e72b02adeb9e",
+    "exports/monday_moderation_sensitivity_2026-10-03.json": "bdd121e60acc3de1f8f47662aa81769cba16b0ff3ff53e45c1bc74774a5e05a3",
+    "scripts/build_monday_moderation_sensitivity.py": "0cf058d761e780f850d37a4cfe66dc32adf15da498f7e7cf21a21b9e07073ad8",
+    "tests/test_monday_moderation_sensitivity.py": "c2baddf6d67f5aa42029181c598b65f310206cfe6ca9713ffe4bed76b9783a96"
+  },
+  "tests_passed": 578
+}
