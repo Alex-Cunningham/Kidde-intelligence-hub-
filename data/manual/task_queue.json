@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T03:30:19Z",
+  "updated_at": "2026-10-03T03:33:23.214097Z",
   "rules": {
     "statuses": [
       "ready",
@@ -21,14 +21,16 @@
     {
       "id": "WORK-BV-001",
       "owner": "work",
-      "status": "ready",
+      "status": "in_progress",
       "title": "Check existing Bazaarvoice network exports",
       "depends_on": [],
       "instructions": "In signed-in Bazaarvoice, check reports 274797, 274798, 274799, and 274800 and the authorized delivery mailbox. Record status, completed time, filename and row count when available. Do not create, delete, or resubmit reports while these are generating. If downloadable, preserve the original CSV locally and record its local path and SHA-256 in a private handoff; commit only filename, hash, headers, count, and source report ID. Stop at access restrictions or report-processing failure.",
       "done_when": "All four report statuses are verified and any available files have sealed metadata; unavailable reports have explicit blockers.",
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
-      ]
+      ],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T03:33:23.214097Z"
     },
     {
       "id": "WORK-SOURCE-002",
