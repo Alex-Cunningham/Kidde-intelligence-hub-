@@ -1,0 +1,79 @@
+{
+  "actions": {
+    "external_messages_sent": false,
+    "hidden_api_used": false,
+    "moderation_or_response_action": false,
+    "production_write": false,
+    "report_submitted": false
+  },
+  "assessment": "NO_GO_CANONICAL_NETWORK_BACKFILL_FROM_CONNECTIONS_UI",
+  "blockers": [
+    "No stable per-review identity in visible card or linked detail route",
+    "Only relative age; exact review date and date-filter basis unproven",
+    "No visible per-review source Product ID",
+    "Retailer product links are product-level and cannot identify the source review",
+    "Syndication and duplicate identity cannot be reconciled from this UI"
+  ],
+  "date_filter_semantics": "not stated in Connections UI; not approved as review submission date",
+  "network_insights_observation": {
+    "grain": "product_rating_aggregate",
+    "review_level_drillthrough_observed": false,
+    "reviewed_products_at_selected_date": 309,
+    "route": "Insights > Sentiment > Network"
+  },
+  "observed_at_utc": "2026-10-03T13:20:26.668304+00:00",
+  "pagination_observation": {
+    "after_one_read_more": 100,
+    "initial_cards": 50,
+    "method": "incremental in-page Read more"
+  },
+  "raw_review_text_or_ids_in_artifact": false,
+  "remaining_legitimate_route": "Bazaarvoice review-level network report/export with Review ID, Review Submission Date, rating, destination and Product ID; new report delivery remains gated by recipient approval",
+  "requested_end": "2026-10-03",
+  "requested_start": "2024-01-01",
+  "review_grain_contract": {
+    "duplicate_behavior_proven": false,
+    "rating": true,
+    "retailer_destination_label": true,
+    "retailer_product_page_link_is_review_specific": false,
+    "review_specific_detail_link": false,
+    "review_text": true,
+    "syndication_identity_proven": false,
+    "visible_exact_posted_date": false,
+    "visible_exact_submission_date": false,
+    "visible_source_product_id_on_card_or_popover": false,
+    "visible_stable_review_id": false
+  },
+  "route": "Connections > Questions and Reviews > All Questions and Reviews > Reviews > Date Range",
+  "schema_version": 1,
+  "search_field_options": [
+    "All",
+    "Title and Content",
+    "Product Name",
+    "Product Id",
+    "Vendor Id"
+  ],
+  "source_url": "https://response.bazaarvoice.com/#/respond",
+  "visible_card_fields": [
+    "rating_1_to_5",
+    "title",
+    "review_body",
+    "reviewer_display_label",
+    "relative_age",
+    "retailer_display_name",
+    "product_display_name"
+  ],
+  "visible_population_counts": {
+    "mixed_all_questions_and_reviews": 64469,
+    "network_home_total_questions_all_time": 7624,
+    "network_home_total_reviews_all_time": 56845,
+    "retailers_in_network": 8,
+    "reviews_filtered_by_date_range": 15504
+  },
+  "visible_product_popover_fields": [
+    "brand_display_label",
+    "category_display_label",
+    "aggregate_average_rating",
+    "retailer_product_page_link"
+  ]
+}

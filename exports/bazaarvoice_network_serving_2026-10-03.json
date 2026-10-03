@@ -1,0 +1,1274 @@
+{
+  "aggregate_acceptance": {
+    "checks": {
+      "average_rating_reconciles": true,
+      "destination_volume_reconciles": true,
+      "drillthrough_keys_match_volume": true,
+      "drillthrough_keys_unique": true,
+      "monthly_volume_reconciles": true,
+      "rating_buckets_reconcile": true,
+      "source_volume_reconciles": true
+    },
+    "scope": "observed source identities only; not client completeness acceptance"
+  },
+  "build": {
+    "analytical_date": "source displayed Review Submission Date; timezone and posted equivalence unapproved",
+    "conflicting_identities": 0,
+    "coverage": "observed_only_completeness_unverified",
+    "database_sha256": "1b63011186e8a8b6cd12e096d79dd0e9ed626245c6bc1aa992ab4958f8122713",
+    "duplicate_observations_collapsed": 0,
+    "excluded_identities": 0,
+    "excluded_observations": 0,
+    "observations": 909,
+    "power_bi_modified": false,
+    "production_write_executed": false,
+    "published_reported_collected_dates": "unknown_null_not_inferred",
+    "served_identities": 909,
+    "sources": [
+      {
+        "manifest_sha256": "43c21722697367e79671aad8c897249b35fde2d636f16ffafe1cd310766dfe45",
+        "quarantined_rows": 0,
+        "run_id": "network_buffered_20261003",
+        "staged_rows": 776
+      },
+      {
+        "manifest_sha256": "8ed546f617f5c2a6fe3a2b2f6fbc4f2f605d18115e035e66c6116c798207a36b",
+        "quarantined_rows": 0,
+        "run_id": "network_september_21_27_2026_20261003",
+        "staged_rows": 133
+      }
+    ],
+    "unsupported_dimensions": [
+      "brand",
+      "model",
+      "generation",
+      "competitor",
+      "product_class",
+      "client_retailer"
+    ]
+  },
+  "by_source": {
+    "native": {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-10-04",
+      "filters": {
+        "source_kind": "native"
+      },
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": null
+    },
+    "network": {
+      "average_rating": "4.004400440044004400440044004",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-04",
+      "filters": {
+        "source_kind": "network"
+      },
+      "four_five_star_percentage": "74.58745874587458745874587459",
+      "observed_rated_volume": 909,
+      "observed_review_volume": 909,
+      "one_two_star_percentage": "21.89218921892189218921892189",
+      "star_counts": {
+        "1": 163,
+        "2": 36,
+        "3": 32,
+        "4": 81,
+        "5": 597
+      },
+      "star_percentages": {
+        "1": "17.93179317931793179317931793",
+        "2": "3.960396039603960396039603960",
+        "3": "3.520352035203520352035203520",
+        "4": "8.910891089108910891089108911",
+        "5": "65.67656765676567656765676568"
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": 0
+    }
+  },
+  "by_source_destination": [
+    {
+      "average_rating": "5",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-04",
+      "filters": {
+        "destination_instance": "bestbuy",
+        "source_kind": "network"
+      },
+      "four_five_star_percentage": "100",
+      "observed_rated_volume": 1,
+      "observed_review_volume": 1,
+      "one_two_star_percentage": "0",
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "star_percentages": {
+        "1": "0",
+        "2": "0",
+        "3": "0",
+        "4": "0",
+        "5": "100"
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": 0
+    },
+    {
+      "average_rating": "4.609375",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-04",
+      "filters": {
+        "destination_instance": "canadiantire-ca",
+        "source_kind": "network"
+      },
+      "four_five_star_percentage": "90.625",
+      "observed_rated_volume": 64,
+      "observed_review_volume": 64,
+      "one_two_star_percentage": "6.25",
+      "star_counts": {
+        "1": 4,
+        "2": 0,
+        "3": 2,
+        "4": 5,
+        "5": 53
+      },
+      "star_percentages": {
+        "1": "6.25",
+        "2": "0",
+        "3": "3.125",
+        "4": "7.8125",
+        "5": "82.8125"
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": 0
+    },
+    {
+      "average_rating": "3.871753246753246753246753247",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-04",
+      "filters": {
+        "destination_instance": "homedepot",
+        "source_kind": "network"
+      },
+      "four_five_star_percentage": "71.10389610389610389610389610",
+      "observed_rated_volume": 616,
+      "observed_review_volume": 616,
+      "one_two_star_percentage": "25.32467532467532467532467532",
+      "star_counts": {
+        "1": 126,
+        "2": 30,
+        "3": 22,
+        "4": 57,
+        "5": 381
+      },
+      "star_percentages": {
+        "1": "20.45454545454545454545454545",
+        "2": "4.870129870129870129870129870",
+        "3": "3.571428571428571428571428571",
+        "4": "9.253246753246753246753246753",
+        "5": "61.85064935064935064935064935"
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": 0
+    },
+    {
+      "average_rating": "2.952380952380952380952380952",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-04",
+      "filters": {
+        "destination_instance": "homedepot-canada",
+        "source_kind": "network"
+      },
+      "four_five_star_percentage": "47.61904761904761904761904762",
+      "observed_rated_volume": 21,
+      "observed_review_volume": 21,
+      "one_two_star_percentage": "52.38095238095238095238095238",
+      "star_counts": {
+        "1": 10,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 10
+      },
+      "star_percentages": {
+        "1": "47.61904761904761904761904762",
+        "2": "4.761904761904761904761904762",
+        "3": "0",
+        "4": "0",
+        "5": "47.61904761904761904761904762"
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": 0
+    },
+    {
+      "average_rating": "4.314009661835748792270531401",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-04",
+      "filters": {
+        "destination_instance": "walmart",
+        "source_kind": "network"
+      },
+      "four_five_star_percentage": "82.60869565217391304347826087",
+      "observed_rated_volume": 207,
+      "observed_review_volume": 207,
+      "one_two_star_percentage": "13.52657004830917874396135266",
+      "star_counts": {
+        "1": 23,
+        "2": 5,
+        "3": 8,
+        "4": 19,
+        "5": 152
+      },
+      "star_percentages": {
+        "1": "11.11111111111111111111111111",
+        "2": "2.415458937198067632850241546",
+        "3": "3.864734299516908212560386473",
+        "4": "9.178743961352657004830917874",
+        "5": "73.42995169082125603864734300"
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": 0
+    }
+  ],
+  "drillthrough_identities_verified": 909,
+  "engagement_boundary": {
+    "after": {
+      "average_rating": "4.004400440044004400440044004",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-04",
+      "filters": {},
+      "four_five_star_percentage": "74.58745874587458745874587459",
+      "observed_rated_volume": 909,
+      "observed_review_volume": 909,
+      "one_two_star_percentage": "21.89218921892189218921892189",
+      "star_counts": {
+        "1": 163,
+        "2": 36,
+        "3": 32,
+        "4": 81,
+        "5": 597
+      },
+      "star_percentages": {
+        "1": "17.93179317931793179317931793",
+        "2": "3.960396039603960396039603960",
+        "3": "3.520352035203520352035203520",
+        "4": "8.910891089108910891089108911",
+        "5": "65.67656765676567656765676568"
+      },
+      "start": "2024-09-01",
+      "unrated_or_noninteger_count": 0
+    },
+    "before": {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-09-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": null
+    },
+    "boundary": "2024-09-01",
+    "interpretation": "descriptive_only_no_causality"
+  },
+  "limitations": [
+    "Source observations are not unique syndicated originals",
+    "No client retailer crosswalk or V2 model mapping",
+    "Missing months remain null",
+    "Unknown publication/report/collection dates remain null"
+  ],
+  "monthly": [
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-02-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-01-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-03-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-02-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-04-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-03-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-05-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-04-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-06-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-05-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-07-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-06-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-08-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-07-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-09-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-08-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-10-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-09-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-11-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-10-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2024-12-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-11-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-01-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2024-12-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-02-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-01-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-03-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-02-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-04-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-03-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-05-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-04-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-06-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-05-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-07-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-06-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-08-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-07-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-09-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-08-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-10-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-09-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-11-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-10-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2025-12-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-11-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-01-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2025-12-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-02-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-01-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-03-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-02-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-04-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-03-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-05-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-04-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-06-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-05-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-07-01",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-06-01",
+      "unrated_or_noninteger_count": null
+    },
+    {
+      "average_rating": "3.880597014925373134328358209",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-08-01",
+      "filters": {},
+      "four_five_star_percentage": "72.38805970149253731343283582",
+      "observed_rated_volume": 134,
+      "observed_review_volume": 134,
+      "one_two_star_percentage": "25.37313432835820895522388060",
+      "star_counts": {
+        "1": 28,
+        "2": 6,
+        "3": 3,
+        "4": 14,
+        "5": 83
+      },
+      "star_percentages": {
+        "1": "20.89552238805970149253731343",
+        "2": "4.477611940298507462686567164",
+        "3": "2.238805970149253731343283582",
+        "4": "10.44776119402985074626865672",
+        "5": "61.94029850746268656716417910"
+      },
+      "start": "2026-07-01",
+      "unrated_or_noninteger_count": 0
+    },
+    {
+      "average_rating": "4.033138401559454191033138402",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-09-01",
+      "filters": {},
+      "four_five_star_percentage": "74.65886939571150097465886940",
+      "observed_rated_volume": 513,
+      "observed_review_volume": 513,
+      "one_two_star_percentage": "21.05263157894736842105263158",
+      "star_counts": {
+        "1": 86,
+        "2": 22,
+        "3": 22,
+        "4": 42,
+        "5": 341
+      },
+      "star_percentages": {
+        "1": "16.76413255360623781676413255",
+        "2": "4.288499025341130604288499025",
+        "3": "4.288499025341130604288499025",
+        "4": "8.187134502923976608187134503",
+        "5": "66.47173489278752436647173489"
+      },
+      "start": "2026-08-01",
+      "unrated_or_noninteger_count": 0
+    },
+    {
+      "average_rating": "4.011450381679389312977099237",
+      "complete": false,
+      "coverage": "observed_only",
+      "end_exclusive": "2026-10-01",
+      "filters": {},
+      "four_five_star_percentage": "75.57251908396946564885496183",
+      "observed_rated_volume": 262,
+      "observed_review_volume": 262,
+      "one_two_star_percentage": "21.75572519083969465648854962",
+      "star_counts": {
+        "1": 49,
+        "2": 8,
+        "3": 7,
+        "4": 25,
+        "5": 173
+      },
+      "star_percentages": {
+        "1": "18.70229007633587786259541985",
+        "2": "3.053435114503816793893129771",
+        "3": "2.671755725190839694656488550",
+        "4": "9.541984732824427480916030534",
+        "5": "66.03053435114503816793893130"
+      },
+      "start": "2026-09-01",
+      "unrated_or_noninteger_count": 0
+    },
+    {
+      "average_rating": null,
+      "complete": false,
+      "coverage": "unavailable_or_unobserved",
+      "end_exclusive": "2026-10-04",
+      "filters": {},
+      "four_five_star_percentage": null,
+      "observed_rated_volume": null,
+      "observed_review_volume": null,
+      "one_two_star_percentage": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "star_percentages": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "start": "2026-10-01",
+      "unrated_or_noninteger_count": null
+    }
+  ],
+  "overall": {
+    "average_rating": "4.004400440044004400440044004",
+    "complete": false,
+    "coverage": "observed_only",
+    "end_exclusive": "2026-10-04",
+    "filters": {},
+    "four_five_star_percentage": "74.58745874587458745874587459",
+    "observed_rated_volume": 909,
+    "observed_review_volume": 909,
+    "one_two_star_percentage": "21.89218921892189218921892189",
+    "star_counts": {
+      "1": 163,
+      "2": 36,
+      "3": 32,
+      "4": 81,
+      "5": 597
+    },
+    "star_percentages": {
+      "1": "17.93179317931793179317931793",
+      "2": "3.960396039603960396039603960",
+      "3": "3.520352035203520352035203520",
+      "4": "8.910891089108910891089108911",
+      "5": "65.67656765676567656765676568"
+    },
+    "start": "2024-01-01",
+    "unrated_or_noninteger_count": 0
+  }
+}

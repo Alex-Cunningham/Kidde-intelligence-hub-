@@ -1,0 +1,24 @@
+{
+  "azure_contacted_by_integration_worker": false,
+  "bundle": "data/raw/native_v2_integration/full_v3_2026-10-03",
+  "bundle_manifest_sha256": "e2683891f7f72dbd858a2b79ece226174bd0fde789ec20e715a832bfaccf6d41",
+  "files_sha256": {
+    "exports/native_v2_integration_2026-10-03.json": "e2683891f7f72dbd858a2b79ece226174bd0fde789ec20e715a832bfaccf6d41",
+    "scripts/build_native_v2_integration.py": "9651683a68cd3c1382b9de30d51d740c53de287f72ca41902892a67692dfdc10",
+    "scripts/deploy_native_v2_candidates.py": "717f9b3da8e576863fadb0aa4c2579cdfe71469015ad1d3429c0a10f85208b7d",
+    "scripts/deploy_v2_identity_serving_migrations.py": "654966fe37829e767618e91aa0eed2ba5dfa9336cf60f77f3a3fe6c21b57fe2b",
+    "sql/native_v2_candidate_staging.sql": "2e7839aa24d7437a770d7e3c127907a610439521dfaa184224fc953cc46ab5c5",
+    "sql/native_v2_candidate_withdrawal.sql": "1bd05e2144a96855fb749022d5fb8470e62623df016a2bf61dc76abc6c8ac713",
+    "sql/native_v2_deployment_postflight.sql": "4b34f2e7c2dd293c607a03e3fbfa04c7bedba7b38269cebee89b20c22c829560",
+    "sql/native_v2_deployment_preflight.sql": "1e9529cc8c714cd36ff97d04ba68bde2cbeed99ff71b7c92a501fab9285b0f38",
+    "src/processing/bazaarvoice_staging/v2_integration.py": "43f1114be9e7393d6fb5bea44a286bc4db29faaf7c8074f89d7044b1033b2d3c",
+    "tests/test_native_v2_integration.py": "ea5304393fa0fd6b8417857f6a5c443a23ea14cc7580e60d43fd2c6b3f5aee2f"
+  },
+  "full_suite_seconds": 4.29,
+  "full_unittest_count": 510,
+  "full_unittest_passed": true,
+  "integration_tests": 6,
+  "live_azure_preflight": "blocked_firewall_parent_observed",
+  "powerbi_dax_runtime_executed": false,
+  "production_write_executed": false
+}

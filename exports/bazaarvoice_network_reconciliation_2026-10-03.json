@@ -1,0 +1,40 @@
+{
+  "august_content_publish_filter_A_plus_B_observed_count": 516,
+  "august_content_publish_filter_destination_counts": {
+    "canadiantire-ca": 34,
+    "homedepot": 358,
+    "homedepot-canada": 9,
+    "walmart": 115
+  },
+  "august_csv_first_moderated_count": 516,
+  "august_csv_submission_count": 513,
+  "august_csv_submission_destination_counts": {
+    "canadiantire-ca": 37,
+    "homedepot": 353,
+    "homedepot-canada": 9,
+    "walmart": 114
+  },
+  "benchmark_limits": [
+    "Report content-publish filter differs from source CSV submission and moderation fields",
+    "Only Home Depot US and CA counts align under candidate destination label comparisons; Walmart is 115 versus109",
+    "Canadian Tire34 is outside benchmark roster",
+    "Amazon482 and Costco US4/CA10 remain unavailable in this network export",
+    "NativeKidde19 is separate evidence; no naive crosssource count merge",
+    "Client benchmark row-level roster/date method remain unverified"
+  ],
+  "benchmark_reconciled": false,
+  "benchmark_total": 991,
+  "first_moderated_before_submission_buffered_rows": 5,
+  "network_product_mapping_approved": false,
+  "new_seven_distinct_identities": 776,
+  "new_seven_raw_observations": 2850,
+  "production_write_executed": false,
+  "publication_equals_first_moderated_proven": false,
+  "raw_drillthrough_verified": 909,
+  "served_identities": 909,
+  "serving_database_sha256": "1b63011186e8a8b6cd12e096d79dd0e9ed626245c6bc1aa992ab4958f8122713",
+  "submission_equals_publication_proven": false,
+  "unique_syndicated_originals_proven": false,
+  "with_prior_september_distinct_identities": 909,
+  "with_prior_september_raw_observations": 2983
+}

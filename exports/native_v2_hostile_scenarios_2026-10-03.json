@@ -1,0 +1,3953 @@
+{
+  "bundle_manifest_sha256": "e2683891f7f72dbd858a2b79ece226174bd0fde789ec20e715a832bfaccf6d41",
+  "source_manifest_sha256": "f224cc28e9ce1f30cd5c49f4cb6f9786671e19420b706e90582b19c887fc1334",
+  "cases_passed": 197,
+  "cases": [
+    {
+      "case": "full_history",
+      "observed_volume": 4450,
+      "average_rating": 2.7191011235955056,
+      "star_counts": {
+        "1": 2309,
+        "2": 159,
+        "3": 106,
+        "4": 225,
+        "5": 1651
+      },
+      "shares_percent": {
+        "one_star": 51.8876404494382,
+        "one_two_star": 55.46067415730337,
+        "four_five_star": 42.157303370786515,
+        "five_star": 37.10112359550562
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "2024_only",
+      "observed_volume": 2043,
+      "average_rating": 2.6426823299069997,
+      "star_counts": {
+        "1": 1107,
+        "2": 67,
+        "3": 43,
+        "4": 101,
+        "5": 725
+      },
+      "shares_percent": {
+        "one_star": 54.18502202643172,
+        "one_two_star": 57.464512971120904,
+        "four_five_star": 40.43073910915321,
+        "five_star": 35.48702887909936
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "before_engagement",
+      "observed_volume": 1355,
+      "average_rating": 3.107011070110701,
+      "star_counts": {
+        "1": 578,
+        "2": 40,
+        "3": 24,
+        "4": 85,
+        "5": 628
+      },
+      "shares_percent": {
+        "one_star": 42.656826568265686,
+        "one_two_star": 45.608856088560884,
+        "four_five_star": 52.61992619926199,
+        "five_star": 46.34686346863469
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "engagement_onward",
+      "observed_volume": 3095,
+      "average_rating": 2.5492730210016155,
+      "star_counts": {
+        "1": 1731,
+        "2": 119,
+        "3": 82,
+        "4": 140,
+        "5": 1023
+      },
+      "shares_percent": {
+        "one_star": 55.92891760904685,
+        "one_two_star": 59.77382875605816,
+        "four_five_star": 37.576736672051695,
+        "five_star": 33.05331179321486
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "august_2026",
+      "observed_volume": 19,
+      "average_rating": 4.2631578947368425,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 3,
+        "4": 0,
+        "5": 14
+      },
+      "shares_percent": {
+        "one_star": 10.526315789473685,
+        "one_two_star": 10.526315789473685,
+        "four_five_star": 73.6842105263158,
+        "five_star": 73.6842105263158
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "empty_observed_october",
+      "observed_volume": null,
+      "average_rating": null,
+      "star_counts": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null
+      },
+      "shares_percent": {
+        "one_star": null,
+        "one_two_star": null,
+        "four_five_star": null,
+        "five_star": null
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "single_review",
+      "observed_volume": 1,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "rating_1",
+      "observed_volume": 2309,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 2309,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "rating_2",
+      "observed_volume": 159,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 0,
+        "2": 159,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "rating_3",
+      "observed_volume": 106,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 106,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "rating_4",
+      "observed_volume": 225,
+      "average_rating": 4.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 225,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "rating_5",
+      "observed_volume": 1651,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1651
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "status_Approved",
+      "observed_volume": 4270,
+      "average_rating": 2.742857142857143,
+      "star_counts": {
+        "1": 2190,
+        "2": 154,
+        "3": 101,
+        "4": 214,
+        "5": 1611
+      },
+      "shares_percent": {
+        "one_star": 51.288056206088996,
+        "one_two_star": 54.894613583138174,
+        "four_five_star": 42.740046838407494,
+        "five_star": 37.72833723653396
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "status_Rejected",
+      "observed_volume": 179,
+      "average_rating": 2.1564245810055866,
+      "star_counts": {
+        "1": 119,
+        "2": 4,
+        "3": 5,
+        "4": 11,
+        "5": 40
+      },
+      "shares_percent": {
+        "one_star": 66.4804469273743,
+        "one_two_star": 68.71508379888269,
+        "four_five_star": 28.491620111731844,
+        "five_star": 22.3463687150838
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "status_Pending",
+      "observed_volume": 1,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_001166",
+      "observed_volume": 3,
+      "average_rating": 3.3333333333333335,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 33.333333333333336,
+        "one_two_star": 33.333333333333336,
+        "four_five_star": 66.66666666666667,
+        "five_star": 33.333333333333336
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_001170",
+      "observed_volume": 9,
+      "average_rating": 1.8888888888888888,
+      "star_counts": {
+        "1": 7,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 77.77777777777777,
+        "one_two_star": 77.77777777777777,
+        "four_five_star": 22.22222222222222,
+        "five_star": 22.22222222222222
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_001859",
+      "observed_volume": 8,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 5,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 62.5,
+        "one_two_star": 75.0,
+        "four_five_star": 25.0,
+        "five_star": 12.5
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_10SDR",
+      "observed_volume": 55,
+      "average_rating": 4.490909090909091,
+      "star_counts": {
+        "1": 5,
+        "2": 0,
+        "3": 1,
+        "4": 6,
+        "5": 43
+      },
+      "shares_percent": {
+        "one_star": 9.090909090909092,
+        "one_two_star": 9.090909090909092,
+        "four_five_star": 89.0909090909091,
+        "five_star": 78.18181818181819
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_10SDR-CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20-9003",
+      "observed_volume": 21,
+      "average_rating": 2.0476190476190474,
+      "star_counts": {
+        "1": 15,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 5
+      },
+      "shares_percent": {
+        "one_star": 71.42857142857143,
+        "one_two_star": 71.42857142857143,
+        "four_five_star": 23.80952380952381,
+        "five_star": 23.80952380952381
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SA10",
+      "observed_volume": 94,
+      "average_rating": 2.9468085106382977,
+      "star_counts": {
+        "1": 43,
+        "2": 5,
+        "3": 0,
+        "4": 6,
+        "5": 40
+      },
+      "shares_percent": {
+        "one_star": 45.744680851063826,
+        "one_two_star": 51.06382978723404,
+        "four_five_star": 48.93617021276596,
+        "five_star": 42.5531914893617
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SA10-CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SA10-V",
+      "observed_volume": 51,
+      "average_rating": 4.549019607843137,
+      "star_counts": {
+        "1": 4,
+        "2": 0,
+        "3": 3,
+        "4": 1,
+        "5": 43
+      },
+      "shares_percent": {
+        "one_star": 7.8431372549019605,
+        "one_two_star": 7.8431372549019605,
+        "four_five_star": 86.27450980392157,
+        "five_star": 84.31372549019608
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SAR",
+      "observed_volume": 84,
+      "average_rating": 3.3333333333333335,
+      "star_counts": {
+        "1": 31,
+        "2": 3,
+        "3": 1,
+        "4": 5,
+        "5": 44
+      },
+      "shares_percent": {
+        "one_star": 36.904761904761905,
+        "one_two_star": 40.476190476190474,
+        "four_five_star": 58.333333333333336,
+        "five_star": 52.38095238095238
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SAR-CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SAR-VRF",
+      "observed_volume": 41,
+      "average_rating": 4.609756097560975,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 2,
+        "4": 8,
+        "5": 30
+      },
+      "shares_percent": {
+        "one_star": 2.4390243902439024,
+        "one_two_star": 2.4390243902439024,
+        "four_five_star": 92.6829268292683,
+        "five_star": 73.17073170731707
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SAR-W",
+      "observed_volume": 50,
+      "average_rating": 4.82,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 5,
+        "5": 44
+      },
+      "shares_percent": {
+        "one_star": 2.0,
+        "one_two_star": 2.0,
+        "four_five_star": 98.0,
+        "five_star": 88.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SD10",
+      "observed_volume": 102,
+      "average_rating": 2.980392156862745,
+      "star_counts": {
+        "1": 48,
+        "2": 1,
+        "3": 2,
+        "4": 7,
+        "5": 44
+      },
+      "shares_percent": {
+        "one_star": 47.05882352941177,
+        "one_two_star": 48.03921568627451,
+        "four_five_star": 50.0,
+        "five_star": 43.13725490196079
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SD10-CA",
+      "observed_volume": 4,
+      "average_rating": 1.75,
+      "star_counts": {
+        "1": 3,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 75.0,
+        "one_two_star": 75.0,
+        "four_five_star": 25.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SD10-V",
+      "observed_volume": 51,
+      "average_rating": 4.450980392156863,
+      "star_counts": {
+        "1": 4,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 39
+      },
+      "shares_percent": {
+        "one_star": 7.8431372549019605,
+        "one_two_star": 9.803921568627452,
+        "four_five_star": 86.27450980392157,
+        "five_star": 76.47058823529412
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SDR",
+      "observed_volume": 54,
+      "average_rating": 4.481481481481482,
+      "star_counts": {
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 11,
+        "5": 38
+      },
+      "shares_percent": {
+        "one_star": 5.555555555555555,
+        "one_two_star": 7.407407407407407,
+        "four_five_star": 90.74074074074075,
+        "five_star": 70.37037037037037
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_20SDR-VRF",
+      "observed_volume": 40,
+      "average_rating": 4.75,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 8,
+        "5": 31
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 97.5,
+        "five_star": 77.5
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_21008634MTL",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_21026465",
+      "observed_volume": 2,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_21026665",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_21026967",
+      "observed_volume": 7,
+      "average_rating": 2.4285714285714284,
+      "star_counts": {
+        "1": 4,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 57.142857142857146,
+        "one_two_star": 57.142857142857146,
+        "four_five_star": 28.571428571428573,
+        "five_star": 28.571428571428573
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_21026968",
+      "observed_volume": 2,
+      "average_rating": 2.5,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 50.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_21032089",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_2HS",
+      "observed_volume": 2,
+      "average_rating": 2.5,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 50.0,
+        "four_five_star": 50.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUA10",
+      "observed_volume": 67,
+      "average_rating": 3.8656716417910446,
+      "star_counts": {
+        "1": 14,
+        "2": 3,
+        "3": 2,
+        "4": 7,
+        "5": 41
+      },
+      "shares_percent": {
+        "one_star": 20.895522388059703,
+        "one_two_star": 25.37313432835821,
+        "four_five_star": 71.64179104477611,
+        "five_star": 61.19402985074627
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUA10-V",
+      "observed_volume": 63,
+      "average_rating": 4.079365079365079,
+      "star_counts": {
+        "1": 11,
+        "2": 3,
+        "3": 1,
+        "4": 3,
+        "5": 45
+      },
+      "shares_percent": {
+        "one_star": 17.46031746031746,
+        "one_two_star": 22.22222222222222,
+        "four_five_star": 76.19047619047619,
+        "five_star": 71.42857142857143
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUA10-VCA",
+      "observed_volume": 4,
+      "average_rating": 1.5,
+      "star_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUAR",
+      "observed_volume": 56,
+      "average_rating": 4.571428571428571,
+      "star_counts": {
+        "1": 4,
+        "2": 0,
+        "3": 2,
+        "4": 4,
+        "5": 46
+      },
+      "shares_percent": {
+        "one_star": 7.142857142857143,
+        "one_two_star": 7.142857142857143,
+        "four_five_star": 89.28571428571429,
+        "five_star": 82.14285714285714
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUAR-V",
+      "observed_volume": 59,
+      "average_rating": 4.220338983050848,
+      "star_counts": {
+        "1": 8,
+        "2": 2,
+        "3": 2,
+        "4": 4,
+        "5": 43
+      },
+      "shares_percent": {
+        "one_star": 13.559322033898304,
+        "one_two_star": 16.949152542372882,
+        "four_five_star": 79.66101694915254,
+        "five_star": 72.88135593220339
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUAR-VCA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUAR-VRF",
+      "observed_volume": 21,
+      "average_rating": 4.9523809523809526,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 20
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 95.23809523809524
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUAR-W",
+      "observed_volume": 43,
+      "average_rating": 4.906976744186046,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 2,
+        "5": 40
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 97.67441860465117,
+        "five_star": 93.02325581395348
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUD10",
+      "observed_volume": 78,
+      "average_rating": 3.4358974358974357,
+      "star_counts": {
+        "1": 27,
+        "2": 2,
+        "3": 3,
+        "4": 2,
+        "5": 44
+      },
+      "shares_percent": {
+        "one_star": 34.61538461538461,
+        "one_two_star": 37.17948717948718,
+        "four_five_star": 58.97435897435897,
+        "five_star": 56.41025641025641
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUD10-CA",
+      "observed_volume": 3,
+      "average_rating": 3.3333333333333335,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 33.333333333333336,
+        "one_two_star": 33.333333333333336,
+        "four_five_star": 66.66666666666667,
+        "five_star": 33.333333333333336
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUD10-V",
+      "observed_volume": 65,
+      "average_rating": 4.030769230769231,
+      "star_counts": {
+        "1": 11,
+        "2": 4,
+        "3": 1,
+        "4": 5,
+        "5": 44
+      },
+      "shares_percent": {
+        "one_star": 16.923076923076923,
+        "one_two_star": 23.076923076923077,
+        "four_five_star": 75.38461538461539,
+        "five_star": 67.6923076923077
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUD10-VCA",
+      "observed_volume": 3,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUDR",
+      "observed_volume": 51,
+      "average_rating": 4.647058823529412,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 1,
+        "4": 8,
+        "5": 40
+      },
+      "shares_percent": {
+        "one_star": 3.9215686274509802,
+        "one_two_star": 3.9215686274509802,
+        "four_five_star": 94.11764705882354,
+        "five_star": 78.43137254901961
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUDR-V",
+      "observed_volume": 49,
+      "average_rating": 4.714285714285714,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 8,
+        "5": 39
+      },
+      "shares_percent": {
+        "one_star": 2.0408163265306123,
+        "one_two_star": 2.0408163265306123,
+        "four_five_star": 95.91836734693878,
+        "five_star": 79.59183673469387
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUDR-VCA",
+      "observed_volume": 1,
+      "average_rating": 4.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_30CUDR-VRF",
+      "observed_volume": 20,
+      "average_rating": 4.9,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 18
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 90.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_33010D-CA",
+      "observed_volume": 3,
+      "average_rating": 4.0,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 33.333333333333336,
+        "four_five_star": 66.66666666666667,
+        "five_star": 66.66666666666667
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_380-P4010ACLEDSCOCA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_442020",
+      "observed_volume": 1,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_466204",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_466425",
+      "observed_volume": 1,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_468193",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_60WLDR-W",
+      "observed_volume": 30,
+      "average_rating": 2.533333333333333,
+      "star_counts": {
+        "1": 12,
+        "2": 5,
+        "3": 5,
+        "4": 1,
+        "5": 7
+      },
+      "shares_percent": {
+        "one_star": 40.0,
+        "one_two_star": 56.666666666666664,
+        "four_five_star": 26.666666666666668,
+        "five_star": 23.333333333333332
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_60WLDR-WCA",
+      "observed_volume": 6,
+      "average_rating": 2.6666666666666665,
+      "star_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 33.333333333333336,
+        "one_two_star": 50.0,
+        "four_five_star": 33.333333333333336,
+        "five_star": 16.666666666666668
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-0113",
+      "observed_volume": 3,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 3,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-0201",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-0220CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-0225CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-0230",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-0233",
+      "observed_volume": 1,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-0280CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-CUAR",
+      "observed_volume": 206,
+      "average_rating": 1.0922330097087378,
+      "star_counts": {
+        "1": 197,
+        "2": 4,
+        "3": 2,
+        "4": 1,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 95.63106796116504,
+        "one_two_star": 97.57281553398059,
+        "four_five_star": 1.4563106796116505,
+        "five_star": 0.970873786407767
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-CUAR-V",
+      "observed_volume": 34,
+      "average_rating": 1.4705882352941178,
+      "star_counts": {
+        "1": 27,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 79.41176470588235,
+        "one_two_star": 85.29411764705883,
+        "four_five_star": 8.823529411764707,
+        "five_star": 2.9411764705882355
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-CUAR-VCA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_900-CUDR",
+      "observed_volume": 12,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 12,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_C3010",
+      "observed_volume": 8,
+      "average_rating": 3.125,
+      "star_counts": {
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 4
+      },
+      "shares_percent": {
+        "one_star": 37.5,
+        "one_two_star": 50.0,
+        "four_five_star": 50.0,
+        "five_star": 50.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_C3010-CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_C3010D",
+      "observed_volume": 14,
+      "average_rating": 2.7857142857142856,
+      "star_counts": {
+        "1": 6,
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 4
+      },
+      "shares_percent": {
+        "one_star": 42.857142857142854,
+        "one_two_star": 50.0,
+        "four_five_star": 42.857142857142854,
+        "five_star": 28.571428571428573
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COB",
+      "observed_volume": 41,
+      "average_rating": 4.878048780487805,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 3,
+        "5": 37
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 97.5609756097561,
+        "five_star": 90.2439024390244
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COB10",
+      "observed_volume": 43,
+      "average_rating": 4.8604651162790695,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 40
+      },
+      "shares_percent": {
+        "one_star": 2.3255813953488373,
+        "one_two_star": 2.3255813953488373,
+        "four_five_star": 97.67441860465117,
+        "five_star": 93.02325581395348
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COBD",
+      "observed_volume": 41,
+      "average_rating": 4.7317073170731705,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 8,
+        "5": 32
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 2.4390243902439024,
+        "four_five_star": 97.5609756097561,
+        "five_star": 78.04878048780488
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COBD10",
+      "observed_volume": 37,
+      "average_rating": 4.945945945945946,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 35
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 94.5945945945946
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COBDL",
+      "observed_volume": 40,
+      "average_rating": 4.85,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 3,
+        "5": 36
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 2.5,
+        "four_five_star": 97.5,
+        "five_star": 90.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COBDL10",
+      "observed_volume": 43,
+      "average_rating": 4.837209302325581,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 39
+      },
+      "shares_percent": {
+        "one_star": 2.3255813953488373,
+        "one_two_star": 2.3255813953488373,
+        "four_five_star": 97.67441860465117,
+        "five_star": 90.69767441860465
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COP",
+      "observed_volume": 43,
+      "average_rating": 4.883720930232558,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 5,
+        "5": 38
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 88.37209302325581
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COPD",
+      "observed_volume": 43,
+      "average_rating": 4.883720930232558,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 3,
+        "5": 39
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 97.67441860465117,
+        "five_star": 90.69767441860465
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COPDLG",
+      "observed_volume": 45,
+      "average_rating": 4.844444444444444,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 3,
+        "5": 40
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 95.55555555555556,
+        "five_star": 88.88888888888889
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COPDLQW",
+      "observed_volume": 44,
+      "average_rating": 4.7727272727272725,
+      "star_counts": {
+        "1": 0,
+        "2": 1,
+        "3": 3,
+        "4": 1,
+        "5": 39
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 2.272727272727273,
+        "four_five_star": 90.9090909090909,
+        "five_star": 88.63636363636364
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_COPDW",
+      "observed_volume": 41,
+      "average_rating": 4.780487804878049,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 7,
+        "5": 33
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 97.5609756097561,
+        "five_star": 80.48780487804878
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_FA110G",
+      "observed_volume": 6,
+      "average_rating": 2.1666666666666665,
+      "star_counts": {
+        "1": 2,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 33.333333333333336,
+        "one_two_star": 83.33333333333333,
+        "four_five_star": 16.666666666666668,
+        "five_star": 16.666666666666668
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_FX210",
+      "observed_volume": 1,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_FX340GW-2",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_HD135",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KA-B2",
+      "observed_volume": 2,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KA-F2",
+      "observed_volume": 9,
+      "average_rating": 1.1111111111111112,
+      "star_counts": {
+        "1": 8,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 88.88888888888889,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KAP-14K",
+      "observed_volume": 45,
+      "average_rating": 4.622222222222222,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 2,
+        "4": 9,
+        "5": 33
+      },
+      "shares_percent": {
+        "one_star": 2.2222222222222223,
+        "one_two_star": 2.2222222222222223,
+        "four_five_star": 93.33333333333333,
+        "five_star": 73.33333333333333
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KL-2S",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COB-B-LP",
+      "observed_volume": 2,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COB-B-LPM",
+      "observed_volume": 3,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COB-DP-LS",
+      "observed_volume": 1,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COB-DP2",
+      "observed_volume": 9,
+      "average_rating": 1.2222222222222223,
+      "star_counts": {
+        "1": 7,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 77.77777777777777,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COB-IC",
+      "observed_volume": 2,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 50.0,
+        "four_five_star": 50.0,
+        "five_star": 50.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COB-LCB-A",
+      "observed_volume": 2,
+      "average_rating": 4.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 50.0,
+        "five_star": 50.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COB-LP2",
+      "observed_volume": 9,
+      "average_rating": 2.4444444444444446,
+      "star_counts": {
+        "1": 5,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "shares_percent": {
+        "one_star": 55.55555555555556,
+        "one_two_star": 66.66666666666667,
+        "four_five_star": 33.333333333333336,
+        "five_star": 33.333333333333336
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COEG-3",
+      "observed_volume": 29,
+      "average_rating": 1.793103448275862,
+      "star_counts": {
+        "1": 19,
+        "2": 5,
+        "3": 1,
+        "4": 0,
+        "5": 4
+      },
+      "shares_percent": {
+        "one_star": 65.51724137931035,
+        "one_two_star": 82.75862068965517,
+        "four_five_star": 13.793103448275861,
+        "five_star": 13.793103448275861
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COEG-3-CA",
+      "observed_volume": 3,
+      "average_rating": 2.3333333333333335,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 66.66666666666667,
+        "one_two_star": 66.66666666666667,
+        "four_five_star": 33.333333333333336,
+        "five_star": 33.333333333333336
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COP-DP-10YB",
+      "observed_volume": 7,
+      "average_rating": 2.857142857142857,
+      "star_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 28.571428571428573,
+        "one_two_star": 42.857142857142854,
+        "four_five_star": 28.571428571428573,
+        "five_star": 28.571428571428573
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COP-DP-10YL",
+      "observed_volume": 3,
+      "average_rating": 1.3333333333333333,
+      "star_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 66.66666666666667,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COP-DP-10YL-AQ-WF",
+      "observed_volume": 2,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COP-DP-10YL-AQ-WFCA",
+      "observed_volume": 2,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 50.0,
+        "four_five_star": 50.0,
+        "five_star": 50.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COP-DP-10YLCA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COPE-D",
+      "observed_volume": 7,
+      "average_rating": 1.1428571428571428,
+      "star_counts": {
+        "1": 6,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 85.71428571428571,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COPE-IC",
+      "observed_volume": 36,
+      "average_rating": 1.3611111111111112,
+      "star_counts": {
+        "1": 32,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "shares_percent": {
+        "one_star": 88.88888888888889,
+        "one_two_star": 91.66666666666667,
+        "four_five_star": 8.333333333333334,
+        "five_star": 8.333333333333334
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COPE-ICCA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COPP-3",
+      "observed_volume": 7,
+      "average_rating": 3.142857142857143,
+      "star_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 0,
+        "4": 2,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 28.571428571428573,
+        "one_two_star": 42.857142857142854,
+        "four_five_star": 57.142857142857146,
+        "five_star": 28.571428571428573
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COPP-B-LPM",
+      "observed_volume": 4,
+      "average_rating": 2.5,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 50.0,
+        "four_five_star": 25.0,
+        "five_star": 25.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COSM-BA",
+      "observed_volume": 20,
+      "average_rating": 2.1,
+      "star_counts": {
+        "1": 10,
+        "2": 4,
+        "3": 2,
+        "4": 2,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 70.0,
+        "four_five_star": 20.0,
+        "five_star": 10.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COSM-IBA",
+      "observed_volume": 123,
+      "average_rating": 1.6422764227642277,
+      "star_counts": {
+        "1": 97,
+        "2": 6,
+        "3": 3,
+        "4": 1,
+        "5": 16
+      },
+      "shares_percent": {
+        "one_star": 78.86178861788618,
+        "one_two_star": 83.73983739837398,
+        "four_five_star": 13.821138211382113,
+        "five_star": 13.008130081300813
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COSM-XTR-BA",
+      "observed_volume": 10,
+      "average_rating": 1.8,
+      "star_counts": {
+        "1": 6,
+        "2": 2,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 60.0,
+        "one_two_star": 80.0,
+        "four_five_star": 10.0,
+        "five_star": 10.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_KN-COU-B",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_M10G",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_M110G",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_M5G",
+      "observed_volume": 4,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 75.0,
+        "four_five_star": 25.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P12040",
+      "observed_volume": 29,
+      "average_rating": 1.2758620689655173,
+      "star_counts": {
+        "1": 25,
+        "2": 2,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 86.20689655172414,
+        "one_two_star": 93.10344827586206,
+        "four_five_star": 3.4482758620689653,
+        "five_star": 3.4482758620689653
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P12040CA",
+      "observed_volume": 10,
+      "average_rating": 1.4,
+      "star_counts": {
+        "1": 9,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 90.0,
+        "one_two_star": 90.0,
+        "four_five_star": 10.0,
+        "five_star": 10.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010B",
+      "observed_volume": 34,
+      "average_rating": 1.411764705882353,
+      "star_counts": {
+        "1": 29,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 85.29411764705883,
+        "one_two_star": 88.23529411764706,
+        "four_five_star": 8.823529411764707,
+        "five_star": 5.882352941176471
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010B-CA",
+      "observed_volume": 16,
+      "average_rating": 1.0625,
+      "star_counts": {
+        "1": 15,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 93.75,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010CU",
+      "observed_volume": 73,
+      "average_rating": 1.1643835616438356,
+      "star_counts": {
+        "1": 64,
+        "2": 8,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 87.67123287671232,
+        "one_two_star": 98.63013698630137,
+        "four_five_star": 1.36986301369863,
+        "five_star": 1.36986301369863
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010CUCA",
+      "observed_volume": 10,
+      "average_rating": 1.4,
+      "star_counts": {
+        "1": 9,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 90.0,
+        "one_two_star": 90.0,
+        "four_five_star": 10.0,
+        "five_star": 10.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010H",
+      "observed_volume": 10,
+      "average_rating": 1.8,
+      "star_counts": {
+        "1": 7,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 70.0,
+        "one_two_star": 80.0,
+        "four_five_star": 20.0,
+        "five_star": 10.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010K-CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010K-CO",
+      "observed_volume": 46,
+      "average_rating": 1.608695652173913,
+      "star_counts": {
+        "1": 34,
+        "2": 6,
+        "3": 1,
+        "4": 0,
+        "5": 5
+      },
+      "shares_percent": {
+        "one_star": 73.91304347826087,
+        "one_two_star": 86.95652173913044,
+        "four_five_star": 10.869565217391305,
+        "five_star": 10.869565217391305
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P3010L",
+      "observed_volume": 45,
+      "average_rating": 1.0888888888888888,
+      "star_counts": {
+        "1": 43,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 95.55555555555556,
+        "one_two_star": 97.77777777777777,
+        "four_five_star": 2.2222222222222223,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACLEDS-2",
+      "observed_volume": 18,
+      "average_rating": 1.2222222222222223,
+      "star_counts": {
+        "1": 17,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 94.44444444444444,
+        "one_two_star": 94.44444444444444,
+        "four_five_star": 5.555555555555555,
+        "five_star": 5.555555555555555
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACLEDSCA",
+      "observed_volume": 13,
+      "average_rating": 1.0769230769230769,
+      "star_counts": {
+        "1": 12,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 92.3076923076923,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACLEDSCA-2",
+      "observed_volume": 4,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACLEDSCO-2",
+      "observed_volume": 10,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 10,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACLEDSCOCA",
+      "observed_volume": 28,
+      "average_rating": 1.25,
+      "star_counts": {
+        "1": 25,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 89.28571428571429,
+        "one_two_star": 89.28571428571429,
+        "four_five_star": 3.5714285714285716,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACLEDSCOCA-2",
+      "observed_volume": 4,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACS",
+      "observed_volume": 126,
+      "average_rating": 1.0873015873015872,
+      "star_counts": {
+        "1": 122,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 96.82539682539682,
+        "one_two_star": 96.82539682539682,
+        "four_five_star": 1.5873015873015872,
+        "five_star": 0.7936507936507936
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACS-W",
+      "observed_volume": 50,
+      "average_rating": 1.16,
+      "star_counts": {
+        "1": 47,
+        "2": 0,
+        "3": 2,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 94.0,
+        "one_two_star": 94.0,
+        "four_five_star": 2.0,
+        "five_star": 2.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACS-WF",
+      "observed_volume": 74,
+      "average_rating": 1.2567567567567568,
+      "star_counts": {
+        "1": 64,
+        "2": 5,
+        "3": 3,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 86.48648648648648,
+        "one_two_star": 93.24324324324324,
+        "four_five_star": 2.7027027027027026,
+        "five_star": 2.7027027027027026
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACSAQ-WF",
+      "observed_volume": 5,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 5,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACSCO",
+      "observed_volume": 184,
+      "average_rating": 1.0543478260869565,
+      "star_counts": {
+        "1": 180,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 97.82608695652173,
+        "one_two_star": 98.91304347826087,
+        "four_five_star": 1.0869565217391304,
+        "five_star": 1.0869565217391304
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACSCO-W",
+      "observed_volume": 53,
+      "average_rating": 1.169811320754717,
+      "star_counts": {
+        "1": 50,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 94.33962264150944,
+        "one_two_star": 96.22641509433963,
+        "four_five_star": 3.7735849056603774,
+        "five_star": 3.7735849056603774
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACSCO-WCA",
+      "observed_volume": 2,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACSCO-WF",
+      "observed_volume": 68,
+      "average_rating": 1.3088235294117647,
+      "star_counts": {
+        "1": 59,
+        "2": 2,
+        "3": 3,
+        "4": 3,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 86.76470588235294,
+        "one_two_star": 89.70588235294117,
+        "four_five_star": 5.882352941176471,
+        "five_star": 1.4705882352941178
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACSCO-WFCA",
+      "observed_volume": 3,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 3,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010ACSCOAQ-WF",
+      "observed_volume": 40,
+      "average_rating": 1.625,
+      "star_counts": {
+        "1": 29,
+        "2": 5,
+        "3": 1,
+        "4": 2,
+        "5": 3
+      },
+      "shares_percent": {
+        "one_star": 72.5,
+        "one_two_star": 85.0,
+        "four_five_star": 12.5,
+        "five_star": 7.5
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010DCS-W",
+      "observed_volume": 144,
+      "average_rating": 1.0833333333333333,
+      "star_counts": {
+        "1": 140,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 97.22222222222223,
+        "one_two_star": 97.91666666666667,
+        "four_five_star": 2.0833333333333335,
+        "five_star": 1.3888888888888888
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010DCS-WCA",
+      "observed_volume": 7,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 7,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010DCSCO-W",
+      "observed_volume": 131,
+      "average_rating": 1.2290076335877862,
+      "star_counts": {
+        "1": 119,
+        "2": 6,
+        "3": 0,
+        "4": 0,
+        "5": 6
+      },
+      "shares_percent": {
+        "one_star": 90.83969465648855,
+        "one_two_star": 95.41984732824427,
+        "four_five_star": 4.580152671755725,
+        "five_star": 4.580152671755725
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010DCSCO-WCA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010LACS-WCA",
+      "observed_volume": 2,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010LDCS-W",
+      "observed_volume": 79,
+      "average_rating": 1.1265822784810127,
+      "star_counts": {
+        "1": 74,
+        "2": 3,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 93.67088607594937,
+        "one_two_star": 97.46835443037975,
+        "four_five_star": 2.5316455696202533,
+        "five_star": 1.2658227848101267
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P4010LDCS-WCA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P9040",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_P9050",
+      "observed_volume": 6,
+      "average_rating": 1.6666666666666667,
+      "star_counts": {
+        "1": 4,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 66.66666666666667,
+        "one_two_star": 83.33333333333333,
+        "four_five_star": 16.666666666666668,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_PRO-10MP-1",
+      "observed_volume": 29,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 29
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_PRO-2.5MP-1",
+      "observed_volume": 31,
+      "average_rating": 4.709677419354839,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 5,
+        "5": 24
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 93.54838709677419,
+        "five_star": 77.41935483870968
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_PRO-2.75BC-1",
+      "observed_volume": 27,
+      "average_rating": 4.962962962962963,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 26
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 96.29629629629629
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_PRO-210",
+      "observed_volume": 2,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 50.0,
+        "four_five_star": 50.0,
+        "five_star": 50.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_PRO-4MP-1",
+      "observed_volume": 20,
+      "average_rating": 4.8,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 4,
+        "5": 16
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 80.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_PRO-5MP-1",
+      "observed_volume": 33,
+      "average_rating": 4.96969696969697,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 32
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 96.96969696969697
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_Pi2010",
+      "observed_volume": 8,
+      "average_rating": 2.625,
+      "star_counts": {
+        "1": 4,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 62.5,
+        "four_five_star": 37.5,
+        "five_star": 37.5
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_Pi9010",
+      "observed_volume": 3,
+      "average_rating": 2.6666666666666665,
+      "star_counts": {
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 33.333333333333336,
+        "one_two_star": 66.66666666666667,
+        "four_five_star": 33.333333333333336,
+        "five_star": 33.333333333333336
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_Pi9010CA",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_RF-SM-ACDC",
+      "observed_volume": 5,
+      "average_rating": 3.4,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 3
+      },
+      "shares_percent": {
+        "one_star": 40.0,
+        "one_two_star": 40.0,
+        "four_five_star": 60.0,
+        "five_star": 60.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_RF-SM-DC",
+      "observed_volume": 10,
+      "average_rating": 2.1,
+      "star_counts": {
+        "1": 7,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 70.0,
+        "one_two_star": 70.0,
+        "four_five_star": 30.0,
+        "five_star": 20.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_RGCUAR-RW",
+      "observed_volume": 28,
+      "average_rating": 4.392857142857143,
+      "star_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 0,
+        "4": 6,
+        "5": 19
+      },
+      "shares_percent": {
+        "one_star": 7.142857142857143,
+        "one_two_star": 10.714285714285714,
+        "four_five_star": 89.28571428571429,
+        "five_star": 67.85714285714286
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_RGCUDR-RW",
+      "observed_volume": 38,
+      "average_rating": 4.7631578947368425,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 3,
+        "5": 32
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 92.10526315789474,
+        "five_star": 84.21052631578948
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_RGSAR-RW",
+      "observed_volume": 30,
+      "average_rating": 4.066666666666666,
+      "star_counts": {
+        "1": 6,
+        "2": 0,
+        "3": 1,
+        "4": 2,
+        "5": 21
+      },
+      "shares_percent": {
+        "one_star": 20.0,
+        "one_two_star": 20.0,
+        "four_five_star": 76.66666666666667,
+        "five_star": 70.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_RGSDR-RW",
+      "observed_volume": 42,
+      "average_rating": 4.666666666666667,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 4,
+        "4": 6,
+        "5": 32
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 90.47619047619048,
+        "five_star": 76.19047619047619
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_SM120X",
+      "observed_volume": 1,
+      "average_rating": 5.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 100.0,
+        "five_star": 100.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i1040",
+      "observed_volume": 15,
+      "average_rating": 1.1333333333333333,
+      "star_counts": {
+        "1": 13,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 86.66666666666667,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12010S",
+      "observed_volume": 29,
+      "average_rating": 1.4827586206896552,
+      "star_counts": {
+        "1": 24,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 82.75862068965517,
+        "one_two_star": 86.20689655172414,
+        "four_five_star": 10.344827586206897,
+        "five_star": 6.896551724137931
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12010SCO",
+      "observed_volume": 24,
+      "average_rating": 1.9583333333333333,
+      "star_counts": {
+        "1": 12,
+        "2": 7,
+        "3": 1,
+        "4": 2,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 79.16666666666667,
+        "four_five_star": 16.666666666666668,
+        "five_star": 8.333333333333334
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12010SCOCA",
+      "observed_volume": 6,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 6,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12020",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12040",
+      "observed_volume": 33,
+      "average_rating": 1.4242424242424243,
+      "star_counts": {
+        "1": 28,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 84.84848484848484,
+        "one_two_star": 87.87878787878788,
+        "four_five_star": 9.090909090909092,
+        "five_star": 6.0606060606060606
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12040ACA",
+      "observed_volume": 5,
+      "average_rating": 1.2,
+      "star_counts": {
+        "1": 4,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 80.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12040CA",
+      "observed_volume": 1,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12060",
+      "observed_volume": 36,
+      "average_rating": 1.3888888888888888,
+      "star_counts": {
+        "1": 29,
+        "2": 4,
+        "3": 1,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 80.55555555555556,
+        "one_two_star": 91.66666666666667,
+        "four_five_star": 5.555555555555555,
+        "five_star": 5.555555555555555
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12060CA",
+      "observed_volume": 4,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i12080",
+      "observed_volume": 5,
+      "average_rating": 1.4,
+      "star_counts": {
+        "1": 3,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 60.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i4618",
+      "observed_volume": 87,
+      "average_rating": 1.367816091954023,
+      "star_counts": {
+        "1": 78,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 7
+      },
+      "shares_percent": {
+        "one_star": 89.65517241379311,
+        "one_two_star": 90.80459770114942,
+        "four_five_star": 9.195402298850574,
+        "five_star": 8.045977011494253
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i4618AC",
+      "observed_volume": 8,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 6,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      },
+      "shares_percent": {
+        "one_star": 75.0,
+        "one_two_star": 75.0,
+        "four_five_star": 25.0,
+        "five_star": 25.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i5000",
+      "observed_volume": 3,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 33.333333333333336,
+        "one_two_star": 33.333333333333336,
+        "four_five_star": 33.333333333333336,
+        "five_star": 33.333333333333336
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9010",
+      "observed_volume": 112,
+      "average_rating": 1.3125,
+      "star_counts": {
+        "1": 96,
+        "2": 7,
+        "3": 3,
+        "4": 2,
+        "5": 4
+      },
+      "shares_percent": {
+        "one_star": 85.71428571428571,
+        "one_two_star": 91.96428571428571,
+        "four_five_star": 5.357142857142857,
+        "five_star": 3.5714285714285716
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9010CA",
+      "observed_volume": 6,
+      "average_rating": 2.3333333333333335,
+      "star_counts": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 33.333333333333336,
+        "one_two_star": 66.66666666666667,
+        "four_five_star": 16.666666666666668,
+        "five_star": 16.666666666666668
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9030",
+      "observed_volume": 3,
+      "average_rating": 2.3333333333333335,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 66.66666666666667,
+        "one_two_star": 66.66666666666667,
+        "four_five_star": 33.333333333333336,
+        "five_star": 33.333333333333336
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9040",
+      "observed_volume": 8,
+      "average_rating": 3.5,
+      "star_counts": {
+        "1": 3,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 5
+      },
+      "shares_percent": {
+        "one_star": 37.5,
+        "one_two_star": 37.5,
+        "four_five_star": 62.5,
+        "five_star": 62.5
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9050",
+      "observed_volume": 3,
+      "average_rating": 1.3333333333333333,
+      "star_counts": {
+        "1": 2,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 66.66666666666667,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9060",
+      "observed_volume": 2,
+      "average_rating": 1.0,
+      "star_counts": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 100.0,
+        "one_two_star": 100.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9070",
+      "observed_volume": 4,
+      "average_rating": 2.0,
+      "star_counts": {
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 25.0,
+        "one_two_star": 75.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9080",
+      "observed_volume": 1,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "shares_percent": {
+        "one_star": 0.0,
+        "one_two_star": 0.0,
+        "four_five_star": 0.0,
+        "five_star": 0.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    },
+    {
+      "case": "source_product_i9080CA",
+      "observed_volume": 2,
+      "average_rating": 3.0,
+      "star_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "shares_percent": {
+        "one_star": 50.0,
+        "one_two_star": 50.0,
+        "four_five_star": 50.0,
+        "five_star": 50.0
+      },
+      "raw_identity_reconciled": true,
+      "join_multiplication": false
+    }
+  ],
+  "date_basis": "ui_displayed_posted_date",
+  "model_generation_filter_status": "unavailable_unapproved",
+  "submitted_date_filter_status": "unavailable_unverified",
+  "dax_rating_context_static_guard": true,
+  "power_bi_runtime_executed": false,
+  "production_write_executed": false
+}

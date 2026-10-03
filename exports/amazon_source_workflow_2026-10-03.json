@@ -1,0 +1,88 @@
+{
+  "artifact_role": "metadata_only_read_only_source_assessment",
+  "observed_on": "2026-10-03",
+  "source_surface": "signed-in native Microsoft Outlook, existing KiddeTeam and personal mailboxes",
+  "evidence": [
+    {
+      "mailbox": "KiddeTeam",
+      "thread_subject": "3.1-3.12.26 R&R Data",
+      "message_date": "2026-04-16",
+      "sender_role": "Bazaarvoice client success manager",
+      "finding": "In response to KiddeTeam asking whether Bazaarvoice could obtain Amazon reviews and reporting, the manager said Amazon is a closed ecosystem and Bazaarvoice cannot syndicate Amazon reviews or support responses through Connections.",
+      "implication": "Bazaarvoice Connections is not evidenced as the source of the Amazon reporting rows. This does not identify the actual reporting source."
+    },
+    {
+      "mailbox": "personal",
+      "thread_subject": "Weekly Agenda 9/22/26",
+      "message_date": "2026-09-23",
+      "sender_role": "TruePoint account lead",
+      "finding": "The email labels 4,202 reviews responded to for January through August 2026 and says that figure excludes 482 Amazon reviews because responses were unavailable.",
+      "implication": "The email's 482 refers to a January-August context. Its scope conflicts with a separately supplied August-only 482 benchmark; neither figure should be replaced without the underlying source and inclusion rules."
+    },
+    {
+      "mailbox": "KiddeTeam",
+      "thread_subject": "Updating Deck for Next Week's Monthly R&R Cross Discipline Connect",
+      "message_dates": [
+        "2026-02-13",
+        "2026-02-16"
+      ],
+      "sender_role": "Kidde R&R reporting lead",
+      "finding": "The lead said he was doing manual pulls for three retailers against 11 SKUs for the monthly deck's retailer slides.",
+      "implication": "A concrete reporting-workflow lead exists, but the email does not name the three retailers, identify an Amazon provider, or supply an ASIN roster or row export."
+    },
+    {
+      "mailbox": "personal",
+      "thread_subject": "Kidde August Monthly R&R and CM Reports",
+      "message_date": "2026-09-09",
+      "sender_role": "TruePoint account lead",
+      "finding": "The visible attachments were two PPTX monthly reports, one R&R and one community management. No native Amazon row export was visible in this message."
+    }
+  ],
+  "bounded_searches": [
+    "KiddeTeam: 482, Amazon, Amazon reviews, Amazon with R&R, Amazon with reporting",
+    "Personal: 482, ASIN"
+  ],
+  "amazon_rows_found": 0,
+  "approved_asin_roster_found": false,
+  "provider_or_usage_rights_found": false,
+  "date_basis_found": false,
+  "dependency": "Obtain from the owner of the August 2026 Amazon count the source system or provider, native row-level export, eligible ASIN and marketplace roster, date and review-versus-rating definitions, deduplication rule, and permitted analytical use. Reconcile the January-August 482 email scope against the August-only 482 benchmark before treating either as a row target.",
+  "external_messages_sent": 0,
+  "mailbox_mutations": 0,
+  "workbook_evidence": [
+    {
+      "file": "August 2026 R&R Data.xlsx",
+      "location": "/Users/millicenthillson/Downloads/August 2026 R&R Data.xlsx",
+      "sha256": "f1449ef41f64802f4061efa139da8c20472689b2d15124d1b37b287f62e50bd4",
+      "sheets": [
+        "Product",
+        "Top Products",
+        "At Risk Products",
+        "YoY Monthly Volume",
+        "Retailers",
+        "Per Star Rating"
+      ],
+      "grain": "aggregate retailer/product/star summaries; no review-row sheet or source lineage fields",
+      "cells": {
+        "YoY Monthly Volume!D1": "August. 26",
+        "YoY Monthly Volume!D9": 482,
+        "Retailers!B8": 482,
+        "YoY Monthly Volume!B9": 0,
+        "YoY Monthly Volume!C9": 0
+      },
+      "note": "The 482 cells are hardcoded numeric values, with no source formula. No ASIN, Review ID, provider, or submission-date field was found. June/July zeros versus August 482 do not resolve whether Amazon rows are August-only or a cumulative upload."
+    },
+    {
+      "file": "Weekly R&R Report Appendix_9.7-9.13.26.xlsx",
+      "location": "/Users/millicenthillson/Downloads/Weekly R&R Report Appendix_9.7-9.13.26.xlsx",
+      "sha256": "8eb112d99101f28bab6b6d59a03503ccb058399e11b69b3f617fd74eb1ea5a2a",
+      "sheets": [
+        "Per Star Rating",
+        "Retailers",
+        "Rating By Retailer",
+        "Rating By Product"
+      ],
+      "grain": "aggregate summaries only; no review-row sheet, ASIN roster, or source lineage fields"
+    }
+  ]
+}

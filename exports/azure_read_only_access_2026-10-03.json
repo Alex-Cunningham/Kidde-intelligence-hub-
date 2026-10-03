@@ -1,0 +1,31 @@
+{
+  "observed_on": "2026-10-03",
+  "surface": "signed-in Azure portal overview and Query Editor",
+  "target": {
+    "server": "kidde-intelligence-sql.database.windows.net",
+    "database": "Kidde-Intelligence",
+    "resource_group": "Kidde-Intelligence-Hub",
+    "tenant": "TruePoint",
+    "region": "Central US"
+  },
+  "observed_configuration": {
+    "tier": "Free General Purpose Serverless Gen5",
+    "vcores": 2,
+    "initial_status": "Paused",
+    "auto_pause_hours": 1,
+    "used_mb": 71,
+    "allocated_mb": 80,
+    "max_gb": 32
+  },
+  "query_editor_attempts": [
+    "database not currently available",
+    "bounded retry: current client IP not allowed by server firewall"
+  ],
+  "current_select_queries_executed": false,
+  "firewall_modified": false,
+  "allowlist_control_clicked": false,
+  "production_write_executed": false,
+  "dependency": "Authorized network access followed by successful target-bound SELECT preflight; migration and candidate-staging approval remain separate.",
+  "prior_evidence": "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
+  "prior_evidence_limit": "October 2 successful conditional preflight is historical, not a current schema or deployment confirmation."
+}

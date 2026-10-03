@@ -1,0 +1,24 @@
+{
+  "approved_v2_model_mappings": 0,
+  "distinct_review_keys": 909,
+  "distinct_source_product_keys": 143,
+  "fact_rows": 909,
+  "files_sha256": {
+    "NetworkCoverage.csv": "3ca800ac9c6e312213c265ca46a66de24e1ff39c8cf223f7bd7ea85fa4065ff7",
+    "NetworkDate.csv": "bf75923f05c649d301c1408a912fc69ae60916e84d6bbb4cf9aeeff21e144781",
+    "NetworkMeasures.dax": "2535d78b49a81a90e7829b3d4f181e5a17421bf3eb28fc0748d1994c2e300ae4",
+    "NetworkMonthlyTrend.csv": "a9c34e6a877bb492da7eb7dbc698de1378241b866f9ccfab3ae67ce48c2da4c6",
+    "NetworkReviewExplorer.csv": "f58dc7cebd52c9299b236bfd5141781bf0c1fcb1de960b9e64550e8ed354b0ae"
+  },
+  "input_database_sha256": "1b63011186e8a8b6cd12e096d79dd0e9ed626245c6bc1aa992ab4958f8122713",
+  "native_union": false,
+  "production_write_executed": false,
+  "published_date_equivalence_proven": false,
+  "rating_sum": 3640,
+  "raw_drillthrough_bindings_verified": 909,
+  "report_filter_date_basis": "Content publish date",
+  "report_filter_receipt_scope": "New seven exports only; prior September export filter not covered by this receipt",
+  "report_ui_filter_receipt_sha256": "d3727ceabbd2443806308ca66595190a4e44b2d98228b85f9b290bddd10e30aa",
+  "source_submission_date_verified_as_csv_field": true,
+  "source_timezone_verified": false
+}

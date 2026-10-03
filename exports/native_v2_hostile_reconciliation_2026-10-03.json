@@ -1,0 +1,46 @@
+{
+  "2024": {
+    "observed_volume": 2043,
+    "distinct_ids": 2043,
+    "rating_sum": 5399,
+    "average_rating": 2.6426823299069997
+  },
+  "Jan_Aug2024": {
+    "observed_volume": 1355,
+    "distinct_ids": 1355,
+    "rating_sum": 4210,
+    "average_rating": 3.107011070110701
+  },
+  "Sep2024_onward": {
+    "observed_volume": 3095,
+    "distinct_ids": 3095,
+    "rating_sum": 7890,
+    "average_rating": 2.5492730210016155
+  },
+  "August2026": {
+    "observed_volume": 19,
+    "distinct_ids": 19,
+    "rating_sum": 81,
+    "average_rating": 4.2631578947368425
+  },
+  "empty": {
+    "observed_volume": null,
+    "distinct_ids": null,
+    "rating_sum": null,
+    "average_rating": null
+  },
+  "single_review": {
+    "volume": 1,
+    "rating_matches": true
+  },
+  "unknown_model_count": 0,
+  "rating_partition": {
+    "1": 2309,
+    "2": 159,
+    "3": 106,
+    "4": 225,
+    "5": 1651
+  },
+  "date_basis": "ui_displayed_posted_date",
+  "submission_date_trend_verified": false
+}

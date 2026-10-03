@@ -1,0 +1,473 @@
+{
+  "date_basis": "CSV Review Submission Date distinct from report Content publish date filter",
+  "distinct_source_destination_identities": 909,
+  "network_product_identity_mapped": false,
+  "pairs": [
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_a_20261003",
+      "overlap_identities": 0,
+      "right": "network_minimal_b_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_a_20261003",
+      "overlap_identities": 0,
+      "right": "network_minimal_c_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 248,
+      "left": "network_minimal_a_20261003",
+      "overlap_identities": 248,
+      "right": "network_minimal_full_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 248,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_a_20261003",
+      "overlap_identities": 248,
+      "right": "network_slice_a_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_a_20261003",
+      "overlap_identities": 0,
+      "right": "network_slice_b_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 248,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_a_20261003",
+      "overlap_identities": 248,
+      "right": "network_buffered_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_a_20261003",
+      "overlap_identities": 0,
+      "right": "network_september_21_27_2026_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_b_20261003",
+      "overlap_identities": 0,
+      "right": "network_minimal_c_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 268,
+      "left": "network_minimal_b_20261003",
+      "overlap_identities": 268,
+      "right": "network_minimal_full_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_b_20261003",
+      "overlap_identities": 0,
+      "right": "network_slice_a_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 268,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_b_20261003",
+      "overlap_identities": 268,
+      "right": "network_slice_b_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 268,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_b_20261003",
+      "overlap_identities": 268,
+      "right": "network_buffered_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_b_20261003",
+      "overlap_identities": 0,
+      "right": "network_september_21_27_2026_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 133,
+      "left": "network_minimal_c_20261003",
+      "overlap_identities": 133,
+      "right": "network_minimal_full_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_c_20261003",
+      "overlap_identities": 0,
+      "right": "network_slice_a_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 133,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_c_20261003",
+      "overlap_identities": 133,
+      "right": "network_slice_b_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 133,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_c_20261003",
+      "overlap_identities": 133,
+      "right": "network_buffered_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_c_20261003",
+      "overlap_identities": 0,
+      "right": "network_september_21_27_2026_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 248,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_full_20261003",
+      "overlap_identities": 248,
+      "right": "network_slice_a_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 401,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_full_20261003",
+      "overlap_identities": 401,
+      "right": "network_slice_b_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 649,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_full_20261003",
+      "overlap_identities": 649,
+      "right": "network_buffered_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_minimal_full_20261003",
+      "overlap_identities": 0,
+      "right": "network_september_21_27_2026_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_slice_a_20261003",
+      "overlap_identities": 0,
+      "right": "network_slice_b_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 375,
+      "left": "network_slice_a_20261003",
+      "overlap_identities": 375,
+      "right": "network_buffered_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_slice_a_20261003",
+      "overlap_identities": 0,
+      "right": "network_september_21_27_2026_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 401,
+      "left": "network_slice_b_20261003",
+      "overlap_identities": 401,
+      "right": "network_buffered_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_slice_b_20261003",
+      "overlap_identities": 0,
+      "right": "network_september_21_27_2026_20261003"
+    },
+    {
+      "all_shared_fields_agree": true,
+      "compatible_different_column_projections": 0,
+      "conflicting_shared_field_counts": {},
+      "identical_full_records": 0,
+      "left": "network_buffered_20261003",
+      "overlap_identities": 0,
+      "right": "network_september_21_27_2026_20261003"
+    }
+  ],
+  "production_write_executed": false,
+  "raw_observations": 2983,
+  "source_completeness_proven": false,
+  "sources": [
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date"
+      ],
+      "first_moderated_max": "2026-08-15",
+      "first_moderated_min": "2026-08-01",
+      "manifest_sha256": "0e567c87325fe2acf7facf17412971f64aa28800dc111cb4efcbe0cc00d122ac",
+      "quarantined_rows": 0,
+      "rows": 248,
+      "run_id": "network_minimal_a_20261003",
+      "source_file_sha256": "eea7dcfea015038e4bcb56062d092d13aba136bae603ba467a91ce3ee5b8074f",
+      "staged_rows": 248,
+      "submission_max": "2026-08-15",
+      "submission_min": "2026-07-28"
+    },
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date"
+      ],
+      "first_moderated_max": "2026-08-31",
+      "first_moderated_min": "2026-08-16",
+      "manifest_sha256": "c81ba427ef605328156272eb4b1421b290ca3cbf0dd94505b6a38bdc74cd988c",
+      "quarantined_rows": 0,
+      "rows": 268,
+      "run_id": "network_minimal_b_20261003",
+      "source_file_sha256": "5b8a5d83c1d8332f1225482e461bf4f9bcc15904955bdd5fcd4a85f7ddc8d182",
+      "staged_rows": 268,
+      "submission_max": "2026-09-04",
+      "submission_min": "2026-08-12"
+    },
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date"
+      ],
+      "first_moderated_max": "2026-09-07",
+      "first_moderated_min": "2026-09-01",
+      "manifest_sha256": "5b9edb477db39ef96e62553d92b05de68c556b71fa011ede00138bbc1bc6cc76",
+      "quarantined_rows": 0,
+      "rows": 133,
+      "run_id": "network_minimal_c_20261003",
+      "source_file_sha256": "63e38e0ba610e32cef8e03659f63f8755def5ca9e75155955d1a327fa358fb2d",
+      "staged_rows": 133,
+      "submission_max": "2026-09-07",
+      "submission_min": "2026-08-26"
+    },
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date"
+      ],
+      "first_moderated_max": "2026-09-07",
+      "first_moderated_min": "2026-08-01",
+      "manifest_sha256": "cf71a44f23aef82c82ebe710e9d461f02c12d25f1ae2d15e7b6c1bbded292436",
+      "quarantined_rows": 0,
+      "rows": 649,
+      "run_id": "network_minimal_full_20261003",
+      "source_file_sha256": "5136e3b2ae25f56a2fc79f78b9a63f40d511c9fb7279061c7192398489be4607",
+      "staged_rows": 649,
+      "submission_max": "2026-09-07",
+      "submission_min": "2026-07-28"
+    },
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Response Submission Date",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date",
+        "Response ID"
+      ],
+      "first_moderated_max": "2026-08-15",
+      "first_moderated_min": "2026-07-25",
+      "manifest_sha256": "e0dd834ee750bd8eb8026c7201a3fd0f0d3d55187dbcc35be74b766d5c9ec79e",
+      "quarantined_rows": 0,
+      "rows": 375,
+      "run_id": "network_slice_a_20261003",
+      "source_file_sha256": "73c96061514adfb36acb04d06c00b218c711e172d2588b560288c24afb885588",
+      "staged_rows": 375,
+      "submission_max": "2026-08-15",
+      "submission_min": "2026-07-21"
+    },
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Response Submission Date",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date",
+        "Response ID"
+      ],
+      "first_moderated_max": "2026-09-07",
+      "first_moderated_min": "2026-08-16",
+      "manifest_sha256": "f74d8b8620e24023adda2947ba743b50b78e1f16b8c1fe9850cfd5e80cc4ea7f",
+      "quarantined_rows": 0,
+      "rows": 401,
+      "run_id": "network_slice_b_20261003",
+      "source_file_sha256": "1bf85fab9f53218538b17adaa1111aadacf850bd61f1681254c9ab6e99415d4c",
+      "staged_rows": 401,
+      "submission_max": "2026-09-07",
+      "submission_min": "2026-08-12"
+    },
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Response Submission Date",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date",
+        "Response ID"
+      ],
+      "first_moderated_max": "2026-09-07",
+      "first_moderated_min": "2026-07-25",
+      "manifest_sha256": "43c21722697367e79671aad8c897249b35fde2d636f16ffafe1cd310766dfe45",
+      "quarantined_rows": 0,
+      "rows": 776,
+      "run_id": "network_buffered_20261003",
+      "source_file_sha256": "f40cce3d2ddd95be940b97496ac892cbc861231cfb3fe679d27db38fc6294067",
+      "staged_rows": 776,
+      "submission_max": "2026-09-07",
+      "submission_min": "2026-07-21"
+    },
+    {
+      "columns": [
+        "Network Destination (Destination Instance)",
+        "Product Name",
+        "Review First Moderated Date",
+        "Overall Rating",
+        "Review Title",
+        "Review Text",
+        "Response Submission Date",
+        "Product ID",
+        "UPC",
+        "EAN",
+        "Review ID",
+        "Review Submission Date",
+        "Response ID"
+      ],
+      "first_moderated_max": "2026-09-27",
+      "first_moderated_min": "2026-09-21",
+      "manifest_sha256": "8ed546f617f5c2a6fe3a2b2f6fbc4f2f605d18115e035e66c6116c798207a36b",
+      "quarantined_rows": 0,
+      "rows": 133,
+      "run_id": "network_september_21_27_2026_20261003",
+      "source_file_sha256": "0d54cf4f87723cbf4bfa8338256c7bc36a056b5b04d1dbc0d8667968e90677f5",
+      "staged_rows": 133,
+      "submission_max": "2026-09-27",
+      "submission_min": "2026-09-19"
+    }
+  ],
+  "unique_syndicated_originals_proven": false
+}

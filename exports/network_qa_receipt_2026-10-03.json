@@ -1,0 +1,92 @@
+{
+  "aggregate_evidence": {
+    "destination_counts": {
+      "bestbuy": 1,
+      "canadiantire-ca": 64,
+      "homedepot": 616,
+      "homedepot-canada": 21,
+      "walmart": 207
+    },
+    "distinct_review_keys": 909,
+    "monthly_rows": 34,
+    "rating_buckets": {
+      "1": 163,
+      "2": 36,
+      "3": 32,
+      "4": 81,
+      "5": 597
+    },
+    "rating_sum": 3640,
+    "raw_line_binding_errors": 0,
+    "raw_line_bindings_verified": 909,
+    "reviews": 909,
+    "source_product_keys": 143,
+    "source_product_pairs": 143,
+    "submitted_months": {
+      "2026-07": 134,
+      "2026-08": 513,
+      "2026-09": 262
+    },
+    "unobserved_months": 31
+  },
+  "artifact_role": "independent_metadata_only_network_qa",
+  "as_of": "2026-10-03",
+  "august_benchmark": {
+    "benchmark_reconciled": false,
+    "benchmark_total": 991,
+    "content_publish_destination_counts": {
+      "canadiantire-ca": 34,
+      "homedepot": 358,
+      "homedepot-canada": 9,
+      "walmart": 115
+    },
+    "content_publish_filter_A_B_observed_count": 516,
+    "csv_submission_august_count_from_buffered": 513,
+    "date_fields_not_interchangeable": true,
+    "outside_benchmark_destination": "canadiantire-ca",
+    "unavailable_benchmark_sources": [
+      "Amazon",
+      "Costco US",
+      "Costco CA",
+      "Kidde.com"
+    ],
+    "walmart_difference_vs_benchmark": 6
+  },
+  "bundle_manifest_sha256": "ea30103eb2b69204c2ffcee5837044e54fdc5ee7c30552de1538cbf257c5821e",
+  "bundle_path": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/data/raw/network_v2_integration/full_v3_2026-10-03",
+  "checks": {
+    "all_unapproved_model_generation_brand_blank": true,
+    "destination_groups_reconcile": true,
+    "empty_period_remains_null": true,
+    "input_database_sha256_match": true,
+    "manifest_files_sha256_match": true,
+    "months_reconcile_csv_database_monthly": true,
+    "no_native_union_or_production_write": true,
+    "no_published_collected_date_inferred": true,
+    "rating_buckets_reconcile_csv_database": true,
+    "review_count_distinct_909": true,
+    "single_review_mean_equals_rating": true,
+    "source_product_groups_no_join_multiplication": true,
+    "source_product_pair_bijection_143": true,
+    "unobserved_months_null_not_zero": true
+  },
+  "claims_excluded": [
+    "source completeness",
+    "unique syndicated originals",
+    "approved V2 model mappings",
+    "cross-source native union",
+    "Power BI DAX runtime behavior",
+    "production ingestion"
+  ],
+  "confidence": {
+    "aggregate_arithmetic": "high_recomputed_from_909_rows",
+    "client_august_benchmark_reconciliation": "not_reconciled",
+    "power_bi_dax_runtime": "not_tested",
+    "prior_september_filter_label": "unverified_by_new_seven_receipt",
+    "publication_timestamp_equivalence": "unverified",
+    "raw_line_and_hash_binding": "high_verified_all_909_read_only",
+    "report_filter_label_new_seven": "high_native_ui_receipt"
+  },
+  "network_ui_receipt_sha256": "d3727ceabbd2443806308ca66595190a4e44b2d98228b85f9b290bddd10e30aa",
+  "source_scope": "Observed network destination-review identities from buffered Jul25-Sep7 Content-publish-filter export plus separate Sep21-27 export; prior September report filter not covered by new-seven UI receipt."
+}

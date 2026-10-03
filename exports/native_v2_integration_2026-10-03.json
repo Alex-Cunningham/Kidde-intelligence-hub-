@@ -1,0 +1,115 @@
+{
+  "all_review_evidence_preserved": true,
+  "average_rating": "2.719101123595505617977528090",
+  "base_ui_manifest_sha256": "f224cc28e9ce1f30cd5c49f4cb6f9786671e19420b706e90582b19c887fc1334",
+  "boundary_comparison": {
+    "interpretation": "descriptive_only_no_causality",
+    "periods": [
+      {
+        "average_rating": "3.107011070110701107011070111",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "end_exclusive": "2024-09-01",
+        "five_star_percentage": "46.34686346863468634686346863",
+        "four_five_star_percentage": "52.61992619926199261992619926",
+        "observed_review_volume": 1355,
+        "one_star_percentage": "42.65682656826568265682656827",
+        "one_two_star_percentage": "45.60885608856088560885608856",
+        "source_moderation_counts": {
+          "Approved": 1317,
+          "Rejected": 38
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 1355,
+        "star_counts": {
+          "1": 578,
+          "2": 40,
+          "3": 24,
+          "4": 85,
+          "5": 628
+        },
+        "star_percentages": {
+          "1": "42.65682656826568265682656827",
+          "2": "2.952029520295202952029520295",
+          "3": "1.771217712177121771217712177",
+          "4": "6.273062730627306273062730627",
+          "5": "46.34686346863468634686346863"
+        },
+        "start": "2024-01-01"
+      },
+      {
+        "average_rating": "2.549273021001615508885298869",
+        "complete": false,
+        "coverage": "observed_only",
+        "date_basis": "ui_displayed_posted_date_if_filtered",
+        "end_exclusive": "2026-10-04",
+        "five_star_percentage": "33.05331179321486268174474960",
+        "four_five_star_percentage": "37.57673667205169628432956381",
+        "observed_review_volume": 3095,
+        "one_star_percentage": "55.92891760904684975767366721",
+        "one_two_star_percentage": "59.77382875605815831987075929",
+        "source_moderation_counts": {
+          "Approved": 2953,
+          "Pending": 1,
+          "Rejected": 141
+        },
+        "source_moderation_scope": "ALL_RECORDED_STATUSES_UNLESS_EXPLICITLY_FILTERED",
+        "source_product_eligible_volume": 3095,
+        "star_counts": {
+          "1": 1731,
+          "2": 119,
+          "3": 82,
+          "4": 140,
+          "5": 1023
+        },
+        "star_percentages": {
+          "1": "55.92891760904684975767366721",
+          "2": "3.844911147011308562197092084",
+          "3": "2.649434571890145395799676898",
+          "4": "4.523424878836833602584814216",
+          "5": "33.05331179321486268174474960"
+        },
+        "start": "2024-09-01"
+      }
+    ]
+  },
+  "date_equivalence_approved": false,
+  "files_sha256": {
+    "Date.csv": "77e926de20063df4b4520ca667fdca54705ea53e6ff5d1e1692b4c2721357890",
+    "Measures.dax": "147e73e9cb61b80dd36b4d494238391b7fec5ec5083c42d9be19f7f84474d8a5",
+    "MonthlyTrend.csv": "d56e7206a8fc098ab825664e633c47f458e272b18a19e90c9a4bb46dfa0b4f36",
+    "ReviewExplorer.csv": "ef45bd4987a1c59345eb8c86cbc16349263dbb462cc1aad5d3eeade6e071eb3b",
+    "SourceCoverage.csv": "bc023c3dd5a98aa70c11ec64be003db1e5aa968be5e54ed5a8c9b6672f01e0a9",
+    "SourceProduct.csv": "0c4741ab69df52444194f8156c6976045bfe251236d58ec15c2de8c8a4477210",
+    "semantic_model.json": "bd07849096d1384cfd417f894f220f9ff0ec4e2aa4ead1d3849be24a80dc9e9b",
+    "v2_native.sqlite": "3207b765ad5f6c6f09b60dc5eb383dc888cf2fff097971c87a7cf4f51aae2c7e"
+  },
+  "layer_counts": {
+    "canonical_candidates": 4450,
+    "canonical_production_promoted": 0,
+    "local_v2_explorer": 4450,
+    "local_v2_performance": 4450,
+    "powerbi_fact": 4450,
+    "quarantined_submission_date": 4450,
+    "quarantined_v2_mapping": 4450,
+    "sealed_source": 4450,
+    "source_products": 182
+  },
+  "moderation_counts": {
+    "Approved": 4270,
+    "Pending": 1,
+    "Rejected": 179
+  },
+  "monthly_points": 34,
+  "product_manifest_sha256": "49ed5df0c8f962df8435a6413a3ccdb3695c980f7278200bfba47613e2a2ee03",
+  "production_write_executed": false,
+  "rating_sum": 12100,
+  "star_counts": {
+    "1": 2309,
+    "2": 159,
+    "3": 106,
+    "4": 225,
+    "5": 1651
+  }
+}

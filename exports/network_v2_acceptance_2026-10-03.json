@@ -1,0 +1,28 @@
+{
+  "all_eight_raw_observations": 2983,
+  "bundle": "data/raw/network_v2_integration/full_v3_2026-10-03",
+  "bundle_manifest_sha256": "ea30103eb2b69204c2ffcee5837044e54fdc5ee7c30552de1538cbf257c5821e",
+  "destination_product_keys": 143,
+  "files_sha256": {
+    "exports/bazaarvoice_network_overlap_2026-10-03.json": "1f0b7d96d1696629efa45593447f8c61da5c858fe8cefa242fc31ed1c0923cfd",
+    "exports/bazaarvoice_network_reconciliation_2026-10-03.json": "476e1002cabafafb707170721e4d0ca8fd9414027a9f7830befd9aa8b7b86b45",
+    "exports/bazaarvoice_network_serving_2026-10-03.json": "4e5e39fb329bfcf7a45f56478420648412b02cbd215a6b9f69669486622600a6",
+    "exports/network_v2_integration_2026-10-03.json": "ea30103eb2b69204c2ffcee5837044e54fdc5ee7c30552de1538cbf257c5821e",
+    "scripts/build_network_v2_evidence.py": "7258bee69ce31d27ee025433b13e5b4ee46a0399abdc38173cb2624be71bd5d0",
+    "src/processing/bazaarvoice_staging/network_reconciliation.py": "cdb9940b5a1261778a57bfa527d2dadbd1b38b451b2ef740489436833e6882e7",
+    "tests/test_bazaarvoice_network_reconciliation.py": "e053033580f93f70fb5ef6c1087c9d17e5f497b0738470c0f82069acdee85b9a",
+    "tests/test_network_v2_evidence.py": "54553ade2be12330d3af9c5aa522a56b675c80fd894563c8da7fd329ddc8ccfb"
+  },
+  "full_suite_seconds": 4.182,
+  "full_unittest_count": 517,
+  "full_unittest_passed": true,
+  "guarded_rebuild_byte_identical": true,
+  "network_focused_new_tests": 7,
+  "new_seven_distinct_identities": 776,
+  "new_seven_raw_observations": 2850,
+  "powerbi_engine_runtime_tested": false,
+  "production_write_executed": false,
+  "rating_sum": 3640,
+  "raw_drillthrough_verified": 909,
+  "serving_identities": 909
+}

@@ -1,0 +1,87 @@
+{
+  "observed_at_utc": "2026-10-03T13:43:41.542581+00:00",
+  "reports": [
+    {
+      "id": "274798",
+      "name": "Kidde V2 network minimal A 2026-08-01 to 08-15",
+      "dateRange": "Aug 01, 26 \u2013 Aug 15, 26",
+      "dateFilterLabel": "Content publish date",
+      "report_id": "274798",
+      "last_run_displayed": "10/03/2026 at 4:10 AM",
+      "last_run_display_timezone": "unverified",
+      "download_latest_enabled": true,
+      "new_job_submitted": false
+    },
+    {
+      "id": "274799",
+      "name": "Kidde V2 network minimal B 2026-08-16 to 08-31",
+      "dateRange": "Aug 16, 26 \u2013 Aug 31, 26",
+      "dateFilterLabel": "Content publish date",
+      "report_id": "274799",
+      "last_run_displayed": "10/03/2026 at 4:10 AM",
+      "last_run_display_timezone": "unverified",
+      "download_latest_enabled": true,
+      "new_job_submitted": false
+    },
+    {
+      "url": "https://portal.bazaarvoice.com/reports/builder/274800?client=Kidde",
+      "name": "Kidde V2 network minimal C 2026-09-01 to 09-07",
+      "dateRange": "Sep 01, 26 \u2013 Sep 07, 26",
+      "dateFilterLabel": "Content publish date",
+      "report_id": "274800",
+      "last_run_displayed": "10/03/2026 at 4:10 AM",
+      "last_run_display_timezone": "unverified",
+      "download_latest_enabled": true,
+      "new_job_submitted": false
+    },
+    {
+      "url": "https://portal.bazaarvoice.com/reports/builder/274797?client=Kidde",
+      "name": "Kidde V2 network minimal 2026-08-01 to 09-07",
+      "dateRange": "Aug 01, 26 \u2013 Sep 07, 26",
+      "dateFilterLabel": "Content publish date",
+      "report_id": "274797",
+      "last_run_displayed": "10/03/2026 at 4:10 AM",
+      "last_run_display_timezone": "unverified",
+      "download_latest_enabled": true,
+      "new_job_submitted": false
+    },
+    {
+      "url": "https://portal.bazaarvoice.com/reports/builder/274795?client=Kidde",
+      "name": "Kidde V2 network slice 2026-08-16 to 09-07",
+      "dateRange": "Aug 16, 26 \u2013 Sep 07, 26",
+      "dateFilterLabel": "Content publish date",
+      "report_id": "274795",
+      "last_run_displayed": "10/03/2026 at 4:10 AM",
+      "last_run_display_timezone": "unverified",
+      "download_latest_enabled": true,
+      "new_job_submitted": false
+    },
+    {
+      "url": "https://portal.bazaarvoice.com/reports/builder/274794?client=Kidde",
+      "name": "Kidde V2 network slice 2026-07-25 to 08-15",
+      "dateRange": "Jul 25, 26 \u2013 Aug 15, 26",
+      "dateFilterLabel": "Content publish date",
+      "report_id": "274794",
+      "last_run_displayed": "10/03/2026 at 4:10 AM",
+      "last_run_display_timezone": "unverified",
+      "download_latest_enabled": true,
+      "new_job_submitted": false
+    },
+    {
+      "url": "https://portal.bazaarvoice.com/reports/builder/274793?client=Kidde",
+      "name": "Kidde V2 validation network buffered 2026-07-25 to 09-07",
+      "dateRange": "Jul 25, 26 \u2013 Sep 07, 26",
+      "dateFilterLabel": "Content publish date",
+      "report_id": "274793",
+      "last_run_displayed": "10/03/2026 at 4:08 AM",
+      "last_run_display_timezone": "unverified",
+      "download_latest_enabled": true,
+      "new_job_submitted": false
+    }
+  ],
+  "ui_evidence_sha256": "ea09d11d7f7e9c051716916aa19c96b89d650892bb22454a01897d94dbf56553",
+  "date_semantics": "All seven saved report date controls explicitly label Content publish date. CSV Review Submission Date and Review First Moderated Date remain independent fields; publish timestamp is not inferred from either.",
+  "csv_downloads": 7,
+  "report_mutations": 0,
+  "external_messages_sent": 0
+}

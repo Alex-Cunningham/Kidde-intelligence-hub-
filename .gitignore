@@ -35,3 +35,11 @@ temp/
 
 # Local resumable-ingestion state
 data/checkpoints/
+
+# Governed local source evidence and review-level artifacts
+/data/raw/
+
+# Power BI local cache and embedded review datasets
+/powerbi/**/.pbi/
+/powerbi/**/*.pbix
+/powerbi/**/*.abf

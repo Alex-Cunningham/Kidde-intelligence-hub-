@@ -1,0 +1,22 @@
+{
+  "action": "deploy_v2_migrations_011_012",
+  "migrations": [
+    {
+      "filename": "011_v2_product_identity_foundation.sql",
+      "sha256": "149abcb4add0d2ae441e9672227f0a208f76f0116f682048ac24b98e2107a3f5"
+    },
+    {
+      "filename": "012_v2_rating_first_serving.sql",
+      "sha256": "c02302d60a0bac842008e753a65d7c734c429a3ce25566fb180fd863c0aa58ae"
+    }
+  ],
+  "order": [
+    "011_v2_product_identity_foundation.sql",
+    "012_v2_rating_first_serving.sql"
+  ],
+  "canonical_review_delta": 0,
+  "taxonomy_population_delta": 0,
+  "identity_population_delta": 0,
+  "production_write_executed": false,
+  "status": "HUMAN_REQUIRED"
+}
