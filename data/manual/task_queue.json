@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T13:14:26.277251+00:00",
+  "updated_at": "2026-10-03T13:24:14.724781+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -324,6 +324,17 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T13:14:26.277251+00:00"
+    },
+    {
+      "id": "CODEX-PBI-020",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Build an isolated local Power BI V2 project artifact",
+      "instructions": "Prepare actual local PBIP/PBIR semantic model and six report pages using validated4450-row local data. No raw dataset upload, cloud publication or existing client edits. Use official schemas and mark Desktop runtime verification unavailable if untested. Preserve UI Posted/date and source/mapping limits.",
+      "done_when": "Concrete reproducible Power BI project and schema/metric validation exist, with rendering/runtime limitations explicit.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1-delegated",
+      "claimed_at": "2026-10-03T13:24:14.724781+00:00"
     }
   ]
 }
