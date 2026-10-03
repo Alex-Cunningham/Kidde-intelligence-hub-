@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T14:03:32.785953+00:00",
+  "updated_at": "2026-10-03T15:03:38.947891+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -391,6 +391,18 @@
         "docs/ASTRA_V2_CONTINUATION_RESULT_2026-10-03.md",
         "exports/latest_handoff.json"
       ]
+    },
+    {
+      "id": "CODEX-V2-022",
+      "owner": "codex",
+      "status": "in_progress",
+      "title": "Unified native and network analytical model",
+      "instructions": "Build sealed canonical candidate and destination model with conservative cross-source reconciliation and tested identity/date guards.",
+      "done_when": "Immutable unified bundle, exact source counts and tested unresolved syndication handling.",
+      "depends_on": [],
+      "evidence": [],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T15:03:38.947891+00:00"
     }
   ]
 }
