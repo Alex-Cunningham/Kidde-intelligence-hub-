@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "artifact_role": "offline_deployment_and_hostile_demo_delta_only",
+  "deployment": {
+    "package": "exports/v2_production_package_2026-10-03_v6",
+    "package_files_manifest_sha256": "50c91996b1fa7508ff94d423a1613c0f1c5df7cd3a2bebe970243386a46af409",
+    "release_sha256": "b9693f004d802a1355d066efdd372f1a998aa5bed02f3434f89cf1f7eb59ba91",
+    "package_file_hashes_verified": 5,
+    "source_dependency_hashes_verified": 10,
+    "approval_templates_approved": false,
+    "status": "HUMAN_REQUIRED",
+    "new_guard": "legacy dbo.reviews planned index name must be absent before first-release DDL",
+    "sql_011_012_changed_from_v5": false,
+    "azure_contacted": false,
+    "production_write_executed": false
+  },
+  "tests": {
+    "focused_deployment_package_integration": {"run": 24, "passed": 24},
+    "full_offline_suite": {"run": 588, "passed": 588}
+  },
+  "hostile_demo": {
+    "delta_document": "docs/MONDAY_HOSTILE_DEMO_DELTA_2026-10-03.md",
+    "delta_document_sha256": "fa2a234f878d8f6c70636787d7c1292c05c33128497da95b348899d3bb9bc779",
+    "stale_presenter_handoff_identified": true,
+    "powerbi_desktop_render_verified": false,
+    "source_original_identity_resolved": false,
+    "network_destination_observations_in_canonical_volume": false
+  },
+  "false_alarm_blind_second_pass": {
+    "sample_indices": "1-30",
+    "private_ignored_labels_sha256": "8ac7dde216623597a480f6a996aab49d45e36fe0a6ddd942332478adf3ca6fb1",
+    "second_pass_counts": {"true_positive": 25, "false_positive": 3, "ambiguous": 2},
+    "first_pass_counts": {"true_positive": 26, "false_positive": 2, "ambiguous": 2},
+    "agreements": 28,
+    "disagreement_sample_indices": [14, 18],
+    "independent_ground_truth_established": false
+  }
+}

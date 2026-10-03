@@ -40,9 +40,9 @@ class ProductionPackageTests(unittest.TestCase):
    with self.assertRaises(ValueError):verified_rows(p)
    (p/'manifest.json').write_text(json.dumps({'files_sha256':{'../ReviewExplorer.csv':'x'}}))
    with self.assertRaises(ValueError):verified_rows(p)
- def test_v5_release_hashes_and_zero_reuse_inventory(self):
-  root=Path(__file__).resolve().parents[1];package=root/'exports/v2_production_package_2026-10-03_v5'
-  if not package.is_dir():self.skipTest('local v5 review package unavailable')
+ def test_v6_release_hashes_and_zero_reuse_inventory(self):
+  root=Path(__file__).resolve().parents[1];package=root/'exports/v2_production_package_2026-10-03_v6'
+  if not package.is_dir():self.skipTest('local v6 review package unavailable')
   hashes=json.loads((package/'package_files_sha256.json').read_text())
   self.assertEqual(len(hashes),5)
   for name,expected in hashes.items():self.assertEqual(sha(package/name),expected)

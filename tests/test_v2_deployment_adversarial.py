@@ -85,4 +85,14 @@ class DeploymentAdversarialTests(unittest.TestCase):
   tables,views=assert_new_targets_absent(cur,foundation,serving)
   self.assertEqual((len(tables),len(views),len(set(views))),(12,8,8))
   with self.assertRaisesRegex(ValueError,'inventory differs'):assert_new_targets_absent(cur,'CREATE TABLE dbo.x (id int);',serving)
+ def test_migration_zero_reuse_guard_rejects_legacy_reviews_index_collision(self):
+  root=Path(__file__).resolve().parents[1]/'sql';foundation=(root/'011_v2_product_identity_foundation.sql').read_text();serving=(root/'012_v2_rating_first_serving.sql').read_text()
+  cur=MagicMock()
+  def execute(sql,name):
+   answer=MagicMock()
+   answer.fetchval.return_value=1 if 'sys.indexes' in sql and name=='IX_reviews_v2_posted_source_rating' else None
+   return answer
+  cur.execute.side_effect=execute
+  with self.assertRaisesRegex(ValueError,'reviews index already exists; zero-reuse release refused'):
+   assert_new_targets_absent(cur,foundation,serving)
 if __name__=='__main__':unittest.main()

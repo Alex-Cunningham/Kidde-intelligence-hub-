@@ -28,10 +28,14 @@ def assert_new_targets_absent(cur,foundation_sql,serving_sql):
  tables=re.findall(r'CREATE TABLE dbo\.([A-Za-z_][A-Za-z0-9_]*)',foundation_sql,re.I)
  views=re.findall(r'CREATE OR ALTER VIEW dbo\.([A-Za-z_][A-Za-z0-9_]*)',serving_sql,re.I)
  if len(tables)!=12 or len(set(tables))!=12 or len(views)!=8 or len(set(views))!=8:raise ValueError('release target inventory differs from approved zero-reuse plan')
+ legacy_indexes=re.findall(r'CREATE INDEX ([A-Za-z_][A-Za-z0-9_]*) ON dbo\.reviews\b',foundation_sql,re.I)
+ if legacy_indexes!=['IX_reviews_v2_posted_source_rating']:raise ValueError('legacy reviews index inventory differs from approved zero-reuse plan')
  for name in tables:
   if cur.execute("SELECT OBJECT_ID(?,N'U')",'dbo.'+name).fetchval() is not None:raise ValueError('identity target already exists; zero-reuse release refused: '+name)
  for name in views:
   if cur.execute("SELECT OBJECT_ID(?,N'V')",'dbo.'+name).fetchval() is not None:raise ValueError('serving view already exists; zero-reuse release refused: '+name)
+ for name in legacy_indexes:
+  if cur.execute("SELECT 1 FROM sys.indexes WHERE object_id=OBJECT_ID(N'dbo.reviews') AND name=?",name).fetchval() is not None:raise ValueError('reviews index already exists; zero-reuse release refused: '+name)
  return tables,views
 
 def execute_recorded_step(cur,sql,entry,receipt,path,postflight):
