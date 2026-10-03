@@ -10,7 +10,7 @@
   ],
   "task_id": "WORK-SOURCE-015",
   "outcome": "verified_native_ui_offline_pipeline_client_release_blocked",
-  "summary": "Supported direct UI fallback captured and sealed all 4450 native reviews, exact source product and catalog bindings, moderation scope, rating analytics and raw drillthrough. Native CSV155-source-identity database and separate Walmart345-observation slice retained. Client release remains blocked by source coverage, date meaning and governance.",
+  "summary": "Supported direct UI fallback captured and sealed all 4450 native reviews, exact source product and catalog bindings, moderation scope, rating analytics and raw drillthrough. The 155-source-identity native/network CSV database and separate 345-observation Walmart slice retained. Client release remains blocked by source coverage, date meaning and governance.",
   "artifacts": [
     "src/processing/bazaarvoice_staging/ui_products.py",
     "scripts/stage_bazaarvoice_ui_products.py",
