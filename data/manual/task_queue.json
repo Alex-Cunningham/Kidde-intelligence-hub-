@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T13:14:23.919480+00:00",
+  "updated_at": "2026-10-03T13:14:25.114704+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -302,6 +302,17 @@
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T13:14:23.919480+00:00"
+    },
+    {
+      "id": "WORK-NETWORK-018",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Reassess bounded network UI fallback",
+      "instructions": "Inspect legitimate authenticated UI detail routes for stable IDs, dates, destination and product attribution beyond prior card pilot. No report emails, hiddenAPI, access bypass or external communication. Backfill only if governed route validates.",
+      "done_when": "Evidence-backed pilot and implementation/acquisition if possible, otherwise precise unresolved field or access dependency.",
+      "depends_on": [],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T13:14:25.114704+00:00"
     }
   ]
 }
