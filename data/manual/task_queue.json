@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T21:34:44.562763+00:00",
+  "updated_at": "2026-10-03T21:55:58.070908+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -590,6 +590,22 @@
       "claimed_at": "2026-10-03T21:18:14.583226+00:00",
       "completed_at": "2026-10-03T21:34:44.562763+00:00",
       "result": "Report274808 delivered and retrieved;516existingdestinationobservations;0newcanonical;identityandchronologyhold;574tests pass."
+    },
+    {
+      "id": "WORK-SEMANTICS-030",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Prepare unsent Bazaarvoice clarification and Monday evidence deltas",
+      "depends_on": [
+        "WORK-NETWORK-029"
+      ],
+      "instructions": "Prepare human-review one-page questions and short email; continue safe evidence and moderation sensitivity; no send or expanded export.",
+      "done_when": "Visually verified one-page sheet, draft email and verified material deltas with hashes are handed off.",
+      "evidence": [
+        "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md"
+      ],
+      "claimed_by": "astra-master-01a0ffd1",
+      "claimed_at": "2026-10-03T21:55:58.070908+00:00"
     }
   ]
 }
