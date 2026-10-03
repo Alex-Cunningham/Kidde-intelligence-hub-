@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T15:03:40.310550+00:00",
+  "updated_at": "2026-10-03T15:03:41.587116+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -415,6 +415,18 @@
       "evidence": [],
       "claimed_by": "astra-master-01a0ffd1-continuation",
       "claimed_at": "2026-10-03T15:03:40.310550+00:00"
+    },
+    {
+      "id": "WORK-BV-024",
+      "owner": "work",
+      "status": "in_progress",
+      "title": "Full native historical archive",
+      "instructions": "Validate native all-date and pre2024 counts, earliest available date, deterministic pages and source product identity; capture supported history in separate bounded resumable batches with SHA provenance.",
+      "done_when": "Verified archive or resumable checkpoint; primary scope unchanged; displayed Connections population reconciled honestly.",
+      "depends_on": [],
+      "evidence": [],
+      "claimed_by": "astra-master-01a0ffd1-continuation",
+      "claimed_at": "2026-10-03T15:03:41.587116+00:00"
     }
   ]
 }
