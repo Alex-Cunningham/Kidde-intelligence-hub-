@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T03:27:45Z",
+  "updated_at": "2026-10-03T03:30:19Z",
   "rules": {
-    "statuses": ["ready", "in_progress", "blocked", "done"],
-    "owners": ["work", "codex", "human"],
+    "statuses": [
+      "ready",
+      "in_progress",
+      "blocked",
+      "done"
+    ],
+    "owners": [
+      "work",
+      "codex",
+      "human"
+    ],
     "claim": "Read origin/main, update one task to in_progress, and push a commit containing only coordination files before work begins. If push conflicts, pull, re-read, and retry without overwriting another claim.",
     "completion": "Set done only after the result and evidence references are recorded in exports/latest_handoff.json; otherwise set blocked with a precise blocker and next action.",
     "sensitive_data": "Commit metadata and hashes only. Do not commit raw review rows, customer data, credentials, browser profiles, or downloaded CSVs."
@@ -17,7 +26,9 @@
       "depends_on": [],
       "instructions": "In signed-in Bazaarvoice, check reports 274797, 274798, 274799, and 274800 and the authorized delivery mailbox. Record status, completed time, filename and row count when available. Do not create, delete, or resubmit reports while these are generating. If downloadable, preserve the original CSV locally and record its local path and SHA-256 in a private handoff; commit only filename, hash, headers, count, and source report ID. Stop at access restrictions or report-processing failure.",
       "done_when": "All four report statuses are verified and any available files have sealed metadata; unavailable reports have explicit blockers.",
-      "evidence": ["docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"]
+      "evidence": [
+        "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
+      ]
     },
     {
       "id": "WORK-SOURCE-002",
@@ -27,17 +38,24 @@
       "depends_on": [],
       "instructions": "Read existing accessible R&R report/source documentation and mailbox evidence for the source behind the August Amazon 482 count, underlying row-level export, eligible ASIN roster, date basis, and use rights. Record exact evidence or unknowns. Draft a concise owner question only if needed; do not send it without separate authorization.",
       "done_when": "Source/export/scope evidence is linked, or a precise external dependency is recorded.",
-      "evidence": ["docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md"]
+      "evidence": [
+        "docs/AMAZON_REVIEW_ACQUISITION_STATUS_2026-10-03.md"
+      ]
     },
     {
       "id": "CODEX-TAXONOMY-001",
       "owner": "codex",
-      "status": "ready",
+      "status": "in_progress",
       "title": "Build offline generation and competitor evidence review package",
       "depends_on": [],
       "instructions": "Search existing repository evidence for Kidde predecessor/successor generations, families, and First Alert comparables. Produce candidate relationships with exact source references, confidence and unresolved conflicts for human review. Do not approve mappings, populate taxonomy, or write Azure.",
       "done_when": "A reviewable candidate and exception package exists with no ungrounded approved relationships.",
-      "evidence": ["docs/V2_PRODUCT_MASTER_STATUS_2026-10-02.md", "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md"]
+      "evidence": [
+        "docs/V2_PRODUCT_MASTER_STATUS_2026-10-02.md",
+        "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md"
+      ],
+      "claimed_by": "codex-local-coordination-thread",
+      "claimed_at": "2026-10-03T03:30:19Z"
     },
     {
       "id": "CODEX-BV-002",
@@ -47,18 +65,25 @@
       "depends_on": [],
       "instructions": "Use the existing staging contract to prepare a month-by-month Jan 2024-present batch manifest, expected identity/date/coverage checks, and retry/resume plan. Keep it offline and do not fabricate export availability or start production persistence.",
       "done_when": "The batch plan and focused offline validation are reviewable; missing source files remain explicit blockers.",
-      "evidence": ["docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"]
+      "evidence": [
+        "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
+      ]
     },
     {
       "id": "CODEX-BV-003",
       "owner": "codex",
       "status": "blocked",
       "title": "Stage delivered network CSVs and reconcile August distinct review IDs",
-      "depends_on": ["WORK-BV-001"],
+      "depends_on": [
+        "WORK-BV-001"
+      ],
       "instructions": "After original authorized CSVs are available locally, start a new sealed offline staging run and compare distinct review identities to the August 991 retailer benchmark using governed scope and date semantics. Never treat row count as review count or a missing source as zero.",
       "done_when": "Sealed staging and explicit reconciliation reports exist, including unresolved attribution/date exceptions.",
       "blocker": "Bazaarvoice reports have not produced downloadable CSVs.",
-      "evidence": ["docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md", "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md"]
+      "evidence": [
+        "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md",
+        "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md"
+      ]
     }
   ]
 }
