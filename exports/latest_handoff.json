@@ -1,85 +1,102 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-02-safe-sprint",
-  "created_at": "2026-10-03T03:53:42.414482Z",
+  "handoff_id": "astra-2026-10-03-offline-serving",
+  "created_at": "2026-10-03T05:25:08.267549+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
     "work",
     "codex",
     "human"
   ],
-  "task_id": "WORK-BV-005",
-  "outcome": "human_required",
-  "summary": "Native pilot prepared but recipient delivery approval required; 21 native sample identities sealed locally, monthly plan QA corrected and verified, network/Amazon blocked. No client readiness claimed.",
+  "task_id": "CODEX-ANALYTICS-009",
+  "outcome": "verified_offline_progress_acquisition_incomplete",
+  "summary": "NativeJanuary acquired;155 source identities locally queryable with verifiedrawdrillthrough; datefilterevidence improved; alternativeWalmart validation inprogress. Fullhistory andclientreadiness not achieved.",
   "artifacts": [
-    "docs/ASTRA_SPRINT_HANDOFF_2026-10-02.md",
-    "exports/astra_browser_evidence_2026-10-02.json",
-    "exports/bazaarvoice_native_readiness_2026-10-02.json",
-    "exports/Bazaarvoice_integration_discussion_brief_2026-10-02.docx",
-    "exports/bazaarvoice_monthly_batch_plan_2026-10-02.json",
-    "docs/BAZAARVOICE_MONTHLY_BATCH_PLAN_2026-10-02.md",
-    "exports/bazaarvoice_native_september_acquisition_2026-10-02.json",
-    "src/processing/bazaarvoice_staging/history_plan.py",
-    "scripts/plan_bazaarvoice_history.py",
-    "tests/test_bazaarvoice_history_plan.py"
+    "src/processing/bazaarvoice_staging/stage.py",
+    "tests/test_bazaarvoice_historical_staging.py",
+    "src/intelligence/bazaarvoice_local_serving.py",
+    "scripts/build_bazaarvoice_local_serving.py",
+    "tests/test_bazaarvoice_local_serving.py",
+    "docs/BAZAARVOICE_LOCAL_SERVING_2026-10-03.md",
+    "exports/bazaarvoice_local_serving_2026-10-03.json",
+    "exports/bazaarvoice_monthly_batch_plan_2026-10-03.json",
+    "exports/bazaarvoice_network_september_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_native_january_2024_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_native_august_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_native_september_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json",
+    "exports/bazaarvoice_supported_route_evidence_2026-10-03.json",
+    "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
   ],
   "artifact_sha256": {
-    "docs/ASTRA_SPRINT_HANDOFF_2026-10-02.md": "93189cc992cb77bafd3af1d6ea6a7e3cbe83332608fceea800c4527b4acef720",
-    "exports/astra_browser_evidence_2026-10-02.json": "58da1dfcd1e0ceea39be5849aa85e90572959327581f03e271473ebfadaae58d",
-    "exports/bazaarvoice_native_readiness_2026-10-02.json": "319bd199ce512c3bbb157dbd8b4f372d31c85d1e9b845172895c192b762773d2",
-    "exports/Bazaarvoice_integration_discussion_brief_2026-10-02.docx": "ad1343acb68eb3b580e08b020356dcf3d0f4f4d4b0411dc2a86449d1f370a1b5",
-    "exports/bazaarvoice_monthly_batch_plan_2026-10-02.json": "29af9b72704e5ed32205e3dd6e9f9ce9fb020fe34c8d8fbf0bf121ea69e40cba",
-    "docs/BAZAARVOICE_MONTHLY_BATCH_PLAN_2026-10-02.md": "f61352d6342c4030ebca3845a62a30b49aecdc3a0ac96e6d5298f160f3b11fff",
-    "exports/bazaarvoice_native_september_acquisition_2026-10-02.json": "b5017556818dbf3980a70a499f2d9ce25bea5df13df463894219935989fec541",
-    "src/processing/bazaarvoice_staging/history_plan.py": "3dfc4359882026eeec54eedbd1a5ab4b6449ea263998466f7353d5d05689b33c",
-    "scripts/plan_bazaarvoice_history.py": "ec2292ae49cf92a5d9d7b1cdba623134f49227ba4d51659c4cc858a410c05e75",
-    "tests/test_bazaarvoice_history_plan.py": "1ad13a65de995c4a1ad998d4241aa6995f738015e5b4662278167e6bd9e48b81"
+    "src/processing/bazaarvoice_staging/stage.py": "bd7abd9dac36aeec23b16d1e066d36d38012674a1bf0b742818e5d35e4a75025",
+    "tests/test_bazaarvoice_historical_staging.py": "47d7351d542df964a6a12f1a8725cf11c646e3095c34f453ab0d10d5866bcb69",
+    "src/intelligence/bazaarvoice_local_serving.py": "f3f7ffe8bb70584776685c7cd22fbf29c5fbdfafcb9e94f65d09535fbe56543d",
+    "scripts/build_bazaarvoice_local_serving.py": "26d6be716e61e98b851a592d917776d73a032558f5c98804baf8ab9be00f286e",
+    "tests/test_bazaarvoice_local_serving.py": "183f9430e3d92a30c0896010540c22904bf552d4155d0f4d8997e93370a1298b",
+    "docs/BAZAARVOICE_LOCAL_SERVING_2026-10-03.md": "8fc384f97de21cd00eac27278558a6d6f58e2cb80a57f02b43944b5cb51ad920",
+    "exports/bazaarvoice_local_serving_2026-10-03.json": "04ba29d630bcbddfb2cf8ecd49b6e80140c94e8187826e4972cf0d336b132bb3",
+    "exports/bazaarvoice_monthly_batch_plan_2026-10-03.json": "e1adbcbe9f15b79ad77afd65c356d4bccdcfddbcbbaae6b78fc3d23cec55a36d",
+    "exports/bazaarvoice_network_september_acquisition_2026-10-03.json": "170da56e43f54dd5401739cdcdcb643a92a2e0f9b09d4c89c691e0a5f2e71fd5",
+    "exports/bazaarvoice_native_january_2024_acquisition_2026-10-03.json": "b8b06de321b23b86b5ad10f997a3d9377723ff31232efd8a44ee2807302b6908",
+    "exports/bazaarvoice_native_august_acquisition_2026-10-03.json": "20f7f91e5bae0ab68c0d430ed543f92e2b822bae7d6e1c60ff63c483cc983446",
+    "exports/bazaarvoice_native_september_acquisition_2026-10-03.json": "d38441517981a80b30f8f6421ac773dffb5998ebfed0c77dfce28ae7cb114ed0",
+    "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json": "4cf1ea08c20024051ad68d6024a5c95a8460f455993b56d56eee0dd392e8d3a4",
+    "exports/bazaarvoice_supported_route_evidence_2026-10-03.json": "2f1b321f8e5e146baa0b95265cd29043840c53a1d9fb8e05703427a0e09ba070",
+    "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md": "531366a16314520e5fa3cbac68c6265812a0a6b778b5b048a36ca4ac5fedd731"
   },
   "completed_tasks": [
-    "WORK-BV-001",
-    "WORK-SOURCE-002",
-    "CODEX-BV-002",
-    "WORK-BV-004",
-    "CODEX-BV-006"
+    "WORK-SOURCE-007",
+    "CODEX-BV-008",
+    "CODEX-ANALYTICS-009"
   ],
+  "in_progress_tasks": [
+    "CODEX-SOURCE-010",
+    "CODEX-TAXONOMY-001"
+  ],
+  "source_coverage": {
+    "native_offline_distinct": 22,
+    "native_catalog_joined": 22,
+    "native_quarantined": 0,
+    "network_offline_distinct": 133,
+    "network_unmapped_product_count": 133,
+    "network_quarantined": 0,
+    "served_source_identities": 155,
+    "verified_raw_drillthrough": 155,
+    "monthly_batches": 68,
+    "partial_observed_batches": 4,
+    "unavailable_batches": 64,
+    "proven_complete_batches": 0,
+    "jan2024_rows_acquired": 1,
+    "amazon_rows_verified": 0,
+    "persisted_august_comparable_baseline": 31,
+    "client_august_benchmark": 991,
+    "production_changed": false
+  },
+  "tests": {
+    "focused_bazaarvoice": 24,
+    "real_raw_drillthrough": 155,
+    "aggregate_acceptance_checks": 7,
+    "independent_qa": "accepted after fractional-rating and malformed-timestamp fixes"
+  },
   "blockers": [
-    "Recipient-specific approval required for native report delivery",
-    "Four network reports Generating with no available file",
-    "Amazon row-level source/roster/date/rights unknown",
-    "Portal report filter date basis unverified",
-    "Full historical and benchmark coverage absent"
+    "Additional export recipient approval pending",
+    "Four network reports remain unavailable",
+    "Amazon row-level source unresolved",
+    "64 monthly source batches unavailable and no complete month proven",
+    "V2 taxonomy/comparison relationships unapproved"
   ],
   "next_actions": [
-    "Human approves exact native report delivery",
-    "Run and validate January native pilot then monthly batches as reliability allows",
-    "Check pending network reports without resubmission",
-    "Obtain separately authorized source-owner clarification",
-    "Review existing taxonomy task when owner returns"
+    "Finish alternate Walmart offline evidence validation",
+    "Obtain recipient-specific approval then continue native batches",
+    "Download pending network reports when legitimatelyavailable",
+    "Resolve client date/timezone and identity governance beforeclientdelivery"
   ],
-  "tests": {
-    "focused_staging_planner": 10,
-    "identity_backend": 21,
-    "full_regression_this_run": false
-  },
-  "source_coverage": {
-    "native_offline_distinct": 21,
-    "native_catalog_joined": 21,
-    "native_quarantined": 0,
-    "monthly_batches": 68,
-    "partial_observed_batches": 2,
-    "unavailable_batches": 66,
-    "proven_complete_batches": 0,
-    "jan2024_rows_acquired": 0,
-    "amazon_rows_verified": 0,
-    "new_downloads": 0
-  },
-  "confidence": {
-    "verified_local_and_ui_facts": "high",
-    "historical_completeness": "unverified",
-    "client_benchmark_equivalence": "unverified"
-  },
   "production_write_executed": false,
   "power_bi_modified": false,
   "messages_sent": false,
-  "new_reports_submitted": 0
+  "new_reports_submitted": 0,
+  "client_ready": false,
+  "overall_client_readiness_percentage": null,
+  "percentage_reason": "No governed scoring rubric; historical complete batches0/68, production comparableAugustbaseline31/991 unchanged."
 }

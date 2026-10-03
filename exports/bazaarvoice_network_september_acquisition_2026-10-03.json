@@ -1,0 +1,55 @@
+{
+  "artifact_role": "offline_acquisition_provenance_sidecar",
+  "catalog_file": {
+    "original_filename": "Bazaarvoice_Kidde_V2_validation_product_catalog_active_and_inactive_2026_10_02_23_15.csv",
+    "raw_rows": 567,
+    "sha256": "2762e963b036941b4ab00cb9a6c792b815c420b44349c6208c4a8ed524fd2bf8"
+  },
+  "complete_month_or_requested_window_proven": false,
+  "coverage_state": "PARTIAL_OBSERVED",
+  "destination_counts": {
+    "canadiantire-ca": 9,
+    "homedepot": 90,
+    "homedepot-canada": 6,
+    "walmart": 28
+  },
+  "distinct_destination_review_identities": 133,
+  "distinct_review_ids_ignoring_destination": 133,
+  "network_product_id_mapping_state": "UNRESOLVED_DESTINATION_IDENTITY",
+  "observed_submission_after_requested_window": 0,
+  "observed_submission_before_requested_window": 4,
+  "observed_submission_within_requested_window": 129,
+  "offline_staged_at_utc": "2026-10-03T05:09:42+00:00",
+  "original_downloaded_at": "UNKNOWN",
+  "production_write_executed": false,
+  "quarantined_rows": 0,
+  "rating_bucket_counts": {
+    "1": 26,
+    "2": 3,
+    "3": 2,
+    "4": 11,
+    "5": 91
+  },
+  "report_filter_date_basis": "UNVERIFIED",
+  "report_filter_timezone": "UNVERIFIED",
+  "report_submission_by_this_task": false,
+  "requested_filter_end_inclusive": "2026-09-27",
+  "requested_filter_start_inclusive": "2026-09-21",
+  "run_id": "network_september_21_27_2026_20261003",
+  "run_manifest_sha256": "8ed546f617f5c2a6fe3a2b2f6fbc4f2f605d18115e035e66c6116c798207a36b",
+  "run_seal_verified": true,
+  "schema_version": 1,
+  "source_file": {
+    "original_filename": "Bazaarvoice_Kidde_V2_validation_network_reviews_2026_09_21_to_09_27_2026_10_02_23_14.csv",
+    "raw_rows": 133,
+    "sha256": "0d54cf4f87723cbf4bfa8338256c7bc36a056b5b04d1dbc0d8667968e90677f5"
+  },
+  "source_kind": "network",
+  "source_observed_date_field": "Review Submission Date",
+  "source_observed_date_max": "2026-09-27",
+  "source_observed_date_min": "2026-09-19",
+  "source_observed_date_timezone": "UNVERIFIED",
+  "source_report_id": "274790",
+  "source_report_id_basis": "Orchestrator-reported Bazaarvoice network report UI; report configuration export not retained here",
+  "staged_rows": 133
+}

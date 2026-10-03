@@ -57,3 +57,7 @@ The current native August evidence contains 18 rows. Its catalog join verifies
 native Bazaarvoice Product IDs against the supplied 567-row catalog, not
 against the unapproved V2 product proposal. August network chunks have not
 been supplied to this framework, so full August reconciliation remains open.
+
+## Strict source value validation
+
+Discrete Bazaarvoice ratings must be integral 1–5 values; fractional ratings are quarantined as `noninteger_rating`, never silently removed from a served mean. Source dates accept `YYYY-MM-DD` or complete `YYYY-MM-DD[ T]HH:MM:SS` timestamps with optional 1–6 fractional-second digits and optional `Z` or `±HH:MM` offset. The entire value is validated; invalid clock values or trailing content quarantine the row. Raw values remain preserved and displayed dates are not timezone-converted. Existing sealed runs are not rewritten; local serving rejects legacy accepted rows incompatible with this contract.

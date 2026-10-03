@@ -1,4 +1,5 @@
 import csv
+from src.processing.bazaarvoice_staging.stage import observed_date
 import json
 import tempfile
 import unittest
@@ -50,6 +51,30 @@ class HistoricalStagingTests(unittest.TestCase):
             (run / "raw" / result["raw_evidence"][1]["stored_path"].split("/")[-1]).chmod(0o644)
             (run / result["raw_evidence"][1]["stored_path"]).write_text("altered")
             self.assertFalse(verify(run))
+
+    def test_complete_supported_dates_and_timestamps(self):
+        for value in ('2024-02-29', '2026-08-01 23:59:59', '2026-08-01T01:02:03.123456Z', '2026-08-01T23:30:00-05:00'):
+            with self.subTest(value=value):
+                self.assertEqual(observed_date(value), value[:10])
+        for value in ('2026-08-01 99:99:99', '2026-08-01Tbanana', '2026-02-29', '2026-08-01 12:00:00 trailing', '2026-08-01T12:00:00+01:70'):
+            with self.subTest(value=value):
+                self.assertIsNone(observed_date(value))
+
+    def test_noninteger_and_invalid_timestamp_rows_quarantined(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            catalog, native = root / 'catalog.csv', root / 'native.csv'
+            make_csv(catalog, ['Product ID'], [{'Product ID':'p'}])
+            base = {'Review ID':'valid', 'Product ID':'p', 'Overall Rating':'5',
+                    'Review Submission Date':'2026-08-01 12:00:00', 'Review First Moderated Date':''}
+            rows = [base, dict(base, **{'Review ID':'fractional', 'Overall Rating':'4.5'}),
+                    dict(base, **{'Review ID':'badtime', 'Review Submission Date':'2026-08-01 99:99:99'}),
+                    dict(base, **{'Review ID':'badmoderation', 'Review First Moderated Date':'2026-08-01Tbanana'})]
+            make_csv(native, list(base), rows)
+            result = stage(native_paths=[native],network_paths=[],catalog_path=catalog,output_root=root/'runs',run_id='validation')
+            self.assertEqual(result['staged_rows'],1)
+            self.assertEqual(result['quarantined_rows'],3)
+            self.assertEqual(result['quarantine_reason_counts'], {'invalid_moderation_date':1, 'missing_or_invalid_submission_date':1, 'noninteger_rating':1})
 
     def test_conflict_and_missing_identity_quarantine(self):
         with tempfile.TemporaryDirectory() as temp:

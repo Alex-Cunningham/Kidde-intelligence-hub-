@@ -1,0 +1,29 @@
+{
+  "artifact_role": "offline_acquisition_provenance_sidecar",
+  "complete_month_or_requested_window_proven": false,
+  "coverage_state": "PARTIAL_OBSERVED",
+  "offline_staged_at_utc": "UNKNOWN",
+  "original_downloaded_at": "UNKNOWN",
+  "production_write_executed": false,
+  "quarantined_rows": 0,
+  "report_created_at_utc": "2026-10-03T00:06:00Z",
+  "report_filter_date_basis": "Review Submission Date",
+  "report_filter_date_basis_evidence": "Full native Outlook delivery metadata, report-specific instance kidde and Review Submission Date filter.",
+  "report_filter_date_basis_reference": "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json",
+  "report_filter_date_basis_reference_sha256": "4cf1ea08c20024051ad68d6024a5c95a8460f455993b56d56eee0dd392e8d3a4",
+  "report_filter_timezone": "UNVERIFIED",
+  "requested_filter_end_inclusive": "2026-08-31",
+  "requested_filter_start_inclusive": "2026-08-01",
+  "run_id": "native_august_2026_20261003",
+  "run_manifest_sha256": "4557adfc57cb7007cba507e9e4acd0b76032e9a859292845ffe219944dfbc0b2",
+  "schema_version": 1,
+  "source_file": {
+    "original_filename": "Bazaarvoice_Kidde_V2_validation_native_reviews_2026_08_01_to_08_31_2026_10_03_00_06.csv",
+    "raw_rows": 18,
+    "sha256": "29b4e72fc42b022f1fd07587ea1455e179735f8b87429aa6da5b9939ffe0a314"
+  },
+  "source_kind": "native",
+  "source_report_id": "274792",
+  "source_report_id_basis": "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json",
+  "staged_rows": 18
+}

@@ -1,0 +1,47 @@
+{
+  "artifact_role": "offline_acquisition_provenance_sidecar",
+  "catalog_file": {
+    "original_filename": "Bazaarvoice_Kidde_V2_validation_product_catalog_active_and_inactive_2026_10_02_23_15.csv",
+    "raw_rows": 567,
+    "sha256": "2762e963b036941b4ab00cb9a6c792b815c420b44349c6208c4a8ed524fd2bf8"
+  },
+  "complete_month_or_requested_window_proven": false,
+  "coverage_state": "PARTIAL_OBSERVED",
+  "distinct_source_review_ids": 1,
+  "exact_catalog_product_id_joins": 1,
+  "offline_staged_at_utc": "2026-10-03T05:15:23+00:00",
+  "original_downloaded_at": "UNKNOWN",
+  "out_of_requested_observed_submission_window": 0,
+  "production_write_executed": false,
+  "quarantined_rows": 0,
+  "rating_bucket_counts": {
+    "5": 1
+  },
+  "report_created_at_utc": "2026-10-03T05:04:00Z",
+  "report_filter_date_basis": "Review Submission Date",
+  "report_filter_date_basis_evidence": "Full native Outlook delivery metadata, report-specific instance kidde and Review Submission Date filter.",
+  "report_filter_date_basis_reference": "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json",
+  "report_filter_date_basis_reference_sha256": "4cf1ea08c20024051ad68d6024a5c95a8460f455993b56d56eee0dd392e8d3a4",
+  "report_filter_timezone": "UNVERIFIED",
+  "report_submission_by_this_task": false,
+  "requested_filter_end_inclusive": "2024-01-31",
+  "requested_filter_start_inclusive": "2024-01-01",
+  "run_id": "native_january_2024_20261003",
+  "run_manifest_sha256": "88357f111a56f515ab5846b85ca3ff8ee7371af197060b56bfaf4833834beaee",
+  "run_seal_verified": true,
+  "schema_version": 1,
+  "source_file": {
+    "original_filename": "Bazaarvoice_Kidde_V2_native_history_2024_01_2026_10_03_05_04 (1).csv",
+    "raw_rows": 1,
+    "sha256": "10d1f00f892364e7165686626e641a126530a609fab744d612e9742a92b5b900"
+  },
+  "source_kind": "native",
+  "source_observed_date_field": "Review Submission Date",
+  "source_observed_date_max": "2024-01-23",
+  "source_observed_date_min": "2024-01-23",
+  "source_observed_date_timezone": "UNVERIFIED",
+  "source_report_id": "274801",
+  "source_report_id_basis": "Orchestrator-observed native Bazaarvoice report UI",
+  "source_report_last_run_ui": "2026-10-03 00:04 America/Chicago",
+  "staged_rows": 1
+}

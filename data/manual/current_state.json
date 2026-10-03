@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "as_of": "2026-10-02",
-  "phase": "offline_acquisition_human_gate",
+  "as_of": "2026-10-03",
+  "phase": "offline_serving_available_acquisition_incomplete",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
     "historical_review_coverage": "not_ready",
     "bazaarvoice_network_august": "waiting_for_reports_274797_274800",
     "amazon_row_level": "not_ready",
-    "review_date_semantics": "requires_client_definition",
+    "review_date_semantics": "native_submission_filter_verified_three_reports_network_filter_timezone_and_client_posted_definition_unresolved",
     "generation_and_competitor_mappings": "requires_evidence_review",
     "power_bi_v2": "not_ready",
-    "bazaarvoice_native_acquisition": "ready_with_conditions_pilot_recipient_approval_required"
+    "bazaarvoice_native_acquisition": "ready_with_conditions_remaining_batches_recipient_approval_required",
+    "offline_bazaarvoice_serving": "verified_155_source_identities_not_client_ready"
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
@@ -23,7 +24,16 @@
     "exports/Bazaarvoice_integration_discussion_brief_2026-10-02.docx",
     "exports/bazaarvoice_monthly_batch_plan_2026-10-02.json",
     "docs/BAZAARVOICE_MONTHLY_BATCH_PLAN_2026-10-02.md",
-    "exports/bazaarvoice_native_september_acquisition_2026-10-02.json"
+    "exports/bazaarvoice_native_september_acquisition_2026-10-02.json",
+    "docs/BAZAARVOICE_LOCAL_SERVING_2026-10-03.md",
+    "exports/bazaarvoice_local_serving_2026-10-03.json",
+    "exports/bazaarvoice_monthly_batch_plan_2026-10-03.json",
+    "exports/bazaarvoice_network_september_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_native_january_2024_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_native_august_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_native_september_acquisition_2026-10-03.json",
+    "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json",
+    "exports/bazaarvoice_supported_route_evidence_2026-10-03.json"
   ],
   "next_work_task": "WORK-BV-005",
   "next_codex_task": "CODEX-TAXONOMY-001",
@@ -34,17 +44,24 @@
     "Authorize outbound support/client messages separately",
     "Explicitly approve native review-level export delivery to existing KiddeTeam mailbox before new report execution"
   ],
-  "updated_at": "2026-10-03T03:53:42.414482Z",
+  "updated_at": "2026-10-03T05:25:08.267549+00:00",
   "source_coverage": {
-    "native_offline_distinct": 21,
-    "native_catalog_joined": 21,
+    "native_offline_distinct": 22,
+    "native_catalog_joined": 22,
     "native_quarantined": 0,
+    "network_offline_distinct": 133,
+    "network_unmapped_product_count": 133,
+    "network_quarantined": 0,
+    "served_source_identities": 155,
+    "verified_raw_drillthrough": 155,
     "monthly_batches": 68,
-    "partial_observed_batches": 2,
-    "unavailable_batches": 66,
+    "partial_observed_batches": 4,
+    "unavailable_batches": 64,
     "proven_complete_batches": 0,
-    "jan2024_rows_acquired": 0,
+    "jan2024_rows_acquired": 1,
     "amazon_rows_verified": 0,
-    "new_downloads": 0
+    "persisted_august_comparable_baseline": 31,
+    "client_august_benchmark": 991,
+    "production_changed": false
   }
 }

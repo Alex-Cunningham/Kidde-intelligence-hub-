@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-10-03",
+  "observations": {
+    "native_report_274801": "Completed; downloaded CSV; one January 2024 review staged separately",
+    "network_report_274800": "Generating confirmed by disabled action menu; no Download latest",
+    "network_reports_274797_274798_274799": "Last run remains blank on refreshed list; previous Generating observation retained",
+    "archive_pages_2_3": "No available raw review download found; completed older reports were aggregate templates",
+    "connections": "No visible bulk export route found in inspected account UI; not a claim that provider has no API",
+    "network_report_273812": "Existing XLSX preserved; 124 rows lacking Review ID, Review Submission Date, Product ID; evidence-only"
+  },
+  "official_documentation": [
+    {
+      "url": "https://docs.bazaarvoice.com/articles/#!ratings-reviews/reports-faqs",
+      "observed_updated_on": "2026-10-01",
+      "facts": [
+        "Generated reports can be downloaded for 14 days",
+        "Most reports generate in 10 minutes but may take a few hours depending on scope and load"
+      ]
+    },
+    {
+      "url": "https://docs.bazaarvoice.com/articles/#!ratings-reviews/report-templates",
+      "observed_updated_on": "2026-10-01",
+      "facts": [
+        "Download network Review & Responses is a supported raw XLSX or CSV export"
+      ]
+    }
+  ],
+  "report_filter_date_basis": {
+    "native_reports_274801_274792_274789": "Review Submission Date, explicit delivery email filter metadata",
+    "network_report_274790": "UNVERIFIED; delivery email says Custom without a date field",
+    "timezone_and_published_equivalence": "UNVERIFIED"
+  },
+  "new_report_submission_gate": "Explicit approval of review-level export delivery to kiddeteam@truepointagency.com pending; automatic approval review previously rejected submission",
+  "production_write_executed": false,
+  "power_bi_modified": false,
+  "messages_sent": false,
+  "delivery_evidence": "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json"
+}

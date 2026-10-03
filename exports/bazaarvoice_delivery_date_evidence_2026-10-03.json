@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "evidence_type": "human_visible_native_outlook_delivery_metadata",
+  "observed_on": "2026-10-03",
+  "mailbox": "KiddeTeam",
+  "sender": "Bazaarvoice Client Care",
+  "receipts": [
+    {
+      "report_id": "274801",
+      "subject": "Kidde V2 native history 2024-01",
+      "created_at_utc": "2026-10-03T05:04:00Z",
+      "requested_start": "2024-01-01",
+      "requested_end": "2024-01-31",
+      "filter_instance": "kidde",
+      "filter_date_field": "Review Submission Date",
+      "file_format": "CSV",
+      "schedule": "None"
+    },
+    {
+      "report_id": "274792",
+      "subject": "Kidde V2 validation native reviews 2026-08-01 to 08-31",
+      "created_at_utc": "2026-10-03T00:06:00Z",
+      "requested_start": "2026-08-01",
+      "requested_end": "2026-08-31",
+      "filter_instance": "kidde",
+      "filter_date_field": "Review Submission Date",
+      "file_format": "CSV",
+      "schedule": "None"
+    },
+    {
+      "report_id": "274789",
+      "subject": "Kidde V2 validation native reviews 2026-09-21 to 09-27",
+      "created_at_utc": "2026-10-02T23:12:00Z",
+      "requested_start": "2026-09-21",
+      "requested_end": "2026-09-27",
+      "filter_instance": "kidde",
+      "filter_date_field": "Review Submission Date",
+      "file_format": "CSV",
+      "schedule": "None"
+    },
+    {
+      "report_id": "274790",
+      "subject": "Kidde V2 validation network reviews 2026-09-21 to 09-27",
+      "created_at_utc": "2026-10-02T23:14:00Z",
+      "date_range_display": "Custom",
+      "filter_instance": "kidde",
+      "filter_date_field": "NOT_SHOWN",
+      "file_format": "CSV",
+      "schedule": "None"
+    }
+  ],
+  "limits": [
+    "Observed metadata only; signed download links omitted",
+    "Report-specific native filter field verified; no timezone or publication equivalence inferred",
+    "Report creation time is not download or review collection time",
+    "No complete-month population claim"
+  ]
+}

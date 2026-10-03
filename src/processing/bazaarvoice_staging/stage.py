@@ -11,7 +11,7 @@ import json
 import re
 import shutil
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
@@ -54,16 +54,23 @@ def csv_rows(path: Path) -> tuple[list[str], list[dict[str, str]]]:
 
 
 def observed_date(raw: str) -> str | None:
-    """Keep original value elsewhere; this is a calendar-date extraction, not a timezone claim."""
+    """Validate the entire supported source value, preserving its displayed date.
+
+    Supports YYYY-MM-DD or a full HH:MM:SS timestamp, optional microseconds,
+    and optional Z/HH:MM offset. No timezone is inferred or converted.
+    """
     raw = raw.strip()
-    if not raw:
-        return None
-    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}(?:[ T].+)?", raw):
-        return None
+    date_part = r"\d{4}-\d{2}-\d{2}"
+    time_part = r"(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d{1,6})?"
+    offset = r"(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)?"
     try:
-        return date.fromisoformat(raw[:10]).isoformat()
+        if re.fullmatch(date_part, raw):
+            return date.fromisoformat(raw).isoformat()
+        if re.fullmatch(date_part + r"[ T]" + time_part + offset, raw):
+            return datetime.fromisoformat(raw.replace("Z", "+00:00")).date().isoformat()
     except ValueError:
         return None
+    return None
 
 
 def _row_hash(row: dict[str, str]) -> str:
@@ -150,8 +157,10 @@ def stage(*, native_paths: list[Path], network_paths: list[Path], catalog_path: 
                     problems.append("invalid_moderation_date")
                 try:
                     rating = Decimal(row.get("Overall Rating", "").strip())
-                    if not 1 <= rating <= 5:
+                    if not rating.is_finite() or not 1 <= rating <= 5:
                         problems.append("invalid_rating")
+                    elif rating != rating.to_integral_value():
+                        problems.append("noninteger_rating")
                 except InvalidOperation:
                     problems.append("invalid_rating")
                 if review_id and key in seen:

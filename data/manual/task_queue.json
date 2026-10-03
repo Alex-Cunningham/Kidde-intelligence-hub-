@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T05:18:41.446102+00:00",
+  "updated_at": "2026-10-03T05:25:08.267549+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -120,7 +120,7 @@
     {
       "id": "WORK-BV-005",
       "owner": "work",
-      "status": "in_progress",
+      "status": "blocked",
       "title": "Validate native historical route and execute controlled backfill when ready",
       "depends_on": [],
       "instructions": "User explicitly authorizes source-specific historical acquisition Jan2024 onward once READY_WITH_CONDITIONS. Assess native independently, capture exact filters and source dates, preserve originals and metadata, stage locally, never claim source completeness from row count. Do not alter or resubmit pending network reports.",
@@ -130,9 +130,9 @@
       "evidence": [
         "docs/BAZAARVOICE_HISTORICAL_OFFLINE_STAGING.md"
       ],
-      "blocker_type": "WAITING_EXTERNAL",
-      "blocker": "Live January report274801 now exists and is Generating; creation actor not inferred. No resubmission. Approval for additional report delivery remains unresolved.",
-      "next_action": "Inspect legitimate alternatives and process existing report when delivered."
+      "blocker_type": "HUMAN_REQUIRED",
+      "blocker": "January274801 completed, downloaded and staged. Further native export jobs require recipient-specific approval for review-level delivery; approval request pending.",
+      "next_action": "After approval, acquire remaining native historical batches without resubmitting pending network jobs."
     },
     {
       "id": "CODEX-BV-006",
@@ -154,35 +154,44 @@
     {
       "id": "WORK-SOURCE-007",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Find alternate supported Bazaarvoice acquisition route",
       "instructions": "Inspect signed-in Connections and accessible supported export/feed UI read-only for Jan2024 onward row-level acquisition; no hidden APIs, credentials, access bypass, report resubmission or external messages.",
       "done_when": "Exact supported route capability and safe next action or concrete account restriction recorded.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T05:07:26.082466Z"
+      "claimed_at": "2026-10-03T05:07:26.082466Z",
+      "completed_at": "2026-10-03T05:25:08.267549+00:00",
+      "result": "Supported account/archive routes inspected; January CSV and existing124-row XLSX downloaded. No second ready bulk route found; report retention14days documented.",
+      "handoff_id": "astra-2026-10-03-offline-serving"
     },
     {
       "id": "CODEX-BV-008",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Stage existing delivered network sample and quantify source grain",
       "instructions": "Preserve original legitimate September network CSV and source metadata in new sealed offline stage. Distinct source/destination IDs, date ranges, duplicate/conflict and unmatched product counts; no guessed destination/model approvals.",
       "done_when": "Immutable stage verifies and safe aggregate coverage/provenance report exists.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T05:07:26.082466Z"
+      "claimed_at": "2026-10-03T05:07:26.082466Z",
+      "completed_at": "2026-10-03T05:25:08.267549+00:00",
+      "result": "September network133 sealed, no quarantine, four source submission dates outside requested reportwindow; productmapping unresolved. LegacyXLSX124 evidence-only.",
+      "handoff_id": "astra-2026-10-03-offline-serving"
     },
     {
       "id": "CODEX-ANALYTICS-009",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Implement offline rating first serving and review drillthrough",
       "instructions": "Use verified sealed runs to generate local queryable analytics dataset with source identity/date/provenance, rating volume trends and review evidence linkage. Extend existing contracts where possible; no production, no Power BI publication, no false completeness.",
       "done_when": "Meaningful acceptance tests prove rating math, arbitrary periods, monthly trends, deduplication, quarantine exclusion, source coverage and raw lineage; real available data local output built.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T05:07:26.082466Z"
+      "claimed_at": "2026-10-03T05:07:26.082466Z",
+      "completed_at": "2026-10-03T05:25:08.267549+00:00",
+      "result": "155 source identities served locally;155 raw drillthroughs,7 aggregate checks and24 focused tests pass after independent rating/date QA fixes.",
+      "handoff_id": "astra-2026-10-03-offline-serving"
     },
     {
       "id": "CODEX-SOURCE-010",
