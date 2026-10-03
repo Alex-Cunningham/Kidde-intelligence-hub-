@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T06:02:48.446417+00:00",
+  "updated_at": "2026-10-03T06:06:16.439367+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -196,40 +196,49 @@
     {
       "id": "CODEX-SOURCE-010",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Validate existing Walmart history for a separate offline evidence slice",
       "instructions": "Reuse validated local review batches and raw lineage; bound source-native stable identity/date/rating, apply Jan2024 cutoff, preserve mapping quarantine and unknown overlap; no production writes, no added acquisition claims, no naive merge with Bazaarvoice. Build reusable offline source slice only after existing hash evidence verifies.",
       "done_when": "Hash-bound separate local slice and metadata-only coverage/overlap validation are verified with meaningful tests or exact existing adapter validation; raw rows stay local.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T05:18:41.446102+00:00"
+      "claimed_at": "2026-10-03T05:18:41.446102+00:00",
+      "completed_at": "2026-10-03T06:06:16.439367+00:00",
+      "result": "Verified 345 Jan2024+ Walmart observations from retained evidence, 368 raw drillthroughs and38 pages; sourcewave3 excluded for two current raw hash mismatches. Separate local slice only.",
+      "handoff_id": "astra-2026-10-03-native-ui-history"
     },
     {
       "id": "CODEX-SOURCE-011",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Check retained Home Depot and Lowes evidence for alternate historical coverage",
       "instructions": "Bounded read-only verification of at most two strongest governed local source batches and postflights; identify source-native identity, Jan2024-present dates and current raw-hash integrity. No new acquisition, production writes or inferred identity/date equivalence.",
       "done_when": "Exact reusable source paths and verified counts or concrete integrity/date/identity blocker recorded.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T05:27:42.042293+00:00"
+      "claimed_at": "2026-10-03T05:27:42.042293+00:00",
+      "completed_at": "2026-10-03T06:06:16.439367+00:00",
+      "result": "Bounded retained Home Depot and Lowes verification completed;50 Home Depot native identities with dates conditionally reusable, Lowes native identity/date unresolved.",
+      "handoff_id": "astra-2026-10-03-native-ui-history"
     },
     {
       "id": "WORK-SOURCE-012",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Validate direct visible native review history as an acquisition fallback",
       "instructions": "Read-only native review-management UI: inspect stableID, visibledate semantics, productreferences and supported pagination/export. No hidden APIs, credentials, access bypass, email submission or bulk action. Only preserve local evidence if required source fields validate.",
       "done_when": "Direct UI route supported fields and scalable safe method are evidenced, or precise missing-field/access limitation recorded.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T05:30:01.721304+00:00"
+      "claimed_at": "2026-10-03T05:30:01.721304+00:00",
+      "completed_at": "2026-10-03T06:06:16.439367+00:00",
+      "result": "Captured all178 native UI pages and4450 distinctIDs with no gaps or duplicates. Source submission dates still quarantined.",
+      "handoff_id": "astra-2026-10-03-native-ui-history"
     },
     {
       "id": "CODEX-BV-013",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Validate and seal visible native UI review captures",
       "instructions": "Validate a direct UI pilot against visible submission-date filter, review IDs, complete text, rating, date labels and retained native CSV overlaps. Build source-specific offline staging only if provenance and identity/date requirements hold; preserve missing product IDs as unresolved, no catalog-name approval. Keep UI corpus separate from native CSV corpus and quantify overlap before any merge. No browser control, production, exports by email, or raw Git commits.",
       "done_when": "Pilot readiness and executable sealed UI staging are tested; all acquired pages have stable range/identity checks, manifests, source-date lineage, explicit incomplete/mapping states and safe aggregate output.",
@@ -237,18 +246,24 @@
         "WORK-SOURCE-012"
       ],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T05:34:55.712968+00:00"
+      "claimed_at": "2026-10-03T05:34:55.712968+00:00",
+      "completed_at": "2026-10-03T06:06:16.439367+00:00",
+      "result": "Sealed4450 UI observations independently checked;34 focused Bazaarvoice tests pass;22 native CSV IDs overlap, five date differences retained.",
+      "handoff_id": "astra-2026-10-03-native-ui-history"
     },
     {
       "id": "WORK-SOURCE-014",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Validate direct Connections historical review capture fallback",
       "instructions": "Read-only supported Connections UI; inspect date range, review-only filter, native identity, rating, full text and pagination as an alternate to delayed network reports. No report submission/email, hiddenAPI, credentials, external messages, moderation or access bypass. Pilot only until source requirements validate.",
       "done_when": "Direct UI route required fields and safe pagination evidenced, or precise unresolved source limitation recorded.",
       "depends_on": [],
       "claimed_by": "astra-master-01a0ffd1-delegated",
-      "claimed_at": "2026-10-03T05:48:11.271793+00:00"
+      "claimed_at": "2026-10-03T05:48:11.271793+00:00",
+      "completed_at": "2026-10-03T06:06:16.439367+00:00",
+      "result": "Connections filtered15501 reviews; supported100-card pagination verified, stable ID/exactdate/ProductID not exposed in inspected cards. Discovery complete, canonical route blocked.",
+      "handoff_id": "astra-2026-10-03-native-ui-history"
     },
     {
       "id": "WORK-SOURCE-015",

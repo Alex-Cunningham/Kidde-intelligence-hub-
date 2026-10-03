@@ -1,0 +1,56 @@
+{
+  "analytical_submission_date_quarantined": 25,
+  "average_observed_rating": "3.76",
+  "capture_observed_at_utc_max": "2026-10-03T05:34:23.490000+00:00",
+  "capture_observed_at_utc_min": "2026-10-03T05:34:23.490000+00:00",
+  "captured_distinct_ids": 25,
+  "captured_pages": 1,
+  "client_or_historical_completeness_proven": false,
+  "declared_ui_population_fully_captured": false,
+  "declared_ui_total": 4450,
+  "displayed_posted_dates_after_requested_end": 0,
+  "displayed_posted_dates_before_requested_start": 0,
+  "expected_pages": 178,
+  "manifest_sha256": "2c5547e2e43fe7c40c610ab9de9a6f43eccccd95c628d322a8df5c753b56dd42",
+  "overlap": {
+    "corpora_merged": false,
+    "counts": {
+      "displayed_vs_submission_date_matches": 15,
+      "displayed_vs_submission_date_mismatches": 2,
+      "overlap_distinct_ids": 17,
+      "rating_matches": 17
+    },
+    "csv_reference_manifests": [
+      {
+        "run_id": "native_august_2026_20261003",
+        "sha256": "4557adfc57cb7007cba507e9e4acd0b76032e9a859292845ffe219944dfbc0b2"
+      },
+      {
+        "run_id": "native_september_21_27_2026_20261003",
+        "sha256": "bfde2e6f1bfd71c3fe46a9351362b8d8e6a5df78fc3e71e9e41ff18464660bd2"
+      },
+      {
+        "run_id": "native_january_2024_20261003",
+        "sha256": "88357f111a56f515ab5846b85ca3ff8ee7371af197060b56bfaf4833834beaee"
+      }
+    ],
+    "date_equivalence_approved": false
+  },
+  "production_write_executed": false,
+  "rating_buckets": {
+    "1": 4,
+    "2": 3,
+    "3": 3,
+    "4": 0,
+    "5": 15
+  },
+  "requested_end": "2026-10-03",
+  "requested_start": "2024-01-01",
+  "run_id": "pilot_2026-10-03-v2",
+  "scope": "visible native UI observations under advertised submission filter; not merged with CSV",
+  "source_kind": "bazaarvoice_native_ui",
+  "text_absent_rows": 0,
+  "ui_posted_date_max": "2026-09-30",
+  "ui_posted_date_min": "2026-08-05",
+  "unmapped_product_id_rows": 25
+}

@@ -1,0 +1,29 @@
+{
+  "excluded_source": {
+    "expected_mismatched_unique_pages": 2,
+    "path": "data/review_batches/walmart_production_wave3_2026-08-29.json",
+    "reason": "current_raw_evidence_hash_mismatch"
+  },
+  "schema_version": 1,
+  "source_namespace": "Walmart",
+  "sources": [
+    {
+      "expected_content_sha256": "c5b681f9ba37f06b82ea6b0a0a0aa4d525ab2e5a48db247c9d3a78249c9708a4",
+      "expected_file_sha256": "711c582599f6d94c5115f7afa129441ce87893c3cc83947f36f50e53ae4440ef",
+      "kind": "validation",
+      "legacy_computed_fields": true,
+      "path": "data/review_batches/walmart_review_validation_2026-08-28.json",
+      "production_status": "offline_validation_only",
+      "validation_path": "exports/walmart_review_adapter_validation_2026-08-28.json"
+    },
+    {
+      "expected_content_sha256": "07991605c3a2af0c797043dc904cc3b7acccfa48d317896427ebf369eca2dd9b",
+      "expected_file_sha256": "c960b0baf8d1eabf36ea62b499d21f9cb8bf560f0e1dc30bfac99c219157cc82",
+      "kind": "production_wave1",
+      "legacy_computed_fields": false,
+      "path": "data/review_batches/walmart_production_wave1_2026-08-29.json",
+      "production_status": "already_ingested_per_postflight",
+      "validation_path": "exports/walmart_production_wave1_postflight.json"
+    }
+  ]
+}

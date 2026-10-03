@@ -1,0 +1,63 @@
+{
+  "observed_at_utc": "2026-10-03T06:06:16.439367+00:00",
+  "native_ui": {
+    "pages": 178,
+    "unique_review_ids": 4450,
+    "duplicates": 0,
+    "declared_population_fully_captured": true,
+    "client_history_complete": false,
+    "source_product_enrichment": "in_progress",
+    "submission_date_meaning": "UI filtered by submission date but individual Posted date retained separately"
+  },
+  "connections_ui": {
+    "requested_start": "2024-01-01",
+    "requested_end": "2026-10-03",
+    "declared_filtered_reviews": 15501,
+    "unfiltered_reviews": 56842,
+    "unfiltered_questions": 7624,
+    "retailers": 8,
+    "load_more_verified_cards": 100,
+    "missing_required_fields": [
+      "stable review ID",
+      "exact review date",
+      "source Product ID"
+    ],
+    "canonical_backfill_ready": false,
+    "mass_capture_performed": false
+  },
+  "retained_home_depot": {
+    "batch": "data/review_batches/home_depot_production_wave1_2026-08-31.json",
+    "sha256": "0512bdfe245fff4759a9ae499ff36c535d64ba60f0150b4b9e5a8b59096b8bef",
+    "rows_since_2024": 96,
+    "native_ids_with_retained_submission_time": 50,
+    "exact_mapping_native_rows": 37,
+    "rejected_mapping_native_rows": 13,
+    "raw_and_structured_pairs_verified": 10,
+    "native_slice_status": "READY_WITH_CONDITIONS",
+    "new_acquisition": false,
+    "limitation": "Retained structured lineage verified; not independently sealed API response. Remaining46 rows use synthetic governed IDs."
+  },
+  "retained_lowes": {
+    "batch": "data/review_batches/lowes_production_wave1_2026-08-31.json",
+    "sha256": "e9155249ed65633556be2d47c685bf725a3cab4a555992c7a975fdd597d2fbff",
+    "total_rows": 40,
+    "rows_since_2024": 34,
+    "raw_and_structured_pairs_verified": 11,
+    "native_slice_status": "BLOCKED",
+    "new_acquisition": false,
+    "limitation": "Synthetic IDs and normalized review_date only; no demonstrated source-native ID or reviewSubmissionTime."
+  },
+  "network_reports": {
+    "ids": [
+      274797,
+      274798,
+      274799,
+      274800
+    ],
+    "last_run_display": "\u2014",
+    "checked_at_utc": "2026-10-03T06:06:16.439367+00:00",
+    "new_reports_submitted": 0
+  },
+  "production_write_executed": false,
+  "power_bi_modified": false
+}

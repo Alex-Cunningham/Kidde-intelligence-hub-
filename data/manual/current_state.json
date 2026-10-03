@@ -12,7 +12,9 @@
     "generation_and_competitor_mappings": "requires_evidence_review",
     "power_bi_v2": "not_ready",
     "bazaarvoice_native_acquisition": "ready_with_conditions_remaining_batches_recipient_approval_required",
-    "offline_bazaarvoice_serving": "verified_155_source_identities_not_client_ready"
+    "offline_bazaarvoice_serving": "verified_155_source_identities_not_client_ready",
+    "native_ui_history": "4450_declared_population_captured_submission_date_unresolved_product_enrichment_in_progress",
+    "walmart_local_history": "345_verified_retained_observations_separate_from_bazaarvoice"
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
@@ -33,9 +35,23 @@
     "exports/bazaarvoice_native_august_acquisition_2026-10-03.json",
     "exports/bazaarvoice_native_september_acquisition_2026-10-03.json",
     "exports/bazaarvoice_delivery_date_evidence_2026-10-03.json",
-    "exports/bazaarvoice_supported_route_evidence_2026-10-03.json"
+    "exports/bazaarvoice_supported_route_evidence_2026-10-03.json",
+    "src/processing/bazaarvoice_staging/ui_stage.py",
+    "scripts/stage_bazaarvoice_ui.py",
+    "tests/test_bazaarvoice_ui_stage.py",
+    "docs/BAZAARVOICE_NATIVE_UI_STAGE_2026-10-03.md",
+    "exports/bazaarvoice_native_ui_pilot_2026-10-03.json",
+    "exports/bazaarvoice_native_ui_full_2026-10-03.json",
+    "exports/bazaarvoice_native_ui_manifest_2026-10-03.json",
+    "scripts/build_walmart_local_history.py",
+    "data/reference/walmart_local_history_source_spec_2026-10-03.json",
+    "tests/test_walmart_local_history.py",
+    "docs/WALMART_LOCAL_HISTORY_2026-10-03.md",
+    "exports/walmart_local_history_2026-10-03.json",
+    "exports/walmart_local_history_2026-10-03.sha256",
+    "exports/alternate_historical_route_findings_2026-10-03.json"
   ],
-  "next_work_task": "WORK-BV-005",
+  "next_work_task": "WORK-SOURCE-015",
   "next_codex_task": "CODEX-TAXONOMY-001",
   "human_decisions": [
     "Approve any production Azure write or migration separately",
@@ -44,7 +60,7 @@
     "Authorize outbound support/client messages separately",
     "Explicitly approve native review-level export delivery to existing KiddeTeam mailbox before new report execution"
   ],
-  "updated_at": "2026-10-03T05:25:08.267549+00:00",
+  "updated_at": "2026-10-03T06:06:16.439367+00:00",
   "source_coverage": {
     "native_offline_distinct": 22,
     "native_catalog_joined": 22,
@@ -62,6 +78,13 @@
     "amazon_rows_verified": 0,
     "persisted_august_comparable_baseline": 31,
     "client_august_benchmark": 991,
-    "production_changed": false
+    "production_changed": false,
+    "native_ui_distinct": 4450,
+    "native_ui_pages": 178,
+    "native_ui_csv_overlap": 22,
+    "native_ui_csv_date_disagreements": 5,
+    "walmart_retained_since_2024": 345,
+    "walmart_proven_complete_months": 0,
+    "connections_declared_filtered_reviews": 15501
   }
 }

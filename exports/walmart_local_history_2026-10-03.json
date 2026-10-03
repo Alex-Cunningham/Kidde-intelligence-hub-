@@ -1,0 +1,544 @@
+{
+  "all_mapping_status_counts": {
+    "candidate": 20,
+    "exact": 286,
+    "pooled_variant_ambiguous": 40,
+    "rejected_cross_variant": 22
+  },
+  "all_rating_buckets": {
+    "1": 77,
+    "2": 16,
+    "3": 8,
+    "4": 33,
+    "5": 234
+  },
+  "approval_state": "offline_query_only_no_new_collection_or_production_write",
+  "artifact_role": "local_only_walmart_review_history_slice",
+  "bazaarvoice_population_combined": false,
+  "counts": {
+    "before_serving_window": 23,
+    "cross_batch_conflicting_identities": 0,
+    "cross_batch_duplicate_identities": 0,
+    "months_in_window": 34,
+    "observed_months_in_window": 30,
+    "proven_complete_months": 0,
+    "raw_pages_verified": 38,
+    "raw_record_drillthrough_verified": 368,
+    "retained_all_rows": 368,
+    "retained_unique_native_identities": 368,
+    "serving_rows": 345,
+    "serving_unique_native_identities": 345,
+    "unobserved_months_in_window": 4
+  },
+  "excluded_source": {
+    "evidence_files": {
+      "page-001-33007f98d83c924553f168e32ede64feb12297ea91df164f541ef9ab52f94839.json": {
+        "actual_sha256": "33007f98d83c924553f168e32ede64feb12297ea91df164f541ef9ab52f94839",
+        "expected_sha256": "fe830ec77ff0e0c818556a54c751367fb7d5f882e9a281782288383e753ed250"
+      },
+      "page-002-29a9a21f9f59a192e948e8240573e43d45639e81644c5841097a90b2aa650bcf.json": {
+        "actual_sha256": "29a9a21f9f59a192e948e8240573e43d45639e81644c5841097a90b2aa650bcf",
+        "expected_sha256": "a662d5eab7699425ce42a14240170a34dd6d6cbddae1a8f8b20e52e41500f30f"
+      }
+    },
+    "included_rows": 0,
+    "mismatched_unique_page_count": 2,
+    "path": "data/review_batches/walmart_production_wave3_2026-08-29.json",
+    "reason": "current_raw_evidence_hash_mismatch"
+  },
+  "monthly_rating_metrics": {
+    "2024-01": {
+      "average_rating": null,
+      "observed_rows_in_local_slice": 0,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "2024-02": {
+      "average_rating": null,
+      "observed_rows_in_local_slice": 0,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "2024-03": {
+      "average_rating": 5.0,
+      "observed_rows_in_local_slice": 2,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      }
+    },
+    "2024-04": {
+      "average_rating": 4.7,
+      "observed_rows_in_local_slice": 10,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 1,
+        "5": 8
+      }
+    },
+    "2024-05": {
+      "average_rating": 4.6667,
+      "observed_rows_in_local_slice": 3,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 2
+      }
+    },
+    "2024-06": {
+      "average_rating": 5.0,
+      "observed_rows_in_local_slice": 2,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      }
+    },
+    "2024-07": {
+      "average_rating": 4.5,
+      "observed_rows_in_local_slice": 2,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "2024-08": {
+      "average_rating": 5.0,
+      "observed_rows_in_local_slice": 1,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      }
+    },
+    "2024-09": {
+      "average_rating": 5.0,
+      "observed_rows_in_local_slice": 1,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      }
+    },
+    "2024-10": {
+      "average_rating": 3.3333,
+      "observed_rows_in_local_slice": 9,
+      "star_buckets": {
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 5
+      }
+    },
+    "2024-11": {
+      "average_rating": 2.8,
+      "observed_rows_in_local_slice": 5,
+      "star_buckets": {
+        "1": 2,
+        "2": 0,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "2024-12": {
+      "average_rating": 3.4,
+      "observed_rows_in_local_slice": 10,
+      "star_buckets": {
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 5
+      }
+    },
+    "2025-01": {
+      "average_rating": 3.2222,
+      "observed_rows_in_local_slice": 9,
+      "star_buckets": {
+        "1": 3,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 4
+      }
+    },
+    "2025-02": {
+      "average_rating": 5.0,
+      "observed_rows_in_local_slice": 1,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      }
+    },
+    "2025-03": {
+      "average_rating": 4.1667,
+      "observed_rows_in_local_slice": 6,
+      "star_buckets": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 4
+      }
+    },
+    "2025-04": {
+      "average_rating": 3.8,
+      "observed_rows_in_local_slice": 10,
+      "star_buckets": {
+        "1": 3,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 7
+      }
+    },
+    "2025-05": {
+      "average_rating": 3.2857,
+      "observed_rows_in_local_slice": 7,
+      "star_buckets": {
+        "1": 2,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 3
+      }
+    },
+    "2025-06": {
+      "average_rating": 2.3333,
+      "observed_rows_in_local_slice": 12,
+      "star_buckets": {
+        "1": 7,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 3
+      }
+    },
+    "2025-07": {
+      "average_rating": 2.6667,
+      "observed_rows_in_local_slice": 12,
+      "star_buckets": {
+        "1": 7,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 5
+      }
+    },
+    "2025-08": {
+      "average_rating": 3.2857,
+      "observed_rows_in_local_slice": 14,
+      "star_buckets": {
+        "1": 6,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 8
+      }
+    },
+    "2025-09": {
+      "average_rating": 3.25,
+      "observed_rows_in_local_slice": 12,
+      "star_buckets": {
+        "1": 4,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 6
+      }
+    },
+    "2025-10": {
+      "average_rating": 3.1176,
+      "observed_rows_in_local_slice": 17,
+      "star_buckets": {
+        "1": 8,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 9
+      }
+    },
+    "2025-11": {
+      "average_rating": 3.1333,
+      "observed_rows_in_local_slice": 15,
+      "star_buckets": {
+        "1": 6,
+        "2": 0,
+        "3": 1,
+        "4": 2,
+        "5": 6
+      }
+    },
+    "2025-12": {
+      "average_rating": 4.6,
+      "observed_rows_in_local_slice": 10,
+      "star_buckets": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 9
+      }
+    },
+    "2026-01": {
+      "average_rating": 4.0556,
+      "observed_rows_in_local_slice": 18,
+      "star_buckets": {
+        "1": 2,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 13
+      }
+    },
+    "2026-02": {
+      "average_rating": 1.0,
+      "observed_rows_in_local_slice": 1,
+      "star_buckets": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "2026-03": {
+      "average_rating": 5.0,
+      "observed_rows_in_local_slice": 2,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 2
+      }
+    },
+    "2026-04": {
+      "average_rating": 2.75,
+      "observed_rows_in_local_slice": 8,
+      "star_buckets": {
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 2
+      }
+    },
+    "2026-05": {
+      "average_rating": 4.5263,
+      "observed_rows_in_local_slice": 38,
+      "star_buckets": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 2,
+        "5": 31
+      }
+    },
+    "2026-06": {
+      "average_rating": 4.5873,
+      "observed_rows_in_local_slice": 63,
+      "star_buckets": {
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 9,
+        "5": 49
+      }
+    },
+    "2026-07": {
+      "average_rating": 4.2857,
+      "observed_rows_in_local_slice": 28,
+      "star_buckets": {
+        "1": 4,
+        "2": 0,
+        "3": 1,
+        "4": 2,
+        "5": 21
+      }
+    },
+    "2026-08": {
+      "average_rating": 4.4118,
+      "observed_rows_in_local_slice": 17,
+      "star_buckets": {
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 3,
+        "5": 12
+      }
+    },
+    "2026-09": {
+      "average_rating": null,
+      "observed_rows_in_local_slice": 0,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "2026-10": {
+      "average_rating": null,
+      "observed_rows_in_local_slice": 0,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      }
+    }
+  },
+  "output_paths": {
+    "all": "data/raw/walmart_local_history/2026-10-03/all_observations.jsonl",
+    "serving": "data/raw/walmart_local_history/2026-10-03/serving_since_2024.jsonl"
+  },
+  "outputs_sha256": {
+    "all": "7b34892a4ab93a0f83bade0d1d936af010bf561dc7c551d5619866dd0137de7e",
+    "serving": "5039db134da6a1a665af7aae165671b45dfe2ba2d527fa74e045ca3a46f3c630"
+  },
+  "period_rating_metrics": {
+    "before_2024_09_01": {
+      "average_rating": 4.75,
+      "end_exclusive": "2024-09-01",
+      "observed_rows_in_local_slice": 20,
+      "star_buckets": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 3,
+        "5": 16
+      },
+      "start_inclusive": "2024-01-01"
+    },
+    "from_2024_09_01": {
+      "average_rating": 3.8646,
+      "end_exclusive": "2026-10-04",
+      "observed_rows_in_local_slice": 325,
+      "star_buckets": {
+        "1": 73,
+        "2": 13,
+        "3": 6,
+        "4": 26,
+        "5": 207
+      },
+      "start_inclusive": "2024-09-01"
+    }
+  },
+  "production_write_executed": false,
+  "schema_version": 1,
+  "serving_end_exclusive": "2026-10-04",
+  "serving_mapping_status_counts": {
+    "candidate": 20,
+    "exact": 263,
+    "pooled_variant_ambiguous": 40,
+    "rejected_cross_variant": 22
+  },
+  "serving_month_counts": {
+    "2024-03": 2,
+    "2024-04": 10,
+    "2024-05": 3,
+    "2024-06": 2,
+    "2024-07": 2,
+    "2024-08": 1,
+    "2024-09": 1,
+    "2024-10": 9,
+    "2024-11": 5,
+    "2024-12": 10,
+    "2025-01": 9,
+    "2025-02": 1,
+    "2025-03": 6,
+    "2025-04": 10,
+    "2025-05": 7,
+    "2025-06": 12,
+    "2025-07": 12,
+    "2025-08": 14,
+    "2025-09": 12,
+    "2025-10": 17,
+    "2025-11": 15,
+    "2025-12": 10,
+    "2026-01": 18,
+    "2026-02": 1,
+    "2026-03": 2,
+    "2026-04": 8,
+    "2026-05": 38,
+    "2026-06": 63,
+    "2026-07": 28,
+    "2026-08": 17
+  },
+  "serving_rating_buckets": {
+    "1": 73,
+    "2": 13,
+    "3": 7,
+    "4": 29,
+    "5": 223
+  },
+  "serving_start_inclusive": "2024-01-01",
+  "source_date_basis": "Raw Walmart reviewSubmissionTime parsed as displayed calendar date; timezone unverified",
+  "source_scope": "Walmart native review identity across 2 independently validated existing batches",
+  "source_spec_path": "data/reference/walmart_local_history_source_spec_2026-10-03.json",
+  "source_spec_sha256": "503308e8c1d51486f86c195f11c41e4e579546f43c583cec6c935944669e7d5a",
+  "sources": [
+    {
+      "content_sha256": "c5b681f9ba37f06b82ea6b0a0a0aa4d525ab2e5a48db247c9d3a78249c9708a4",
+      "file_sha256": "711c582599f6d94c5115f7afa129441ce87893c3cc83947f36f50e53ae4440ef",
+      "kind": "validation",
+      "path": "data/review_batches/walmart_review_validation_2026-08-28.json",
+      "production_status": "offline_validation_only",
+      "raw_pages_verified": 8,
+      "rows": 80,
+      "serving_window_rows": 80,
+      "validation_path": "exports/walmart_review_adapter_validation_2026-08-28.json"
+    },
+    {
+      "content_sha256": "07991605c3a2af0c797043dc904cc3b7acccfa48d317896427ebf369eca2dd9b",
+      "file_sha256": "c960b0baf8d1eabf36ea62b499d21f9cb8bf560f0e1dc30bfac99c219157cc82",
+      "kind": "production_wave1",
+      "path": "data/review_batches/walmart_production_wave1_2026-08-29.json",
+      "production_status": "already_ingested_per_postflight",
+      "raw_pages_verified": 30,
+      "rows": 288,
+      "serving_window_rows": 265,
+      "validation_path": "exports/walmart_production_wave1_postflight.json"
+    }
+  ],
+  "unobserved_months": [
+    "2024-01",
+    "2024-02",
+    "2026-09",
+    "2026-10"
+  ]
+}
