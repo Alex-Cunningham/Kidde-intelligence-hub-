@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "f6c2595abcabd2472228",
+  "position": {
+    "x": 340,
+    "y": 440,
+    "z": 1150,
+    "height": 200,
+    "width": 920,
+    "tabOrder": 1150
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "destination_instance"
+                }
+              },
+              "queryRef": "ReviewDestination.destination_instance",
+              "nativeQueryRef": "destination_instance"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "Network Destination Observations"
+                }
+              },
+              "queryRef": "ReviewDestination.Network Destination Observations",
+              "nativeQueryRef": "Network Destination Observations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ReviewDestination"
+                    }
+                  },
+                  "Property": "Network Average Rating"
+                }
+              },
+              "queryRef": "ReviewDestination.Network Average Rating",
+              "nativeQueryRef": "Network Average Rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

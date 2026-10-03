@@ -25,7 +25,8 @@ table Coverage
 			let
 			    Source = Csv.Document(File.Contents(CSVRoot & "/Coverage.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-			    Selected = Table.SelectColumns(Headers, {"scope", "observed_count", "canonical_customer_count", "complete", "date_basis"}),
+			    CleanHeaders = Table.TransformColumnNames(Headers, each Text.Replace(_, Character.FromNumber(65279), "")),
+			    Selected = Table.SelectColumns(CleanHeaders, {"scope", "observed_count", "canonical_customer_count", "complete", "date_basis"}),
 			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
 			    Typed = Table.TransformColumnTypes(Normalized, {{"scope", type text}, {"observed_count", Int64.Type}, {"canonical_customer_count", type text}, {"complete", type text}, {"date_basis", type text}}, "en-US")
 			in

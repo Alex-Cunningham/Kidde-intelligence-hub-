@@ -15,7 +15,8 @@ table NetworkDate
 			let
 			    Source = Csv.Document(File.Contents(CSVRoot & "/NetworkDate.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-			    Selected = Table.SelectColumns(Headers, {"date", "month_start"}),
+			    CleanHeaders = Table.TransformColumnNames(Headers, each Text.Replace(_, Character.FromNumber(65279), "")),
+			    Selected = Table.SelectColumns(CleanHeaders, {"date", "month_start"}),
 			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
 			    Typed = Table.TransformColumnTypes(Normalized, {{"date", type date}, {"month_start", type date}}, "en-US")
 			in

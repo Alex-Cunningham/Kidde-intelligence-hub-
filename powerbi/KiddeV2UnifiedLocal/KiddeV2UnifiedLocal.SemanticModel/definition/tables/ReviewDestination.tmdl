@@ -1,6 +1,8 @@
 table ReviewDestination
 	measure 'Network Destination Observations' = IF(COUNTROWS(ReviewDestination)=0,BLANK(),DISTINCTCOUNT(ReviewDestination[destination_observation_key]))
 		formatString: #,##0
+	measure 'Network Destinations Represented' = CALCULATE(DISTINCTCOUNT(ReviewDestination[destination_instance]),KEEPFILTERS(NOT ISBLANK(ReviewDestination[destination_instance])))
+		formatString: #,##0
 	measure 'Network Average Rating' = AVERAGE(ReviewDestination[rating])
 		formatString: 0.00
 	column review_key
@@ -124,7 +126,8 @@ table ReviewDestination
 			let
 			    Source = Csv.Document(File.Contents(CSVRoot & "/ReviewDestination.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-			    Selected = Table.SelectColumns(Headers, {"review_key", "external_review_id", "source_kind", "destination_instance", "source_product_key", "source_product_id", "source_product_name", "review_submission_date", "review_submission_raw", "review_first_moderated_date", "review_first_moderated_raw", "review_published_at", "collected_at", "rating", "review_title", "review_text", "source_brand", "model_id", "generation", "mapping_status", "date_basis", "unique_syndicated_original_proven", "evidence_lineage_json", "destination_observation_key", "canonical_review_key", "canonical_link_status", "is_canonical_review_count_eligible"}),
+			    CleanHeaders = Table.TransformColumnNames(Headers, each Text.Replace(_, Character.FromNumber(65279), "")),
+			    Selected = Table.SelectColumns(CleanHeaders, {"review_key", "external_review_id", "source_kind", "destination_instance", "source_product_key", "source_product_id", "source_product_name", "review_submission_date", "review_submission_raw", "review_first_moderated_date", "review_first_moderated_raw", "review_published_at", "collected_at", "rating", "review_title", "review_text", "source_brand", "model_id", "generation", "mapping_status", "date_basis", "unique_syndicated_original_proven", "evidence_lineage_json", "destination_observation_key", "canonical_review_key", "canonical_link_status", "is_canonical_review_count_eligible"}),
 			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
 			    Typed = Table.TransformColumnTypes(Normalized, {{"review_key", type text}, {"external_review_id", type text}, {"source_kind", type text}, {"destination_instance", type text}, {"source_product_key", type text}, {"source_product_id", type text}, {"source_product_name", type text}, {"review_submission_date", type date}, {"review_submission_raw", type text}, {"review_first_moderated_date", type date}, {"review_first_moderated_raw", type text}, {"review_published_at", type date}, {"collected_at", type text}, {"rating", Int64.Type}, {"review_title", type text}, {"review_text", type text}, {"source_brand", type text}, {"model_id", type text}, {"generation", type text}, {"mapping_status", type text}, {"date_basis", type text}, {"unique_syndicated_original_proven", type text}, {"evidence_lineage_json", type text}, {"destination_observation_key", type text}, {"canonical_review_key", type text}, {"canonical_link_status", type text}, {"is_canonical_review_count_eligible", type text}}, "en-US")
 			in

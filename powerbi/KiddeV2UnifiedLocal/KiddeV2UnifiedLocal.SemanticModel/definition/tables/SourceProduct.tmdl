@@ -41,7 +41,8 @@ table SourceProduct
 			let
 			    Source = Csv.Document(File.Contents(CSVRoot & "/SourceProduct.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-			    Selected = Table.SelectColumns(Headers, {"source_product_key", "source_kind", "destination_instance", "source_product_id", "source_brand", "source_product_class", "model_id", "generation", "identity_approval"}),
+			    CleanHeaders = Table.TransformColumnNames(Headers, each Text.Replace(_, Character.FromNumber(65279), "")),
+			    Selected = Table.SelectColumns(CleanHeaders, {"source_product_key", "source_kind", "destination_instance", "source_product_id", "source_brand", "source_product_class", "model_id", "generation", "identity_approval"}),
 			    Normalized = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (column) => {column, (value) => if value = "" then null else value, type nullable text})),
 			    Typed = Table.TransformColumnTypes(Normalized, {{"source_product_key", type text}, {"source_kind", type text}, {"destination_instance", type text}, {"source_product_id", type text}, {"source_brand", type text}, {"source_product_class", type text}, {"model_id", type text}, {"generation", type text}, {"identity_approval", type text}}, "en-US")
 			in

@@ -94,6 +94,58 @@ class UnifiedLocalPowerBITests(unittest.TestCase):
         self.assertTrue(any('NetworkDate' in path.read_text() for path in explorer))
         self.assertTrue(any('ReviewDestination' in path.read_text() and 'rating' in path.read_text() for path in explorer))
 
+    def test_offline_rating_and_monthly_trend_math(self):
+        if not (BUNDLE / 'CanonicalReview.csv').is_file():
+            self.skipTest('ignored local source bundle unavailable')
+        with (BUNDLE / 'CanonicalReview.csv').open(encoding='utf-8-sig', newline='') as handle:
+            rows = list(csv.DictReader(handle))
+        before = [int(r['rating']) for r in rows if r['ui_displayed_posted_date'] < '2024-09-01']
+        after = [int(r['rating']) for r in rows if r['ui_displayed_posted_date'] >= '2024-09-01']
+        self.assertEqual((len(before), sum(before), sum(v in (1, 2) for v in before), sum(v in (4, 5) for v in before)), (1355, 4210, 618, 713))
+        self.assertEqual((len(after), sum(after), sum(v in (1, 2) for v in after), sum(v in (4, 5) for v in after)), (3095, 7890, 1850, 1163))
+        self.assertEqual(sum(before) + sum(after), 12100)
+        by_month = {}
+        for row in rows:
+            by_month.setdefault(row['ui_displayed_posted_date'][:7], []).append(int(row['rating']))
+        with (BUNDLE / 'NativeMonthlyTrend.csv').open(encoding='utf-8-sig', newline='') as handle:
+            trend = list(csv.DictReader(handle))
+        self.assertEqual(len(by_month), 33)
+        self.assertEqual(len(trend), 34)
+        for item in trend:
+            month = item['month'][:7]
+            ratings = by_month.get(month, [])
+            if not ratings:
+                self.assertEqual(month, '2026-10')
+                self.assertEqual(item['observed_review_volume'], '')
+                continue
+            self.assertEqual(int(item['observed_review_volume']), len(ratings))
+            self.assertAlmostEqual(float(item['average_rating']), sum(ratings) / len(ratings))
+            for column, stars in [('one_star_percentage', {1}), ('one_two_star_percentage', {1, 2}), ('four_five_star_percentage', {4, 5}), ('five_star_percentage', {5})]:
+                self.assertAlmostEqual(float(item[column]), 100 * sum(v in stars for v in ratings) / len(ratings))
+
+    def test_power_query_import_contract(self):
+        if not (BUNDLE / 'CanonicalReview.csv').is_file():
+            self.skipTest('ignored local source bundle unavailable')
+        for table in ('CanonicalReview', 'ReviewDestination', 'NativeDate', 'NetworkDate', 'SourceProduct', 'Coverage'):
+            self.assertTrue((BUNDLE / (table + '.csv')).read_bytes().startswith(b'\xef\xbb\xbf'))
+            tmdl = (MODEL / 'tables' / (table + '.tmdl')).read_text()
+            self.assertIn('Encoding=65001', tmdl)
+            self.assertIn('Table.TransformColumnNames(Headers, each Text.Replace(_, Character.FromNumber(65279), ""))', tmdl)
+            self.assertIn('if value = "" then null else value', tmdl)
+            self.assertIn('Table.TransformColumnTypes(Normalized,', tmdl)
+        native = (MODEL / 'tables/CanonicalReview.tmdl').read_text()
+        self.assertIn('{"ui_displayed_posted_date", type date}', native)
+        self.assertIn('{"rating", Int64.Type}', native)
+        self.assertIn('formatStringDefinition = IF(SELECTEDVALUE(MetricSelector[Metric])', native)
+        self.assertIn('"0.0%"', native)
+        self.assertIn('KEEPFILTERS(CanonicalReview[rating]=1)', native)
+        self.assertIn('DIVIDE(COALESCE(', native)
+        network = (MODEL / 'tables/ReviewDestination.tmdl').read_text()
+        self.assertIn('{"review_submission_date", type date}', network)
+        # Mixed 0/False provenance flags are imported as text and never drive KPI measures.
+        self.assertIn('{"cross_source_identity_verified", type text}', native)
+        self.assertIn('{"is_canonical_review_count_eligible", type text}', network)
+
     def test_sealed_bundle_receipt_and_counts(self):
         if not (BUNDLE / 'manifest.json').is_file():
             self.skipTest('ignored local source bundle unavailable')

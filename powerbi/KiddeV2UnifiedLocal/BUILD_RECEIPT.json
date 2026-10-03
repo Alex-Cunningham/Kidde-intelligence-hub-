@@ -23,7 +23,7 @@
     "Product Explorer": 11,
     "Customer Voice": 9,
     "Review Explorer": 14,
-    "Insights & Opportunities": 10
+    "Insights & Opportunities": 12
   },
   "native_customer_identity_claim": "native_source_candidate_only",
   "network_destination_observations_separate": true,

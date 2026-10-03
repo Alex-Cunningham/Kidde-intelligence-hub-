@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a5bb4aab357cbbf9f429",
+  "position": {
+    "x": 20,
+    "y": 70,
+    "z": 200,
+    "height": 45,
+    "width": 1240,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Native cohort: 4,450 reviews under the Jan 2024–present submission filter, all statuses. Charts use UI Posted date (submission equivalence unverified). Network: 909 separate destination observations.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "13pt",
+                      "color": "#233047"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

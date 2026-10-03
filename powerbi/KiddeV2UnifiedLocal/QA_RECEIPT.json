@@ -1,0 +1,135 @@
+{
+  "source_bundle_manifest_sha256": "7bb90d8ec1a51ead3b6a9f4f7f772d25c982e84e091153e70f96354c966ebce0",
+  "build_receipt_sha256": "c854caa706bdbe8183f31911b73e96aac981b27411dba18974675bdf842e7fbd",
+  "visual_inventory_sha256": "d72929f57ef6e746e373c2ce47c8579dd48e138873fb0e0f22bf140381bb7ac3",
+  "project_pages": 6,
+  "project_visuals": 72,
+  "visual_field_references": 85,
+  "actual_visual_inspection": false,
+  "desktop_render_verified": false,
+  "qa_pdf_path": null,
+  "static_geometry": {
+    "overlap_pairs": 0,
+    "out_of_bounds": 0
+  },
+  "native": {
+    "distinct_source_candidates": 4450,
+    "rating_sum": 12100,
+    "average_rating": 2.7191011235955056,
+    "ui_posted_min": "2024-01-23",
+    "ui_posted_max": "2026-09-30",
+    "moderation_status_counts": {
+      "Approved": 4270,
+      "Pending": 1,
+      "Rejected": 179
+    },
+    "cohort_filter_basis": "source UI submission filter",
+    "chart_axis_basis": "UI displayed Posted date; submission equivalence unverified"
+  },
+  "prepost_native_ui_posted": {
+    "pre_truepoint": {
+      "review_volume": 1355,
+      "rating_sum": 4210,
+      "average_rating": 3.107011070110701,
+      "one_two_star_count": 618,
+      "one_two_star_fraction": 0.45608856088560884,
+      "four_five_star_count": 713,
+      "four_five_star_fraction": 0.5261992619926199
+    },
+    "truepoint_period": {
+      "review_volume": 3095,
+      "rating_sum": 7890,
+      "average_rating": 2.5492730210016155,
+      "one_two_star_count": 1850,
+      "one_two_star_fraction": 0.5977382875605816,
+      "four_five_star_count": 1163,
+      "four_five_star_fraction": 0.37576736672051697
+    }
+  },
+  "network": {
+    "destination_observations": 909,
+    "approved_canonical_links": 0,
+    "all_source_canonical_customer_count": null
+  },
+  "internal_review_gates": [
+    {
+      "gate": "Power BI actually renders",
+      "status": "unverified",
+      "evidence": "No Windows Power BI Desktop runtime or local render was available."
+    },
+    {
+      "gate": "Every page visually inspected",
+      "status": "unverified",
+      "evidence": "All six page definitions inspected statically; no rendered pages."
+    },
+    {
+      "gate": "Main slicers work",
+      "status": "unverified",
+      "evidence": "Field bindings and sync groups are present; interactive behavior untested."
+    },
+    {
+      "gate": "Trend chart works",
+      "status": "unverified",
+      "evidence": "Monthly source math and fields reconcile; chart rendering/interaction untested."
+    },
+    {
+      "gate": "Jan 2024-present works",
+      "status": "unverified",
+      "evidence": "The source cohort/date table cover the period; Desktop date interaction untested."
+    },
+    {
+      "gate": "Sep 1 2024 comparison works",
+      "status": "unverified",
+      "evidence": "Both periods and four measures reconcile offline; visual behavior untested."
+    },
+    {
+      "gate": "Rating math reconciles",
+      "status": "passed",
+      "evidence": "4,450 native ratings sum to 12,100; 33 observed monthly buckets and saved aggregates reconcile."
+    },
+    {
+      "gate": "Review volume uses distinct canonical reviews",
+      "status": "passed",
+      "evidence": "Scoped primary native measure counts 4,450 distinct source candidate keys; network destinations are excluded. All-source canonical total remains unknown."
+    },
+    {
+      "gate": "Drillthrough works",
+      "status": "unverified",
+      "evidence": "Candidate fields configured; matching source-field and Desktop interaction checks outstanding."
+    },
+    {
+      "gate": "Source limitations explicit",
+      "status": "passed",
+      "evidence": "Visible coverage notes disclose archive, network, Amazon, Walmart, other retailers, and non-ingested Connections count."
+    },
+    {
+      "gate": "Native/network double-counting prevented",
+      "status": "passed",
+      "evidence": "Facts, date axes, measures and counts remain separate; no combined review-volume measure."
+    },
+    {
+      "gate": "No broken visuals",
+      "status": "unverified",
+      "evidence": "Official schemas and static geometry pass; Desktop rendering could still reveal blank, clipped or broken visuals."
+    },
+    {
+      "gate": "No unexplained percentages",
+      "status": "passed",
+      "evidence": "Star-share denominator disclosed as rated native reviews; selected metric has dynamic percent format."
+    },
+    {
+      "gate": "No misleading zeros",
+      "status": "passed",
+      "evidence": "Empty-selection ratio denominator remains blank; absent star within nonempty cohort is zero; unknown coverage remains null."
+    }
+  ],
+  "gate_evidence_completion": {
+    "passed": 6,
+    "unverified": 8,
+    "failed": 0,
+    "denominator": 14,
+    "fraction": "6/14",
+    "percent": 42.857142857142854,
+    "is_readiness_probability": false
+  }
+}
