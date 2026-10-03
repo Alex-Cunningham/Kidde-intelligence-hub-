@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-10-03",
-  "phase": "local_v2_native_network_and_powerbi_projects_verified_runtime_and_release_gated",
+  "phase": "unified_local_v2_verified_archive_acquisition_in_progress",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
@@ -10,17 +10,19 @@
     "amazon_row_level": "aggregate_482_provenance_verified_row_source_unavailable",
     "review_date_semantics": "native_UI_Posted_not_verified_submission_network_CSV_submission_separate_from_publish_filter_timezone_and_client_scope_unresolved",
     "generation_and_competitor_mappings": "requires_evidence_review",
-    "power_bi_v2": "two_local_six_page_projects_135_schema_files_pass_runtime_unverified_cloud_upload_approval_pending",
+    "power_bi_v2": "one_consolidated_six_page_70visual_local_project_82schemas_pass_actual_runtime_unverified",
     "bazaarvoice_native_acquisition": "ready_with_conditions_remaining_batches_recipient_approval_required",
     "offline_bazaarvoice_serving": "verified_155_source_identities_not_client_ready",
     "native_ui_history": "4450_declared_population_captured_enriched_verified_submission_date_unresolved",
     "walmart_local_history": "345_verified_retained_observations_separate_from_bazaarvoice",
     "native_ui_source_catalog_binding": "4450_exact_source_catalog_links_182_source_product_ids_no_approved_v2_mapping",
-    "migration_structural_preflight": "prior_2026_10_02_pass_with_conditions_not_production_deployment",
-    "azure_current_preflight": "target_verified_query_editor_firewall_blocked_no_current_SELECT_no_firewall_change",
+    "migration_structural_preflight": "current_2026_10_03_pass_with_release_conditions_no_apply",
+    "azure_current_preflight": "SELECT_passed_765reviews_80objects_826tablecolumns_no_drift_no_SQL_writes",
     "native_v2_integration": "4450_distinct_candidates_serving_and_powerbi_fact_verified_canonical_promotions_zero",
     "network_v2_integration": "909_distinct_observed_network_fact_verified_no_native_union",
-    "bazaarvoice_network_history": "partial_Jul_Sep_observations_full_Jan2024_history_missing_new_email_exports_approval_required"
+    "bazaarvoice_network_history": "partial_Jul_Sep_observations_full_Jan2024_history_missing_new_email_exports_approval_required",
+    "unified_review_grain": "4450native_candidates_909destination_observations_no_approved_links_globalcanonical_count_unknown",
+    "native_pre2024_archive": "4470_declared_179pages_acquisition_and_product_bindings_in_progress_separate_scope"
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
@@ -85,18 +87,25 @@
     "powerbi/KiddeNetworkEvidenceLocal/KiddeNetworkEvidenceLocal.pbip",
     "powerbi/KiddeNetworkEvidenceLocal/BUILD_RECEIPT.json",
     "powerbi/KiddeNetworkEvidenceLocal/README.md",
-    "scripts/validate_powerbi_project_schema.py"
+    "scripts/validate_powerbi_project_schema.py",
+    "exports/azure_read_only_retry_2026-10-03.json",
+    "exports/unified_v2_acceptance_2026-10-03.json",
+    "exports/unified_v2_independent_qa_2026-10-03.json",
+    "exports/powerbi_unified_acceptance_2026-10-03.json",
+    "exports/bazaarvoice_connections_population_2026-10-03.json",
+    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip",
+    "powerbi/KiddeV2UnifiedLocal/README.md"
   ],
   "next_work_task": "WORK-PBI-017",
   "next_codex_task": "CODEX-TAXONOMY-001",
   "human_decisions": [
     "Approve native ReviewExplorer.csv (4450 review-level records including text and IDs) to acunningham@truepointagency.com TruePoint OneDrive via Power BI before cloud import",
     "Approve new review-level Bazaarvoice export delivery to kiddeteam@truepointagency.com before report execution",
-    "Authorize any Azure firewall access change and production migration/candidate staging separately; successful current SELECT preflight also required",
+    "Authorize any Azure firewall access change and production migration/candidate staging separately; current SELECT preflight now passed; exact release approval still required",
     "Govern source date meaning, product identity and client comparison eligibility before canonical/client release",
     "Authorize any external source-owner outreach and existing client-report publication separately"
   ],
-  "updated_at": "2026-10-03T14:03:32.785953+00:00",
+  "updated_at": "2026-10-03T15:32:09.581288+00:00",
   "source_coverage": {
     "native_offline_distinct": 22,
     "native_catalog_joined": 22,

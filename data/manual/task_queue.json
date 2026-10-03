@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T15:03:42.925182+00:00",
+  "updated_at": "2026-10-03T15:32:09.581288+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -395,26 +395,48 @@
     {
       "id": "CODEX-V2-022",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Unified native and network analytical model",
       "instructions": "Build sealed canonical candidate and destination model with conservative cross-source reconciliation and tested identity/date guards.",
       "done_when": "Immutable unified bundle, exact source counts and tested unresolved syndication handling.",
       "depends_on": [],
-      "evidence": [],
+      "evidence": [
+        "exports/azure_read_only_retry_2026-10-03.json",
+        "exports/unified_v2_acceptance_2026-10-03.json",
+        "exports/unified_v2_independent_qa_2026-10-03.json",
+        "exports/powerbi_unified_acceptance_2026-10-03.json",
+        "exports/bazaarvoice_connections_population_2026-10-03.json",
+        "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip",
+        "powerbi/KiddeV2UnifiedLocal/README.md"
+      ],
       "claimed_by": "astra-master-01a0ffd1-continuation",
-      "claimed_at": "2026-10-03T15:03:38.947891+00:00"
+      "claimed_at": "2026-10-03T15:03:38.947891+00:00",
+      "completed_at": "2026-10-03T15:32:09.581288+00:00",
+      "result": "Sealed4450 native candidates and909 destination observations, approvedlinks0, globalcanonicalcountunknown. Exactinputfieldroundtrip,18independentchecks pass.",
+      "handoff_id": "astra-2026-10-03-unified-ready-archive-running"
     },
     {
       "id": "CODEX-PBI-023",
       "owner": "codex",
-      "status": "in_progress",
+      "status": "done",
       "title": "Consolidated six-page Power BI V2",
       "instructions": "Build one local six-page project from unified source contract; verify schemas, metrics, drillthrough and actual render availability without cloud-upload bypass.",
       "done_when": "Reproducible consolidated project, validation and explicit runtime evidence or blocker.",
       "depends_on": [],
-      "evidence": [],
+      "evidence": [
+        "exports/azure_read_only_retry_2026-10-03.json",
+        "exports/unified_v2_acceptance_2026-10-03.json",
+        "exports/unified_v2_independent_qa_2026-10-03.json",
+        "exports/powerbi_unified_acceptance_2026-10-03.json",
+        "exports/bazaarvoice_connections_population_2026-10-03.json",
+        "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip",
+        "powerbi/KiddeV2UnifiedLocal/README.md"
+      ],
       "claimed_by": "astra-master-01a0ffd1-continuation",
-      "claimed_at": "2026-10-03T15:03:40.310550+00:00"
+      "claimed_at": "2026-10-03T15:03:40.310550+00:00",
+      "completed_at": "2026-10-03T15:32:09.581288+00:00",
+      "result": "One consolidated6page70visual localPBIP,82schemas/5focusedtestspass. ActualPowerBIrender/interactions unavailable and approvalgated.",
+      "handoff_id": "astra-2026-10-03-unified-ready-archive-running"
     },
     {
       "id": "WORK-BV-024",
@@ -431,14 +453,25 @@
     {
       "id": "WORK-AZURE-025",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Retry production Azure read-only preflight",
       "instructions": "Retry SELECT-only connectivity after human firewall update and verify target, schema, row counts, drift and prepared migration compatibility. No writes or firewall edits.",
       "done_when": "Current read-only evidence and exact migration/deployment gates recorded.",
       "depends_on": [],
-      "evidence": [],
+      "evidence": [
+        "exports/azure_read_only_retry_2026-10-03.json",
+        "exports/unified_v2_acceptance_2026-10-03.json",
+        "exports/unified_v2_independent_qa_2026-10-03.json",
+        "exports/powerbi_unified_acceptance_2026-10-03.json",
+        "exports/bazaarvoice_connections_population_2026-10-03.json",
+        "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip",
+        "powerbi/KiddeV2UnifiedLocal/README.md"
+      ],
       "claimed_by": "astra-master-01a0ffd1-continuation",
-      "claimed_at": "2026-10-03T15:03:42.925182+00:00"
+      "claimed_at": "2026-10-03T15:03:42.925182+00:00",
+      "completed_at": "2026-10-03T15:32:09.581288+00:00",
+      "result": "CurrentSELECTpreflightpassed:765reviews56tables24views826tablecolumns unchanged; dependenciespresent, no011/012namecollisions.24viewdefinitions saved. NoSQLwrites.",
+      "handoff_id": "astra-2026-10-03-unified-ready-archive-running"
     }
   ]
 }
