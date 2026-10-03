@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T16:34:52.624547+00:00",
+  "updated_at": "2026-10-03T16:52:08.889943+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -485,7 +485,7 @@
     {
       "id": "WORK-QA-026",
       "owner": "work",
-      "status": "in_progress",
+      "status": "blocked",
       "title": "Monday internal review candidate validation",
       "instructions": "Continue existing six-page PBIP; verify available Power BI runtime, fix local trust defects, independently reconcile network and August evidence, prepare exact unexecuted production package. No upload, publishing, production writes, or mapping approvals.",
       "done_when": "Safe work exhausted with evidence for each internal-review gate, exact counts and production package, and explicit runtime blockers.",
@@ -494,9 +494,26 @@
         "CODEX-V2-022",
         "WORK-AZURE-025"
       ],
-      "evidence": [],
+      "evidence": [
+        "docs/MONDAY_INTERNAL_REVIEW_CANDIDATE_2026-10-03.md",
+        "exports/monday_internal_candidate_acceptance_2026-10-03.json",
+        "exports/powerbi_monday_schema_2026-10-03.json",
+        "exports/powerbi_runtime_probe_2026-10-03.json",
+        "exports/monday_independent_rating_math_2026-10-03.json",
+        "exports/network_canonicalization_2026-10-03.json",
+        "docs/NETWORK_CANONICALIZATION_2026-10-03.md",
+        "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md",
+        "exports/v2_production_package_2026-10-03_v2/package_files_sha256.json",
+        "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json",
+        "powerbi/KiddeV2UnifiedLocal/VISUAL_INVENTORY.json",
+        "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip"
+      ],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T16:34:52.624547+00:00"
+      "claimed_at": "2026-10-03T16:34:52.624547+00:00",
+      "updated_at": "2026-10-03T16:52:08.889943+00:00",
+      "result": "Authorized local work exhausted: report fixes complete; 545 tests and 84 schemas pass. Network identity and unexecuted deployment package verified.",
+      "blocker": "No authorized Windows Power BI runtime available; actual rendering, interactions and QA PDF remain unverified. Named OneDrive transfer approval remains pending.",
+      "next_action": "Provide an existing authorized Windows Power BI environment; refresh local PBIP and complete all 72-visual and interaction checks."
     }
   ]
 }

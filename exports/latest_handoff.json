@@ -1,81 +1,66 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-03-full-native-archive-verified",
-  "created_at": "2026-10-03T15:58:23.717080+00:00",
+  "handoff_id": "astra-2026-10-03-monday-candidate-runtime-gated",
+  "created_at": "2026-10-03T16:52:08.889943+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
     "work",
     "codex",
     "human"
   ],
-  "task_id": "WORK-BV-024",
-  "outcome": "full_native_archive_and_local_unified_build_verified_release_gated",
-  "summary": "Captured all 4,470 pre-2024 native reviews across 179 pages, separate from the 4,450 primary reviews. All archive Product IDs join exactly to the retained catalog. Azure SELECT-only preflight and consolidated six-page local Power BI checks passed. Actual Power BI runtime and client release remain gated.",
-  "completed_tasks": [
-    "CODEX-V2-022",
-    "CODEX-PBI-023",
-    "WORK-AZURE-025",
-    "WORK-BV-024"
-  ],
-  "in_progress_tasks": [
-    "CODEX-TAXONOMY-001"
-  ],
+  "task_id": "WORK-QA-026",
+  "outcome": "safe_local_work_exhausted_runtime_required",
+  "summary": "Improved six-page / 72-visual candidate; 545 tests and 84 schemas pass. No actual render or PDF. Source count stays4450;909 destination observations unresolved. Exact production package remains HUMAN_REQUIRED.",
   "artifacts": [
-    "exports/azure_read_only_retry_2026-10-03.json",
-    "exports/unified_v2_acceptance_2026-10-03.json",
-    "exports/unified_v2_independent_qa_2026-10-03.json",
-    "exports/powerbi_unified_acceptance_2026-10-03.json",
-    "exports/bazaarvoice_connections_population_2026-10-03.json",
-    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip",
-    "powerbi/KiddeV2UnifiedLocal/README.md",
-    "docs/ASTRA_V2_ARCHIVE_CONTINUATION_RESULT_2026-10-03.md",
-    "exports/bazaarvoice_archive_acceptance_2026-10-03.json",
-    "exports/bazaarvoice_archive_independent_qa_2026-10-03.json",
-    "exports/bazaarvoice_archive_full_2026-10-03.json",
-    "exports/bazaarvoice_archive_products_full_2026-10-03.json"
+    "docs/MONDAY_INTERNAL_REVIEW_CANDIDATE_2026-10-03.md",
+    "exports/monday_internal_candidate_acceptance_2026-10-03.json",
+    "exports/powerbi_monday_schema_2026-10-03.json",
+    "exports/powerbi_runtime_probe_2026-10-03.json",
+    "exports/monday_independent_rating_math_2026-10-03.json",
+    "exports/network_canonicalization_2026-10-03.json",
+    "docs/NETWORK_CANONICALIZATION_2026-10-03.md",
+    "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md",
+    "exports/v2_production_package_2026-10-03_v2/package_files_sha256.json",
+    "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json",
+    "powerbi/KiddeV2UnifiedLocal/VISUAL_INVENTORY.json",
+    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip"
   ],
   "artifact_sha256": {
-    "exports/azure_read_only_retry_2026-10-03.json": "f9ad848d70e476aad578b56b0b2cee07fe4e1f19bbb5a21378e23f088e6a52dd",
-    "exports/unified_v2_acceptance_2026-10-03.json": "7e29ca169e586a63f453c2a34d83377d2d22fe114efc9bd44719b4dd44e6f07a",
-    "exports/unified_v2_independent_qa_2026-10-03.json": "3fc26af42a2976255dbe11bff576b857968221424e3afa4d0a679d82e081f021",
-    "exports/powerbi_unified_acceptance_2026-10-03.json": "323005398fa4e3654fac7eea886244a77bec0e8c216c8f3f168e6e9f0ebee565",
-    "exports/bazaarvoice_connections_population_2026-10-03.json": "c0b4b3f532518b0f2cb4c1dfe68fcde764781e81463476818fd8b301168e8dfa",
-    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip": "46bd3a08e3cc4f8674bbf0589bf28583c57bb0c5b290f147ba48d3ebae652334",
-    "powerbi/KiddeV2UnifiedLocal/README.md": "639a6e2c4095e38369074cb0506bb80c312450a92b4251de056d22b020370be6",
-    "docs/ASTRA_V2_ARCHIVE_CONTINUATION_RESULT_2026-10-03.md": "6a4d13dcbd08fd7847a08e950d76f443d9896eeab9acfab8dfbbc1fd64adeb24",
-    "exports/bazaarvoice_archive_acceptance_2026-10-03.json": "387efb62b722d9ff0e9ccfabc9d9c2e90242729ead42651e4b26a683df80b136",
-    "exports/bazaarvoice_archive_independent_qa_2026-10-03.json": "9fe6b666dbc36615da6c407432e2bd62a858bbe2949f5f7fcb1f22c8b9bdcc3b",
-    "exports/bazaarvoice_archive_full_2026-10-03.json": "6b2f32e3b62bd25eb3c1de25900b94eff199afdd2549a1686e8439b6b857bf11",
-    "exports/bazaarvoice_archive_products_full_2026-10-03.json": "21e294478c9442e7d20fcae6e99b747b7c1e2ba8e82047a99c30341212befc82"
+    "docs/MONDAY_INTERNAL_REVIEW_CANDIDATE_2026-10-03.md": "1f05fd9f05a9ba644ae6d2d353da8c1df85764e3910d261813c85c194222806f",
+    "exports/monday_internal_candidate_acceptance_2026-10-03.json": "e1a15b4f193ee9024c6f4afabfae859fd9558805bf7dde46b99b7d110453789c",
+    "exports/powerbi_monday_schema_2026-10-03.json": "1b00f3c0e7d842c8789040a5657a6d251e55526504b6b64e07890845db47d57e",
+    "exports/powerbi_runtime_probe_2026-10-03.json": "f7d513b8fa57f8c5ac12bfbcc993bed8771885cae3a8dcc117353293ec3c2b3b",
+    "exports/monday_independent_rating_math_2026-10-03.json": "ceb72ddb612ffc652d14e7d91e2486d064f1f839a97eea370c412ea2b151214d",
+    "exports/network_canonicalization_2026-10-03.json": "4e4dba97c5cc86bfa3f94497e8a59a67a8d2ffdb398d2aabe50622e6208b292c",
+    "docs/NETWORK_CANONICALIZATION_2026-10-03.md": "da7da8dbce4669298a8c0d977302d99f036409e88d1dd400a02329fb87bf5015",
+    "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md": "d2527eb7b6721b6f46bf1a7cd55bec258fc85d374a3dec3a1d8cfe9526f87d28",
+    "exports/v2_production_package_2026-10-03_v2/package_files_sha256.json": "883df9bda2aee44a583b2b0b89b278c37e817ac6dd68a76db1175ee2c58085ae",
+    "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json": "f36a4328336cc1cf47acbccc440e42358aef77b4c48d79ac155deeffe0d7e662",
+    "powerbi/KiddeV2UnifiedLocal/VISUAL_INVENTORY.json": "d72929f57ef6e746e373c2ce47c8579dd48e138873fb0e0f22bf140381bb7ac3",
+    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip": "46bd3a08e3cc4f8674bbf0589bf28583c57bb0c5b290f147ba48d3ebae652334"
   },
   "implementation_commits": [
-    "dd663bd",
-    "d10e2e7",
-    "a6a660a"
+    "f5a76b9",
+    "6cfc2e4"
   ],
   "blockers": [
-    "Actual Power BI refresh, render and interaction QA remain unverified; named OneDrive upload approval is pending.",
-    "Production release authorization and source date/model governance remain unresolved.",
-    "Full network history and Amazon review rows remain unavailable; compatible August coverage is unestablished."
+    "No available authorized Windows Power BI runtime;8 interaction/render gates unverified.",
+    "Named OneDrive upload approval remains pending.",
+    "Canonical production promotion, product identity and source date governance unresolved."
   ],
   "next_actions": [
-    "Open the consolidated PBIP in an authorized Windows Power BI environment and verify refresh, rendering, filters and drillthrough.",
-    "Keep the archive excluded from the primary client model unless its scope is explicitly expanded.",
-    "Continue the existing taxonomy owner work without transferring ownership; resolve source coverage and governance before client release."
+    "Open consolidated PBIP in authorized Windows Power BI Desktop; configure local CSVRoot and refresh.",
+    "Inspect all72 visuals against VISUAL_INVENTORY; verify slicers, trends, dates, drillthrough and empty states; export and inspect local QA PDF.",
+    "Keep production deployment at HUMAN_REQUIRED and continue existing taxonomy owner without transferring ownership."
   ],
+  "gate_evidence_completion": {
+    "passed_offline": 6,
+    "runtime_unverified": 8,
+    "denominator": 14,
+    "percent": 42.857142857142854,
+    "is_release_readiness": false
+  },
   "production_sql_writes_executed": false,
   "power_bi_published": false,
-  "native_population": {
-    "all_dates_distinct_source_review_ids": 8920,
-    "primary_since_2024": 4450,
-    "archive_pre2024": 4470,
-    "primary_archive_overlap": 0,
-    "earliest_submission_filter_calendar_day": "2011-01-09",
-    "individual_submission_timestamps_available": false,
-    "archive_product_ids": 214,
-    "archive_exact_catalog_joins": 4470,
-    "connections_displayed_reviews": 56846,
-    "network_destination_observations": 909,
-    "global_canonical_review_count": null
-  }
+  "cloud_upload_executed": false
 }
