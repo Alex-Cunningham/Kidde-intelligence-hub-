@@ -1,6 +1,6 @@
 {
-  "status": "AWAITING_RECIPIENT_AUTHORIZATION",
-  "execution_performed": false,
+  "status": "AUTHORIZED_PILOT_COMPLETED_SOURCE_SEMANTICS_HOLD",
+  "execution_performed": true,
   "recipient": "kiddeteam@truepointagency.com",
   "data_disclosed_if_approved": [
     "review text",
@@ -40,5 +40,8 @@
     "Obtain the existing August report/source workbook and benchmark eligibility/date definition",
     "Obtain Amazon 482 row-level source plus eligible ASIN/marketplace/variant roster and usage rights",
     "Resolve Walmart difference, Costco US4/Canada10 missing rows and RGUCDR-RW spelling before claiming coverage"
-  ]
+  ],
+  "executed_report_id": 274808,
+  "authorization_scope": "One August2026pilot only; larger monthly/all-date plan remains unapproved",
+  "pilot_result": "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md"
 }

@@ -1,67 +1,52 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-03-autonomous-monday-readiness",
-  "created_at": "2026-10-03T20:02:23.153317+00:00",
+  "handoff_id": "astra-2026-10-03-authorized-network-pilot-274808",
+  "created_at": "2026-10-03T21:34:44.562763+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
     "work",
     "codex",
     "human"
   ],
-  "task_id": "WORK-MONDAY-028",
-  "outcome": "safe_preparation_complete_human_and_external_gates_remaining",
-  "summary": "566 tests; v5 deployment guards and explicit Power BI filter directions;13concept intelligence,26 verified examples, demo and independent QA. Connections56848/15507;August514 separate from516publish/513submission. No new canonical IDs;909network observations unresolved. Six class conflicts evidence-ready;two unresolved;seven generation candidates. Older Service rendered;local V2 runtime unverified.",
+  "task_id": "WORK-NETWORK-029",
+  "outcome": "pilot_delivered_and_validated_original_identity_and_dates_unresolved",
+  "summary": "Single authorized pilot274808 delivered/retrieved/hashsealed.516destinationkeys allpreviouslyretained;508Augustsubmission;5moderationand3responsechronologyanomalies;0newcanonicalreviews.574tests pass. No largerexport.",
   "artifacts": [
-    "docs/AUTONOMOUS_MONDAY_READINESS_HANDOFF_2026-10-03.md",
-    "docs/MONDAY_BACKEND_QA_2026-10-03.md",
-    "docs/MONDAY_BROWSER_QA_2026-10-03.md",
-    "docs/MONDAY_COMPETITOR_GOVERNANCE_2026-10-03.md",
-    "docs/MONDAY_INTELLIGENCE_2026-10-03.md",
-    "docs/MONDAY_INTELLIGENCE_HOSTILE_QA_2026-10-03.md",
-    "docs/MONDAY_INTERNAL_DEMO_FLOW_2026-10-03.md",
-    "exports/monday_backend_qa_2026-10-03.json",
-    "exports/monday_browser_qa_2026-10-03.json",
-    "exports/monday_competitor_governance_2026-10-03.json",
-    "exports/monday_intelligence_2026-10-03.json",
-    "exports/monday_intelligence_hostile_qa_2026-10-03.json",
-    "exports/v2_production_package_2026-10-03_v5/package_files_sha256.json",
-    "exports/autonomous_monday_readiness_acceptance_2026-10-03.json"
+    "scripts/validate_august_network_pilot.py",
+    "tests/test_august_network_pilot.py",
+    "docs/AUGUST_NETWORK_PILOT_VALIDATION_2026-10-03.md",
+    "exports/august_network_274808_validation_v4_2026-10-03.json",
+    "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md",
+    "exports/network_pilot_274808_independent_audit_2026-10-03.json",
+    "exports/network_pilot_274808_acceptance_2026-10-03.json"
   ],
   "artifact_sha256": {
-    "docs/AUTONOMOUS_MONDAY_READINESS_HANDOFF_2026-10-03.md": "553c0f0bca1e0e8770cb702adc5feac17c1327ac160d79a555490c1f0fac5794",
-    "docs/MONDAY_BACKEND_QA_2026-10-03.md": "6245f6e0ba4375cafee883445cf3869ced722dd43e96f6592d5c9c22d9fe6e96",
-    "docs/MONDAY_BROWSER_QA_2026-10-03.md": "c769ced0de37ce2264ffc2c9b4da0f3fc753a54d70c7e58c2098404ee68e0592",
-    "docs/MONDAY_COMPETITOR_GOVERNANCE_2026-10-03.md": "21f42b02d57bc29d6254f5db8fd27efa65c9a1efaa6ee941f99c312b7dc7bbb3",
-    "docs/MONDAY_INTELLIGENCE_2026-10-03.md": "ebc6f652d6b196bd2cd0838ef80587db37fe7777041b0bb2de6cb936803cf9a1",
-    "docs/MONDAY_INTELLIGENCE_HOSTILE_QA_2026-10-03.md": "a697942f6324fa6d0a16be45736912ba5fd9a1f9a350600a9a20dd2703dee453",
-    "docs/MONDAY_INTERNAL_DEMO_FLOW_2026-10-03.md": "c1dd871a71821baab49a1aae17b805e4d44e07072c4229e00335e5e6d80aa7bc",
-    "exports/monday_backend_qa_2026-10-03.json": "77b2101f43370d03b2c1b2ee9f364ae1eccec2e77460291502e33e2ea7e8998f",
-    "exports/monday_browser_qa_2026-10-03.json": "fe0a9f5b4c57ea7e339831743ef425e3ab335ccba246471becc6f5505ef2821f",
-    "exports/monday_competitor_governance_2026-10-03.json": "29d7066ff339b3e5bb4c6a4611b5612844a221df5a8f8d7e7822ce8acdb8457e",
-    "exports/monday_intelligence_2026-10-03.json": "331edebc55486883556c16ff1ed6da6440d2e202f9179f6a5db9cb7ae9672146",
-    "exports/monday_intelligence_hostile_qa_2026-10-03.json": "c39e7c57ffea9faf0012028b93bdf9642d56faaa42362f7fc5e8f1498d1a1720",
-    "exports/v2_production_package_2026-10-03_v5/package_files_sha256.json": "a3fe0a2c8cec5d3e453d0e5c58c82bef97cedc77f8aab3d69c356858c86028fb",
-    "exports/autonomous_monday_readiness_acceptance_2026-10-03.json": "e775ab4c928355e6b63ffb78c6c821ca8070060afa447b15361fdd5ac6a3ee7a"
+    "scripts/validate_august_network_pilot.py": "3030e5d6998ee7f416699e1994f12deec302ebfa1af5cbb57e8a9d8d76ac530c",
+    "tests/test_august_network_pilot.py": "0838e8637e1d714d6c1a754ca27d66102d389bb34b3b6740905f82d480dd0c30",
+    "docs/AUGUST_NETWORK_PILOT_VALIDATION_2026-10-03.md": "26a69fab15385be6176d7a1a782f30a71dc1023262970ebb293c47e0861bb522",
+    "exports/august_network_274808_validation_v4_2026-10-03.json": "71127dafa6f3f6d9ad2307a9e0ab6355fc2d02de22e075518d0e98a62a88d4b9",
+    "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md": "dc53f7e7b564584e722767f49723476bd26b9e7cf970cef4fd9794cacf0ff610",
+    "exports/network_pilot_274808_independent_audit_2026-10-03.json": "9a7b08ffb33e96ccb2db5ff4e2bc75ec496d9e688a841634a962f6440fe1015d",
+    "exports/network_pilot_274808_acceptance_2026-10-03.json": "93940b4e472426e3bc6fce286f4195769888ffdb202a784f3812d3855df13c20"
   },
   "implementation_commits": [
-    "902052f"
+    "4edbb6d"
   ],
   "blockers": [
-    "Stable original network review identity and governed date scope unavailable; recipient-specific export authorization remains required.",
-    "August benchmark 991 is unreconciled; Amazon482 and Costco14 source records unavailable.",
-    "Class/model, competitor and generation mappings remain unapproved; native submission-date semantics unresolved.",
-    "Local six-page V2 runtime unverified; seven-page older Service QA does not satisfy these gates.",
-    "Production v5 requires separate exact-hash approvals and fresh preflight; cloud upload and publication require separate approvals."
+    "No separate original/syndication ID exposed; native/network canonical overlap unknown.",
+    "Five moderation-before-submission and three response-before-submission anomalies; date timezone and UI/filter equivalence unresolved.",
+    "UI514 versus CSVpublish516 and pilotAugsubmission508 remain different ungoverned scopes.",
+    "Larger exports, production writes, Power BI publication and mapping approvals remain unauthorized."
   ],
   "next_actions": [
-    "Human: approve bounded network CSV pilot including review text and IDs delivered to kiddeteam@truepointagency.com, or provide an authorized downloadable stable-original-ID export.",
-    "Human/source owner: supply Amazon and August benchmark row-level source/date eligibility evidence.",
-    "Existing taxonomy owner: review compact class, competitor and generation proposals; no automatic approvals."
+    "Obtain provider/source-owner definitions for network Review ID namespace, original/syndication identity and source date/timezone/filter semantics; no outreach executed.",
+    "Report pilot findings before requesting any materially larger export."
   ],
   "production_sql_writes_executed": false,
   "power_bi_published": false,
   "cloud_upload_executed": false,
-  "email_sent": false,
-  "previous_handoff_id": "astra-2026-10-03-safe-source-expansion",
-  "claim_commit": "f46cda6"
+  "email_sent": true,
+  "previous_handoff_id": "astra-2026-10-03-autonomous-monday-readiness",
+  "claim_commit": "646f47b",
+  "email_sent_scope": "Bazaarvoice-generated single authorized pilot notification delivered to kiddeteam@truepointagency.com; no assistant-composed or forwarded email"
 }

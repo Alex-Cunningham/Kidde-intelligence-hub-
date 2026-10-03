@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-10-03",
-  "phase": "monday_safe_preparation_complete_external_and_human_gates",
+  "phase": "authorized_network_pilot_complete_source_definition_required",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
@@ -20,14 +20,14 @@
     "azure_current_preflight": "SELECT_passed_765reviews_80objects_826tablecolumns_no_drift_no_SQL_writes",
     "native_v2_integration": "4450_distinct_candidates_serving_and_powerbi_fact_verified_canonical_promotions_zero",
     "network_v2_integration": "909_distinct_observed_network_fact_verified_no_native_union",
-    "bazaarvoice_network_history": "partial_Jul_Sep_observations_full_Jan2024_history_missing_new_email_exports_approval_required",
+    "bazaarvoice_network_history": "909 retained observations unchanged after516-rowpilot; neworiginalidentitiesproven0; fullhistory remains incomplete",
     "unified_review_grain": "4450native_candidates_909destination_observations_no_approved_links_globalcanonical_count_unknown",
     "native_pre2024_archive": "Complete: 4,470 reviews, 179 pages, 214 Product IDs, 4,470 exact catalog joins; separate from primary scope.",
-    "network_canonicalization": "909 destination observations unresolved; exact native ID overlap zero; additional canonical network reviews proven zero, true count unknown.",
+    "network_canonicalization": "Fresh pilot516 IDs stable acrosscaptures, allwithin909;0nativeIDstringintersection; truecanonicaloverlapunknown;5moderationand3responsechronologyanomalies",
     "production_deployment_package": "v5: named-target collision guard; 566 tests pass; five package and ten dependency hashes verified; HUMAN_REQUIRED",
     "monday_internal_review": "6 of 14 gates have offline evidence; 8 require actual Power BI runtime. Not ready.",
     "product_source_candidates": "160 strong typed-code candidates across98modelkeys; six of eight class conflicts evidence-ready for human review; two unresolved; no approvals",
-    "network_acquisition_routes": "59saved reports inspected;124row legacy workbook rechecked;50oldestUIcards IDless; newemailjobs recipientapprovalrequired",
+    "network_acquisition_routes": "Single August pilot274808 authorized, delivered and validated; largerexports notauthorized; originalidentity/datecontract required",
     "competitor_acquisition": "Five pairs: one strong, four needs review; seven predecessor candidates; all unapproved; zero new review rows",
     "monday_intelligence": "4450 native candidates analyzed with13lexicalconcepts,26hashed examples andprivateevidence; prevalence notvalidated",
     "power_bi_service": "Seven older pages rendered;578 baseline; limited filters restored; not local V2;342Voice denominator unresolved"
@@ -142,18 +142,25 @@
     "exports/monday_intelligence_2026-10-03.json",
     "exports/monday_intelligence_hostile_qa_2026-10-03.json",
     "exports/v2_production_package_2026-10-03_v5/package_files_sha256.json",
-    "exports/autonomous_monday_readiness_acceptance_2026-10-03.json"
+    "exports/autonomous_monday_readiness_acceptance_2026-10-03.json",
+    "scripts/validate_august_network_pilot.py",
+    "tests/test_august_network_pilot.py",
+    "docs/AUGUST_NETWORK_PILOT_VALIDATION_2026-10-03.md",
+    "exports/august_network_274808_validation_v4_2026-10-03.json",
+    "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md",
+    "exports/network_pilot_274808_independent_audit_2026-10-03.json",
+    "exports/network_pilot_274808_acceptance_2026-10-03.json"
   ],
   "next_work_task": null,
   "next_codex_task": "CODEX-TAXONOMY-001",
   "human_decisions": [
     "Approve native ReviewExplorer.csv (4450 review-level records including text and IDs) to acunningham@truepointagency.com TruePoint OneDrive via Power BI before cloud import",
-    "Approve new review-level Bazaarvoice export delivery to kiddeteam@truepointagency.com before report execution",
     "Authorize any Azure firewall access change and production migration/candidate staging separately; current SELECT preflight now passed; exact release approval still required",
     "Govern source date meaning, product identity and client comparison eligibility before canonical/client release",
-    "Authorize any external source-owner outreach and existing client-report publication separately"
+    "Authorize any external source-owner outreach and existing client-report publication separately",
+    "August pilot274808 approval fulfilled; obtain source-owner identity/date semantics before requesting any larger export authorization."
   ],
-  "updated_at": "2026-10-03T20:02:23.153317+00:00",
+  "updated_at": "2026-10-03T21:34:44.562763+00:00",
   "source_coverage": {
     "native_offline_distinct": 22,
     "native_catalog_joined": 22,
@@ -222,7 +229,7 @@
     "connections_current_questions": 7625,
     "global_canonical_customer_review_count": null,
     "archive_in_primary_model": false,
-    "full_workspace_tests_passed": 566,
+    "full_workspace_tests_passed": 574,
     "consolidated_powerbi_pages": 6,
     "consolidated_powerbi_visuals": 72,
     "consolidated_powerbi_schema_checks_passed": 84,
@@ -241,6 +248,9 @@
     "catalog_class_conflicts_unresolved": 2,
     "predecessor_candidates": 7,
     "new_reviews_this_run": 0,
-    "competitor_review_rows_this_run": 0
+    "competitor_review_rows_this_run": 0,
+    "network_pilot_274808_rows": 516,
+    "network_pilot_274808_new_destination_rows": 0,
+    "network_pilot_274808_submission_august_rows": 508
   }
 }
