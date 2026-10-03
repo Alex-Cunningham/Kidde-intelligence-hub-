@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T17:32:35.933328+00:00",
+  "updated_at": "2026-10-03T17:52:05.273581+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -512,20 +512,34 @@
       "claimed_at": "2026-10-03T16:34:52.624547+00:00",
       "updated_at": "2026-10-03T16:52:08.889943+00:00",
       "result": "Authorized local work exhausted: report fixes complete; 545 tests and 84 schemas pass. Network identity and unexecuted deployment package verified.",
-      "blocker": "No authorized Windows Power BI runtime available; actual rendering, interactions and QA PDF remain unverified. Named OneDrive transfer approval remains pending.",
-      "next_action": "Provide an existing authorized Windows Power BI environment; refresh local PBIP and complete all 72-visual and interaction checks."
+      "blocker": "Windows Power BI rendering acknowledged by user as an external environment blocker. Preserve candidate and QA checklist; do not request access again.",
+      "next_action": "When Windows becomes available, execute preserved refresh/render/interactions/drillthrough/QA/fixes checklist."
     },
     {
       "id": "WORK-SOURCE-027",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Safe source expansion and release hardening",
       "instructions": "Preserve PBIP and Monday QA; continue supported network acquisition, native/network identity, August reconciliation, Amazon discovery, deterministic product evidence, First Alert planning and independent deployment QA. No Windows retries, emails, cloud uploads, publication, production writes or ambiguous mapping approval.",
       "done_when": "Material deltas verified and safe work exhausted; exact remaining source or governance human action recorded.",
       "depends_on": [],
-      "evidence": [],
+      "evidence": [
+        "docs/V2_SAFE_SOURCE_EXPANSION_DELTA_2026-10-03.md",
+        "exports/network_acquisition_next_action_2026-10-03.json",
+        "exports/bazaarvoice_network_route_probe_2026-10-03.json",
+        "exports/network_existing_report_273812_2026-10-03.json",
+        "exports/v2_product_source_candidates_2026-10-03.json",
+        "docs/AMAZON_FIRST_ALERT_SOURCE_PLAN_2026-10-03.md",
+        "exports/amazon_first_alert_source_plan_2026-10-03.json",
+        "exports/v2_production_package_2026-10-03_v4/package_files_sha256.json",
+        "exports/v2_production_package_adversarial_acceptance_v4_2026-10-03.json",
+        "exports/v2_safe_source_expansion_acceptance_2026-10-03.json"
+      ],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T17:32:35.933328+00:00"
+      "claimed_at": "2026-10-03T17:32:35.933328+00:00",
+      "completed_at": "2026-10-03T17:52:05.273581+00:00",
+      "handoff_id": "astra-2026-10-03-safe-source-expansion",
+      "result": "Connections56847 displayed;909 retained destination observations unchanged; zero new canonical IDs. Strong product candidates160 plus8category conflicts; no approvals. Deploymentv4 fixes8defects;557tests pass. All103PowerBI pinned files unchanged."
     }
   ]
 }

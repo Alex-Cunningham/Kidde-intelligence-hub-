@@ -1,66 +1,57 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-03-monday-candidate-runtime-gated",
-  "created_at": "2026-10-03T16:52:08.889943+00:00",
+  "handoff_id": "astra-2026-10-03-safe-source-expansion",
+  "created_at": "2026-10-03T17:52:05.273581+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
     "work",
     "codex",
     "human"
   ],
-  "task_id": "WORK-QA-026",
-  "outcome": "safe_local_work_exhausted_runtime_required",
-  "summary": "Improved six-page / 72-visual candidate; 545 tests and 84 schemas pass. No actual render or PDF. Source count stays4450;909 destination observations unresolved. Exact production package remains HUMAN_REQUIRED.",
+  "task_id": "WORK-SOURCE-027",
+  "outcome": "safe_investigation_complete_source_acquisition_gated",
+  "summary": "Connections56847 displayed;909 retained destination observations unchanged; zero new canonical IDs. Strong product candidates160 plus8category conflicts; no approvals. Deploymentv4 fixes8defects;557tests pass. All103PowerBI pinned files unchanged.",
   "artifacts": [
-    "docs/MONDAY_INTERNAL_REVIEW_CANDIDATE_2026-10-03.md",
-    "exports/monday_internal_candidate_acceptance_2026-10-03.json",
-    "exports/powerbi_monday_schema_2026-10-03.json",
-    "exports/powerbi_runtime_probe_2026-10-03.json",
-    "exports/monday_independent_rating_math_2026-10-03.json",
-    "exports/network_canonicalization_2026-10-03.json",
-    "docs/NETWORK_CANONICALIZATION_2026-10-03.md",
-    "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md",
-    "exports/v2_production_package_2026-10-03_v2/package_files_sha256.json",
-    "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json",
-    "powerbi/KiddeV2UnifiedLocal/VISUAL_INVENTORY.json",
-    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip"
+    "docs/V2_SAFE_SOURCE_EXPANSION_DELTA_2026-10-03.md",
+    "exports/network_acquisition_next_action_2026-10-03.json",
+    "exports/bazaarvoice_network_route_probe_2026-10-03.json",
+    "exports/network_existing_report_273812_2026-10-03.json",
+    "exports/v2_product_source_candidates_2026-10-03.json",
+    "docs/AMAZON_FIRST_ALERT_SOURCE_PLAN_2026-10-03.md",
+    "exports/amazon_first_alert_source_plan_2026-10-03.json",
+    "exports/v2_production_package_2026-10-03_v4/package_files_sha256.json",
+    "exports/v2_production_package_adversarial_acceptance_v4_2026-10-03.json",
+    "exports/v2_safe_source_expansion_acceptance_2026-10-03.json"
   ],
   "artifact_sha256": {
-    "docs/MONDAY_INTERNAL_REVIEW_CANDIDATE_2026-10-03.md": "1f05fd9f05a9ba644ae6d2d353da8c1df85764e3910d261813c85c194222806f",
-    "exports/monday_internal_candidate_acceptance_2026-10-03.json": "e1a15b4f193ee9024c6f4afabfae859fd9558805bf7dde46b99b7d110453789c",
-    "exports/powerbi_monday_schema_2026-10-03.json": "1b00f3c0e7d842c8789040a5657a6d251e55526504b6b64e07890845db47d57e",
-    "exports/powerbi_runtime_probe_2026-10-03.json": "f7d513b8fa57f8c5ac12bfbcc993bed8771885cae3a8dcc117353293ec3c2b3b",
-    "exports/monday_independent_rating_math_2026-10-03.json": "ceb72ddb612ffc652d14e7d91e2486d064f1f839a97eea370c412ea2b151214d",
-    "exports/network_canonicalization_2026-10-03.json": "4e4dba97c5cc86bfa3f94497e8a59a67a8d2ffdb398d2aabe50622e6208b292c",
-    "docs/NETWORK_CANONICALIZATION_2026-10-03.md": "da7da8dbce4669298a8c0d977302d99f036409e88d1dd400a02329fb87bf5015",
-    "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md": "d2527eb7b6721b6f46bf1a7cd55bec258fc85d374a3dec3a1d8cfe9526f87d28",
-    "exports/v2_production_package_2026-10-03_v2/package_files_sha256.json": "883df9bda2aee44a583b2b0b89b278c37e817ac6dd68a76db1175ee2c58085ae",
-    "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json": "f36a4328336cc1cf47acbccc440e42358aef77b4c48d79ac155deeffe0d7e662",
-    "powerbi/KiddeV2UnifiedLocal/VISUAL_INVENTORY.json": "d72929f57ef6e746e373c2ce47c8579dd48e138873fb0e0f22bf140381bb7ac3",
-    "powerbi/KiddeV2UnifiedLocal/KiddeV2UnifiedLocal.pbip": "46bd3a08e3cc4f8674bbf0589bf28583c57bb0c5b290f147ba48d3ebae652334"
+    "docs/V2_SAFE_SOURCE_EXPANSION_DELTA_2026-10-03.md": "f78f55f906a2e3b530bf12d104bf17a256c272f948d5c0d76a673d58ef1ec7c8",
+    "exports/network_acquisition_next_action_2026-10-03.json": "4acbf3c243ba3f1448fabc5581761181ea89b0e896916e0ec08a82646a274304",
+    "exports/bazaarvoice_network_route_probe_2026-10-03.json": "7818ac089bf7b7a466490055a9c4bd085c1780128b7ae7262d22f2a160bdc8a0",
+    "exports/network_existing_report_273812_2026-10-03.json": "65039cbcd1bedc08230b35593fb3082960505c8cee01d9e698e97b240b4bc66d",
+    "exports/v2_product_source_candidates_2026-10-03.json": "820cc767af763f7182769ed9a4ae0b3045439cf8830dffdbcea8ffd355782db6",
+    "docs/AMAZON_FIRST_ALERT_SOURCE_PLAN_2026-10-03.md": "5d5303e0013901356c2438e2e2e77aa2eca8bc5a3078a3a0b422852bcfdd2d98",
+    "exports/amazon_first_alert_source_plan_2026-10-03.json": "e7cff6e3536e04779680ec2e63c325b3fd8187fb6b46edaa310c57093acafb5c",
+    "exports/v2_production_package_2026-10-03_v4/package_files_sha256.json": "58b89003cc47b49b443aacd5de80f7f5bbe0ae54d75181fabca310736ad4de6e",
+    "exports/v2_production_package_adversarial_acceptance_v4_2026-10-03.json": "27f64a9dfd01bcb1242526e6161e22e39126a49020e6ce47d7463f759197dce7",
+    "exports/v2_safe_source_expansion_acceptance_2026-10-03.json": "bbf10c46eb4d13a1b9ed90d5c26a87a77a36ed579c2a825d8d5fc4fa7f1afee9"
   },
   "implementation_commits": [
-    "f5a76b9",
-    "6cfc2e4"
+    "0ecea82"
   ],
   "blockers": [
-    "No available authorized Windows Power BI runtime;8 interaction/render gates unverified.",
-    "Named OneDrive upload approval remains pending.",
-    "Canonical production promotion, product identity and source date governance unresolved."
+    "Network stable original identities and exact population/date scope unavailable in inspected UI; new emailed exports require recipient-specific authorization.",
+    "August991 unreconciled; Amazon482 source rows, Costco rows and benchmark scope unresolved.",
+    "Mappings remain proposals; taxonomy owner unchanged.",
+    "Production requires separate exact-hash approvals and fresh schema review.",
+    "Windows rendering is acknowledged external blocker; no repeated request. OneDrive approval remains separate."
   ],
   "next_actions": [
-    "Open consolidated PBIP in authorized Windows Power BI Desktop; configure local CSVRoot and refresh.",
-    "Inspect all72 visuals against VISUAL_INVENTORY; verify slicers, trends, dates, drillthrough and empty states; export and inspect local QA PDF.",
-    "Keep production deployment at HUMAN_REQUIRED and continue existing taxonomy owner without transferring ownership."
+    "Human: approve bounded network CSV pilot/monthly exports including review text and IDs delivered to kiddeteam@truepointagency.com, or provide authorized downloadable stable-ID source export.",
+    "Source owner: provide August benchmark source/date eligibility and Amazon ASIN/marketplace/variant roster with row-level source rights.",
+    "Existing taxonomy owner reviews deterministic product and competitor candidate evidence without automatic approval."
   ],
-  "gate_evidence_completion": {
-    "passed_offline": 6,
-    "runtime_unverified": 8,
-    "denominator": 14,
-    "percent": 42.857142857142854,
-    "is_release_readiness": false
-  },
   "production_sql_writes_executed": false,
   "power_bi_published": false,
-  "cloud_upload_executed": false
+  "cloud_upload_executed": false,
+  "email_sent": false
 }

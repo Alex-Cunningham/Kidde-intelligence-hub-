@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "as_of": "2026-10-03",
-  "phase": "monday_local_candidate_verified_runtime_blocked",
+  "phase": "safe_source_expansion_complete_acquisition_gated",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
     "historical_review_coverage": "not_ready",
     "bazaarvoice_network_august": "existing_reports_downloaded_516_publish_window_observations_991_benchmark_unreconciled",
-    "amazon_row_level": "aggregate_482_provenance_verified_row_source_unavailable",
+    "amazon_row_level": "Officialtopic/snippet APIs do not supply required Jan2024 rowhistory;0newrows",
     "review_date_semantics": "native_UI_Posted_not_verified_submission_network_CSV_submission_separate_from_publish_filter_timezone_and_client_scope_unresolved",
     "generation_and_competitor_mappings": "requires_evidence_review",
-    "power_bi_v2": "Six pages / 72 visuals; 84 schema checks and 545 full-suite tests pass; actual runtime unverified.",
+    "power_bi_v2": "103 Monday-pinned files unchanged; Windows environment dependency acknowledged; no repeated access request",
     "bazaarvoice_native_acquisition": "All 8,920 currently exposed native source IDs captured in disjoint primary and archive scopes; per-review submission and first-moderation dates remain unverified.",
     "offline_bazaarvoice_serving": "verified_155_source_identities_not_client_ready",
     "native_ui_history": "4450_declared_population_captured_enriched_verified_submission_date_unresolved",
@@ -24,8 +24,11 @@
     "unified_review_grain": "4450native_candidates_909destination_observations_no_approved_links_globalcanonical_count_unknown",
     "native_pre2024_archive": "Complete: 4,470 reviews, 179 pages, 214 Product IDs, 4,470 exact catalog joins; separate from primary scope.",
     "network_canonicalization": "909 destination observations unresolved; exact native ID overlap zero; additional canonical network reviews proven zero, true count unknown.",
-    "production_deployment_package": "Exact unexecuted package prepared; HUMAN_REQUIRED. New canonical rows zero; isolated4450 candidates separately gated.",
-    "monday_internal_review": "6 of 14 gates have offline evidence; 8 require actual Power BI runtime. Not ready."
+    "production_deployment_package": "v4:8adversarial fixes,557tests pass, independent review pass; HUMAN_REQUIRED; no execution",
+    "monday_internal_review": "6 of 14 gates have offline evidence; 8 require actual Power BI runtime. Not ready.",
+    "product_source_candidates": "321catalog IDs:160strong candidates98modelkeys,8newcategoryconflicts; allunapproved",
+    "network_acquisition_routes": "59saved reports inspected;124row legacy workbook rechecked;50oldestUIcards IDless; newemailjobs recipientapprovalrequired",
+    "competitor_acquisition": "5manufacturer-supported FirstAlert comparison candidates;0approvedmappings;0newreviewrows"
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
@@ -113,9 +116,19 @@
     "docs/V2_EXACT_PRODUCTION_PACKAGE_2026-10-03.md",
     "exports/v2_production_package_2026-10-03_v2/package_files_sha256.json",
     "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json",
-    "powerbi/KiddeV2UnifiedLocal/VISUAL_INVENTORY.json"
+    "powerbi/KiddeV2UnifiedLocal/VISUAL_INVENTORY.json",
+    "docs/V2_SAFE_SOURCE_EXPANSION_DELTA_2026-10-03.md",
+    "exports/network_acquisition_next_action_2026-10-03.json",
+    "exports/bazaarvoice_network_route_probe_2026-10-03.json",
+    "exports/network_existing_report_273812_2026-10-03.json",
+    "exports/v2_product_source_candidates_2026-10-03.json",
+    "docs/AMAZON_FIRST_ALERT_SOURCE_PLAN_2026-10-03.md",
+    "exports/amazon_first_alert_source_plan_2026-10-03.json",
+    "exports/v2_production_package_2026-10-03_v4/package_files_sha256.json",
+    "exports/v2_production_package_adversarial_acceptance_v4_2026-10-03.json",
+    "exports/v2_safe_source_expansion_acceptance_2026-10-03.json"
   ],
-  "next_work_task": "WORK-QA-026",
+  "next_work_task": "WORK-SOURCE-027",
   "next_codex_task": "CODEX-TAXONOMY-001",
   "human_decisions": [
     "Approve native ReviewExplorer.csv (4450 review-level records including text and IDs) to acunningham@truepointagency.com TruePoint OneDrive via Power BI before cloud import",
@@ -124,7 +137,7 @@
     "Govern source date meaning, product identity and client comparison eligibility before canonical/client release",
     "Authorize any external source-owner outreach and existing client-report publication separately"
   ],
-  "updated_at": "2026-10-03T16:52:08.889943+00:00",
+  "updated_at": "2026-10-03T17:52:05.273581+00:00",
   "source_coverage": {
     "native_offline_distinct": 22,
     "native_catalog_joined": 22,
@@ -149,7 +162,7 @@
     "native_ui_csv_date_disagreements": 5,
     "walmart_retained_since_2024": 345,
     "walmart_proven_complete_months": 0,
-    "connections_declared_filtered_reviews": 15504,
+    "connections_declared_filtered_reviews": 15506,
     "native_ui_product_bound_reviews": 4450,
     "native_ui_distinct_product_ids": 182,
     "native_ui_exact_catalog_matches": 4450,
@@ -189,11 +202,11 @@
     "native_archive_exact_catalog_matches": 4470,
     "native_primary_archive_overlap": 0,
     "native_earliest_submission_filter_day": "2011-01-09",
-    "connections_current_all_date_reviews": 56846,
-    "connections_current_questions": 7624,
+    "connections_current_all_date_reviews": 56847,
+    "connections_current_questions": 7625,
     "global_canonical_customer_review_count": null,
     "archive_in_primary_model": false,
-    "full_workspace_tests_passed": 545,
+    "full_workspace_tests_passed": 557,
     "consolidated_powerbi_pages": 6,
     "consolidated_powerbi_visuals": 72,
     "consolidated_powerbi_schema_checks_passed": 84,
@@ -202,6 +215,10 @@
     "network_additional_canonical_reviews_proven": 0,
     "network_unresolved_original_rows": 909,
     "monday_offline_supported_gates": 6,
-    "monday_required_gates": 14
+    "monday_required_gates": 14,
+    "network_new_canonical_ids_this_pass": 0,
+    "connections_filtered_date_semantics": "UI Date Range; canonical date equivalence unproven",
+    "strong_product_source_candidates": 160,
+    "new_catalog_category_conflicts": 8
   }
 }
