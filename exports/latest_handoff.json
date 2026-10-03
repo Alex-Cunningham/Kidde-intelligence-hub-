@@ -1,52 +1,55 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-03-authorized-network-pilot-274808",
-  "created_at": "2026-10-03T21:34:44.562763+00:00",
+  "handoff_id": "astra-2026-10-03-semantics-review-package",
+  "created_at": "2026-10-03T22:00:19.767401+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
+    "human",
     "work",
-    "codex",
-    "human"
+    "codex"
   ],
-  "task_id": "WORK-NETWORK-029",
-  "outcome": "pilot_delivered_and_validated_original_identity_and_dates_unresolved",
-  "summary": "Single authorized pilot274808 delivered/retrieved/hashsealed.516destinationkeys allpreviouslyretained;508Augustsubmission;5moderationand3responsechronologyanomalies;0newcanonicalreviews.574tests pass. No largerexport.",
+  "task_id": "WORK-SEMANTICS-030",
+  "outcome": "prepared_unsent_verified",
+  "summary": "One-page question sheet plus email draft unsent; two final physical class conflicts evidence-resolved, no mapping approvals; Approved-only rating sensitivity verified; 578 tests pass.",
   "artifacts": [
-    "scripts/validate_august_network_pilot.py",
-    "tests/test_august_network_pilot.py",
-    "docs/AUGUST_NETWORK_PILOT_VALIDATION_2026-10-03.md",
-    "exports/august_network_274808_validation_v4_2026-10-03.json",
-    "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md",
-    "exports/network_pilot_274808_independent_audit_2026-10-03.json",
-    "exports/network_pilot_274808_acceptance_2026-10-03.json"
+    "exports/Bazaarvoice_technical_questions_274808.docx",
+    "exports/Bazaarvoice_email_draft_274808.txt",
+    "docs/NETWORK_SEMANTICS_MONDAY_DELTA_2026-10-03.md",
+    "docs/MONDAY_COMPETITOR_EVIDENCE_DELTA_2026-10-03.md",
+    "exports/monday_competitor_evidence_delta_2026-10-03.json",
+    "docs/MONDAY_MODERATION_SENSITIVITY_2026-10-03.md",
+    "exports/monday_moderation_sensitivity_2026-10-03.json",
+    "scripts/build_monday_moderation_sensitivity.py",
+    "tests/test_monday_moderation_sensitivity.py",
+    "exports/network_semantics_package_2026-10-03.json"
   ],
   "artifact_sha256": {
-    "scripts/validate_august_network_pilot.py": "3030e5d6998ee7f416699e1994f12deec302ebfa1af5cbb57e8a9d8d76ac530c",
-    "tests/test_august_network_pilot.py": "0838e8637e1d714d6c1a754ca27d66102d389bb34b3b6740905f82d480dd0c30",
-    "docs/AUGUST_NETWORK_PILOT_VALIDATION_2026-10-03.md": "26a69fab15385be6176d7a1a782f30a71dc1023262970ebb293c47e0861bb522",
-    "exports/august_network_274808_validation_v4_2026-10-03.json": "71127dafa6f3f6d9ad2307a9e0ab6355fc2d02de22e075518d0e98a62a88d4b9",
-    "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md": "dc53f7e7b564584e722767f49723476bd26b9e7cf970cef4fd9794cacf0ff610",
-    "exports/network_pilot_274808_independent_audit_2026-10-03.json": "9a7b08ffb33e96ccb2db5ff4e2bc75ec496d9e688a841634a962f6440fe1015d",
-    "exports/network_pilot_274808_acceptance_2026-10-03.json": "93940b4e472426e3bc6fce286f4195769888ffdb202a784f3812d3855df13c20"
+    "exports/Bazaarvoice_technical_questions_274808.docx": "8491ceb7574d132a8d091c5e9a4c18bd200367dd205dc5cb685cdf2828d1fe4e",
+    "exports/Bazaarvoice_email_draft_274808.txt": "abee812f51b047f000c3009ab227c80c2e350c228c30d61f6d071fbdc284f3cc",
+    "docs/NETWORK_SEMANTICS_MONDAY_DELTA_2026-10-03.md": "23e69e72fd657e8d6a48d1a89577771fe0043959688b4181b5b6be5d1e1a3b1e",
+    "docs/MONDAY_COMPETITOR_EVIDENCE_DELTA_2026-10-03.md": "27039aec6087987fce987581f961f6efea80aefb7e3dd4809cd25497225990db",
+    "exports/monday_competitor_evidence_delta_2026-10-03.json": "4baab0b065c1e3385888ad172d237a7a6cc9c124db3ba1545e27ffdcc85be0a8",
+    "docs/MONDAY_MODERATION_SENSITIVITY_2026-10-03.md": "1b2bd6aaf3a70342b8602ca2f53895f941a1546c5e0de0dac327e72b02adeb9e",
+    "exports/monday_moderation_sensitivity_2026-10-03.json": "bdd121e60acc3de1f8f47662aa81769cba16b0ff3ff53e45c1bc74774a5e05a3",
+    "scripts/build_monday_moderation_sensitivity.py": "0cf058d761e780f850d37a4cfe66dc32adf15da498f7e7cf21a21b9e07073ad8",
+    "tests/test_monday_moderation_sensitivity.py": "c2baddf6d67f5aa42029181c598b65f310206cfe6ca9713ffe4bed76b9783a96"
   },
   "implementation_commits": [
-    "4edbb6d"
+    "6cf7d0f"
   ],
+  "claim_commit": "1cf9263",
+  "previous_handoff_id": "astra-2026-10-03-authorized-network-pilot-274808",
   "blockers": [
-    "No separate original/syndication ID exposed; native/network canonical overlap unknown.",
-    "Five moderation-before-submission and three response-before-submission anomalies; date timezone and UI/filter equivalence unresolved.",
-    "UI514 versus CSVpublish516 and pilotAugsubmission508 remain different ungoverned scopes.",
-    "Larger exports, production writes, Power BI publication and mapping approvals remain unauthorized."
+    "Network original identity, date meanings and UI/export count semantics require provider clarification.",
+    "Product joins, First Alert exact variants and generation periods remain unapproved.",
+    "Windows Power BI rendered QA remains external; production release requires separate approval."
   ],
   "next_actions": [
-    "Obtain provider/source-owner definitions for network Review ID namespace, original/syndication identity and source date/timezone/filter semantics; no outreach executed.",
-    "Report pilot findings before requesting any materially larger export."
+    "Human review the question sheet and email; authorize any send separately to a named technical contact."
   ],
   "production_sql_writes_executed": false,
   "power_bi_published": false,
   "cloud_upload_executed": false,
-  "email_sent": true,
-  "previous_handoff_id": "astra-2026-10-03-autonomous-monday-readiness",
-  "claim_commit": "646f47b",
-  "email_sent_scope": "Bazaarvoice-generated single authorized pilot notification delivered to kiddeteam@truepointagency.com; no assistant-composed or forwarded email"
+  "email_sent": false,
+  "larger_export_requested": false
 }

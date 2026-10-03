@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-03T21:55:58.070908+00:00",
+  "updated_at": "2026-10-03T22:00:19.767401+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -594,7 +594,7 @@
     {
       "id": "WORK-SEMANTICS-030",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Prepare unsent Bazaarvoice clarification and Monday evidence deltas",
       "depends_on": [
         "WORK-NETWORK-029"
@@ -602,10 +602,13 @@
       "instructions": "Prepare human-review one-page questions and short email; continue safe evidence and moderation sensitivity; no send or expanded export.",
       "done_when": "Visually verified one-page sheet, draft email and verified material deltas with hashes are handed off.",
       "evidence": [
-        "docs/NETWORK_PILOT_274808_RESULT_2026-10-03.md"
+        "exports/network_semantics_package_2026-10-03.json"
       ],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-03T21:55:58.070908+00:00"
+      "claimed_at": "2026-10-03T21:55:58.070908+00:00",
+      "completed_at": "2026-10-03T22:00:19.767401+00:00",
+      "result": "One-page clarification and email prepared, unsent; competitor and moderation evidence verified; 578 tests pass.",
+      "handoff_id": "astra-2026-10-03-semantics-review-package"
     }
   ]
 }
