@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-04T01:19:24.816568+00:00",
+  "updated_at": "2026-10-04T01:27:24.211526+00:00",
   "rules": {
     "statuses": [
       "ready",
@@ -632,7 +632,7 @@
     {
       "id": "WORK-CORE17-032",
       "owner": "work",
-      "status": "in_progress",
+      "status": "done",
       "title": "Reconcile authoritative Claire Core17 roster and bounded class approval",
       "depends_on": [
         "WORK-MONDAY-031"
@@ -640,10 +640,13 @@
       "instructions": "Record user-confirmed CORE17 authority and i5000 class-only approval; reconcile17models with existing evidence; rank bounded queues; recommend local PBI dimension without publishing or inferred mappings.",
       "done_when": "17-row evidence matrix, governed input, scoped decision provenance and smallest review queue validated and handed off.",
       "evidence": [
-        "docs/MONDAY_PRODUCT_APPROVAL_PACKET_2026-10-03.md"
+        "exports/core17_acceptance_2026-10-03.json"
       ],
       "claimed_by": "astra-master-01a0ffd1",
-      "claimed_at": "2026-10-04T01:19:24.816568+00:00"
+      "claimed_at": "2026-10-04T01:19:24.816568+00:00",
+      "completed_at": "2026-10-04T01:27:24.211526+00:00",
+      "result": "17authoritativeCore models reconciled:976native120archivepotential;0V2native/archiveattributionapprovals;one i5000classapprovalrecorded;A16/B172/C133queues;597tests pass.",
+      "handoff_id": "astra-2026-10-03-core17-reconciliation"
     }
   ]
 }

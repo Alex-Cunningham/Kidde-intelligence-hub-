@@ -1,84 +1,55 @@
 {
   "schema_version": 1,
-  "handoff_id": "astra-2026-10-03-autonomous-closure",
-  "created_at": "2026-10-03T22:33:35.719126+00:00",
+  "handoff_id": "astra-2026-10-03-core17-reconciliation",
+  "created_at": "2026-10-04T01:27:24.211526+00:00",
   "from": "astra-master-01a0ffd1",
   "to": [
     "human",
     "codex",
     "work"
   ],
-  "task_id": "WORK-MONDAY-031",
-  "outcome": "safe_readiness_work_complete_runtime_and_human_gates_remain",
-  "summary": "592tests;80visual92schema local report fixes;rating contrasts reconciled;120provisionalVoiceaudit;8classdecisionpacket;v6guardedrelease;8mindemo. Network clarification deferred.",
+  "task_id": "WORK-CORE17-032",
+  "outcome": "authoritative_priority_roster_reconciled_without_identity_promotion",
+  "summary": "17 CORE models:16candidates1Ringblocked;976native120archivepotential;0approvedV2cohortattributions. i5000class-only decision recorded. 597tests pass. Smallest next queue is20SD10only,102potentialnativeobservations.",
   "artifacts": [
-    "docs/MONDAY_AUTONOMOUS_READINESS_DELTA_2026-10-03.md",
-    "docs/MONDAY_INTERNAL_DEMO_FLOW_2026-10-03.md",
-    "docs/MONDAY_RUNTIME_QA_RUNBOOK_2026-10-03.md",
-    "docs/MONDAY_RATING_RECONCILIATION_2026-10-03.md",
-    "docs/MONDAY_FALSE_ALARM_VALIDATION_2026-10-03.md",
-    "docs/MONDAY_INSIGHT_CANDIDATES_2026-10-03.md",
-    "docs/MONDAY_PRODUCT_APPROVAL_PACKET_2026-10-03.md",
-    "docs/MONDAY_HOSTILE_DEMO_DELTA_2026-10-03.md",
-    "docs/V2_DEPLOYMENT_AUTHORIZATION_V6_2026-10-03.md",
-    "exports/monday_rating_reconciliation_2026-10-03.json",
-    "exports/monday_false_alarm_sample_validation_2026-10-03.json",
-    "exports/monday_customer_voice_validation_status_2026-10-03.json",
-    "exports/monday_insight_candidates_2026-10-03.json",
-    "exports/monday_product_approval_packet_2026-10-03.json",
-    "exports/monday_powerbi_structure_2026-10-03.json",
-    "exports/powerbi_monday_autonomous_schema_2026-10-03.json",
-    "exports/v2_production_package_2026-10-03_v6/package_files_sha256.json",
-    "powerbi/KiddeV2UnifiedLocal/BUILD_RECEIPT.json",
-    "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json",
-    "exports/monday_autonomous_closure_2026-10-03.json"
+    "data/reference/core17_authoritative_roster_2026-10-03.json",
+    "data/manual/core17_scoped_governance_decisions_2026-10-03.json",
+    "docs/CORE17_AUTHORITATIVE_RECONCILIATION_2026-10-03.md",
+    "exports/core17_authoritative_reconciliation_2026-10-03.json",
+    "exports/core17_listing_evidence_2026-10-03.json",
+    "exports/core17_review_evidence_2026-10-03.json",
+    "scripts/build_core17_reconciliation.py",
+    "tests/test_core17_reconciliation.py",
+    "exports/core17_acceptance_2026-10-03.json"
   ],
   "artifact_sha256": {
-    "docs/MONDAY_AUTONOMOUS_READINESS_DELTA_2026-10-03.md": "e04122616f56cdfb406b4d79f49cbc73d5955a42232ed57d1bafd4940f3380c2",
-    "docs/MONDAY_INTERNAL_DEMO_FLOW_2026-10-03.md": "31c641415cccd869a3f12d1f3c841edce9855c4da00bae547f5559472bef982b",
-    "docs/MONDAY_RUNTIME_QA_RUNBOOK_2026-10-03.md": "0f5c1b2ce33205a0d908a32976ae13d46a5987216157ae27f99d25fc9dad172d",
-    "docs/MONDAY_RATING_RECONCILIATION_2026-10-03.md": "f3716d1fccdd2b4772aa310062d534fc15cbabacf1819706e6eb74990c652f80",
-    "docs/MONDAY_FALSE_ALARM_VALIDATION_2026-10-03.md": "dcd947c69d765f95073a09d0dfd65c0d30225489d3db8f815693faceaff4bec1",
-    "docs/MONDAY_INSIGHT_CANDIDATES_2026-10-03.md": "733636fc274816933ee7d3ab188d898a693e055ab4ee5492b2b37519b94c4c9b",
-    "docs/MONDAY_PRODUCT_APPROVAL_PACKET_2026-10-03.md": "3458fb3164e9404675f014939baf1fff0bf39f44ce907d817a91a268adcfd870",
-    "docs/MONDAY_HOSTILE_DEMO_DELTA_2026-10-03.md": "e9b0fd698521f90f4bc8d3ecd269b519fa0eb88a4019e57bc52dfad0f5e4d603",
-    "docs/V2_DEPLOYMENT_AUTHORIZATION_V6_2026-10-03.md": "869ad64ed6437c72f3a2df96f774937b23ce06dde3d3910ebd4d42e235e5fb28",
-    "exports/monday_rating_reconciliation_2026-10-03.json": "5160777053bac9b4bf2f1d2e91c9c277d07583ed30a84a591b6be0269d9004c3",
-    "exports/monday_false_alarm_sample_validation_2026-10-03.json": "f023bd55e4978f4d16151a00c7c3cd9182f4fd24f803090132684da52a995eb1",
-    "exports/monday_customer_voice_validation_status_2026-10-03.json": "10deea33d3f2f6fd5e8e52af2300a31af6e1feecc777195b7c9fe95d9620e7aa",
-    "exports/monday_insight_candidates_2026-10-03.json": "7b0f729b9e97317e249cf778c9218f54dcaf4688d70f66dab530a645c3c5ed87",
-    "exports/monday_product_approval_packet_2026-10-03.json": "d8d0c2d36df7dde4c2594193b8360a036f9ffd88fdbc3f5e26044f2d61858bce",
-    "exports/monday_powerbi_structure_2026-10-03.json": "f3176587cc22508cfe4d5013a23124e395017aee67709e5533b11182f2b11fb3",
-    "exports/powerbi_monday_autonomous_schema_2026-10-03.json": "6c1d0ec28b2e54eb4d9b69f0fed1c76766c1abb021983a43abdcdd6a07f09789",
-    "exports/v2_production_package_2026-10-03_v6/package_files_sha256.json": "50c91996b1fa7508ff94d423a1613c0f1c5df7cd3a2bebe970243386a46af409",
-    "powerbi/KiddeV2UnifiedLocal/BUILD_RECEIPT.json": "7117f245388fe2fbc23083c74698fb5be1cc3f4a01361745f12ca2389b2e6b48",
-    "powerbi/KiddeV2UnifiedLocal/QA_RECEIPT.json": "40fc4208f2a3ebb50a6a02d2d8753f99466b7b7255514f39d4d64c562b09cb3b"
+    "data/reference/core17_authoritative_roster_2026-10-03.json": "1573f003d3add82d71c2c08dd1ad1e0f2ca6b6bb73178eb06e271441a8ac7ecb",
+    "data/manual/core17_scoped_governance_decisions_2026-10-03.json": "3fbebb421519d29571cb65fa7d52ae54a8eaba1d71f8a3a83413e08ebdee13fb",
+    "docs/CORE17_AUTHORITATIVE_RECONCILIATION_2026-10-03.md": "04875eee1d9df0ac2272b9752497d94f54a22095965582463e0b6ef69c8abce8",
+    "exports/core17_authoritative_reconciliation_2026-10-03.json": "a1aca9af07146aaf9313914b4a13f5f612a84ed0f274d8b4919cf3522ba52d3c",
+    "exports/core17_listing_evidence_2026-10-03.json": "61cfd52696180512987520976d309933b5032d312b4e2bb1189e28e059e6a918",
+    "exports/core17_review_evidence_2026-10-03.json": "bf9d974c9afc59c6a159bfb4abb753969e728af0442e80cf0109b4d710e435fe",
+    "scripts/build_core17_reconciliation.py": "00a661a9240247c4f982f3c8d894f89c3564ae760d1f792dc391e61648bd193e",
+    "tests/test_core17_reconciliation.py": "cf8384c5b22c4b58bc74b696304374f336579cafe99565350c1f2a708539b1c6"
   },
   "implementation_commits": [
-    "83c8bd4",
-    "bd16098",
-    "4e65c84"
+    "1d3f9e7"
   ],
-  "claim_commit": "d9d8350",
-  "previous_handoff_id": "astra-2026-10-03-semantics-review-package",
+  "claim_commit": "8aa9360",
+  "previous_handoff_id": "astra-2026-10-03-autonomous-closure",
   "blockers": [
-    "Actual Power BI refresh/render/interaction/drillthrough acceptance remains unverified.",
-    "8physical-class annotations need human decisions;160 source mappings need variant/origin evidence.",
-    "Theme labels require qualified adjudication;13population-level validated theme counts unknown.",
-    "Competitor reviewed variants and generation effective periods unproved.",
-    "Production v6 requires separate exact-hash approval; no source/model/canonical promotion authorized."
-  ],
-  "deferred_not_active_dependency": [
-    "Bazaarvoice original identity/date/count clarification; preserve unsent package."
+    "Native/archive source-to-model/SKU attribution remains unapproved despite exact-code matches.",
+    "Catalog UPC/MPN families and retailer packs do not establish reviewed variants.",
+    "RGCUDR-RW authoritative;RGUCDR-RW alias equivalence unresolved.",
+    "Current retailer availability not live revalidated."
   ],
   "next_actions": [
-    "Human review eight bounded physical-class annotations.",
-    "When available execute existing local Windows runtime checklist; no new access request.",
-    "Review v6 separately if considering a production release; do not deploy from this handoff."
+    "Review only20SD10 source-product/model linkage,102potentialnativeobservations; confirm bounded model-level attribution or retain pending if origin/variant evidence insufficient. Do not infer SKU/pack/retailer/date approval.",
+    "Keep non-CORE historical and weak/blocked queues off the Monday critical path."
   ],
   "production_sql_writes_executed": false,
   "power_bi_published": false,
   "cloud_upload_executed": false,
   "email_sent": false,
-  "larger_export_requested": false
+  "new_mapping_approvals": 0
 }

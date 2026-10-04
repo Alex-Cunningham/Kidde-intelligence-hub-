@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-10-04T01:27:24.211526+00:00",
+  "task_id": "WORK-CORE17-032",
+  "implementation_commit": "1d3f9e7",
+  "tests_passed": 597,
+  "focused_tests_passed": 5,
+  "counts": {
+    "core_total": 17,
+    "fully_understood": 0,
+    "identity_approved": 0,
+    "identity_candidate": 16,
+    "no_review_evidence": 0,
+    "blocked": 1,
+    "native_governed_attributable": 0,
+    "native_potential": 976,
+    "archive_governed_attributable": 0,
+    "archive_potential": 120,
+    "queue_rows": {
+      "A": 16,
+      "B": 172,
+      "C": 133
+    },
+    "queue_A_native_potential": 938,
+    "queue_A_archive_potential": 120,
+    "queue_observations": {
+      "A": {
+        "native": 938,
+        "archive": 120
+      },
+      "B": {
+        "native": 2563,
+        "archive": 3292
+      },
+      "C": {
+        "native": 949,
+        "archive": 1058
+      }
+    }
+  },
+  "scope": "Identity counts apply to approval of native/archive cohort attribution; existing V1 SKU/listing identities preserved",
+  "independent_checks": [
+    "17roster codes/order/descriptions match",
+    "976native/120archive distinct IDs independently counted",
+    "321sourceID queue partition sums4450/4470",
+    "i5000class-only approval has no review identity or production effect"
+  ],
+  "artifact_sha256": {
+    "data/reference/core17_authoritative_roster_2026-10-03.json": "1573f003d3add82d71c2c08dd1ad1e0f2ca6b6bb73178eb06e271441a8ac7ecb",
+    "data/manual/core17_scoped_governance_decisions_2026-10-03.json": "3fbebb421519d29571cb65fa7d52ae54a8eaba1d71f8a3a83413e08ebdee13fb",
+    "docs/CORE17_AUTHORITATIVE_RECONCILIATION_2026-10-03.md": "04875eee1d9df0ac2272b9752497d94f54a22095965582463e0b6ef69c8abce8",
+    "exports/core17_authoritative_reconciliation_2026-10-03.json": "a1aca9af07146aaf9313914b4a13f5f612a84ed0f274d8b4919cf3522ba52d3c",
+    "exports/core17_listing_evidence_2026-10-03.json": "61cfd52696180512987520976d309933b5032d312b4e2bb1189e28e059e6a918",
+    "exports/core17_review_evidence_2026-10-03.json": "bf9d974c9afc59c6a159bfb4abb753969e728af0442e80cf0109b4d710e435fe",
+    "scripts/build_core17_reconciliation.py": "00a661a9240247c4f982f3c8d894f89c3564ae760d1f792dc391e61648bd193e",
+    "tests/test_core17_reconciliation.py": "cf8384c5b22c4b58bc74b696304374f336579cafe99565350c1f2a708539b1c6"
+  },
+  "files_changed": [
+    "data/reference/core17_authoritative_roster_2026-10-03.json",
+    "data/manual/core17_scoped_governance_decisions_2026-10-03.json",
+    "docs/CORE17_AUTHORITATIVE_RECONCILIATION_2026-10-03.md",
+    "exports/core17_authoritative_reconciliation_2026-10-03.json",
+    "exports/core17_listing_evidence_2026-10-03.json",
+    "exports/core17_review_evidence_2026-10-03.json",
+    "scripts/build_core17_reconciliation.py",
+    "tests/test_core17_reconciliation.py"
+  ],
+  "power_bi_changes": "recommendation only; no report edited",
+  "production_sql_writes_executed": false,
+  "power_bi_published": false,
+  "email_sent": false,
+  "new_mapping_approvals": 0,
+  "recorded_explicit_class_approvals": 1
+}

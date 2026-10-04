@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-10-03",
-  "phase": "autonomous_safe_work_complete_runtime_and_human_gates",
+  "phase": "core17_authority_reconciled_scoped_identity_decisions_pending",
   "client_ready": false,
   "production_changes_authorized": false,
   "known_gates": {
@@ -26,11 +26,13 @@
     "network_canonicalization": "Fresh pilot516 IDs stable acrosscaptures, allwithin909;0nativeIDstringintersection; truecanonicaloverlapunknown;5moderationand3responsechronologyanomalies",
     "production_deployment_package": "v6 supersedes v5 after legacy-index collision guard;5package+10dependency hashes exact;592tests pass; HUMAN_REQUIRED, no execution",
     "monday_internal_review": "6 of 14 gates have offline evidence; 8 require actual Power BI runtime. Not ready.",
-    "product_source_candidates": "8 physical-class annotations READY_FOR_APPROVAL;160 mappings NEEDS_REVIEW;0 mapping approvals",
+    "product_source_candidates": "Alex approved i5000/21007582 physical-class annotation only;7other priorclassdecisions unapproved. CORE queue16prioritized;noncore172deferred;weak/blocked133. No review identity mappings approved.",
     "network_acquisition_routes": "FROZEN:909observations;clarification deferred and not active Monday dependency; no outreach or export",
     "competitor_acquisition": "5 feature candidates; exact pack mismatches documented;0 competitor reviews or approvals;7directional replacements0datedgenerationready",
     "monday_intelligence": "Rating status-vs-time contrasts reconciled; source-product mix quantified;13mention populations separated from unknown validated theme counts;120sampleprovisional+30blindQA;4insightcards",
-    "power_bi_service": "Seven older pages rendered;578 baseline; limited filters restored; not local V2;342Voice denominator unresolved"
+    "power_bi_service": "Seven older pages rendered;578 baseline; limited filters restored; not local V2;342Voice denominator unresolved",
+    "core17": "17 CORE_CONFIRMED;16 identity candidates+1Ringblocked;976native/120archivepotential;0approvedcohortattributions;existing17V1SKUkeys preserved",
+    "core17_power_bi": "Recommend roster dimension plus separately approved attribution bridge;unjoinedreviews Unknown, not Non-CORE;noPBIPedits/publication"
   },
   "source_evidence": [
     "docs/V2_PRODUCTION_PREFLIGHT_2026-10-02.md",
@@ -167,7 +169,15 @@
     "exports/monday_powerbi_structure_2026-10-03.json",
     "exports/powerbi_monday_autonomous_schema_2026-10-03.json",
     "exports/v2_production_package_2026-10-03_v6/package_files_sha256.json",
-    "powerbi/KiddeV2UnifiedLocal/BUILD_RECEIPT.json"
+    "powerbi/KiddeV2UnifiedLocal/BUILD_RECEIPT.json",
+    "data/reference/core17_authoritative_roster_2026-10-03.json",
+    "data/manual/core17_scoped_governance_decisions_2026-10-03.json",
+    "docs/CORE17_AUTHORITATIVE_RECONCILIATION_2026-10-03.md",
+    "exports/core17_authoritative_reconciliation_2026-10-03.json",
+    "exports/core17_listing_evidence_2026-10-03.json",
+    "exports/core17_review_evidence_2026-10-03.json",
+    "scripts/build_core17_reconciliation.py",
+    "tests/test_core17_reconciliation.py"
   ],
   "next_work_task": null,
   "next_codex_task": "CODEX-TAXONOMY-001",
