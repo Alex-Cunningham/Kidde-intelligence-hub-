@@ -1,0 +1,621 @@
+{
+  "artifact_role": "Core17 offline review-count and identity evidence; candidate only",
+  "core17_totals": {
+    "approved_v2_review_model_attributions": 0,
+    "candidate_status_counts": {
+      "blocked_existing_conflict": 1,
+      "exact_code_requires_review": 8,
+      "exact_tier1_no_recorded_class_conflict_candidate": 8
+    },
+    "exact_source_product_id_candidates": 17,
+    "model_codes": 17,
+    "potential_archive_distinct_reviews": 120,
+    "potential_native_distinct_reviews": 976,
+    "v1_confirmed_listing_bridges": 27,
+    "v1_exact_product_sku_rows": 17
+  },
+  "created_utc": "2026-10-04T01:25:00.217991+00:00",
+  "input_sha256": {
+    "archive_review_enrichment": "ae025c2caab5c34ff1b8e60253b49ad81532c40b7a3b147b8a59bb36c5d6fa76",
+    "native_review_enrichment": "d2b53c852e3c50094c5ec6cda98a0adeb01cb9f0400c68481a915e307156f079",
+    "roster_attachment": "38a6541b268ca7ab93b2629e99e2f65db218fd25cd369ca61da08c7729aff4bf",
+    "v1_identity_snapshot": "d63b51af4bb0c16871d6f548ffe0fe573ff459a57c457e19c2e828573c8742ad",
+    "v2_source_candidate_receipt": "820cc767af763f7182769ed9a4ae0b3045439cf8830dffdbcea8ffd355782db6"
+  },
+  "models": [
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "20SDR",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 54
+      },
+      "priority": 1,
+      "source_product_id": "20SDR",
+      "typed_catalog_model_number": "20SDR",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 3,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Home Depot US",
+            "source_type": "retailer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Walmart",
+            "source_type": "retailer"
+          }
+        ],
+        "product_id": 2,
+        "product_sku_id": 2,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "20SD10",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 102
+      },
+      "priority": 2,
+      "source_product_id": "20SD10",
+      "typed_catalog_model_number": "20SD10",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 4,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Home Depot US",
+            "source_type": "retailer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 2,
+            "source_name": "eBay US",
+            "source_type": "retailer"
+          }
+        ],
+        "product_id": 6,
+        "product_sku_id": 6,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "20SD10-V",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 51
+      },
+      "priority": 3,
+      "source_product_id": "20SD10-V",
+      "typed_catalog_model_number": "20SD10-V",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 7,
+        "product_sku_id": 7,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "20SAR",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 84
+      },
+      "priority": 4,
+      "source_product_id": "20SAR",
+      "typed_catalog_model_number": "20SAR",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 2,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Home Depot US",
+            "source_type": "retailer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 3,
+        "product_sku_id": 3,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "20SA10",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 94
+      },
+      "priority": 5,
+      "source_product_id": "20SA10",
+      "typed_catalog_model_number": "20SA10",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 3,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Home Depot US",
+            "source_type": "retailer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Walmart",
+            "source_type": "retailer"
+          }
+        ],
+        "product_id": 4,
+        "product_sku_id": 4,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "30CUDR",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 51
+      },
+      "priority": 6,
+      "source_product_id": "30CUDR",
+      "typed_catalog_model_number": "30CUDR",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 46,
+        "product_sku_id": 46,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "30CUDR-V",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 49
+      },
+      "priority": 7,
+      "source_product_id": "30CUDR-V",
+      "typed_catalog_model_number": "30CUDR-V",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 47,
+        "product_sku_id": 47,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "30CUAR",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 56
+      },
+      "priority": 8,
+      "source_product_id": "30CUAR",
+      "typed_catalog_model_number": "30CUAR",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 58,
+        "product_sku_id": 58,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "30CUAR-V",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 59
+      },
+      "priority": 9,
+      "source_product_id": "30CUAR-V",
+      "typed_catalog_model_number": "30CUAR-V",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 59,
+        "product_sku_id": 59,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "30CUA10",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 67
+      },
+      "priority": 10,
+      "source_product_id": "30CUA10",
+      "typed_catalog_model_number": "30CUA10",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 56,
+        "product_sku_id": 56,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "30CUA10-V",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 63
+      },
+      "priority": 11,
+      "source_product_id": "30CUA10-V",
+      "typed_catalog_model_number": "30CUA10-V",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 3,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Home Depot US",
+            "source_type": "retailer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          },
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "eBay US",
+            "source_type": "retailer"
+          }
+        ],
+        "product_id": 57,
+        "product_sku_id": 57,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "P4010ACSCO-WF",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 66,
+        "native_2024_present_distinct_review_ids": 68
+      },
+      "priority": 12,
+      "source_product_id": "P4010ACSCO-WF",
+      "typed_catalog_model_number": "P4010ACSCO-WF",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 165,
+        "product_sku_id": 165,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "P4010ACSCOAQ-WF",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 54,
+        "native_2024_present_distinct_review_ids": 40
+      },
+      "priority": 13,
+      "source_product_id": "P4010ACSCOAQ-WF",
+      "typed_catalog_model_number": "P4010ACSCOAQ-WF",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 166,
+        "product_sku_id": 166,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "RGSAR-RW",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 30
+      },
+      "priority": 14,
+      "source_product_id": "RGSAR-RW",
+      "typed_catalog_model_number": "RGSAR-RW",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 10,
+        "product_sku_id": 10,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+      "candidate_tier": "TIER_1_EXACT",
+      "core_model_code": "RGSDR-RW",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 42
+      },
+      "priority": 15,
+      "source_product_id": "RGSDR-RW",
+      "typed_catalog_model_number": "RGSDR-RW",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 159,
+        "product_sku_id": 159,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "exact_code_requires_review",
+      "candidate_tier": "TIER_3_NEEDS_REVIEW",
+      "core_model_code": "RGCUAR-RW",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 28
+      },
+      "priority": 16,
+      "source_product_id": "RGCUAR-RW",
+      "typed_catalog_model_number": "RGCUAR-RW",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 160,
+        "product_sku_id": 160,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "IDENTITY_CANDIDATE_UNAPPROVED"
+    },
+    {
+      "candidate_status": "blocked_existing_conflict",
+      "candidate_tier": "BLOCKED",
+      "core_model_code": "RGCUDR-RW",
+      "match_basis": "exact Claire roster code = Bazaarvoice source Product ID = typed source catalog Model Number",
+      "potential_review_counts": {
+        "archive_pre2024_distinct_review_ids": 0,
+        "native_2024_present_distinct_review_ids": 38
+      },
+      "priority": 17,
+      "source_product_id": "RGCUDR-RW",
+      "typed_catalog_model_number": "RGCUDR-RW",
+      "v1_existing_identity_context": {
+        "confirmed_listing_bridge_count": 1,
+        "listing_sources": [
+          {
+            "approved_data_source": true,
+            "confirmed_listing_bridge_count": 1,
+            "source_name": "Kidde.com",
+            "source_type": "manufacturer"
+          }
+        ],
+        "product_id": 161,
+        "product_sku_id": 161,
+        "scope": "V1 product-SKU-listing identity only; does not approve native/archive review-model binding"
+      },
+      "v2_approved_review_to_model_attribution_count": 0,
+      "v2_attribution_state": "BLOCKED_SOURCE_CONFLICT"
+    }
+  ],
+  "population_totals": {
+    "archive_distinct_review_ids": 4470,
+    "native_distinct_review_ids": 4450,
+    "network_reviews_excluded": 909
+  },
+  "remaining_strong_candidate_queue_suggestion": {
+    "core17_exact_tier1_no_recorded_class_conflict_candidates": 8,
+    "non_core_remaining": 152,
+    "non_core_strong_archive_observations_total": 2412,
+    "non_core_strong_native_observations_total": 2126,
+    "queue_A_core17": {
+      "all_exact_core_codes": 17,
+      "blocked_conflict_separate": 1,
+      "exact_code_requires_review": 8,
+      "potential_archive_reviews": 120,
+      "potential_native_reviews": 976,
+      "rationale": "Review Core priority first; resolve source identity and Ring conflict before any V2 attribution.",
+      "strong_tier1": 8
+    },
+    "queue_B_non_core_higher_volume": {
+      "archive_observations": 2112,
+      "native_observations": 2012,
+      "rationale": "Suggested evidence-yield order only; not approval.",
+      "strong_candidates": 72,
+      "threshold": "at least 20 native plus archive observations per source Product ID"
+    },
+    "queue_C_non_core_lower_volume": {
+      "archive_observations": 300,
+      "native_observations": 114,
+      "rationale": "Defer after Core and higher-volume review; other non-strong/blocked candidates remain separately governed.",
+      "strong_candidates": 80,
+      "threshold": "fewer than 20 native plus archive observations per source Product ID"
+    },
+    "total_strong_tier1_source_candidates": 160
+  },
+  "schema_version": "1.0",
+  "scope": {
+    "date_limit": "Native 2024-present and archive pre-2024 derive from capture/staging labels; source Posted is a proxy, not verified submission time.",
+    "moderation_limit": "Counts include all captured moderation states; not restricted to Approved.",
+    "not_approval": "No model crosswalk, review identity bridge, write to Azure, or production attribution is approved by this artifact.",
+    "review_count_method": "Distinct source review_id within each cohort and exact source Product ID; no review IDs or text exported",
+    "review_populations": "Native 2024-present and pre-2024 archive are separate captured-source cohorts; network 909 excluded",
+    "ring_conflict": "RGCUDR-RW is exact Core roster/source catalog code; RGUCDR-RW is a conflicting spelling in prior materials. No alias or count merge performed.",
+    "roster_authority": "Claire exact 17 model codes in user attachment; codes establish priority, not source identity approval",
+    "v1_scope": "Existing V1 canonical product/SKU identities and confirmed source listing bridges are retained as context. V1 retailer review joins, if present elsewhere, are not assessed or counted as approvals for these V2 native/archive review identities.",
+    "v2_identity_approved_scope": "ZERO approved review-to-Core17-model attributions in these native/archive V2 cohorts; typed string matches are potential evidence only"
+  }
+}

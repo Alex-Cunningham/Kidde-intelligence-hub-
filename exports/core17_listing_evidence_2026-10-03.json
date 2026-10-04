@@ -1,0 +1,1977 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-03",
+  "role": "core17_supplemental_listing_identifier_evidence",
+  "approved": false,
+  "production_write_enabled": false,
+  "snapshot_observed_at_utc": "2026-10-03T00:05:46.533416",
+  "snapshot_exported_at_utc": "2026-10-03T00:05:48.420579+00:00",
+  "live_checked_in_this_run": false,
+  "input_sha256": {
+    "data/reference/v2_evidence/core_skus_2026-08-27.json": "356efbf4388ce1006b8d318bbde523b4c5315595cd2352fd88fe672a1e6bb548",
+    "exports/v1_full_product_identity_snapshot_2026-10-02.json": "d63b51af4bb0c16871d6f548ffe0fe573ff459a57c457e19c2e828573c8742ad",
+    "exports/v2_product_source_candidates_2026-10-03.json": "820cc767af763f7182769ed9a4ae0b3045439cf8830dffdbcea8ffd355782db6",
+    "data/reference/v2_product_master_candidates.json": "c40bc54c6d0c54fdceaaf3349abf38e2f414cce3d1c305fd2f0b4710a35dfc58",
+    "data/reference/v2_product_identity_conflicts.json": "64d7a7182af6b95eeaa73d5e1744cc31534e1165b3b01e691f4fa62af316ae70"
+  },
+  "semantics": {
+    "v1_product_sku_id": "Existing live V1 snapshot identifier, not a V2 canonical model or approved reviewed variant.",
+    "proposed_offline_model_key": "Candidate namespace key only; canonical V2 model key unresolved.",
+    "snapshot_listing": "Observed in V1 snapshot at its first/last_seen timestamps, not independently current on 2026-10-03.",
+    "bv_counts": "Source Product ID observations; no source-to-reviewed-SKU approval."
+  },
+  "counts": {
+    "core_models": 17,
+    "v1_exact_sku_matches": 17,
+    "bv_exact_source_rows": 17,
+    "native_source_observations": 976,
+    "archive_source_observations": 120,
+    "v1_snapshot_sku_linked_listing_rows": 27,
+    "offline_retailer_listing_leads": 11,
+    "v2_canonical_model_keys_proven": 0,
+    "review_identity_approved": 0
+  },
+  "models": [
+    {
+      "core_number": 1,
+      "product_line": "DETECT",
+      "authoritative_code": "20SDR",
+      "authoritative_description": "Smoke Alarm, AA Battery Powered",
+      "roster_product_class": "Smoke Alarm",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/0",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 2,
+          "v1_product_id": 2,
+          "v1_model_number": "20SDR",
+          "v1_manufacturer_sku": "20SDR",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/1"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|20SDR",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "20SDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/345/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "20SDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/345/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "20SDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/345/identifiers/2"
+        },
+        {
+          "type": "mpn",
+          "value": "21031447",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/345/identifiers/3"
+        },
+        {
+          "type": "source_core_code",
+          "value": "20SDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/345/identifiers/4"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "20SDR",
+          "exact_code_match": true,
+          "catalog_model_number": "20SDR",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Smoke Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 54,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "b7a64ce4d2520c3e411fff89b5b9349e815e5721b80ed24135b61b5bf68f06b0",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/44"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 2,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "20SDR",
+          "listing_url": "https://www.kidde.com/products/smoke-alarms/smoke-alarm-aa-battery-powered",
+          "listing_title": "Smoke Alarm, AA Battery Powered",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-16T03:52:16.437000",
+          "last_seen_at": "2026-08-18T03:23:32.287000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/1",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/1"
+          }
+        },
+        {
+          "listing_id": 229,
+          "source_name": "Walmart",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": null,
+          "listing_url": "https://www.walmart.com/ip/Kidde-Battery-Operated-Photoelectric-Smoke-Detector-Alarm-5-inch-Batteries-Included/5113175916",
+          "listing_title": "Kidde 20SDR Battery-Operated Photoelectric Smoke Detector",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-30T00:34:54.389000",
+          "last_seen_at": "2026-08-30T00:34:54.389000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/228",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/228"
+          }
+        },
+        {
+          "listing_id": 259,
+          "source_name": "Home Depot US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": "328119793",
+          "listing_url": "https://www.homedepot.com/p/328119793",
+          "listing_title": "AA Battery Powered Smoke Detector",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-09-01T02:42:46.454000",
+          "last_seen_at": "2026-09-01T02:42:46.454000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/258",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/258"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [
+        {
+          "retailer": "Home Depot US",
+          "retailer_item_id": "328119793",
+          "retailer_sku": "1010608809",
+          "upc_gtin_candidates": [],
+          "mapping_status": "HIGH_CONFIDENCE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manual/home_depot_production_wave1_targets.json#targets/3",
+            "data/review_batches/home_depot_production_wave1_2026-08-31.json#reviews/0",
+            "data/weekly_runs/2026-W36-pilot-01/preparation/home_depot_us_targets.json#targets/2"
+          ],
+          "listing_urls": [
+            "https://www.homedepot.com/p/328119793",
+            "https://www.homedepot.com/p/Kidde-AA-Battery-Powered-Smoke-Detector-20SDR-21031447/328119793"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/1",
+          "live_checked_in_this_run": false
+        },
+        {
+          "retailer": "Walmart",
+          "retailer_item_id": "14158574502",
+          "retailer_sku": null,
+          "upc_gtin_candidates": [],
+          "mapping_status": "CANDIDATE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manifests/v2/walmart_us_portfolio_target_manifest.json#targets/141"
+          ],
+          "listing_urls": [
+            "https://www.walmart.com/ip/Kidde-Battery-Operated-Photoelectric-Smoke-Detector-Alarm-5-inch-Batteries-Included/14158574502"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/52",
+          "live_checked_in_this_run": false
+        },
+        {
+          "retailer": "Walmart",
+          "retailer_item_id": "5113175916",
+          "retailer_sku": null,
+          "upc_gtin_candidates": [],
+          "mapping_status": "HIGH_CONFIDENCE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manifests/v2/walmart_us_portfolio_target_manifest.json#targets/140",
+            "data/manual/walmart_production_wave1_targets.json#targets/6",
+            "data/review_batches/walmart_production_wave1_2026-08-29.json#reviews/110"
+          ],
+          "listing_urls": [
+            "https://www.walmart.com/ip/Kidde-Battery-Operated-Photoelectric-Smoke-Detector-Alarm-5-inch-Batteries-Included/5113175916"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/269",
+          "live_checked_in_this_run": false
+        }
+      ],
+      "retailer_names_in_snapshot": [
+        "Home Depot US",
+        "Walmart"
+      ],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "Retailer listing or manufacturer SKU may be a multi-pack; no review-origin pack join approved.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 2,
+      "product_line": "DETECT",
+      "authoritative_code": "20SD10",
+      "authoritative_description": "Smoke Alarm, 10-Year Battery Powered",
+      "roster_product_class": "Smoke Alarm",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/1",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 6,
+          "v1_product_id": 6,
+          "v1_model_number": "20SD10",
+          "v1_manufacturer_sku": "20SD10",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/5"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|20SD10",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "20SD10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/343/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "20SD10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/343/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "20SD10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/343/identifiers/2"
+        },
+        {
+          "type": "mpn",
+          "value": "21031466",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/343/identifiers/3"
+        },
+        {
+          "type": "source_core_code",
+          "value": "20SD10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/343/identifiers/4"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "20SD10",
+          "exact_code_match": true,
+          "catalog_model_number": "20SD10",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Smoke Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 102,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "0a649d1745cad6a53e5e85df39529264a42279d8c47ede4b5d64d698f41382f5",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/41"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 6,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "20SD10",
+          "listing_url": "https://www.kidde.com/products/smoke-alarms/smoke-alarm-10-year-battery-powered",
+          "listing_title": "Smoke Alarm, 10-Year Battery Powered",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-16T03:52:24.796000",
+          "last_seen_at": "2026-08-18T03:23:27.976000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/5",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/5"
+          }
+        },
+        {
+          "listing_id": 199,
+          "source_name": "Home Depot US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": null,
+          "listing_url": "https://www.homedepot.com/p/328119795",
+          "listing_title": "10-Year Battery-Powered Smoke Detector, 20SD10",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-22T22:40:00",
+          "last_seen_at": "2026-08-22T22:40:00",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/198",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/198"
+          }
+        },
+        {
+          "listing_id": 216,
+          "source_name": "eBay US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": null,
+          "listing_url": "https://www.ebay.com/itm/137273988500",
+          "listing_title": "10-Year Battery-Powered Smoke Detector, 20SD10",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-23T02:10:00",
+          "last_seen_at": "2026-08-23T02:10:00",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/215",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/215"
+          }
+        },
+        {
+          "listing_id": 217,
+          "source_name": "eBay US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": null,
+          "listing_url": "https://www.ebay.com/itm/306976928173",
+          "listing_title": "10-Year Battery-Powered Smoke Detector, 20SD10",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-23T02:10:00",
+          "last_seen_at": "2026-08-23T02:10:00",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/216",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/216"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [
+        {
+          "retailer": "Home Depot US",
+          "retailer_item_id": "328119795",
+          "retailer_sku": "1010608813",
+          "upc_gtin_candidates": [],
+          "mapping_status": "CANDIDATE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manual/home_depot_production_wave1_targets.json#targets/1"
+          ],
+          "listing_urls": [
+            "https://www.homedepot.com/p/328119795"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/2",
+          "live_checked_in_this_run": false
+        },
+        {
+          "retailer": "Walmart",
+          "retailer_item_id": "14978319892",
+          "retailer_sku": null,
+          "upc_gtin_candidates": [],
+          "mapping_status": "CANDIDATE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manifests/v2/walmart_us_portfolio_target_manifest.json#targets/133"
+          ],
+          "listing_urls": [
+            "https://www.walmart.com/ip/Kidde-10-Year-Sealed-Lithium-Battery-Operated-Photoelectric-Smoke-Detector-Alarm-5-Inch-2-Pack/14978319892"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/59",
+          "live_checked_in_this_run": false
+        },
+        {
+          "retailer": "Walmart",
+          "retailer_item_id": "20003253194",
+          "retailer_sku": null,
+          "upc_gtin_candidates": [],
+          "mapping_status": "CANDIDATE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manifests/v2/walmart_us_portfolio_target_manifest.json#targets/193"
+          ],
+          "listing_urls": [
+            "https://www.walmart.com/ip/Carbon-Monoxide-Alarm-and-Smoke-Alarm-10-year-and-AA-Battery-Powered-Value-Pack/20003253194"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/198",
+          "live_checked_in_this_run": false
+        },
+        {
+          "retailer": "Walmart",
+          "retailer_item_id": "5113283030",
+          "retailer_sku": null,
+          "upc_gtin_candidates": [],
+          "mapping_status": "CANDIDATE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manifests/v2/walmart_us_portfolio_target_manifest.json#targets/132"
+          ],
+          "listing_urls": [
+            "https://www.walmart.com/ip/Kidde-10-Year-Sealed-Lithium-Battery-Operated-Photoelectric-Smoke-Detector-Alarm-5-Inch-2-Pack/5113283030"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/270",
+          "live_checked_in_this_run": false
+        }
+      ],
+      "retailer_names_in_snapshot": [
+        "Home Depot US",
+        "eBay US"
+      ],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "Retailer listing or manufacturer SKU may be a multi-pack; no review-origin pack join approved.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 3,
+      "product_line": "DETECT",
+      "authoritative_code": "20SD10-V",
+      "authoritative_description": "Smoke Alarm, 10-Year Battery Powered and Voice Alerts",
+      "roster_product_class": "Smoke Alarm",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/2",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 7,
+          "v1_product_id": 7,
+          "v1_model_number": "20SD10-V",
+          "v1_manufacturer_sku": "20SD10-V",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/6"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|20SD10-V",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "20SD10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/344/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "20SD10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/344/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "20SD10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/344/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "20SD10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/344/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "20SD10-V",
+          "exact_code_match": true,
+          "catalog_model_number": "20SD10-V",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Smoke Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 51,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "c6bc61e25a03593cac734ed74485205cf0fe99c6aa917793b7b5b4d2bd160c4d",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/43"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 7,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "20SD10-V",
+          "listing_url": "https://www.kidde.com/products/smoke-alarms/smoke-alarm-10-year-battery-powered-and-voice-alerts",
+          "listing_title": "Smoke Alarm, 10-Year Battery Powered and Voice Alerts",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-16T03:52:26.884000",
+          "last_seen_at": "2026-08-18T03:23:30.182000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/6",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/6"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 4,
+      "product_line": "DETECT",
+      "authoritative_code": "20SAR",
+      "authoritative_description": "Hardwired with AA Backup Battery",
+      "roster_product_class": "Smoke Alarm",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/3",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 3,
+          "v1_product_id": 3,
+          "v1_model_number": "20SAR",
+          "v1_manufacturer_sku": "20SAR",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/2"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|20SAR",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "20SAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/341/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "20SAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/341/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "20SAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/341/identifiers/2"
+        },
+        {
+          "type": "mpn",
+          "value": "21031482",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/341/identifiers/3"
+        },
+        {
+          "type": "source_core_code",
+          "value": "20SAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/341/identifiers/4"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "20SAR",
+          "exact_code_match": true,
+          "catalog_model_number": "20SAR",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Smoke Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 84,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "6a01a2cdd7cd88370655bff747732db6d82884480f97eb8429a355da5b8fbff9",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/37"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 3,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "20SAR",
+          "listing_url": "https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-with-aa-backup-battery",
+          "listing_title": "Smoke Alarm, Hardwired with AA Backup Battery",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-16T03:52:18.573000",
+          "last_seen_at": "2026-08-18T03:23:38.515000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/2",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/2"
+          }
+        },
+        {
+          "listing_id": 260,
+          "source_name": "Home Depot US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": "328175210",
+          "listing_url": "https://www.homedepot.com/p/328175210",
+          "listing_title": "Hardwired Smoke Detector with AA Battery Backup and Interconnect Capability",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-09-01T02:42:46.454000",
+          "last_seen_at": "2026-09-01T02:42:46.454000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/259",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/259"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [
+        {
+          "retailer": "Home Depot US",
+          "retailer_item_id": "328175210",
+          "retailer_sku": "1010662155",
+          "upc_gtin_candidates": [],
+          "mapping_status": "HIGH_CONFIDENCE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manual/home_depot_production_wave1_targets.json#targets/0",
+            "data/review_batches/home_depot_production_wave1_2026-08-31.json#reviews/5",
+            "data/weekly_runs/2026-W36-pilot-01/preparation/home_depot_us_targets.json#targets/0"
+          ],
+          "listing_urls": [
+            "https://www.homedepot.com/p/328175210",
+            "https://www.homedepot.com/p/Kidde-Hardwired-Smoke-Detector-with-AA-Battery-Backup-and-Interconnect-Capability-20SAR-21031482/328175210"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/3",
+          "live_checked_in_this_run": false
+        }
+      ],
+      "retailer_names_in_snapshot": [
+        "Home Depot US"
+      ],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "Retailer listing or manufacturer SKU may be a multi-pack; no review-origin pack join approved.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 5,
+      "product_line": "DETECT",
+      "authoritative_code": "20SA10",
+      "authoritative_description": "Smoke Alarm, Hardwired with 10-Year Backup Battery",
+      "roster_product_class": "Smoke Alarm",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/4",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 4,
+          "v1_product_id": 4,
+          "v1_model_number": "20SA10",
+          "v1_manufacturer_sku": "20SA10",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/3"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|20SA10",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "20SA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/339/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "20SA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/339/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "20SA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/339/identifiers/2"
+        },
+        {
+          "type": "mpn",
+          "value": "21031556",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/339/identifiers/3"
+        },
+        {
+          "type": "source_core_code",
+          "value": "20SA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/339/identifiers/4"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "20SA10",
+          "exact_code_match": true,
+          "catalog_model_number": "20SA10",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Smoke Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 94,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "a6d5279911983e405842512a9dfa3dc5951a8b04825f474b51fc217bc7acb8f5",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/34"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 4,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "20SA10",
+          "listing_url": "https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-with-10-year-backup-battery",
+          "listing_title": "Smoke Alarm, Hardwired with 10-Year Backup Battery",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-16T03:52:20.675000",
+          "last_seen_at": "2026-08-18T03:23:34.376000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/3",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/3"
+          }
+        },
+        {
+          "listing_id": 200,
+          "source_name": "Home Depot US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": "328175220",
+          "listing_url": "https://www.homedepot.com/p/328175220",
+          "listing_title": "10-Year Hardwired Interconnected Smoke Detector with Photoelectric Sensor, 20SA10",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-22T22:42:00",
+          "last_seen_at": "2026-08-22T22:42:00",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/199",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/199"
+          }
+        },
+        {
+          "listing_id": 228,
+          "source_name": "Walmart",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": null,
+          "listing_url": "https://www.walmart.com/ip/Kidde-Hardwired-Photoelectric-Smoke-Detector-Alarm-10-Year-Lithium-Sealed-Battery-Backup/5113283032",
+          "listing_title": "Kidde Hardwired Photoelectric Smoke Detector Alarm, 10-Year Lithium Sealed Battery Backup",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-30T00:34:54.385000",
+          "last_seen_at": "2026-08-30T00:34:54.385000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/227",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/227"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [
+        {
+          "retailer": "Home Depot US",
+          "retailer_item_id": "328175220",
+          "retailer_sku": "1010634461",
+          "upc_gtin_candidates": [],
+          "mapping_status": "HIGH_CONFIDENCE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manual/home_depot_production_wave1_targets.json#targets/2",
+            "data/review_batches/home_depot_production_wave1_2026-08-31.json#reviews/11",
+            "data/weekly_runs/2026-W36-pilot-01/preparation/home_depot_us_targets.json#targets/1"
+          ],
+          "listing_urls": [
+            "https://www.homedepot.com/p/328175220",
+            "https://www.homedepot.com/p/Kidde-Hardwired-Smoke-Detector-with-10-Year-Battery-Backup-and-Interconnect-Capability-20SA10-21031556/328175220"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/4",
+          "live_checked_in_this_run": false
+        },
+        {
+          "retailer": "Walmart",
+          "retailer_item_id": "14999514263",
+          "retailer_sku": null,
+          "upc_gtin_candidates": [],
+          "mapping_status": "CANDIDATE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manifests/v2/walmart_us_portfolio_target_manifest.json#targets/226"
+          ],
+          "listing_urls": [
+            "https://www.walmart.com/ip/Kidde-Hardwired-Photoelectric-Smoke-Detector-Alarm-10-Year-Lithium-Sealed-Battery-Backup/14999514263"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/62",
+          "live_checked_in_this_run": false
+        },
+        {
+          "retailer": "Walmart",
+          "retailer_item_id": "5113283032",
+          "retailer_sku": null,
+          "upc_gtin_candidates": [],
+          "mapping_status": "HIGH_CONFIDENCE",
+          "governance_status": "not_approved",
+          "evidence_refs": [
+            "data/manifests/v2/walmart_us_portfolio_target_manifest.json#targets/225",
+            "data/manual/walmart_production_wave1_targets.json#targets/5",
+            "data/review_batches/walmart_production_wave1_2026-08-29.json#reviews/90"
+          ],
+          "listing_urls": [
+            "https://www.walmart.com/ip/Kidde-Hardwired-Photoelectric-Smoke-Detector-Alarm-10-Year-Lithium-Sealed-Battery-Backup/5113283032"
+          ],
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#retailer_listings/272",
+          "live_checked_in_this_run": false
+        }
+      ],
+      "retailer_names_in_snapshot": [
+        "Home Depot US",
+        "Walmart"
+      ],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "Retailer listing or manufacturer SKU may be a multi-pack; no review-origin pack join approved.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 6,
+      "product_line": "DETECT",
+      "authoritative_code": "30CUDR",
+      "authoritative_description": "Combo Smoke + CO Alarm, AA Battery Powered",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/5",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 46,
+          "v1_product_id": 46,
+          "v1_model_number": "30CUDR",
+          "v1_manufacturer_sku": "30CUDR",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/45"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|30CUDR",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "30CUDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/358/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "30CUDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/358/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "30CUDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/358/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "30CUDR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/358/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "30CUDR",
+          "exact_code_match": true,
+          "catalog_model_number": "30CUDR",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 51,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "7076ed5234c876400a6b97ab10ca8d2b13726deb18e7f812103d1b0618ff2d86",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/109"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 46,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "30CUDR",
+          "listing_url": "https://www.kidde.com/products/combo-alarms/aa-battery-powered-combo-alarm",
+          "listing_title": "Combo Smoke + CO Alarm, AA Battery Powered",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T02:40:30.776000",
+          "last_seen_at": "2026-08-18T02:40:30.776000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/45",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/45"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 7,
+      "product_line": "DETECT",
+      "authoritative_code": "30CUDR-V",
+      "authoritative_description": "Combo Smoke + CO Alarm, AA Battery Powered with Voice Alerts",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/6",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 47,
+          "v1_product_id": 47,
+          "v1_model_number": "30CUDR-V",
+          "v1_manufacturer_sku": "30CUDR-V",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/46"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|30CUDR-V",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "30CUDR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/359/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "30CUDR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/359/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "30CUDR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/359/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "30CUDR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/359/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "30CUDR-V",
+          "exact_code_match": true,
+          "catalog_model_number": "30CUDR-V",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 49,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "da8f43dc19c1b86b260555061c2a0a84184c605cc27dee6defe1ee8c4b11d901",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/110"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 47,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "30CUDR-V",
+          "listing_url": "https://www.kidde.com/products/combo-alarms/aa-battery-powered-combo-alarm-with-voice-alerts",
+          "listing_title": "Combo Smoke + CO Alarm, AA Battery Powered with Voice Alerts",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T02:40:32.932000",
+          "last_seen_at": "2026-08-18T02:40:32.932000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/46",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/46"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 8,
+      "product_line": "DETECT",
+      "authoritative_code": "30CUAR",
+      "authoritative_description": "Combo Smoke + CO Alarm, Hardwired with AA Backup Battery",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/7",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 58,
+          "v1_product_id": 58,
+          "v1_model_number": "30CUAR",
+          "v1_manufacturer_sku": "30CUAR",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/57"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|30CUAR",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "30CUAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/352/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "30CUAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/352/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "30CUAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/352/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "30CUAR",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/352/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "30CUAR",
+          "exact_code_match": true,
+          "catalog_model_number": "30CUAR",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 56,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "d8f682036c8c772d7ad2a61c63be4ce1a6da018e9a36f1c9c4f2389afbfd65e9",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/100"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 58,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "30CUAR",
+          "listing_url": "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery",
+          "listing_title": "Combo Smoke + CO Alarm, Hardwired with AA Backup Battery",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T02:40:55.973000",
+          "last_seen_at": "2026-08-18T02:40:55.973000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/57",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/57"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 9,
+      "product_line": "DETECT",
+      "authoritative_code": "30CUAR-V",
+      "authoritative_description": "Combo Smoke + CO Alarm, Hardwired with AA Backup Battery and Voice Alerts",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/8",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 59,
+          "v1_product_id": 59,
+          "v1_model_number": "30CUAR-V",
+          "v1_manufacturer_sku": "30CUAR-V",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/58"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|30CUAR-V",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "30CUAR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/353/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "30CUAR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/353/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "30CUAR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/353/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "30CUAR-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/353/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "30CUAR-V",
+          "exact_code_match": true,
+          "catalog_model_number": "30CUAR-V",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 59,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "e1e31203e63b95960d5ae2096eb944b513e854a791020f58173f783ad7de654e",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/101"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 59,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "30CUAR-V",
+          "listing_url": "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery-and-voice-alerts",
+          "listing_title": "Combo Smoke + CO Alarm, Hardwired with AA Backup Battery and Voice Alerts",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T02:40:58.038000",
+          "last_seen_at": "2026-08-18T02:40:58.038000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/58",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/58"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 10,
+      "product_line": "DETECT",
+      "authoritative_code": "30CUA10",
+      "authoritative_description": "Combo Smoke + CO Alarm, Hardwired with 10-Year Backup Battery",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/9",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 56,
+          "v1_product_id": 56,
+          "v1_model_number": "30CUA10",
+          "v1_manufacturer_sku": "30CUA10",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/55"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|30CUA10",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "30CUA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/350/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "30CUA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/350/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "30CUA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/350/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "30CUA10",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/350/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "30CUA10",
+          "exact_code_match": true,
+          "catalog_model_number": "30CUA10",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 67,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "ba3a543546079b47c000091f66097b59503f0808e691205b41c788d78a9f14dd",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/97"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 56,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "30CUA10",
+          "listing_url": "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-10-year-backup-battery",
+          "listing_title": "Combo Smoke + CO Alarm, Hardwired with 10-Year Backup Battery",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T02:40:51.762000",
+          "last_seen_at": "2026-08-18T02:40:51.762000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/55",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/55"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 11,
+      "product_line": "DETECT",
+      "authoritative_code": "30CUA10-V",
+      "authoritative_description": "Combo Smoke + CO Alarm, Hardwired with 10-Year Backup Battery and Voice Alerts",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/10",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 57,
+          "v1_product_id": 57,
+          "v1_model_number": "30CUA10-V",
+          "v1_manufacturer_sku": "30CUA10-V",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/56"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|30CUA10-V",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "30CUA10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/351/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "30CUA10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/351/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "30CUA10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/351/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "30CUA10-V",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/351/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "30CUA10-V",
+          "exact_code_match": true,
+          "catalog_model_number": "30CUA10-V",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Smoke + Carbon Monoxide Combo Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 63,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "054d1e9b1bb6df1a64f29238bbeefcb69aa00c9ca1bafdbe244d24be09ec1099",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/98"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 57,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "30CUA10-V",
+          "listing_url": "https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-10-year-backup-battery-and-voice-alerts",
+          "listing_title": "Combo Smoke + CO Alarm, Hardwired with 10-Year Backup Battery and Voice Alerts",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T02:40:53.820000",
+          "last_seen_at": "2026-08-18T02:40:53.820000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/56",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/56"
+          }
+        },
+        {
+          "listing_id": 204,
+          "source_name": "Home Depot US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": null,
+          "listing_url": "https://www.homedepot.com/p/328175574",
+          "listing_title": "Hardwired Smoke and Carbon Monoxide Detector with 10-Year Battery Backup and Voice Alerts, 30CUA10-V",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-22T22:51:00",
+          "last_seen_at": "2026-08-22T22:51:00",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/203",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/203"
+          }
+        },
+        {
+          "listing_id": 222,
+          "source_name": "eBay US",
+          "source_type": "retailer",
+          "retailer_item_or_source_product_id": null,
+          "listing_url": "https://www.ebay.com/itm/357294492138",
+          "listing_title": "Hardwired Smoke and Carbon Monoxide Detector with 10-Year Battery Backup and Voice Alerts, 30CUA10-V",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-23T02:10:00",
+          "last_seen_at": "2026-08-23T02:10:00",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/221",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/221"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [
+        "Home Depot US",
+        "eBay US"
+      ],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "Retailer listing or manufacturer SKU may be a multi-pack; no review-origin pack join approved.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 12,
+      "product_line": "Smart",
+      "authoritative_code": "P4010ACSCO-WF",
+      "authoritative_description": "Smoke + Carbon Monoxide Alarm with smart features",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/11",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 165,
+          "v1_product_id": 165,
+          "v1_model_number": "P4010ACSCO-WF",
+          "v1_manufacturer_sku": "P4010ACSCO-WF",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/164"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|P4010ACSCO-WF",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "P4010ACSCO-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/475/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "P4010ACSCO-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/475/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "P4010ACSCO-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/475/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "P4010ACSCO-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/475/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "P4010ACSCO-WF",
+          "exact_code_match": true,
+          "catalog_model_number": "P4010ACSCO-WF",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 68,
+          "archive_pre2024_source_observations": 66,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "f3f700882d51f5123db6fb8e3e78cd46434e260e417a2dde4f1e2c2e5c07bfde",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/265"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 165,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "P4010ACSCO-WF",
+          "listing_url": "https://www.kidde.com/products/smart/smoke-and-carbon-monoxide-alarm-with-smart-features",
+          "listing_title": "Smoke + Carbon Monoxide Alarm with smart features",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T03:20:31.941000",
+          "last_seen_at": "2026-08-18T03:20:31.941000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/164",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/164"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 13,
+      "product_line": "Smart",
+      "authoritative_code": "P4010ACSCOAQ-WF",
+      "authoritative_description": "Smoke + Carbon Monoxide Alarm with Indoor Air Quality Monitor",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/12",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 166,
+          "v1_product_id": 166,
+          "v1_model_number": "P4010ACSCOAQ-WF",
+          "v1_manufacturer_sku": "P4010ACSCOAQ-WF",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/165"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|P4010ACSCOAQ-WF",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "P4010ACSCOAQ-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/476/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "P4010ACSCOAQ-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/476/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "P4010ACSCOAQ-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/476/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "P4010ACSCOAQ-WF",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/476/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "P4010ACSCOAQ-WF",
+          "exact_code_match": true,
+          "catalog_model_number": "P4010ACSCOAQ-WF",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 40,
+          "archive_pre2024_source_observations": 54,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "0996112f540a3143657cf22c81da692c669d8b9db6c832589d82f107aec35df0",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/267"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 166,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "P4010ACSCOAQ-WF",
+          "listing_url": "https://www.kidde.com/products/smart/smoke-carbon-monoxide-alarm-with-indoor-air-quality-monitor",
+          "listing_title": "Smoke + Carbon Monoxide Alarm with Indoor Air Quality Monitor",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T03:20:34.525000",
+          "last_seen_at": "2026-08-18T03:20:34.525000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/165",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/165"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 14,
+      "product_line": "DETECT with Ring",
+      "authoritative_code": "RGSAR-RW",
+      "authoritative_description": "Ring Smart Smoke Alarm, Hardwired with AA Battery Backup",
+      "roster_product_class": "Smoke Alarm",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/13",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 10,
+          "v1_product_id": 10,
+          "v1_model_number": "RGSAR-RW",
+          "v1_manufacturer_sku": "RGSAR-RW",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/9"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|RGSAR-RW",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "RGSAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/512/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "RGSAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/512/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "RGSAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/512/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "RGSAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/512/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "RGSAR-RW",
+          "exact_code_match": true,
+          "catalog_model_number": "RGSAR-RW",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Smoke Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 30,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "230d1c78922144bb9bdbbe0186dc1c60d0931244c1b553dbf69507f069ede922",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/295"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 10,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "RGSAR-RW",
+          "listing_url": "https://www.kidde.com/products/smart/ring-smart-smoke-alarm",
+          "listing_title": "Smart Smoke Alarm, Hardwired with AA Battery Backup",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-16T03:52:12.257000",
+          "last_seen_at": "2026-08-18T03:20:15.380000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/9",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/9"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 15,
+      "product_line": "DETECT with Ring",
+      "authoritative_code": "RGSDR-RW",
+      "authoritative_description": "Ring Smart Smoke Alarm, 2 AA Battery Powered",
+      "roster_product_class": "Smoke Alarm",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/14",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 159,
+          "v1_product_id": 159,
+          "v1_model_number": "RGSDR-RW",
+          "v1_manufacturer_sku": "RGSDR-RW",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/158"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|RGSDR-RW",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "RGSDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/513/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "RGSDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/513/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "RGSDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/513/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "RGSDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/513/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "RGSDR-RW",
+          "exact_code_match": true,
+          "catalog_model_number": "RGSDR-RW",
+          "catalog_category": "Smoke Alarms",
+          "source_candidate_product_class": "Smoke Alarm",
+          "source_candidate_status": "exact_tier1_no_recorded_class_conflict_candidate",
+          "native_2024_source_observations": 42,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "4eaa3e551d7c0040b6b64c452979c6cd77fa6fc5c903f82121daf9f0b122ff91",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/296"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 159,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "RGSDR-RW",
+          "listing_url": "https://www.kidde.com/products/smart/ring-smart-smoke-alarm-aa-battery-powered",
+          "listing_title": "Smart Smoke Alarm, 2 AA Battery Powered",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T03:20:17.466000",
+          "last_seen_at": "2026-08-18T03:20:17.466000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/158",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/158"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 16,
+      "product_line": "DETECT with Ring",
+      "authoritative_code": "RGCUAR-RW",
+      "authoritative_description": "Ring Smart Smoke + CO Alarm, Hardwired with 2 AA Backup Battery",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/15",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 160,
+          "v1_product_id": 160,
+          "v1_model_number": "RGCUAR-RW",
+          "v1_manufacturer_sku": "RGCUAR-RW",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/159"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|RGCUAR-RW",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "RGCUAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/510/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "RGCUAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/510/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "RGCUAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/510/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "RGCUAR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/510/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "RGCUAR-RW",
+          "exact_code_match": true,
+          "catalog_model_number": "RGCUAR-RW",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "exact_code_requires_review",
+          "native_2024_source_observations": 28,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "10d072ab56a772181c338d5a8517276d33a4d23f9a0dd2a2c5d0b399ba06e799",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/293"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 160,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "RGCUAR-RW",
+          "listing_url": "https://www.kidde.com/products/smart/ring-smart-smoke-co-alarm",
+          "listing_title": "Smart Smoke + CO Alarm, Hardwired with 2 AA Backup Battery",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T03:20:19.547000",
+          "last_seen_at": "2026-08-18T03:20:19.547000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/159",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/159"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "IDENTITY_CANDIDATE",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    },
+    {
+      "core_number": 17,
+      "product_line": "DETECT with Ring",
+      "authoritative_code": "RGCUDR-RW",
+      "authoritative_description": "Ring Smart Smoke + CO Alarm, 2 AA Battery Powered",
+      "roster_product_class": "Smoke + CO Combo",
+      "roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/16",
+      "v1_snapshot_sku_matches": [
+        {
+          "v1_product_sku_id": 161,
+          "v1_product_id": 161,
+          "v1_model_number": "RGCUDR-RW",
+          "v1_manufacturer_sku": "RGCUDR-RW",
+          "v1_gtin": null,
+          "v1_lifecycle_status_at_snapshot": "current",
+          "v1_is_currently_sold_at_snapshot": true,
+          "provenance_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_skus/rows/160"
+        }
+      ],
+      "v2_canonical_model_key": null,
+      "proposed_offline_model_key": "Kidde|RGCUDR-RW",
+      "model_identifiers_offline_candidates": [
+        {
+          "type": "manufacturer_model",
+          "value": "RGCUDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/511/identifiers/0"
+        },
+        {
+          "type": "manufacturer_sku",
+          "value": "RGCUDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/511/identifiers/1"
+        },
+        {
+          "type": "mpn",
+          "value": "RGCUDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/511/identifiers/2"
+        },
+        {
+          "type": "source_core_code",
+          "value": "RGCUDR-RW",
+          "status": "offline_candidate_not_approved",
+          "provenance_ref": "data/reference/v2_product_master_candidates.json#candidate_models/511/identifiers/3"
+        }
+      ],
+      "bazaarvoice_source_product_candidates": [
+        {
+          "source_product_id": "RGCUDR-RW",
+          "exact_code_match": true,
+          "catalog_model_number": "RGCUDR-RW",
+          "catalog_category": "Combination Alarms",
+          "source_candidate_product_class": "Carbon Monoxide Alarm",
+          "source_candidate_status": "blocked_existing_conflict",
+          "native_2024_source_observations": 38,
+          "archive_pre2024_source_observations": 0,
+          "review_identity_approved": false,
+          "catalog_row_sha256": "92e2a4767c84f7090a064e4710c64c2cbfacb8843c96d5d0e893a6d064995598",
+          "provenance_ref": "exports/v2_product_source_candidates_2026-10-03.json#source_product_candidates/294"
+        }
+      ],
+      "snapshot_sku_linked_listings": [
+        {
+          "listing_id": 161,
+          "source_name": "Kidde.com",
+          "source_type": "manufacturer",
+          "retailer_item_or_source_product_id": "RGCUDR-RW",
+          "listing_url": "https://www.kidde.com/products/smart/ring-smart-smoke-co-alarm-aa-battery-powered",
+          "listing_title": "Smart Smoke + CO Alarm, 2 AA Battery Powered",
+          "snapshot_availability_status": "unknown",
+          "first_seen_at": "2026-08-18T03:20:21.626000",
+          "last_seen_at": "2026-08-18T03:20:21.626000",
+          "snapshot_sku_mapping_status": "confirmed",
+          "snapshot_sku_mapping_confidence": "1.0000",
+          "live_checked_in_this_run": false,
+          "provenance": {
+            "snapshot_listing_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listings/rows/160",
+            "snapshot_listing_sku_ref": "exports/v1_full_product_identity_snapshot_2026-10-02.json#tables/product_listing_skus/rows/160"
+          }
+        }
+      ],
+      "offline_retailer_listing_leads": [],
+      "retailer_names_in_snapshot": [],
+      "review_join_status": "BLOCKED_CONFLICT",
+      "pack_variant_note": "No retailer-reviewed sellable variant evidenced in the snapshot.",
+      "live_currentness_status": "NOT_RECHECKED_THIS_RUN",
+      "provenance_snapshot_observed_at_utc": "2026-10-03T00:05:46.533416"
+    }
+  ],
+  "ring_identifier_conflict": {
+    "authoritative_core_code": "RGCUDR-RW",
+    "other_source_code": "RGUCDR-RW",
+    "other_source": "Kidde August 2026 Monthly R&R Report deck",
+    "auto_merge_allowed": false,
+    "v1_snapshot_exact_other_sku_count": 0,
+    "core_roster_provenance_ref": "data/reference/v2_evidence/core_skus_2026-08-27.json#entries/16",
+    "conflict_provenance_ref": "data/reference/v2_product_identity_conflicts.json#conflicts/3",
+    "manufacturer_page_url": "https://www.kidde.com/products/smart/ring-smart-smoke-co-alarm-aa-battery-powered",
+    "status": "BLOCKED_CONFLICT",
+    "review_join_approved": false
+  },
+  "limits": [
+    "No current listing availability verified in this run.",
+    "No V2 canonical model IDs, review-origin retailer SKU/pack, or cross-source review identity approved.",
+    "Retailer listing IDs and UPC/GTIN candidates are provenance leads, not approved joins."
+  ]
+}

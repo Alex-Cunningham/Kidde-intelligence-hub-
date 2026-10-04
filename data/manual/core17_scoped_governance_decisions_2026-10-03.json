@@ -1,0 +1,28 @@
+{
+  "decisions": [
+    {
+      "schema_version": 1,
+      "decision_id": "ALEX-2026-10-03-21007582-PHYSICAL-CLASS",
+      "decision": "APPROVED",
+      "decider": "Alex",
+      "recorded_from": "direct user instruction",
+      "source_instruction_sha256": "38a6541b268ca7ab93b2629e99e2f65db218fd25cd369ca61da08c7729aff4bf",
+      "source_packet": "docs/MONDAY_PRODUCT_APPROVAL_PACKET_2026-10-03.md",
+      "source_packet_sha256": "3458fb3164e9404675f014939baf1fff0bf39f44ce907d817a91a268adcfd870",
+      "source_product_id": "21007582",
+      "catalog_model": "i5000",
+      "approved_physical_class": "Smoke",
+      "scope": "physical class/catalog annotation only",
+      "review_identity_mapping_approved": false,
+      "source_to_sku_variant_approved": false,
+      "other_decisions_approved": false,
+      "production_apply_authorized": false,
+      "production_applied": false,
+      "decision_recorded_date": "2026-10-03",
+      "affected_source_observations": {
+        "native": 0,
+        "archive": 5
+      }
+    }
+  ]
+}
