@@ -80,7 +80,14 @@ def main(argv: list[str] | None = None, *, fetcher: Any = None) -> int:
         page_fetcher = fetcher or playwright_fetcher(max(int(row.get("timeout_seconds", 45)) for _, row in sources))
         workers = max(1, min(args.max_workers, len(contracts), 3))
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            future_map = {pool.submit(collect_source, contract, page_fetcher): contract for contract in contracts}
+            runnable = []
+            for contract in contracts:
+                hold = config.get("cloud_access_holds", {}).get(contract.source_key) if os.getenv("KIDDE_RUNNER_CLASS") == "github_hosted" else None
+                if hold:
+                    collection_results[contract.source_key] = {"validation_passed": False, "error_type": "SourceAccessHold", "error": str(hold)}
+                else:
+                    runnable.append(contract)
+            future_map = {pool.submit(collect_source, contract, page_fetcher): contract for contract in runnable}
             for future in as_completed(future_map):
                 contract = future_map[future]
                 try:
@@ -135,6 +142,7 @@ def main(argv: list[str] | None = None, *, fetcher: Any = None) -> int:
                            collection_results, processed, environment, args.select_preflight,
                            bool(config.get("qa", {}).get("allow_partial_sources", False)))
     report_path = run_root / "weekly_run_report.json"
+    report["source_access_holds"] = config.get("cloud_access_holds", {}) if os.getenv("KIDDE_RUNNER_CLASS") == "github_hosted" else {}
     report["mode"] = args.mode
     report["runner_class"] = os.getenv("KIDDE_RUNNER_CLASS", "local_or_unspecified")
     report["usage"] = {"ai_calls": 0, "tokens": 0, "browser_pages": sum(

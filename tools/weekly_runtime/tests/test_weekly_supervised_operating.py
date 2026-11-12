@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from datetime import date
 from pathlib import Path
 
@@ -103,6 +104,15 @@ class SupervisedOperatingTests(unittest.TestCase):
         self.assertFalse(config["schedule"]["enabled"])
         self.assertFalse(config["agent_reach"]["enabled"])
 
+
+    def test_cloud_access_hold_prevents_network_calls(self):
+        run_root = self.root / 'held-run'
+        with patch.dict('os.environ', {'KIDDE_RUNNER_CLASS':'github_hosted'}):
+            code = main(['--run-id','held-test','--run-root',str(run_root),'--source','walmart_us'],fetcher=lambda *_: self.fail('Held source must not make network requests'))
+        self.assertEqual(code,3)
+        report=json.loads((run_root/'weekly_run_report.json').read_text())
+        self.assertIn('walmart_us',report['source_access_holds'])
+        self.assertTrue(any(x.get('detail')=='SourceAccessHold' for x in report['exceptions']))
 
 if __name__ == "__main__":
     unittest.main()

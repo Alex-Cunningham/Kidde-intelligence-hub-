@@ -61,3 +61,9 @@ qa:
 notifications:
   enabled: false
   sinks: []
+cloud_access_holds:
+  home_depot_us: HTTP 403 in cloud pilot 43256958235; permitted source access not
+    restored
+  lowes_us: HTTP 403 in cloud pilot 43256958235; permitted source access not restored
+  walmart_us: Human verification in cloud pilot 43256958235; permitted source access
+    not restored
