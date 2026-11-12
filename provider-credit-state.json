@@ -34,6 +34,13 @@
       "actual_units": 2,
       "http_status": 200,
       "schema_ok": true
+    },
+    "nov12-routequalification-v1:scavio_target:95193662:1": {
+      "provider": "scavio",
+      "route": "scavio_target",
+      "reserved_units": 1,
+      "state": "dispatching",
+      "at": "2026-11-12T19:44:02.586683+00:00"
     }
   },
   "account_holds": {},
