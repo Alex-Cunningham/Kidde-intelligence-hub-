@@ -1,0 +1,14 @@
+{
+  "src/acquisition/credentials.py": "0ecb89b3284d47543b6465a7477a9b274d0bc230738264b77d1ec4a11d50633d",
+  "src/acquisition/provider_probe.py": "e9608dcbf8ba90389368d82bdec4baa94df1c5e0f8a218f5b7c8595e88da9f67",
+  "src/acquisition/redcircle_probe.py": "5b0f9ca83b41c23f6fd9338f66cff0d54fd0fa98d1ec7f342c0f1862198d2ebd",
+  "src/acquisition/apish_probe.py": "49d1eb87ec597250092b0e059a793ea8678a1f25717bab441fdb8f5a566fb842",
+  "src/acquisition/apish_bestbuy_probe.py": "1c0d629b32db79d56d554d6ca9954d8bf1bdae818c029f6207a9547782014af0",
+  "src/acquisition/scavio_probe.py": "5d543ceacb624f6ae478694222dcf82971564480d7d4b9ad2f1f3041278190c7",
+  "src/acquisition/scavio_homedepot_probe.py": "4dd06806a5dd0ba1fcf71843ddb47de14d868b8a939d4c03f8b82378d23c3d49",
+  "src/acquisition/failures.py": "eb8fbc6839363bd7a5b7a0c119cf2d86f229a94d3aaba889cdf2c6aed3fc21de",
+  "src/acquisition/apish_client.py": "be7943b62fadbf2af9a9bd4c86a1cc7da363fc41fd8ef7697f2526fdd1c20b71",
+  "src/acquisition/apish_bestbuy_client.py": "23907f89ba905c6aec7a9f8fc4069364c0a164f900a6bd2fd1b9bd0c3e1246cc",
+  "src/acquisition/scavio_homedepot_client.py": "a4de6408e3cc784f25ae19a00fd029938e6f62168e602d7839bf2687d32b4b36",
+  "src/acquisition/scavio_recovery_capture.py:audit": "5d051471e39b13190a59bc5be0816d00d77775312bbd115d5390e70f9e210d41"
+}

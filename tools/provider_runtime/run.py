@@ -1,0 +1,142 @@
+"""Private scheduled provider captures. Never writes accepted data or Power BI."""
+from __future__ import annotations
+import argparse
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+from control import Escrow, GitHubState
+from src.acquisition import apish_client, apish_bestbuy_client, scavio_homedepot_client
+
+ROOT = Path(__file__).resolve().parent
+ROUTES = {
+    "apish_lowes": ("apish", "KIDDE_APISH_EVALUATION_KEY", "www.lowes.com", "Lowe's", 1,
+                    apish_client.ApishEvaluation, apish_client._request),
+    "apish_bestbuy": ("apish", "KIDDE_APISH_EVALUATION_KEY", "www.bestbuy.com", "Best Buy", 1,
+                      apish_bestbuy_client.ApishBestBuyEvaluation, apish_bestbuy_client._request),
+    "scavio_homedepot": ("scavio", "KIDDE_SCAVIO_EVALUATION_KEY", "www.homedepot.com", "Home Depot US", 2,
+                         scavio_homedepot_client.ScavioHomeDepotEvaluation, scavio_homedepot_client._request),
+}
+
+
+def validate_targets(targets):
+    seen = set()
+    for target in targets:
+        route = target["route"]
+        if route == "scavio_walmart":  # Retained explicit attribution hold; no live adapter enabled.
+            if not target.get("prior_hold"):
+                raise ValueError("WALMART_QUALIFICATION_HOLD_REQUIRED")
+            continue
+        if route not in ROUTES or route in seen or target.get("page") != 1:
+            raise ValueError("INVALID_OR_DUPLICATE_PILOT_ROUTE")
+        seen.add(route)
+        binding = target["binding"]
+        u = urlsplit(binding["source_url"])
+        if (not re.fullmatch(r"[1-9][0-9]{3,19}", binding["listing_id"])
+                or u.scheme != "https" or u.hostname != ROUTES[route][2]
+                or u.username or u.password or binding["retailer"] != ROUTES[route][3]
+                or not binding.get("evidence") or not binding.get("brand")
+                or not re.fullmatch(r"[a-f0-9]{64}", target.get("inventory_sha256", ""))):
+            raise ValueError("EXACT_INVENTORY_BINDING_REQUIRED")
+
+
+def capture(target, escrow, output, run_id, transport=None):
+    route = target["route"]
+    provider, credential, _, _, units, client, default_transport = ROUTES[route]
+    listing = target["binding"]["listing_id"]
+    request_id = f"{run_id}:{route}:{listing}:1"
+    response = {}
+
+    def bounded_transport(parameters, timeout, max_bytes):
+        escrow.reserve(request_id, provider, route, units)
+        status, headers, raw = (transport or default_transport)(parameters, timeout, max_bytes)
+        # Retain no secret-bearing transport object outside this call.
+        response.update(status=status, sha256=hashlib.sha256(raw).hexdigest())
+        try:
+            value = json.loads(raw)
+            response["actual_units"] = value.get("credits_used") if isinstance(value, dict) else None
+        except (ValueError, UnicodeError):
+            response["actual_units"] = None
+        return status, headers, raw
+
+    evaluation = client(credential_env=credential, output_dir=output,
+                        evaluation_authorized=True, request_budget=1,
+                        timeout=60, transport=bounded_transport)
+    if route == "apish_lowes":
+        report = evaluation.page(product_id=listing, page=1, sort_by="newest")
+    elif route == "apish_bestbuy":
+        report = evaluation.page(sku=listing, page=1, sort_by="newest")
+    else:
+        report = evaluation.page(listing, page=1)
+    escrow.finish(request_id, response_sha256=response["sha256"],
+                  actual_units=response.get("actual_units"), status=response["status"],
+                  schema_ok=report.get("schema_usable_for_evaluation") is True)
+    return {"route": route, "listing_id": listing, "brand": target["binding"]["brand"],
+            "schema_valid": report.get("schema_usable_for_evaluation") is True,
+            "errors": report.get("errors", []), "counts": report.get("counts", {}),
+            "evidence": report.get("evidence"), "http_status": report.get("http_status"),
+            "reported_credits": response.get("actual_units"),
+            "disposition": "OBSERVED_ONLY_PENDING_QUALIFICATION",
+            "accepted_observations": 0}
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--collect", action="store_true")
+    parser.add_argument("--run-id", required=True)
+    parser.add_argument("--source", choices=("all", *ROUTES), default="all")
+    args = parser.parse_args(argv)
+    if not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", args.run_id):
+        raise ValueError("INVALID_RUN_ID")
+    targets = json.loads((ROOT / "config/targets.json").read_text())
+    validate_targets(targets)
+    config = json.loads((ROOT / "config/allocation.json").read_text())
+    out = ROOT / "artifacts" / args.run_id
+    out.mkdir(parents=True, exist_ok=False)
+    result = {"run_id": args.run_id, "mode": "collect" if args.collect else "validation_only",
+              "scope": "One page per verified route; not full weekly delta or complete coverage",
+              "accepted_observations": 0, "production_sql_modified": False,
+              "power_bi_modified": False, "automatic_retries": 0, "sources": []}
+    try:
+        try:
+            escrow = Escrow(GitHubState(), config) if args.collect else None
+        except Exception:
+            result["sources"].append({"route": "control_plane", "disposition": "BLOCKED_REMOTE_ESCROW_UNAVAILABLE"})
+            return 3
+        for target in targets:
+            route = target["route"]
+            if args.source != "all" and args.source != route:
+                continue
+            if target.get("prior_hold"):
+                row = {"route": route, "disposition": "BLOCKED_EXISTING_SOURCE_HOLD",
+                       "reason": target["prior_hold"], "accepted_observations": 0}
+            elif not args.collect:
+                row = {"route": route, "disposition": "CONFIG_VALIDATED_NO_REQUEST"}
+            else:
+                try:
+                    row = capture(target, escrow, out / route, args.run_id)
+                except Exception:
+                    # Never include arbitrary exception text: may contain credentials.
+                    row = {"route": route, "disposition": "BLOCKED_CHECK_PRIVATE_CONTROL_STATE",
+                           "accepted_observations": 0}
+            result["sources"].append(row)
+    finally:
+        result["status"] = ("VALIDATED_NO_REQUEST" if not args.collect else
+                            "CAPTURED_PENDING_QUALIFICATION" if all(
+                                x.get("schema_valid") is True for x in result["sources"]) else "PARTIAL_OR_BLOCKED")
+        (out / "provider_run_report.json").write_text(json.dumps(result, indent=2) + "\n")
+        if os.getenv("GITHUB_STEP_SUMMARY"):
+            with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as h:
+                h.write("## Provider capture: " + result["status"] + "\n\n")
+                h.write("Raw observations remain separate from accepted data. No SQL or Power BI changes.\n\n")
+                for row in result["sources"]:
+                    h.write(f"- {row['route']}: {row.get('disposition')}; schema valid: {row.get('schema_valid', 'not tested')}\n")
+        print(json.dumps({"status": result["status"], "report": str(out / "provider_run_report.json"),
+                          "accepted_observations": 0}))
+    return 0 if result["status"] == "VALIDATED_NO_REQUEST" else 2 if result["status"] == "CAPTURED_PENDING_QUALIFICATION" else 3
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,8 +1,6 @@
 name: Kidde weekly collection
 on:
-  schedule:
-    - cron: '0 7 * * 1'
-      timezone: America/Chicago
+  # Superseded by the prepaid provider schedule. Legacy browser diagnosis stays manual.
   workflow_dispatch:
     inputs:
       collect:

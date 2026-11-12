@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "allocation_id": "github-weekly-prepaid-20261112-v1",
+  "expires_at": "2026-11-30T00:00:00+00:00",
+  "new_purchases_authorized": false,
+  "automatic_renewal": false,
+  "accounts": {
+    "apish": {
+      "units": 40,
+      "canonical_reservation": {
+        "request_id": "github-weekly-prepaid-20261112-v1:apish",
+        "period_id": "2026-11-paid-included-only",
+        "state": "reserved",
+        "dispatch_permitted": true,
+        "units": 40,
+        "max_extra_cents": 0,
+        "canonical_ledger": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/data/acquisition/campaign-budget.sqlite3"
+      }
+    },
+    "scavio": {
+      "units": 40,
+      "canonical_reservation": {
+        "request_id": "github-weekly-prepaid-20261112-v1:scavio",
+        "period_id": "2026-11-paid-included-only",
+        "state": "reserved",
+        "dispatch_permitted": true,
+        "units": 40,
+        "max_extra_cents": 0,
+        "canonical_ledger": "/Users/millicenthillson/Documents/Kidde Intelligence Hub/data/acquisition/campaign-budget.sqlite3"
+      }
+    }
+  },
+  "evidence": "Account balances read Nov12: API.SH12847, Scavio6037. 40 units each conservatively reserved in existing canonical budget ledger; no reactivation."
+}

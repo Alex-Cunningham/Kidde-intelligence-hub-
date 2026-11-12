@@ -1,0 +1,65 @@
+[
+  {
+    "route": "apish_lowes",
+    "binding": {
+      "listing_id": "1000456461",
+      "brand": "First Alert",
+      "retailer": "Lowe's",
+      "source_url": "https://www.lowes.com/pd/First-Alert-Carbon-Monoxide-Detector/1000456461",
+      "evidence": "outputs/acquisition/infrastructure-2026-11-03/sql-contract-snapshot.json sha256=3d5e3aa6ec5e893b72c1d4880c0cf2faec505af94407c8f1edea27267c8f34e0 listing_id1 and207; same product1/category Carbon Monoxide Alarm. Provider raw.productId matches URL suffix.",
+      "product_label": "First Alert Battery-operated Carbon Monoxide Detector with 10-Year Battery",
+      "product_class": "CO"
+    },
+    "inventory_evidence": "outputs/acquisition/infrastructure-2026-11-03/provider-evaluation/combined-provider-local-rehearsal/apish_lowes-1000456461-1/inventory-source.json",
+    "inventory_sha256": "e5871a56ff9bf5be71eb01b560d8d507e6dc389080dd9b021d2f65f4c8fa4250",
+    "page": 1
+  },
+  {
+    "route": "apish_bestbuy",
+    "binding": {
+      "listing_id": "6633005",
+      "brand": "First Alert",
+      "retailer": "Best Buy",
+      "source_url": "https://www.bestbuy.com/product/first-alert-smoke-and-carbon-monoxide-detector-hardwired-white/JJ8Z8VQ4FT/sku/6633005/reviews",
+      "evidence": "accepted baseline 6189512035407c5b7a0736ec13c86b5728f5aa47d3fcbaf5bd76104e153970fb",
+      "product_label": "First Alert - Smoke and Carbon Monoxide Detector Hardwired - White",
+      "product_class": "SMOKE_CO_COMBO"
+    },
+    "inventory_evidence": "outputs/acquisition/infrastructure-2026-11-03/provider-evaluation/staging-proposals-2026-11-03/apish_bestbuy-6633005-page-1/inventory.json",
+    "inventory_sha256": "b035e2028518e46fa6b21fefe16d54139675595852a5097a18623e03b814fe66",
+    "page": 1
+  },
+  {
+    "route": "scavio_homedepot",
+    "binding": {
+      "listing_id": "337593875",
+      "brand": "First Alert",
+      "retailer": "Home Depot US",
+      "source_url": "https://www.homedepot.com/p/First-Alert-SC5-Battery-Smart-Smoke-and-Carbon-Monoxide-Alarm-FSMCO600NVCL1/337593875",
+      "evidence": "accepted baseline 6189512035407c5b7a0736ec13c86b5728f5aa47d3fcbaf5bd76104e153970fb",
+      "product_label": "SC5 Battery Smart Smoke and Carbon Monoxide Alarm",
+      "product_class": "SMOKE_CO_COMBO"
+    },
+    "inventory_evidence": "outputs/acquisition/infrastructure-2026-11-03/provider-evaluation/staging-proposals-2026-11-03/scavio_homedepot-337593875-page-1/inventory.json",
+    "inventory_sha256": "b035e2028518e46fa6b21fefe16d54139675595852a5097a18623e03b814fe66",
+    "page": 1
+  },
+  {
+    "route": "scavio_walmart",
+    "binding": {
+      "brand": "First Alert",
+      "evidence": "accepted baseline 6189512035407c5b7a0736ec13c86b5728f5aa47d3fcbaf5bd76104e153970fb",
+      "listing_id": "10099167",
+      "live_access_authorized": false,
+      "model": null,
+      "product_class": "GAS_CO",
+      "product_label": "First Alert GCO1CN Combination Explosive Gas and Carbon Monoxide Alarm with Backlit Digital Display",
+      "retailer": "Walmart",
+      "source_url": "https://www.walmart.com/reviews/product/10099167?sort=relevancy&page=2"
+    },
+    "inventory_evidence": "outputs/acquisition/deeper-20261104/walmart-scavio-plan.json",
+    "inventory_sha256": "ebd3a2f6e3070f3df339f503a4140f3a26695d450babd004a5be126b11969ea5",
+    "prior_hold": "LISTING:LISTING_PROVENANCE_MISSING",
+    "page": 1
+  }
+]

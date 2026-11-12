@@ -1,0 +1,65 @@
+name: Kidde prepaid provider capture
+on:
+  schedule:
+    - cron: '0 7 * * 1'
+      timezone: America/Chicago
+  workflow_dispatch:
+    inputs:
+      collect:
+        description: Spend the finite reserved prepaid allowance (false validates only)
+        type: boolean
+        default: false
+      source:
+        description: Provider route
+        type: choice
+        options: [all, apish_lowes, apish_bestbuy, scavio_homedepot]
+        default: all
+permissions:
+  contents: write # CAS dispatch metadata on weekly-provider-state before every paid request.
+concurrency:
+  group: kidde-prepaid-provider-capture
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: tools/provider_runtime
+    env:
+      ALLOW_AZURE_SQL_WRITES: 'false'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify escrow, evidence and provider regressions
+        run: python -m unittest discover -s tests -q
+      - name: Capture within fixed prepaid allowance
+        id: collection
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KIDDE_APISH_EVALUATION_KEY: ${{ secrets.KIDDE_APISH_EVALUATION_KEY }}
+          KIDDE_SCAVIO_EVALUATION_KEY: ${{ secrets.KIDDE_SCAVIO_EVALUATION_KEY }}
+          COLLECT: ${{ github.event_name == 'schedule' || inputs.collect }}
+          REQUESTED_SOURCE: ${{ inputs.source }}
+        run: |
+          args=(--run-id "github-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}")
+          if [[ "$COLLECT" == 'true' ]]; then args+=(--collect); fi
+          if [[ -n "$REQUESTED_SOURCE" ]]; then args+=(--source "$REQUESTED_SOURCE"); fi
+          python run.py "${args[@]}"
+      - name: Preserve original evidence and disposition
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: kidde-provider-${{ github.run_id }}-${{ github.run_attempt }}
+          path: tools/provider_runtime/artifacts
+          if-no-files-found: error
+          retention-days: 30
+      - name: Surface incomplete or unqualified capture
+        if: always() && steps.collection.outcome != 'success'
+        run: |
+          echo 'Capture incomplete or pending source qualification. Read provider_run_report.json; do not rerun blocked sources.'
+          exit 1
