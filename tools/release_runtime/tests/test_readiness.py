@@ -32,9 +32,12 @@ class ReadinessTests(unittest.TestCase):
         self.assertIn({"component": "Publication acceptance", "reason": "FULL_PIPELINE_LIVE_VERIFIED_REQUIRED"}, result["blockers"])
     def test_owner_mode_does_not_require_a_new_microsoft_app(self):
         self.config['machine_publication']['mode']='owner_scheduled_refresh'
+        self.config['machine_publication']['owner_refresh_schedule_live_verified']=False
         result=check(self.config)
         self.assertFalse(any(b['reason'] in ('MISSING_APPLICATION_ID','MISSING_TENANT_ID','MISSING_WORKSPACE_ID') for b in result['blockers']))
         self.assertIn({'component':'Publication acceptance','reason':'OWNER_REFRESH_SCHEDULE_LIVE_VERIFIED_REQUIRED'},result['blockers'])
+        self.config['machine_publication']['owner_refresh_schedule_live_verified']=True
+        self.assertNotIn({'component':'Publication acceptance','reason':'OWNER_REFRESH_SCHEDULE_LIVE_VERIFIED_REQUIRED'},check(self.config)['blockers'])
     def test_paused_amazon_is_deferred_without_changing_dashboard_scope(self):
         self.config['source_routes']['Amazon']['status']='PAUSED_BY_USER'
         result=check(self.config)
