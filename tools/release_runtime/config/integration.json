@@ -18,9 +18,10 @@
   "source_routes": {
     "Amazon": {
       "route": "apish_amazon",
-      "status": "BLOCKED_KEY_ENDPOINT_RESTRICTION",
+      "status": "PAUSED_BY_USER",
       "limit": "No paging; top public cards, potential other-marketplace fallback",
-      "approved_endpoint_change": "Approved by user; provider single-endpoint picker did not apply selection; permissions remain unchanged"
+      "approved_endpoint_change": "Approved by user; provider single-endpoint picker did not apply selection; permissions remain unchanged",
+      "pause_reason": "User directed skipping Amazon; do not probe, enable or collect until explicitly resumed."
     },
     "Target": {
       "route": "scavio_target",
@@ -50,24 +51,41 @@
     }
   },
   "machine_publication": {
-    "status": "MICROSOFT_ADMIN_SETUP_REQUIRED",
+    "status": "OWNER_SOURCE_BOUND_SCHEDULE_SAVED_REFRESH_TEST_RUNNING",
     "tenant_id": null,
     "application_id": null,
     "workspace_id": null,
     "semantic_model_id": "0b7a2f44-54b1-4565-a66d-415188d9cad7",
     "current_report_id": "b4918716-5cb3-4644-bacd-a541bd3f8935",
     "sharepoint_site": "https://truepointagency.sharepoint.com/sites/TruePointDocuments",
-    "approved_folder": null,
+    "approved_folder": "https://truepointagency.sharepoint.com/sites/TruePointDocuments/Shared Documents/Client Files/Kidde/Reporting/Competitor Dashboard/automated-data/",
     "reporting_service_machine_ingest": false,
     "sharepoint_drive_id": null,
     "sharepoint_folder_item_id": null,
-    "administrator_setup_requested": true,
+    "administrator_setup_requested": false,
     "durable_refresh_journal": false,
     "sharepoint_publication_live_verified": false,
     "model_release_metadata_configured": false,
     "powerbi_refresh_live_verified": false,
     "reporting_publication_live_verified": false,
     "full_pipeline_live_verified": false,
-    "powerbi_refresh_adapter": "implemented_offline_tests_only"
+    "powerbi_refresh_adapter": "implemented_offline_tests_only",
+    "mode": "owner_scheduled_refresh",
+    "owner_account": "acunningham@truepointagency.com",
+    "owner_source_connection_id": "49b9dfed-64c4-4082-a603-d979af3bed84",
+    "source_seed_upload_sha256": "6b6c990e2c55015e936d66ea2fc734b1b6c9cb88c896dcb81848db97b9499e09",
+    "source_seed_upload_download_verified": true,
+    "owner_source_bound_live_verified": true,
+    "owner_refresh_schedule_live_verified": true,
+    "model_source_table": "Recovery Observations",
+    "owner_refresh_schedule": {
+      "frequency": "Weekly",
+      "days": [
+        "Monday"
+      ],
+      "time": "09:00",
+      "timezone": "Central Standard Time",
+      "failure_notifications": "existing model owner only"
+    }
   }
 }

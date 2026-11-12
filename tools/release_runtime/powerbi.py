@@ -70,10 +70,13 @@ class RefreshJournal:
 
 
 class PowerBIRefresh:
-    def __init__(self, http, journal, workspace_id, model_id):
+    def __init__(self, http, journal, workspace_id, model_id, table_name="Recovery Observations"):
         if not GUID.fullmatch(workspace_id) or not GUID.fullmatch(model_id):
             raise ValueError("APPROVED_WORKSPACE_AND_MODEL_IDS_REQUIRED")
         self.http, self.journal = http, journal
+        if table_name not in ("Recovery Observations", "Observations"):
+            raise ValueError("APPROVED_SOURCE_TABLE_REQUIRED")
+        self.table_name = table_name
         self.model = workspace_id + "/" + model_id
         self.base = ROOT + "/groups/" + workspace_id + "/datasets/" + model_id
 
@@ -162,6 +165,7 @@ class PowerBIRefresh:
 "top_two_count", COUNTROWS(FILTER('Observations', 'Observations'[Rating] >= 4)),
 "bottom_two_count", COUNTROWS(FILTER('Observations', 'Observations'[Rating] <= 2)),
 "dated_2026", COUNTROWS(FILTER('Observations', YEAR('Observations'[SourceDate]) = 2026)))'''
+        query = query.replace("'Observations'", "'" + self.table_name + "'")
         status, _, result = self.http.request("POST", self.base + "/executeQueries",
             {"queries": [{"query": query}], "serializerSettings": {"includeNulls": True}})
         try:

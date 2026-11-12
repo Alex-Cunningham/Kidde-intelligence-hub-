@@ -62,6 +62,12 @@ class PowerBITests(unittest.TestCase):
         self.complete()
         self.assertTrue(self.adapter.verify(self.envelope))
         self.assertEqual(1, len(self.posts()))
+        query = next(c[2]['queries'][0]['query'] for c in self.http.calls if c[1].endswith('/executeQueries'))
+        self.assertIn("'Recovery Observations'", query)
+
+    def test_unapproved_table_name_is_rejected(self):
+        with self.assertRaisesRegex(ValueError,'APPROVED_SOURCE_TABLE_REQUIRED'):
+            PowerBIRefresh(self.http,self.journal,WORKSPACE,MODEL,"unapproved' DAX")
 
     def test_replay_does_not_refresh_twice(self):
         self.complete()

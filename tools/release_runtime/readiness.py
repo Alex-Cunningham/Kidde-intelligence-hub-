@@ -5,19 +5,30 @@ from pathlib import Path
 
 
 def check(config):
-    blockers = []
+    blockers, deferred = [], []
     for retailer in config["retailers"]:
         route = config["source_routes"].get(retailer, {})
+        if route.get("status") == "PAUSED_BY_USER":
+            deferred.append(retailer)
+            continue
         if route.get("status") != "QUALIFIED_WEEKLY_DELTA":
             blockers.append({"component": retailer, "reason": route.get("status", "MISSING_ROUTE")})
     machine = config.get("machine_publication", {})
-    for field in ("tenant_id", "application_id", "workspace_id", "approved_folder"):
+    mode = machine.get("mode", "service_principal")
+    if mode not in ("owner_scheduled_refresh", "service_principal"):
+        blockers.append({"component": "Microsoft publication", "reason": "UNSUPPORTED_PUBLICATION_MODE"})
+    fields = (("semantic_model_id", "approved_folder", "owner_account", "owner_source_connection_id")
+              if mode == "owner_scheduled_refresh" else
+              ("tenant_id", "application_id", "workspace_id", "approved_folder"))
+    for field in fields:
         if not machine.get(field):
             blockers.append({"component": "Microsoft publication", "reason": "MISSING_" + field.upper()})
     if not machine.get("reporting_service_machine_ingest"):
         blockers.append({"component": "ChatGPT reporting", "reason": "MACHINE_INGEST_NOT_CONFIGURED"})
     # Permission fields and passing unit tests are not evidence of live delivery.
-    for gate in ("durable_refresh_journal", "sharepoint_publication_live_verified",
+    mode_gates = (("owner_source_bound_live_verified", "owner_refresh_schedule_live_verified")
+                  if mode == "owner_scheduled_refresh" else ("durable_refresh_journal",))
+    for gate in (*mode_gates, "sharepoint_publication_live_verified",
                  "model_release_metadata_configured", "powerbi_refresh_live_verified",
                  "reporting_publication_live_verified", "full_pipeline_live_verified"):
         if machine.get(gate) is not True:
@@ -25,6 +36,9 @@ def check(config):
     if config.get("production_azure_sql_writes") is not False:
         blockers.append({"component": "scope", "reason": "PRODUCTION_SQL_MUST_STAY_UNCHANGED"})
     return {"end_to_end_ready": not blockers, "blockers": blockers,
+            "publication_mode": mode, "deferred_retailers": deferred,
+            "active_collection_retailers": [r for r in config["retailers"] if r not in deferred],
+            "full_dashboard_retailer_scope_ready": not blockers and not deferred,
             "validation_is_not_live_delivery": True}
 
 

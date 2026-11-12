@@ -1,5 +1,43 @@
 # Finish unattended Kidde publication
 
+## Current choice: existing-account scheduled refresh
+
+The user selected the existing account on November 12 and paused Amazon collection.
+The dedicated-app approach below is now an optional future design, not a prerequisite
+for the chosen Power BI built-in refresh route. The current report may remain in My
+workspace for owner-based refresh. No app registration or tenant setting change has
+been made.
+
+Created and connection-tested: **Kidde weekly data — existing account**, SharePoint
+connector ID `49b9dfed-64c4-4082-a603-d979af3bed84`, signed in as
+`acunningham@truepointagency.com`, Organizational privacy. It uses the team site
+`https://truepointagency.sharepoint.com/sites/TruePointDocuments`. Gateway access and
+code-first credential access were left off.
+
+Created folder: `Shared Documents/Client Files/Kidde/Reporting/Competitor Dashboard/automated-data/`.
+The manual seed `accepted-model-data.json` was uploaded and downloaded byte-identically:
+SHA-256 `6b6c990e2c55015e936d66ea2fc734b1b6c9cb88c896dcb81848db97b9499e09`.
+It preserves 35,465 observations / 23,068 dated 2026. This is a seed, not automated
+source delivery.
+
+The live source was independently scripted and backed up on November 12. Its
+previous personal OneDrive CSV source was replaced with the team SharePoint JSON
+source. Power BI reported “Changes applied to the model”; the cloud connection
+mapping was saved successfully. All column metadata and lineage were preserved.
+The protected native table remains embedded and was not changed.
+
+The Monday **09:00 Central** weekly schedule is saved under the existing owner,
+after the 07:00 collector. Only the existing model-owner failure notification is
+selected. The first on-demand refresh from this source is under verification;
+a saved schedule alone does not prove a completed refresh or new-data delivery.
+
+GitHub-to-SharePoint delivery and reporting mirror publication still need
+implementation and acceptance. Built-in refresh does not itself collect or deliver
+review data. Existing-account refresh avoids a new app for Power BI refresh, but
+it does not grant GitHub permission to write the SharePoint source file.
+
+## Optional future service-principal route
+
 Prepared November 12, 2026. The user confirmed no existing Microsoft automation app is available and requested this setup for the Microsoft administrator. This document is a configuration request, not a claim that permissions or deployment have been completed. Do not send credentials in chat.
 
 ## What exists
@@ -10,7 +48,7 @@ Current internal report: https://app.powerbi.com/groups/me/reports/b4918716-5cb3
 
 Current internal semantic model: `0b7a2f44-54b1-4565-a66d-415188d9cad7`.
 
-The current model embeds a compressed 35,465-row snapshot. A refresh of that query reloads the same embedded rows. It must be connected to an approved changing data source before weekly refresh can ingest new data. Do not replace the six-page design with a generated default report. Preserve the current report/model export and existing audience before migration; verify drillthrough and slicers after migration.
+The current Recovery Observations model source is the approved SharePoint envelope. The protected 4,450-row native table remains embedded. New accepted data must still be published to that envelope before scheduled refresh can ingest it. Do not replace the six-page design with a generated default report. Preserve the current report/model export and existing audience before migration; verify drillthrough and slicers after migration.
 
 ## Administrator decisions and actions
 

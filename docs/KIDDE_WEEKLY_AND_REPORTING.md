@@ -1,12 +1,30 @@
-## Unattended integration continuation — November 12
+## Existing-account refresh and retailer continuation — November 12
 
-The weekly system is still **not end-to-end ready**. The user requested completion and confirmed that a Microsoft administrator must provision the missing automation identity. [The exact administrator setup](automation/MICROSOFT_ADMIN_SETUP.md), branch-bound federation configuration and a reviewed-source query template are prepared. None of that access or model migration has been applied.
+Amazon collection is paused by explicit user instruction. Existing Amazon data remains
+available in reports. Deferred Amazon work does not block qualification of other retailers.
 
-`tools/release_runtime/` now contains an isolated immutable database/release engine, publication outbox, restart reconciliation and an HTTPS Power BI refresh/live-metric adapter. The refresh adapter is offline-tested and is not enabled in the weekly workflow. It requires administrator setup, a changing model source and a durable pre-dispatch journal. Graph source publication and reporting-service machine publication remain unimplemented. The engineering workflow records passing tests separately from actual readiness; filling in permission IDs alone cannot clear the live-acceptance gates.
+The replacement model now reads the accepted JSON envelope from the team SharePoint
+`automated-data` folder through **Kidde weekly data — existing account**. Power BI
+confirmed the source change and connection mapping. The saved schedule is Monday
+09:00 Central under the existing account, with only model-owner failure notifications.
+The first source refresh is under verification; do not call the full pipeline ready.
 
-A prepaid Target probe returned eight cards, only two dated 2026. One has literal text/date/rating matching an existing Target identity; the other matches an Amazon review and lacks original/syndication context. Neither was imported. The provider documents an eight-card ceiling with no pagination. Amazon's exact reviews endpoint was refused by the existing key restriction. The user approved adding that endpoint; the website's endpoint picker did not apply the selection, so the key remains restricted. The refusal was narrowed to the Amazon route using hash-verified original evidence; healthy API.SH routes remain usable. Original dispatches and all reserved credits remain unchanged. No blocked Amazon retry was made.
+Baseline independently queried before source change: **35,465 observations / 23,068
+dated 2026 / rating sum 143,086 / 30,745 nonblank review texts**. Protected native:
+**4,450 rows / rating sum 12,100**. Source file uploaded and downloaded byte-identically.
 
-The accepted release remains `rebuilt-35465-nov11`, 35,465 overall / 23,068 dated 2026. Production SQL, Power BI and the protected native snapshot were not changed. No subscription was reactivated, allowance reset or new purchase made.
+Retained provider evidence was reconciled without new paid calls: 60 records,
+38 exact accepted matches, 13 unseen IDs pending qualification and 9 existing-ID
+content differences held. No additions were accepted. The new read-only reconciliation
+module preserves provider UUIDs and source IDs separately, prevents cross-retailer
+matches, holds ambiguous namespaces and changed content, and never creates text-based
+identities. Provider tests: 54 passed. Release tests: 40 passed.
+
+The acquisition-to-dashboard loop remains incomplete: provider identity/product
+qualification, expanded listing scope, Target/Walmart/Kidde.com supported feeds,
+authenticated GitHub-to-SharePoint publication and reporting-service release publication
+still need acceptance. A refresh schedule reloads the latest accepted source file; it
+does not publish a newly captured candidate. Production Azure SQL is unchanged.
 
 ## Visual operating guide — version 1.3.1
 

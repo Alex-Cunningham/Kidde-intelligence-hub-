@@ -30,3 +30,18 @@ class ReadinessTests(unittest.TestCase):
         result = check(self.config)
         self.assertFalse(result["end_to_end_ready"])
         self.assertIn({"component": "Publication acceptance", "reason": "FULL_PIPELINE_LIVE_VERIFIED_REQUIRED"}, result["blockers"])
+    def test_owner_mode_does_not_require_a_new_microsoft_app(self):
+        self.config['machine_publication']['mode']='owner_scheduled_refresh'
+        result=check(self.config)
+        self.assertFalse(any(b['reason'] in ('MISSING_APPLICATION_ID','MISSING_TENANT_ID','MISSING_WORKSPACE_ID') for b in result['blockers']))
+        self.assertIn({'component':'Publication acceptance','reason':'OWNER_REFRESH_SCHEDULE_LIVE_VERIFIED_REQUIRED'},result['blockers'])
+    def test_paused_amazon_is_deferred_without_changing_dashboard_scope(self):
+        self.config['source_routes']['Amazon']['status']='PAUSED_BY_USER'
+        result=check(self.config)
+        self.assertEqual(['Amazon'],result['deferred_retailers'])
+        self.assertNotIn('Amazon',result['active_collection_retailers'])
+        self.assertIn('Amazon',self.config['retailers'])
+        self.assertFalse(any(b['component']=='Amazon' for b in result['blockers']))
+    def test_unknown_mode_cannot_report_ready(self):
+        self.config['machine_publication']['mode']='unknown'
+        self.assertIn({'component':'Microsoft publication','reason':'UNSUPPORTED_PUBLICATION_MODE'},check(self.config)['blockers'])
