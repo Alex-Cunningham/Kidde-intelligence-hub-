@@ -1,0 +1,742 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_type": "weekly_review_refresh_targets",
+  "run_id": "2026-W36-pilot-01",
+  "week_of": "2026-08-31",
+  "source_key": "lowes_us",
+  "source_name": "Lowe's",
+  "source_id": 8,
+  "mapping_authority": "live confirmed primary product_listing_skus bridge",
+  "collection_policy": {
+    "mode": "weekly_delta",
+    "fresh_page_one_required": true,
+    "page_two_only_if_new_reviews_and_no_known_boundary": true,
+    "consecutive_known_stop": 3,
+    "wholly_known_page_stop": true,
+    "historical_backfill_permitted": false,
+    "source_review_identity_namespace": "Lowe's",
+    "prior_checkpoints": [
+      "/Users/millicenthillson/.codex/.chatgpt-projects/g-p-6a73d6b24a188191b0f2e100d5891892/lowes_production_wave1_capture/data/checkpoints/lowes_production_wave1_2026-08-31.json"
+    ]
+  },
+  "limits": {
+    "max_targets": 12,
+    "max_pages_per_target": 2,
+    "max_pages": 24,
+    "max_raw_reviews": 240
+  },
+  "targets": [
+    {
+      "lowes_item_id": "5473131",
+      "retailer_item_id": "5473131",
+      "product_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Sensor-Smoke-Detector/5014520193",
+      "listing_title": "10-Year Battery Powered Photoelectric Smoke detector",
+      "brand_name": "First Alert",
+      "product_name": "10-Year Battery Powered Photoelectric Smoke detector",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 199,
+      "canonical_product_sku_id": 199,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046731",
+      "manufacturer_sku": null,
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 205,
+      "existing_review_count": 1,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 1,
+        "latest_review_date": "2026-08-15",
+        "last_collected_at": "2026-08-22T22:18:00",
+        "known_external_review_ids": [],
+        "known_review_fingerprints": [
+          "2c33694bf9c313017669dd79bea3d4d1d587612247631490e529932c399da39b"
+        ],
+        "baseline_sha256": "7b4e2119a0766f3fc473e222f96996b0f161e7d7e2d4c07bd136ec156932f94e"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "5014520193",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046731",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Sensor-Smoke-Detector/5014520193"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046731",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Sensor-Smoke-Detector/5014520193"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "986244",
+      "retailer_item_id": "986244",
+      "product_url": "https://www.lowes.com/pd/First-Alert-Carbon-Monoxide-Detector/1000456461",
+      "listing_title": "First Alert Battery-operated Carbon Monoxide Detector with 10-Year Battery",
+      "brand_name": "First Alert",
+      "product_name": "First Alert Battery-operated Carbon Monoxide Detector with 10-Year Battery",
+      "category_name": "Carbon Monoxide Alarm",
+      "canonical_product_id": 1,
+      "canonical_product_sku_id": 1,
+      "mapping_status": "exact",
+      "manufacturer_model": "1039752-CO710-6",
+      "manufacturer_sku": "1039752-CO710-6",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 1,
+      "existing_review_count": 6,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 6,
+        "latest_review_date": "2021-07-18",
+        "last_collected_at": "2026-09-01T03:55:43.308000",
+        "known_external_review_ids": [
+          "synthetic:v1:49ac82706bfa7e11078743e40d26ca565f8460829aa51efd93770bcc9a253017",
+          "synthetic:v1:885633691bdc83c4279e9ab9ec551dbcbb470b4bae0b3ecccf336d9cbf2ffadc",
+          "synthetic:v1:bad8d3068c757c808cd2d3d45ec1b92fa25f659f194d45681ad4caa58a90af86",
+          "synthetic:v1:d8f8cf912bcc1040dab498e27af96b0b75f732c9b92e6359f17ca237f134d9b1",
+          "synthetic:v1:dcf97281456f9c0d62a719cc98cf46deee8cc8be0a3e2bb16a45f64b0e8273a9",
+          "synthetic:v1:ea9a8c3f270d5098695b8f9e6239a7a32101f2842f96710f95734b2ad27740d5"
+        ],
+        "known_review_fingerprints": [
+          "5a53c947bdc964a539bc8224a98fdfd48c4dca1dc35c151c0757f3671b70ee14",
+          "6780a08c247c9a755fc6286b55d5482273aecf45f561015e92b876da44f259fd",
+          "6852d1bd203209c9ec933a6a336feca9392ecb78946e97f07b23978d395f388e",
+          "68ac834efadb60dcf83a4f00c63adcccd8eb7d144069a6b6c934a7cfcbc24e73",
+          "86ecc8ec4ec1931a421627e875bc89b03046aa489da9a129fd5107a5977f7db6",
+          "c06add3b95cf5b9a04cd2ef9d393d015ac64286eab4245f1c32d0b064fe8814c"
+        ],
+        "baseline_sha256": "aefcc34e223a026928ba2d46f85f9ae240833403f1336b19163bdd6fa489e958"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "1000456461",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1039752-CO710-6",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Carbon-Monoxide-Detector/1000456461"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1039752-CO710-6",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Carbon-Monoxide-Detector/1000456461"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "5473134",
+      "retailer_item_id": "5473134",
+      "product_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-Hardwired-Ionization-Sensor-Smoke-Detector/5014520159",
+      "listing_title": "10-Year Battery Hardwired Ionization Interconnected Smoke detector",
+      "brand_name": "First Alert",
+      "product_name": "10-Year Battery Hardwired Ionization Interconnected Smoke detector",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 200,
+      "canonical_product_sku_id": 200,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046848",
+      "manufacturer_sku": null,
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 206,
+      "existing_review_count": 2,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 2,
+        "latest_review_date": "2026-07-30",
+        "last_collected_at": "2026-09-01T03:57:04.828000",
+        "known_external_review_ids": [
+          "synthetic:v1:e1548564ac11a1f887d00c4ee62043879842dcd03c116930f0418244b9ce4ac1"
+        ],
+        "known_review_fingerprints": [
+          "68e66bbc951a5df663bc59718d49bf437c6daacc7f35b1d7e6492b5b285a6376",
+          "896224ac54860b7ba22628d4f28b795e03014e7e5acc9b34833e738fbee141a8"
+        ],
+        "baseline_sha256": "433a629e41bf3557836afc16d882dc123a16990ed268c376173a6409ed944acb"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "5014520159",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046848",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-Hardwired-Ionization-Sensor-Smoke-Detector/5014520159"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046848",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-Hardwired-Ionization-Sensor-Smoke-Detector/5014520159"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "1325112",
+      "retailer_item_id": "1325112",
+      "product_url": "https://www.lowes.com/pd/First-Alert-Plug-in-Carbon-Monoxide-Detector/1000956814",
+      "listing_title": "Plug-in Carbon Monoxide Detector",
+      "brand_name": "First Alert",
+      "product_name": "Plug-in Carbon Monoxide Detector",
+      "category_name": "Carbon Monoxide Alarm",
+      "canonical_product_id": 201,
+      "canonical_product_sku_id": 201,
+      "mapping_status": "exact",
+      "manufacturer_model": "1043691",
+      "manufacturer_sku": "CO615",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 208,
+      "existing_review_count": 2,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 2,
+        "latest_review_date": "2026-08-12",
+        "last_collected_at": "2026-09-01T03:57:16.670000",
+        "known_external_review_ids": [
+          "synthetic:v1:6526b81d6705e4f6367ef7a490fb2e1a12e3a5b535ad808d2df25fa7dd7d9f80"
+        ],
+        "known_review_fingerprints": [
+          "d46cd86ce15ca35a8eaf975dd4835df2339e00dcdb8a93959e748411992724bb",
+          "e79a6c0538cce1262728d8ac0ac940231f6969689c9f16d8af1b2e20caa2e004"
+        ],
+        "baseline_sha256": "52e17cc3d5d3038561b63c8b664bee432ae09c55b3bc3001474d77373c7d6b5f"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "1000956814",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1043691",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Plug-in-Carbon-Monoxide-Detector/1000956814"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "CO615",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Plug-in-Carbon-Monoxide-Detector/1000956814"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "5473105",
+      "retailer_item_id": "5473105",
+      "product_url": "https://www.lowes.com/pd/First-Alert-FA-10YR-BATT-PHOTO-COMBO-8E/5014520243",
+      "listing_title": "10-Year Battery Photoelectric Combination Smoke and Carbon Monoxide Detector",
+      "brand_name": "First Alert",
+      "product_name": "10-Year Battery Photoelectric Combination Smoke and Carbon Monoxide Detector",
+      "category_name": "Smoke + Carbon Monoxide Combo Alarm",
+      "canonical_product_id": 202,
+      "canonical_product_sku_id": 202,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046796",
+      "manufacturer_sku": null,
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 209,
+      "existing_review_count": 7,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 7,
+        "latest_review_date": "2026-08-26",
+        "last_collected_at": "2026-09-01T03:57:25.864000",
+        "known_external_review_ids": [
+          "synthetic:v1:161ed89d1debb6d4803111c99259e47ce74c0edc511edbf8e980226e4de082dc",
+          "synthetic:v1:1f3f3f3d2ca8c08270586078e254233dda64ae8289fafe375dcb7bafa6311c8d",
+          "synthetic:v1:487f39e2bb2253692eff2490938dbca26b31009e1bf277cad5379b06c3721b7e",
+          "synthetic:v1:6545176952dbd18905bf8f73114e99ab796359f8ad94198d18af7ee01b6a42a2",
+          "synthetic:v1:b2ad96b1893ee2200a68c569c732effe7defd0bd864947079c9a5ec9b2c3ba8a",
+          "synthetic:v1:cdb1536f66c43b73bd935b16a9d092d7569793d71a3678cc71025fdc3280b95c"
+        ],
+        "known_review_fingerprints": [
+          "2f50055023c8ad1d8a9ada8542a135e7d2518bbd50bac83d6fdecbae27b2adbb",
+          "72ebcbeffc2cc55087d8ab3cf74c8eea75e8e06c4c59158005ca8075ae0da1e2",
+          "c8d859dd237f730a6be0f8073a81f5ae4e7d4cc9ca794a20eadce5629dd51ade",
+          "e994947f22ef1bde34bbb4d50d3041a259e6b4e7ca0a7d66f0f85e9ba3b1f0cd",
+          "f477f7a385436eb379f0e3f482c9a279e0788a7d3adf17e76974531461ac2250",
+          "f700c2d2cfabd036f4640792e880d16b14fd4426ae3adb075b1f1964d8e0fc73",
+          "ff8edb3db2aeb3649be3c7f4a80f206134ee0c9357647693ac7a63af7a078068"
+        ],
+        "baseline_sha256": "1196f1335c6eb6550d33f43cd6c831f65d2fbba7c7fcee2c6204dc877ca881fa"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "5014520243",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046796",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-FA-10YR-BATT-PHOTO-COMBO-8E/5014520243"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046796",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-FA-10YR-BATT-PHOTO-COMBO-8E/5014520243"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "9155348",
+      "retailer_item_id": "9155348",
+      "product_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371",
+      "listing_title": "Hardwired Photoelectric Interconnected Combination Smoke and Carbon Monoxide Detector with Voice Alert",
+      "brand_name": "First Alert",
+      "product_name": "Hardwired Photoelectric Interconnected Combination Smoke and Carbon Monoxide Detector with Voice Alert",
+      "category_name": "Smoke + Carbon Monoxide Combo Alarm",
+      "canonical_product_id": 203,
+      "canonical_product_sku_id": 203,
+      "mapping_status": "exact",
+      "manufacturer_model": "SMCO100V-AC-T",
+      "manufacturer_sku": null,
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 210,
+      "existing_review_count": 9,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 9,
+        "latest_review_date": "2026-07-27",
+        "last_collected_at": "2026-09-01T03:57:47.586000",
+        "known_external_review_ids": [
+          "synthetic:v1:5043677cd090be1c98f4c423b59ab32c6ccd872bbd862cfc2f7a2f8f0fdf8c2b",
+          "synthetic:v1:673db865e44e6d36301258b65e16223b03eaef45de2f0224b253383c5019fb80",
+          "synthetic:v1:6da35f5a7d6974bb08be8badd948cfb8d8be2356a9d9ef1e100b0bf97c41699e",
+          "synthetic:v1:75fe762195dfc0847a30f1d46128cac175d3f175592c3cf29ef0425e6c7a34b1",
+          "synthetic:v1:9fd547b62ee1e409e0f0abd41a0f5ffc04337496c04aa23b7876ecf33107b69e",
+          "synthetic:v1:b0256fd7bfd649e89f5806449719b357f7effe16bd3ead52d5103afce6f6d1c6",
+          "synthetic:v1:c19463347041f4353cb7c018512aa7c1a5d460240913d96078e3d602ccb1f245",
+          "synthetic:v1:e69e85360a33d5b332bb20397722d994aec826f5fc6d2d91dc0432e2ccd21e26"
+        ],
+        "known_review_fingerprints": [
+          "0b65ccf3429b58fb6e598be10fd69134676388fbe4e518245cd3a926fc0112d4",
+          "0f9123a413a045f8d3f78845155d913f032cec75e7da7cef14b8fd9f3e27701d",
+          "25fa89d6ffbd386364fd5599bca8f37b09028fd7d6a3b98e3c43cdbd4fb154e7",
+          "2f5ec4d7b8e5c9b93bfd6eb1341146d45c9cb2131c770bcb12687d3554631070",
+          "8e241f827a03706e656378766dbf7dd6e79c7be52352b1b5b8dedc65638f6a5f",
+          "a22cee468431af7dc282b5ef42388b719ce4b4a99d9f4d43f81d6926a802e36e",
+          "bb77c15ac5dd0a1ce0f4c5576cf2dc19089654ce2f5395d140030dc665e197a2",
+          "e392116873a81b0bcd6e0a1ef4411533bc0d0b09587eacb15cf3837b2daf18ad",
+          "faa5cc0fefcb66b6ec3f78370b8f6dff8910dbeb0817f8883cf2bd396f403bef"
+        ],
+        "baseline_sha256": "63fb030ada0b2b7b42e2d0714edf8b6dbb66c15e4db6f4344aeb4c0334bbdd60"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "5019242371",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "SMCO100V-AC-T",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "SMCO100V-AC-T",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "1325114",
+      "retailer_item_id": "1325114",
+      "product_url": "https://www.lowes.com/pd/First-Alert-Residential-Fire-Extinguisher/1001277544",
+      "listing_title": "First Alert AUTO5 5-B:C Vehicle Fire Extinguisher",
+      "brand_name": "First Alert",
+      "product_name": "AUTO5 Auto Fire Extinguisher UL Rated 5-B:C (Red)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 236,
+      "canonical_product_sku_id": 237,
+      "mapping_status": "exact",
+      "manufacturer_model": "AUTO5",
+      "manufacturer_sku": "AUTO5",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 263,
+      "existing_review_count": 6,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 6,
+        "latest_review_date": "2026-07-02",
+        "last_collected_at": "2026-09-01T03:57:56.451000",
+        "known_external_review_ids": [
+          "synthetic:v1:6c1ecfa4e907a7d64d127100b444ab899c35d917cccc19763f81f528d55deed0",
+          "synthetic:v1:75b35090390a52559f9deac212667a6174d8012f91ae0f296d08a95817c410cc",
+          "synthetic:v1:7a0d4f0007288828bc255f7e1b9983ec9e55412c60a95896ecf29ba3007a14b5",
+          "synthetic:v1:813a1d96d064bec719ace07e10567f807a056339a018d04fe82a56ec7e66be94",
+          "synthetic:v1:9f78fc9c4a735fe437f38abe87c69a7d6f41a7a3f67d2ca710557e221f7452a6",
+          "synthetic:v1:b9efcb13a099afd8ff1a21f40e78f5e7a877e567005d97a2b893bde29cd9239f"
+        ],
+        "known_review_fingerprints": [
+          "6b71579d05c0b50dcc8b959f40aec9ddbcfdd99e5c00153fa319192e7aeb8d97",
+          "6f3052e201820d0016f960b5ab1366e4c6e772d98301399a7811561a6ff691cf",
+          "8ccc55a8a478ff8025f2389fcd4c2069d60a7f76fc865cce9b963df88309f7fa",
+          "d7e108bfeb5806ccc55905d2484f7c452adb8a2ae5c133ce2ab512d893392f62",
+          "da17e000ca4c0f8facf08b34f5e09320b7ae42645198c5d5da9d8f1a8f51c394",
+          "fbe1b8f949ae8061090b8ddbaceb2904b57e55fdbd960bedf1df99dd95c901c8"
+        ],
+        "baseline_sha256": "e06739f8d8937a95005016f7d419a86e5e74db668346cd07149fd730cd81e2c0"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "1001277544",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "AUTO5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Residential-Fire-Extinguisher/1001277544"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "AUTO5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Residential-Fire-Extinguisher/1001277544"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "314116",
+      "retailer_item_id": "314116",
+      "product_url": "https://www.lowes.com/pd/First-Alert-5-B-C-Kitchen-Fire-Extinguisher/3057093",
+      "listing_title": "First Alert KITCHEN5 5-B:C Kitchen Fire Extinguisher",
+      "brand_name": "First Alert",
+      "product_name": "KITCHEN5 Kitchen Fire Extinguisher UL Rated 5-B:C (White)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 240,
+      "canonical_product_sku_id": 241,
+      "mapping_status": "exact",
+      "manufacturer_model": "KITCHEN5",
+      "manufacturer_sku": "KITCHEN5",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 265,
+      "existing_review_count": 3,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 3,
+        "latest_review_date": "2025-06-18",
+        "last_collected_at": "2026-09-01T03:58:05.121000",
+        "known_external_review_ids": [
+          "synthetic:v1:741d157686f6fd382c91920463c51490a6001a15e63ea64f5482f4d2114a601f",
+          "synthetic:v1:90d52429b0b3e117eba1735129ccab0892060b496f212f82d9e60792b37801e9",
+          "synthetic:v1:a987544e4d98ed38628e2f22f841d6afd058fc93b32149c38fe34ac8156ae253"
+        ],
+        "known_review_fingerprints": [
+          "5366c4f32781d04b7f73cf6d78824df7cd61285b8189e1275a8ac84c61a6f7e3",
+          "a9869700660e30aa68836b19d3c77802c66d8192f24a5475034de583b5898128",
+          "b7547779257c0c4d62ed3a9d0c67a6853222d0399cfdeb1751e6ce58a86ca0cf"
+        ],
+        "baseline_sha256": "9f85a021fda082c7cf652fff976a975d93cf8048ccb7cf395c60d1e21ed5a420"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "3057093",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "KITCHEN5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-5-B-C-Kitchen-Fire-Extinguisher/3057093"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "KITCHEN5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-5-B-C-Kitchen-Fire-Extinguisher/3057093"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "314106",
+      "retailer_item_id": "314106",
+      "product_url": "https://www.lowes.com/pd/first-alert-5-lb-premium-rechargeable-fire-extinguisher/3822503",
+      "listing_title": "First Alert HOME2PRO 2-A:10-B:C Rechargeable Fire Extinguisher",
+      "brand_name": "First Alert",
+      "product_name": "HOME2PRO Rechargeable Compliance Fire Extinguisher 2-A:10-B:C (Red)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 239,
+      "canonical_product_sku_id": 240,
+      "mapping_status": "exact",
+      "manufacturer_model": "HOME2PRO",
+      "manufacturer_sku": "HOME2PRO",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 264,
+      "existing_review_count": 3,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 3,
+        "latest_review_date": "2026-08-21",
+        "last_collected_at": "2026-09-01T03:58:17.057000",
+        "known_external_review_ids": [
+          "synthetic:v1:332433b476b53bfa610005e70b3e77057036b28eb5361723ba29153e9c198c1a",
+          "synthetic:v1:42bd41efba2da4a91b16a573cf14d43f9c8142b65db7d5a89e250412513ddc50",
+          "synthetic:v1:732773ccb021392b5dbe028c8823d4a5629fefe5d3852a8fdf30fbee9691eb8a"
+        ],
+        "known_review_fingerprints": [
+          "4e9c3a0608e023eb7eaf1e60245fa2ab189c360a6411bd982c272e7c68035105",
+          "838ba34c3da2443bc5b89263618fd61626fcc801624239dd7ae1a47714aef2cc",
+          "93551cc1bf2b7cd6a7bc15d289e76793c37e6c4125b7e5ca9dec36af79a3fd61"
+        ],
+        "baseline_sha256": "34cd1b2a5f38d84caaf9b7e133e09b37b86e43e119c3124841cdd9460a05120b"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "3822503",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "HOME2PRO",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/first-alert-5-lb-premium-rechargeable-fire-extinguisher/3822503"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "HOME2PRO",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/first-alert-5-lb-premium-rechargeable-fire-extinguisher/3822503"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "5473139",
+      "retailer_item_id": "5473139",
+      "product_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Back-up-Ionization-Interconnected-Smoke-Detector/5014520191",
+      "listing_title": "First Alert Hardwired Interconnected Smoke Alarm with Battery Backup",
+      "brand_name": "First Alert",
+      "product_name": "1046834 Interconnect Hardwire Smoke Alarm with Battery Backup",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 233,
+      "canonical_product_sku_id": 234,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046834",
+      "manufacturer_sku": "1046834",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 267,
+      "existing_review_count": 2,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 2,
+        "latest_review_date": "2026-08-26",
+        "last_collected_at": "2026-09-01T03:58:34.208000",
+        "known_external_review_ids": [
+          "synthetic:v1:47291fb10cd0e009380ad22de38f0558daab4e3b89b4501632caffce573f7806",
+          "synthetic:v1:dfdaebb31b24ca14e1f9bb8a6bb5aac4fa8f01df9ded33d47eeb0573504664a1"
+        ],
+        "known_review_fingerprints": [
+          "364cb0cfc2ec8f06afabd46ca0cc28a86df2c1f3376bf131987b8814085550e1",
+          "966b625609a6f7978fdc2295b4990deedf2cfa9d2678f409e5731131653227fc"
+        ],
+        "baseline_sha256": "68fd4f836d94d4b09dacef8bbc101e4539bf7c7bc39c7d9f47d2f13745dd6dcb"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "5014520191",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046834",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Back-up-Ionization-Interconnected-Smoke-Detector/5014520191"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046834",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Back-up-Ionization-Interconnected-Smoke-Detector/5014520191"
+        }
+      ]
+    },
+    {
+      "lowes_item_id": "5473129",
+      "retailer_item_id": "5473129",
+      "product_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Smoke-Detector/5014520141",
+      "listing_title": "First Alert 10-Year Battery Smoke Alarm with Safety Path Light",
+      "brand_name": "First Alert",
+      "product_name": "1046747 10-Year Battery Smoke Alarm with Safety Path Light",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 229,
+      "canonical_product_sku_id": 230,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046747",
+      "manufacturer_sku": "1046747",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 266,
+      "existing_review_count": 4,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 4,
+        "latest_review_date": "2026-08-28",
+        "last_collected_at": "2026-09-01T03:58:43.798000",
+        "known_external_review_ids": [
+          "synthetic:v1:0a1c27691a972054de990184415155f7c612799c2c310b65baaa4aed5119c90f",
+          "synthetic:v1:39fcc70c50b5942d8eb2aabee179070eb913b23b5b1f7d923ab80fe63a804008",
+          "synthetic:v1:a26aba23c1603e5782a7bece9f1ad42b73049f6bdd5a2a06d3f1330b4e38d822",
+          "synthetic:v1:c148997da51851030c8bf3b07c493c176829910e97d6f54d0af811bcb7809b0a"
+        ],
+        "known_review_fingerprints": [
+          "378cc59b63637bad572635242f47a4861916c704165e594358f6aa2e09ad0586",
+          "4f1c23ca710b1c5c5312f5890122d3da26708d717c381280ebefeb9499a00075",
+          "b5cc86475dbf9c3f4f22ec0f7c2dc849d9d14da2d9b62e9956596746624efd12",
+          "c50a9fa90a50fd00b1b1b605f5f882bc43090ffb1314747454151cb82d756d10"
+        ],
+        "baseline_sha256": "75065bb8d3d65c0a737d4afd6c8c03e8b280135f371c04861f699d93c4629332"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "lowes_product_id": "5014520141",
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046747",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Smoke-Detector/5014520141"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046747",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.lowes.com/pd/First-Alert-10-Year-Battery-operated-Photoelectric-Smoke-Detector/5014520141"
+        }
+      ]
+    }
+  ],
+  "content_sha256": "d59bbb49c904aa3e5a65347688aa028ce23677b45dafc26ab445381d60d6a3af"
+}

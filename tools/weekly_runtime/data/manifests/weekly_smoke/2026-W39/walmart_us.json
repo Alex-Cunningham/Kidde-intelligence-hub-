@@ -1,0 +1,17 @@
+{
+  "schema_version": "weekly-source-smoke-v1",
+  "run_label": "2026-W39-first-cloud-pilot",
+  "source_key": "walmart_us",
+  "target_id_field": "item_id",
+  "target_id": "10099167",
+  "product_url": "https://www.walmart.com/ip/First-Alert-GCO1CN-Combination-Explosive-Gas-and-Carbon-Monoxide-Alarm-with-Backlit-Digital-Display/10099167",
+  "expected_brand": "First Alert",
+  "expected_model": "GCO1CN",
+  "expected_pack_quantity": 1,
+  "expected_existing_review_count": 20,
+  "parent_manifest": "data/weekly_runs/2026-W36-pilot-01/preparation/walmart_us_targets.json",
+  "parent_manifest_sha256": "a8b05b89a151ca4a5410b3d1f4165c208c104012772dd32eb2375bac9a976432",
+  "governed_target_sha256": "bb3079f1dbb5a1132a8ef7d9842544199c57c025ac07bf547d9c385207d32ae7",
+  "continuation_contract": "explicit_next_page",
+  "maximum_transient_retries": 1
+}

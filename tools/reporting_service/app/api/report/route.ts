@@ -1,0 +1,2 @@
+import {generate,preview,identity,fail} from '../../../lib/service';
+export async function POST(req:Request){try{await identity();if(req.headers.get('origin')&&req.headers.get('origin')!==new URL(req.url).origin)return fail(Error('Origin mismatch'),403);const body=await req.json() as any;return Response.json(body.preview?await preview(body.conditions):await generate(body.conditions,new URL(req.url).origin),{headers:{'Cache-Control':'no-store'}})}catch(e){return fail(e)}}

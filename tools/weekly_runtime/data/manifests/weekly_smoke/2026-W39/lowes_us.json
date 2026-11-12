@@ -1,0 +1,18 @@
+{
+  "schema_version": "weekly-source-smoke-v1",
+  "run_label": "2026-W39-first-cloud-pilot",
+  "source_key": "lowes_us",
+  "target_id_field": "lowes_product_id",
+  "target_id": "5019242371",
+  "secondary_target_id": "9155348",
+  "product_url": "https://www.lowes.com/pd/First-Alert-Hardwired-with-Battery-Backup-Photoelectric-Interconnected-Combination-Smoke-and-Carbon-Monoxide-Detector-with-Voice-Alert/5019242371",
+  "expected_brand": "First Alert",
+  "expected_model": "SMCO100V-AC-T",
+  "expected_pack_quantity": 1,
+  "expected_existing_review_count": 9,
+  "parent_manifest": "data/weekly_runs/2026-W36-pilot-01/preparation/lowes_us_targets.json",
+  "parent_manifest_sha256": "9f660e068cae08893ee6f70b98c562417d398ccf653afc54da31252486eae47a",
+  "governed_target_sha256": "647c9d3014c8770f7d94a3d79a8a5854b6fc6c7ee79763ae81ac403d99985be5",
+  "continuation_contract": "show_10_more_click_compare",
+  "maximum_transient_retries": 1
+}

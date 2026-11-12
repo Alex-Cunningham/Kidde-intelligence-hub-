@@ -1,0 +1,18 @@
+schema_version: "1.0.0"
+schedule_enabled: false
+runner_classes:
+  github_hosted:
+    labels: [ubuntu-latest]
+  persistent_browser:
+    labels: [self-hosted, kidde-browser]
+sources:
+  walmart_us:
+    runner_class: github_hosted
+    manifest: data/manifests/weekly_smoke/2026-W39/walmart_us.json
+  home_depot_us:
+    runner_class: persistent_browser
+    manifest: data/manifests/weekly_smoke/2026-W39/home_depot_us.json
+  lowes_us:
+    runner_class: persistent_browser
+    manifest: data/manifests/weekly_smoke/2026-W39/lowes_us.json
+

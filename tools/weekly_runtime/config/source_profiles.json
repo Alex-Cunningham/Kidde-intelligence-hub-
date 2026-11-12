@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "source_name": "Kidde.com",
+      "aliases": [
+        "kidde.com",
+        "www.kidde.com"
+      ],
+      "source_type": "manufacturer",
+      "canonical_host": "www.kidde.com",
+      "governed_brand_name": "Kidde",
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "UniversalSecurity.com",
+      "aliases": [
+        "universalsecurity.com",
+        "www.universalsecurity.com"
+      ],
+      "source_type": "manufacturer",
+      "canonical_host": "www.universalsecurity.com",
+      "governed_brand_name": "USI",
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "X-Sense.com",
+      "aliases": [
+        "x-sense.com",
+        "www.x-sense.com",
+        "xsense.com"
+      ],
+      "source_type": "manufacturer",
+      "canonical_host": "www.x-sense.com",
+      "governed_brand_name": "X-Sense",
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Lowe's",
+      "aliases": [
+        "lowes.com",
+        "www.lowes.com",
+        "lowe's"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.lowes.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Home Depot US",
+      "aliases": [
+        "homedepot.com",
+        "www.homedepot.com"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.homedepot.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Walmart",
+      "aliases": [
+        "walmart.com",
+        "www.walmart.com"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.walmart.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Walmart Business",
+      "aliases": [
+        "business.walmart.com"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "business.walmart.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "eBay US",
+      "aliases": [
+        "ebay.com",
+        "www.ebay.com"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.ebay.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "eBay Canada",
+      "aliases": [
+        "ebay.ca",
+        "www.ebay.ca"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.ebay.ca",
+      "governed_brand_name": null,
+      "market_code": "CA",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Amazon",
+      "aliases": [
+        "amazon.com",
+        "www.amazon.com"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.amazon.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Target",
+      "aliases": [
+        "targetcom",
+        "target.com",
+        "www.target.com"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.target.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Best Buy",
+      "aliases": [
+        "bestbuy",
+        "bestbuy-main",
+        "bestbuy.com"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.bestbuy.com",
+      "governed_brand_name": null,
+      "market_code": "US",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Home Depot Canada",
+      "aliases": [
+        "homedepot-canada",
+        "homedepot.ca"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.homedepot.ca",
+      "governed_brand_name": null,
+      "market_code": "CA",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Canadian Tire",
+      "aliases": [
+        "canadiantire-ca",
+        "canadiantire.ca"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.canadiantire.ca",
+      "governed_brand_name": null,
+      "market_code": "CA",
+      "entity_namespace": "source_product"
+    },
+    {
+      "source_name": "Staples Canada",
+      "aliases": [
+        "staplesca",
+        "staples.ca",
+        "www.staples.ca"
+      ],
+      "source_type": "retailer",
+      "canonical_host": "www.staples.ca",
+      "governed_brand_name": null,
+      "market_code": "CA",
+      "entity_namespace": "source_product"
+    }
+  ]
+}

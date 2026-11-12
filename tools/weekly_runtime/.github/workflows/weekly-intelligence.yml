@@ -1,0 +1,210 @@
+name: Weekly Kidde Intelligence
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Supervised operation; Monday scheduling remains disabled
+        required: true
+        type: choice
+        options: [source_smoke, weekly_collection, weekly_delta_supervised]
+        default: source_smoke
+      run_id:
+        description: Optional stable run ID for a supervised retry
+        required: false
+        type: string
+      resume_run_id:
+        description: Optional prior workflow run ID whose artifacts contain a checkpoint
+        required: false
+        type: string
+      source:
+        description: Source scope for smoke or weekly collection
+        required: false
+        type: choice
+        options: [all, walmart_us, home_depot_us, lowes_us]
+        default: all
+      runner_class:
+        description: Smoke runner routing; configured uses the governed source mapping
+        required: false
+        type: choice
+        options: [configured, github_hosted, persistent_browser]
+        default: configured
+      select_preflight:
+        description: Run SELECT-only Azure preflight when read credentials are configured
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: weekly-kidde-intelligence-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  smoke-plan:
+    if: ${{ inputs.mode == 'source_smoke' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: plan
+        name: Resolve governed runner routing
+        run: >-
+          python scripts/plan_weekly_smoke.py
+          --source "${{ inputs.source }}"
+          --runner-class "${{ inputs.runner_class }}"
+
+  source-smoke:
+    if: ${{ inputs.mode == 'source_smoke' }}
+    needs: smoke-plan
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.smoke-plan.outputs.matrix) }}
+    runs-on: ${{ matrix.runs_on }}
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-weekly.txt
+
+      - name: Install profile-free smoke runtime
+        run: pip install --requirement requirements-weekly.txt
+
+      - name: Install fresh Chromium
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run governed source smoke
+        id: smoke
+        continue-on-error: true
+        run: >-
+          python scripts/run_weekly_source_smoke.py
+          --manifest ${{ matrix.manifest }}
+          --output artifacts/weekly_smoke/${{ matrix.source }}
+
+      - name: Verify smoke safety invariants
+        if: always()
+        run: |
+          ! rg -n '"production_write_executed"[[:space:]]*:[[:space:]]*true|"ai_calls"[[:space:]]*:[[:space:]]*[1-9]' artifacts/weekly_smoke/${{ matrix.source }}
+
+      - name: Upload source smoke artifacts
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: weekly-smoke-${{ matrix.source }}
+          path: artifacts/weekly_smoke/${{ matrix.source }}
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Enforce source disposition
+        if: always()
+        run: |
+          if [[ "${{ steps.smoke.outcome }}" != "success" ]]; then exit 1; fi
+
+  smoke-summary:
+    if: ${{ always() && inputs.mode == 'source_smoke' }}
+    needs: [smoke-plan, source-smoke]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: weekly-smoke-*
+          path: downloaded-smoke
+      - name: Apply cloud pilot promotion rule
+        run: >-
+          python scripts/summarize_weekly_smoke.py
+          --artifacts downloaded-smoke
+          --source-scope "${{ inputs.source }}"
+
+  collect:
+    if: ${{ inputs.mode == 'weekly_collection' || inputs.mode == 'weekly_delta_supervised' }}
+    runs-on: ${{ inputs.mode == 'weekly_delta_supervised' && fromJSON('["self-hosted","kidde-browser"]') || 'ubuntu-latest' }}
+    timeout-minutes: 90
+    env:
+      PYTHONUNBUFFERED: "1"
+      KIDDE_RUNNER_CLASS: ${{ inputs.mode == 'weekly_delta_supervised' && 'persistent_browser' || 'github_hosted' }}
+      AZURE_SQL_SERVER: ${{ secrets.KIDDE_AZURE_SQL_SERVER }}
+      AZURE_SQL_DATABASE: ${{ secrets.KIDDE_AZURE_SQL_DATABASE }}
+      AZURE_CLIENT_ID: ${{ secrets.KIDDE_AZURE_CLIENT_ID }}
+      AZURE_TENANT_ID: ${{ secrets.KIDDE_AZURE_TENANT_ID }}
+      AZURE_CLIENT_SECRET: ${{ secrets.KIDDE_AZURE_CLIENT_SECRET }}
+      OPENAI_API_KEY: ${{ secrets.KIDDE_WEEKLY_OPENAI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-weekly.txt
+
+      - name: Install pinned dependencies
+        run: pip install --requirement requirements-weekly.txt
+
+      - name: Install pinned Chromium runtime
+        run: python -m playwright install --with-deps chromium
+
+      - name: Install Microsoft ODBC Driver 18 for optional SELECT-only preflight
+        if: ${{ inputs.select_preflight || inputs.mode == 'weekly_delta_supervised' }}
+        shell: bash
+        run: |
+          curl -sSL -O https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb
+          sudo dpkg -i packages-microsoft-prod.deb
+          sudo apt-get update
+          sudo ACCEPT_EULA=Y apt-get install -y msodbcsql18
+          rm packages-microsoft-prod.deb
+
+      - name: Restore checkpoint artifacts for an explicit retry
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.resume_run_id != '' }}
+        uses: actions/download-artifact@v5
+        with:
+          name: weekly-intelligence-artifacts
+          path: artifacts/weekly_runs
+          run-id: ${{ inputs.resume_run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Run weekly collection through approval boundary
+        id: weekly
+        continue-on-error: true
+        shell: bash
+        run: |
+          args=(--max-workers 2 --mode "${{ inputs.mode }}")
+          if [[ -n "${{ inputs.run_id }}" ]]; then args+=(--run-id "${{ inputs.run_id }}"); fi
+          if [[ "${{ inputs.source }}" != "" && "${{ inputs.source }}" != "all" ]]; then args+=(--source "${{ inputs.source }}"); fi
+          if [[ "${{ inputs.select_preflight }}" == "true" ]]; then args+=(--select-preflight); fi
+          python scripts/run_weekly_intelligence.py "${args[@]}"
+
+      - name: Verify no production-write signal entered runtime
+        if: always()
+        run: |
+          test "${ALLOW_AZURE_SQL_WRITES:-false}" != "true"
+          ! rg -n '"production_write_executed"[[:space:]]*:[[:space:]]*true' artifacts/weekly_runs
+
+      - name: Upload reports, checkpoints, evidence, and preflights
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: weekly-intelligence-artifacts
+          path: artifacts/weekly_runs
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Enforce weekly disposition
+        if: always()
+        run: |
+          if [[ "${{ steps.weekly.outcome }}" != "success" ]]; then exit 1; fi

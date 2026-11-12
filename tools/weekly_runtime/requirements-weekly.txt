@@ -1,0 +1,25 @@
+# Pinned Monday runtime. Agent-Reach is deliberately excluded and disabled.
+annotated-types==0.8.0
+azure-identity==1.25.3
+beautifulsoup4==4.15.0
+certifi==2026.7.22
+charset-normalizer==3.5.0
+greenlet==3.5.5
+idna==3.18
+numpy==2.5.2
+pandas==3.0.5
+playwright==1.62.0
+pydantic==2.13.4
+pydantic_core==2.46.4
+pyee==13.0.1
+pyodbc==5.3.0
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.2
+PyYAML==6.0.3
+requests==2.34.2
+six==1.17.0
+soupsieve==2.9.2
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+urllib3==2.7.0
+

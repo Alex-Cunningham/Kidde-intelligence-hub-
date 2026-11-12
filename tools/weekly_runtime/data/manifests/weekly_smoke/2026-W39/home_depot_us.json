@@ -1,0 +1,17 @@
+{
+  "schema_version": "weekly-source-smoke-v1",
+  "run_label": "2026-W39-first-cloud-pilot",
+  "source_key": "home_depot_us",
+  "target_id_field": "internet_id",
+  "target_id": "328175220",
+  "product_url": "https://www.homedepot.com/p/328175220",
+  "expected_brand": "Kidde",
+  "expected_model": "20SA10",
+  "expected_pack_quantity": 1,
+  "expected_existing_review_count": 22,
+  "parent_manifest": "data/weekly_runs/2026-W36-pilot-01/preparation/home_depot_us_targets.json",
+  "parent_manifest_sha256": "50edb6408a22f670b5ba1cd9ffc89e60ec5a8f03c7f6de5bad89f0e256be57e5",
+  "governed_target_sha256": "b4782f3778f90d3df90448c83babe863b20e15479a5dfa9ea6ac25841d54d2b3",
+  "continuation_contract": "numbered_next_page",
+  "maximum_transient_retries": 1
+}

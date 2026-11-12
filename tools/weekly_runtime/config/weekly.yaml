@@ -1,0 +1,63 @@
+schema_version: 1.0.0
+schedule:
+  enabled: false
+  timezone: America/Chicago
+  local_day: monday
+  local_time: 07:00
+  timeout_minutes: 90
+  artifact_retention_days: 30
+paths:
+  run_root: artifacts/weekly_runs
+sources:
+  walmart_us:
+    enabled: true
+    display_name: Walmart US
+    target_manifest: config/targets/walmart_us.json
+    target_id_field: item_id
+    max_targets: 25
+    max_pages_per_target: 2
+    max_pages: 50
+    max_raw_reviews: 500
+    browser_retries: 0
+    timeout_seconds: 45
+  home_depot_us:
+    enabled: true
+    display_name: Home Depot US
+    target_manifest: config/targets/home_depot_us.json
+    target_id_field: internet_id
+    max_targets: 12
+    max_pages_per_target: 2
+    max_pages: 24
+    max_raw_reviews: 240
+    browser_retries: 0
+    timeout_seconds: 45
+  lowes_us:
+    enabled: true
+    display_name: Lowe's US
+    target_manifest: config/targets/lowes_us.json
+    target_id_field: lowes_item_id
+    max_targets: 12
+    max_pages_per_target: 2
+    max_pages: 24
+    max_raw_reviews: 240
+    browser_retries: 0
+    timeout_seconds: 45
+model:
+  enabled: false
+  routine: luna
+  fallback: terra
+  escalation: sol
+  max_reasoning_calls_per_source: 3
+  max_total_calls_per_run: 6
+  max_retries: 1
+agent_reach:
+  enabled: false
+  mode: fallback_only
+  pinned_version: null
+qa:
+  allow_partial_sources: true
+  require_all_evidence_hashes: true
+  max_synthetic_collision_count: 0
+notifications:
+  enabled: false
+  sinks: []

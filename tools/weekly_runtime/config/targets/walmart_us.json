@@ -1,0 +1,1723 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_type": "weekly_review_refresh_targets",
+  "run_id": "weekly-portable-targets-v1",
+  "week_of": "2026-11-09",
+  "source_key": "walmart_us",
+  "source_name": "Walmart",
+  "source_id": 10,
+  "mapping_authority": "live confirmed primary product_listing_skus bridge; retained 2026-08-31 mapping, not newly verified SQL",
+  "collection_policy": {
+    "mode": "bounded_source_capture",
+    "fresh_page_one_required": true,
+    "page_two_only_if_new_reviews_and_no_known_boundary": true,
+    "consecutive_known_stop": 3,
+    "wholly_known_page_stop": true,
+    "historical_backfill_permitted": false,
+    "source_review_identity_namespace": "Walmart",
+    "prior_checkpoints": []
+  },
+  "limits": {
+    "max_targets": 25,
+    "max_pages_per_target": 2,
+    "max_pages": 50,
+    "max_raw_reviews": 500
+  },
+  "targets": [
+    {
+      "item_id": "19012465943",
+      "retailer_item_id": "19012465943",
+      "product_url": "https://www.walmart.com/ip/X-Sense-Wireless-Interconnected-Smoke-Alarms-with-Extended-Range-SD19-W-6-Pack/19012465943",
+      "listing_title": "X Sense Interconnected Smoke Alarm, 10 Year Battery, ETL Listed, SD19 W, 6 PACK",
+      "brand_name": "X-Sense",
+      "product_name": "SD19-W Wireless Interconnected Smoke Alarm",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 248,
+      "canonical_product_sku_id": 254,
+      "mapping_status": "exact",
+      "manufacturer_model": "ZASXS00304WUS",
+      "manufacturer_sku": "ZASXS00304WUS",
+      "gtin": null,
+      "variant_name": "6-Pack",
+      "existing_azure_listing_id": 250,
+      "existing_review_count": 20,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 20,
+        "latest_review_date": "2026-07-22",
+        "last_collected_at": "2026-08-30T03:07:34.794000",
+        "known_external_review_ids": [
+          "387971516",
+          "390958958",
+          "392067833",
+          "398608217",
+          "400425913",
+          "401280400",
+          "401672398",
+          "401770784",
+          "402025329",
+          "405212060",
+          "405823016",
+          "407924392",
+          "407991764",
+          "410281986",
+          "410611475",
+          "412600930",
+          "413182686",
+          "413638246",
+          "414055963",
+          "414366084"
+        ],
+        "known_review_fingerprints": [
+          "0b326db6e3de3777ad492a629e31f7395900c5dab526f9c527dd0d8632112657",
+          "0c643c03b3ad72da2cf0f7c2f99b19a5874f462e64baed3c077443e3ef204591",
+          "0cdcd21f37a11d39d191c0a9f480c3dc556b38ecedaefa23686a93f664e357e1",
+          "15decaccc904c432a896b9fe54534051d7deb241c190513649245990e38f54ae",
+          "257c3c43964b083f828cc31d63c16a19b6b4a73304716b697e5a9e21fcf3ce7b",
+          "3b5c6a60f5df1fc0f361f774e9602525f6e514f96ca6a7ea5d87de727254470d",
+          "44fce19465196428f53ce0433fd24456942ef9419a779fde46f47a56358651e3",
+          "57199a348971be695ce05ee5482726b693d68ad4390501001148267b25eee665",
+          "58fc9372f5791de705abe2227757c45af8cceb0027781c890174ec5b778e23cd",
+          "5aa54dfb049d2b28c6362c77168e37bf3e7a34224f85c28a2c7d9a1416785a9e",
+          "78b230e2a58d139f6ea05f43c2875f1e2f544f9a76a5d9128aa2affd0bda0419",
+          "86885e3b9019f2a078b18cbb759369bac83bcce861ce62f5b1c361dc76be295c",
+          "90c73cf3912623908700a4b40ae59ba3b51065e34046bfcf8e55456db5347f6b",
+          "9bc7fa2c986b2892a965c4022498fd3a5fa48b1067e27fe2303e15de4e9a6de5",
+          "a463d1fa44db0ee9fb1794d834c6e3300108d9e2ec2ead4fdc4dcdcf78103787",
+          "b97384c4a4902ada877a8e4a40fe83b3e5b5561876711d070b1c867e334d39a3",
+          "cd29473758d45f9738ea75eb8f9847edd0b92f45635078a3410170f827dfdb68",
+          "d699a51ca3fa701e040ed4b02db9a04b3f649c52e55396d500568f9f2f7fd53d",
+          "ec1b5d3cec28deefa8430281a1013d4d9844b5ee2a75a16fee7fbc2136585bd8",
+          "ed308d10425ae6500eb663ba17c5518d7f20eff1a778b85007065fb28ab7f408"
+        ],
+        "baseline_sha256": "25750958f41ec767c3131d3aa5b95e4030350a723045a7a899795e7d42558fee"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 6,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "ZASXS00304WUS",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Wireless-Interconnected-Smoke-Alarms-with-Extended-Range-SD19-W-6-Pack/19012465943"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "ZASXS00304WUS",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Wireless-Interconnected-Smoke-Alarms-with-Extended-Range-SD19-W-6-Pack/19012465943"
+        },
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "SD19-W",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Wireless-Interconnected-Smoke-Alarms-with-Extended-Range-SD19-W-6-Pack/19012465943"
+        }
+      ]
+    },
+    {
+      "item_id": "10099167",
+      "retailer_item_id": "10099167",
+      "product_url": "https://www.walmart.com/ip/First-Alert-GCO1CN-Combination-Explosive-Gas-and-Carbon-Monoxide-Alarm-with-Backlit-Digital-Display/10099167",
+      "listing_title": "First Alert GCO1CN Combination Explosive Gas and Carbon Monoxide Alarm with Backlit Digital Display",
+      "brand_name": "First Alert",
+      "product_name": "GCO1CN Combo Explosive Gas and Carbon Monoxide Alarm with Digital Display",
+      "category_name": "Carbon Monoxide Alarm",
+      "canonical_product_id": 238,
+      "canonical_product_sku_id": 239,
+      "mapping_status": "exact",
+      "manufacturer_model": "GCO1CN",
+      "manufacturer_sku": "GCO1CN",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 239,
+      "existing_review_count": 20,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 20,
+        "latest_review_date": "2026-05-20",
+        "last_collected_at": "2026-08-30T03:07:36.629000",
+        "known_external_review_ids": [
+          "197026019",
+          "198479893",
+          "202763667",
+          "204312695",
+          "209333861",
+          "214223449",
+          "216345883",
+          "217615195",
+          "290715098",
+          "341763799",
+          "343887222",
+          "350975865",
+          "351384402",
+          "353612993",
+          "354912408",
+          "355723344",
+          "372523141",
+          "373471576",
+          "394906043",
+          "426163759"
+        ],
+        "known_review_fingerprints": [
+          "0d5084b2f3e37d25f0dcad2f388f7d4ea7b275dc6e609eb701a4a18332fb87db",
+          "183f052892e8b7b73eb3c2c021550895489554b6e2c7b4b922765651b78a4c02",
+          "44de97a1d7388a29da94a78c635ac495142ea6482e57ad0e807952ee5a2414c7",
+          "4e943b306f4e05d10e4357850e4ecd9e4bb1d262ae69711a4a7f51d7035bd5df",
+          "677210225f6b30ed92d5182ed87b789b62d502a468f529b299d0ed3239d46ae8",
+          "7d30ec9ac268c39fca8b5ad0680451a234903ff08a6fd765e946f190b2fb9eed",
+          "89cd9159724f6dd13b4ca6e908e5d9f980b6fb8c430662a0070c34fd133f6b44",
+          "89e1bf7517e05696b882a8da622947d3f2812599567f612464fe3b16c6a3bd80",
+          "a476104ef558cf837d881768e5f1a303f9786cb8848d189fcdad076f91b4b371",
+          "c418499f10f977aa2b7775ccb3d309ddc102b2d8975647d759b949e8cd4e9c7b",
+          "d192c76b73fb1a599403ef34f2e4bed077a9908be313f5c9a65337de30003bd1",
+          "d27befbbb5f7710d23438984a85249d2614b697ba8edbb63b5ca7195402e0f37",
+          "db6127aa055b4994c0d47c51caba797dede1bbe1bed4ba706842e1d1142f78d8",
+          "ec726c3fa2c4ab0d04c649b126d5651692e519eef15ef5d7aa95915050b3ab88",
+          "eeec01cac0044266c39104d82c9887937156b19d81e69bde3a7d9bd7c870c860",
+          "ef296794376a0b514f13cd1d27de6e65c9f674d9e48e33ad1745f1782babf723",
+          "f5f64a637f2187a3fd642f568fb686e7ce30cf3641f670f627d3eaa3fd1aa61b",
+          "f86c313f7f8db87f6f7876e4c1e302042c9c9e1da4fce65fe9624e603afdfb73",
+          "f9a6b64a02882d42ee53f76abd8b94e3b68ae089863dee914e5c3b91f0679a3d",
+          "ff370de1c0ff9feba1f967cf3c0d76cabe4c038b75d87cbf3884341e13371fb3"
+        ],
+        "baseline_sha256": "082e0909216ad4f1e7ddaa3dae357c0532e3fdda7d30ff2f9be6583eca548af5"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "GCO1CN",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-GCO1CN-Combination-Explosive-Gas-and-Carbon-Monoxide-Alarm-with-Backlit-Digital-Display/10099167"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "GCO1CN",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-GCO1CN-Combination-Explosive-Gas-and-Carbon-Monoxide-Alarm-with-Backlit-Digital-Display/10099167"
+        }
+      ]
+    },
+    {
+      "item_id": "19531764917",
+      "retailer_item_id": "19531764917",
+      "product_url": "https://www.walmart.com/ip/X-Sense-Smoke-and-Carbon-Monoxide-Detector-Combo-10-Year-Battery-Wireless-Interconnected-Alarm-UL-Listed-SC06-1-PACK/19531764917",
+      "listing_title": "X-Sense Smoke and Carbon Monoxide Detector Combo, 10-Year Battery, Standalone Alarm, Certified to Latest UL Standards, 1 PACK, SC06",
+      "brand_name": "X-Sense",
+      "product_name": "SC06 Standalone Smoke and CO Alarm",
+      "category_name": "Smoke + Carbon Monoxide Combo Alarm",
+      "canonical_product_id": 249,
+      "canonical_product_sku_id": 250,
+      "mapping_status": "exact",
+      "manufacturer_model": "SC06",
+      "manufacturer_sku": "ZASXS00271WUS",
+      "gtin": null,
+      "variant_name": "1-Pack",
+      "existing_azure_listing_id": 253,
+      "existing_review_count": 20,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 20,
+        "latest_review_date": "2026-07-20",
+        "last_collected_at": "2026-08-30T03:07:38.024000",
+        "known_external_review_ids": [
+          "403077831",
+          "403878815",
+          "404362982",
+          "405051837",
+          "408252615",
+          "408441513",
+          "408948634",
+          "410567154",
+          "411007185",
+          "411183748",
+          "412101148",
+          "413266451",
+          "424972429",
+          "425054964",
+          "426281713",
+          "429053191",
+          "429186335",
+          "430012212",
+          "432191280",
+          "433188846"
+        ],
+        "known_review_fingerprints": [
+          "17e4ad1edaa2b25e39ea6862e5429223731ef9d0546ae41d9792b50e1582787e",
+          "2abd4e99e84dea459f705e07f018c29cb4a5c6ae555595d492fa150a1bbc2fe1",
+          "4a85dce7327e3b3259921cdaffc33860e852db402a75b6b6218fe975184f1009",
+          "56c381dd5df221a8b36a398c39230f4e761929fa95f1f8f604ec669f6debdd89",
+          "6003f5efd56695e359ab532ead0db9d5b6483c9a45d581d1be7e790c96688812",
+          "6688eb3ef513a668504c8bb76c49eea40db78500da773908db378c7a8ce5f746",
+          "786d6635d00655590d48bd6869134b68f730824aacd6024ec0bb4851db84954b",
+          "7be63e7a7cd94e0380f8990bcc0f68339472b5eb425b649a17e4b43d6d3afc69",
+          "7c81bdf96a214bc642f523669472ff85ef02d164f650d788bdfa23a49d37babe",
+          "8c0bf767641e4c0763937c17b47db32bef827c34b40ed520fa5338c023f53c42",
+          "90c7047906db6bc51ef9077e15fd7a812b32f34b6f43be627c8db62d51022262",
+          "a51a81ab499a6dae666c52de8ba2fda399e1756b6a0e4e3898cc75bf32b9f38f",
+          "af92c07518d87d3acab3f45030ebb5243e8332451088ff21fe03576c6ead7406",
+          "b6f01ec2dd8219e7b673e65073e72252933b9a20e290bf622d94d1d7e92c3599",
+          "bdd8ece5d65e41cc287916228f26a35c690d0959f74136520a66f292aff31361",
+          "c8a07359474be424db9578b87c90b7c3bffab6f280005feb9aa667c0f227223d",
+          "c8e39a3f1a4391138b9d896a7b79d2001666a71d79940e1baa566accf1a9ddfd",
+          "cf2163c34eeb55dbc9037115413e1db86bf330699fc07e53e6a6d1dcc0edd606",
+          "de9c73a0c0adfbdb6784dc7705a6a203be30aa09c9b7cd1ca075a1223d87c0f4",
+          "f70b13891172943c9fb5189a36acde8866d705e22f6887a71728e65ef8131c88"
+        ],
+        "baseline_sha256": "5c783bc1a93aa3ca8b165398ed74dde99f082932175e7bdfdc8fa43fc6ac3e30"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "SC06",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Smoke-and-Carbon-Monoxide-Detector-Combo-10-Year-Battery-Wireless-Interconnected-Alarm-UL-Listed-SC06-1-PACK/19531764917"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "ZASXS00271WUS",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Smoke-and-Carbon-Monoxide-Detector-Combo-10-Year-Battery-Wireless-Interconnected-Alarm-UL-Listed-SC06-1-PACK/19531764917"
+        }
+      ]
+    },
+    {
+      "item_id": "155923015",
+      "retailer_item_id": "155923015",
+      "product_url": "https://www.walmart.com/ip/First-Alert-PRO10-Rechargeable-Commercial-Fire-Extinguisher-UL-rated-4-A-60-B-C-Red/155923015",
+      "listing_title": "First Alert PRO10 Rechargeable Commercial Fire Extinguisher UL rated 4-A:60-B:C, Red",
+      "brand_name": "First Alert",
+      "product_name": "PRO10 Rechargeable Commercial Fire Extinguisher UL Rated 4-A:60-B:C (Red)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 243,
+      "canonical_product_sku_id": 244,
+      "mapping_status": "exact",
+      "manufacturer_model": "PRO10",
+      "manufacturer_sku": "PRO10",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 240,
+      "existing_review_count": 17,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 17,
+        "latest_review_date": "2026-07-12",
+        "last_collected_at": "2026-08-30T03:07:39.688000",
+        "known_external_review_ids": [
+          "198461901",
+          "235252209",
+          "254744026",
+          "272190231",
+          "273675511",
+          "278695795",
+          "279497155",
+          "285372058",
+          "293284587",
+          "303244225",
+          "303906711",
+          "321296454",
+          "326955870",
+          "329522966",
+          "356927064",
+          "407447880",
+          "432116887"
+        ],
+        "known_review_fingerprints": [
+          "0003834c1b08b4b52913a9be6bddfbc440c804249a3c885c3f34fa1e8f9b828e",
+          "0814b027e967b8e0a40662b4b7ea562afc2faca467042c0f64fee73b6170772c",
+          "0c3c867377904b6018b104f8cefc9842bea232f4b68ff31894b0937d8feff9f3",
+          "1ecb3972f2855672a6f8a6df363bc8ec9f1de84b88925e84bf2ddda3fcd86bd3",
+          "1fe21c1b0b7efb9d4b6b9200d55863bf6777316891ac586370b286aaaf1e3321",
+          "49a8a0d1822c77423df8dead9eb98a5c70ba48315e87d45ab83fe133750176dc",
+          "835434ea6779cd897ba211ede70e5ff5f6c328b5aafa46e02cf0715d4395c782",
+          "a03c2fed79cd3781be3b65706a4e8fae06f84ea217573bf216205665927ce60c",
+          "a0774b77e1932df4e359507d6ffd41fe3f68868e72dc10ff7d37c89147d1bbc3",
+          "a3e10bb4722b65bcd1aa371ab8b2b4e7dd1fe472dfce30123c670d6eb265f119",
+          "b0e81e643960fb243319a93f76ad4aed62236794495e875eaddb3106230604a1",
+          "bd5ee1236e1b9bc5e82d13b69a5dc4d7b18b551a272d1de75ccbd5e0f84064f7",
+          "d23cced3d7e44f56d473ac8476836a488208330c58d4b2a8ce46f6669fe65108",
+          "dc09d448b35bec01df4b0cee0e4e8627edbf978e5a31341a03aa30849750c79e",
+          "ea52b6ff20f0fbeafb49e305e1b90deaa8a4c2e91e6f21ab31e81be6c4845520",
+          "ec9039caad97a09f00c27f81bba088e795054e638a1cf7221bcd47bbaf84c78b",
+          "f63ce8fdc03f8a49de51b6a178e4ad7b954896f66d03e7bf7756c36a6c1dc38e"
+        ],
+        "baseline_sha256": "a970950a2c319dc7381593e39b32cffbc5764e964896f8169950f619268f18cb"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "PRO10",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-PRO10-Rechargeable-Commercial-Fire-Extinguisher-UL-rated-4-A-60-B-C-Red/155923015"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "PRO10",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-PRO10-Rechargeable-Commercial-Fire-Extinguisher-UL-rated-4-A-60-B-C-Red/155923015"
+        }
+      ]
+    },
+    {
+      "item_id": "19286961263",
+      "retailer_item_id": "19286961263",
+      "product_url": "https://www.walmart.com/ip/X-Sense-WiFi-Thermometer-Hygrometer-with-App-Control-Indoor-Temperature-and-Humidity-Sensor-for-Home-3-Sensors-with-Base-Station/19286961263",
+      "listing_title": "X-Sense WiFi Thermometer Hygrometer with App Control, Indoor Temperature and Humidity Sensor for Home, 3 Sensors with Base Station",
+      "brand_name": "X-Sense",
+      "product_name": "SBS50 Base Station",
+      "category_name": "Accessory / Adapter",
+      "canonical_product_id": 250,
+      "canonical_product_sku_id": 251,
+      "mapping_status": "exact",
+      "manufacturer_model": "SBS50",
+      "manufacturer_sku": "ZASXS00001WUS",
+      "gtin": null,
+      "variant_name": "1-Pack",
+      "existing_azure_listing_id": 258,
+      "existing_review_count": 1,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 1,
+        "latest_review_date": "2026-07-04",
+        "last_collected_at": "2026-08-30T03:07:40.362000",
+        "known_external_review_ids": [
+          "431109686"
+        ],
+        "known_review_fingerprints": [
+          "fb7cb4c45bfb2aa08fb0088eaa1adf8ed54604f7ff07bf64dbc7df68d25a2d4c"
+        ],
+        "baseline_sha256": "6c544651113b78574c0d2ec99df11d9cc618687459516637e3e6c409cf0f7ce5"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "SBS50",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-WiFi-Thermometer-Hygrometer-with-App-Control-Indoor-Temperature-and-Humidity-Sensor-for-Home-3-Sensors-with-Base-Station/19286961263"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "ZASXS00001WUS",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-WiFi-Thermometer-Hygrometer-with-App-Control-Indoor-Temperature-and-Humidity-Sensor-for-Home-3-Sensors-with-Base-Station/19286961263"
+        }
+      ]
+    },
+    {
+      "item_id": "5392853697",
+      "retailer_item_id": "5392853697",
+      "product_url": "https://www.walmart.com/ip/First-Alert-1046834-Electric-Precision-Detection-Smoke-Alarms/5392853697",
+      "listing_title": "First Alert 1046834, Electric Precision Detection Smoke Alarms",
+      "brand_name": "First Alert",
+      "product_name": "1046834 Interconnect Hardwire Smoke Alarm with Battery Backup",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 233,
+      "canonical_product_sku_id": 234,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046834",
+      "manufacturer_sku": "1046834",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 247,
+      "existing_review_count": 20,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 20,
+        "latest_review_date": "2026-07-22",
+        "last_collected_at": "2026-08-30T03:07:46.260000",
+        "known_external_review_ids": [
+          "359266856",
+          "361643520",
+          "364568647",
+          "364841409",
+          "367062269",
+          "367070769",
+          "369815357",
+          "371637251",
+          "378013165",
+          "378937149",
+          "390860782",
+          "391512763",
+          "393920024",
+          "397529990",
+          "403595075",
+          "404785643",
+          "411060769",
+          "412023329",
+          "426230033",
+          "433397920"
+        ],
+        "known_review_fingerprints": [
+          "0786391c9c024d355aace49a647b88af3076efee85b22234467d8e0c993b9326",
+          "0e3d4685305536aeb1bc9466f6a03085e0d18be701e4096b8f74938099aaa4fd",
+          "3ca6aa86d8680aef82e1b82b1943a79e23ed803e2228290fb93a143d52078e66",
+          "45718cae4f60a1ad01b3c56312bbad4ebc9c06b0890e5b9802c94b65696618e4",
+          "477cf7bee4d50c6f8f1703d7ed2a4786358f0ba1cd96563f6667989de17ee327",
+          "4f56a2ea18a22243255add1aaf9e0364a96b184fad93702799582b328e6a9239",
+          "5dd497510e175882a327f93ac02dc5f3914d8d90340997e1d19cd03b86c8e0e1",
+          "724da5c0758882ebb32087024d9305b59e304b8752c8bdc003b98a2eb87e8a2d",
+          "909b2e5707a55a952b857fb3a7669368f0d436a9fd48f62edde76d91ad7f342e",
+          "9ec9f5a0b7bfd119823091b43d5e6322721c81ee4f7bae7b5c6189c0a7398d5d",
+          "a335ec3b3f4f20ce7559b2dcc9e7553ffead6551671dc8d62452e974700c0ea3",
+          "b09574a92ab4460acdb51fa16c4f5292945f4229dee6410e86113cf994469c4c",
+          "b21c03ec0ee6d5b181bd7c59455f570350d2d55c89c4c63cc1b923c2b8096603",
+          "b40ebcc2955a8f178345b2a264212450befb0dcf08695cfd4c36c69c930f7f88",
+          "bb5dc47a8173babf1072c9fa559fc6b590925ce391ffe475ff9375d25de0278e",
+          "d80d4909bd0b6cd6facf977361c5708cee5fd02ed34e6364e198c0a9741eefdb",
+          "d80f27c301c05dbd307bed169e3daa0a0b061bb82603fbdc3251b81ced7c9886",
+          "da15aef8150f99a5eed857d873f20b9dc798a9b2762191f08f650a75ffcb9a84",
+          "e38484c44be679a763be53162a1e09824195540e0e921c0f61b4f705b7d24404",
+          "fe67f521301f502311abc9d4acb9b66c527560cde340415658f1833e06b87f69"
+        ],
+        "baseline_sha256": "e23ccd605d177c0e16135e105eb4e2f6ca2c48c429bde3b435b636397bb20c0f"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046834",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046834-Electric-Precision-Detection-Smoke-Alarms/5392853697"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046834",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046834-Electric-Precision-Detection-Smoke-Alarms/5392853697"
+        }
+      ]
+    },
+    {
+      "item_id": "19244555184",
+      "retailer_item_id": "19244555184",
+      "product_url": "https://www.walmart.com/ip/X-Sense-2-in-1-Smoke-and-Carbon-Monoxide-Alarm-with-Display-10-Year-Battery-Standalone-Model-SC07-1-Pack/19244555184",
+      "listing_title": "X-Sense Smoke and Carbon Monoxide Alarm Combo, 10-Year Battery Powered Detector, UL 217 & UL 2034 Certified, SC07, 1-Pack",
+      "brand_name": "X-Sense",
+      "product_name": "SC07 Standalone Smoke and CO Alarm",
+      "category_name": "Smoke + Carbon Monoxide Combo Alarm",
+      "canonical_product_id": 247,
+      "canonical_product_sku_id": 248,
+      "mapping_status": "exact",
+      "manufacturer_model": "SC07",
+      "manufacturer_sku": "ZASXS00259WUS",
+      "gtin": null,
+      "variant_name": "1-pack",
+      "existing_azure_listing_id": 251,
+      "existing_review_count": 19,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 19,
+        "latest_review_date": "2026-07-17",
+        "last_collected_at": "2026-08-30T03:07:47.603000",
+        "known_external_review_ids": [
+          "388110579",
+          "391703094",
+          "392290010",
+          "393245048",
+          "393405554",
+          "393500303",
+          "393500310",
+          "393500327",
+          "395229228",
+          "395269085",
+          "423663357",
+          "424644759",
+          "424736971",
+          "426206267",
+          "426206340",
+          "429031198",
+          "432154231",
+          "432356843",
+          "432759799"
+        ],
+        "known_review_fingerprints": [
+          "0484e0820c4ea7ad946866885f23ee2793e958e2c4e77459a04d4d1f8652e0f1",
+          "1cbca694c9dedab29b06b7464f71339c6a012725d110d0b2fbf460df555ac298",
+          "286712e676e3fcd9dc843ba43e27526d99c940e59b0bf33bcda6864d8cb971cf",
+          "3664d8ff398e272f528f5557105a0a1d8c63be938bb169e8e9b24fa491a6e9af",
+          "37d915f717396452593654f08cd18096bbcf4b2e7f152d4413f79a26430146b0",
+          "4a9085a4956b2e93bd38eb4318bb023ee2294f612ded731ff0abaf56bdc50419",
+          "4e590a17788f477bc4df14d17f1be0a8d9794e31b8a204a381d2d79de69d1422",
+          "57847d2925c3cb1e110f6a98c96ab1b8f9e676cc645a51c0f136497b0a6fa3b4",
+          "62e3eb80fd2898844c041aa7139f47e7b51b8f4848bd406c4d2c057a0dcc9138",
+          "6d7eb6ddcaa2f3809c8ce67cb983b8b03ffe8278212e843a31aca103f94dc722",
+          "74cb2f8f390e05d6f0a09797e8ffa253247a2e37e6bb8537c81cf278d48f6073",
+          "84aab000eaed9b9c0d0b6fe424cd1fe0f88df83b8957c29d823f3f41f5a59c49",
+          "853ded2f05da1fc526313c657f664f9c12dcee92fcec5eda6eedd049bef24e9d",
+          "9152655dcc0f98076cd775de6020acaa14a0cbd7bdd418c2283302ee1091fe8a",
+          "9664d1faa6e18146b0d05ef692935f82c131b5f74ac1ed50db1cc51f1e41038d",
+          "97a7728f3abb6905dfdc2ebb98cf5112754d2b3266c0fa34a8025ecde0d55cf8",
+          "99378af760c9f42df48aee8f5e8ed4e62703aa881117f4c3dbc677cb5a59a597",
+          "e00aa2bf5dd1c3aa27b1266de8ce6705a1c1ddff15c3d47743ca0b8d83de8ed9",
+          "e1c2aac2b048e61b8460a912e80e8264daf3078818e709156b83667b7c4dcf6c"
+        ],
+        "baseline_sha256": "d32a7ea094ed0d494fbc5000fc1c8aff90d6727eb2901a4e93e283a3593e1acd"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "SC07",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-2-in-1-Smoke-and-Carbon-Monoxide-Alarm-with-Display-10-Year-Battery-Standalone-Model-SC07-1-Pack/19244555184"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "ZASXS00259WUS",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-2-in-1-Smoke-and-Carbon-Monoxide-Alarm-with-Display-10-Year-Battery-Standalone-Model-SC07-1-Pack/19244555184"
+        }
+      ]
+    },
+    {
+      "item_id": "40973568",
+      "retailer_item_id": "40973568",
+      "product_url": "https://www.walmart.com/ip/BRK-CO250-Battery-Operated-Carbon-Monoxide-Detector-With-9-Volt-Battery-Two-Silence-Features/40973568",
+      "listing_title": "First Alert CO250B, White, 9-Volt Battery, Electrochemical Carbon Monoxide Alarm",
+      "brand_name": "First Alert",
+      "product_name": "CO250B Basic Battery Operated Carbon Monoxide Alarm",
+      "category_name": "Carbon Monoxide Alarm",
+      "canonical_product_id": 237,
+      "canonical_product_sku_id": 238,
+      "mapping_status": "exact",
+      "manufacturer_model": "CO250B",
+      "manufacturer_sku": "CO250B",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 238,
+      "existing_review_count": 9,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 9,
+        "latest_review_date": "2026-08-02",
+        "last_collected_at": "2026-08-30T03:07:48.205000",
+        "known_external_review_ids": [
+          "120002785",
+          "268712492",
+          "351034349",
+          "374852487",
+          "377699053",
+          "378709642",
+          "378777736",
+          "434362352",
+          "434890405"
+        ],
+        "known_review_fingerprints": [
+          "16d2bb1eb3bf3fecd7e53a542caceda5d04b013810cff5b7cf88c2c73032b222",
+          "1d72e48bb9225fa5c24d7b969ed45a32d02c10424bd3572b8310642c1b9cde97",
+          "3cbbff70f5745ef1153f8f8ed4e3b956c691ca2020f34dd317c00092f123abb1",
+          "75ff1b738e8913e2ef74baa5fea1f8d11f3293027e953e9a27bc80534f787b45",
+          "afc9784e390cef7cde1576c717728aa7f24cc61565434a8f05298fa6f704a080",
+          "c5195afa9985a3dcfd6663d6fa62b978586cbc89ee928bf4e4d081a9e328bbf3",
+          "dbe56dc210ad038c9840a460f06b59a785953c06e0dd82872dc469da56193077",
+          "ec98b3893ee3c2e2bf9f64a6fbd039a46a791714546cd201d01dc5aba6bfd6fd",
+          "fe4358e709d3bde0445062b4167c4aa0b49b22058c87268cc6a2b6cbcbe259d2"
+        ],
+        "baseline_sha256": "9f8951577735273b61ca7a632fbdc470c79038de161f7e976c6efb8a3074d641"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "CO250B",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/BRK-CO250-Battery-Operated-Carbon-Monoxide-Detector-With-9-Volt-Battery-Two-Silence-Features/40973568"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "CO250B",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/BRK-CO250-Battery-Operated-Carbon-Monoxide-Detector-With-9-Volt-Battery-Two-Silence-Features/40973568"
+        }
+      ]
+    },
+    {
+      "item_id": "16930199",
+      "retailer_item_id": "16930199",
+      "product_url": "https://www.walmart.com/ip/First-Alert-AUTO5-Car-Fire-Extinguisher-UL-rated-5-B-C-Red/16930199",
+      "listing_title": "First Alert AUTO5 Car Fire Extinguisher UL rated 5-B:C, Red",
+      "brand_name": "First Alert",
+      "product_name": "AUTO5 Auto Fire Extinguisher UL Rated 5-B:C (Red)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 236,
+      "canonical_product_sku_id": 237,
+      "mapping_status": "exact",
+      "manufacturer_model": "AUTO5",
+      "manufacturer_sku": "AUTO5",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 244,
+      "existing_review_count": 8,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 8,
+        "latest_review_date": "2025-12-10",
+        "last_collected_at": "2026-08-30T03:07:48.834000",
+        "known_external_review_ids": [
+          "254744268",
+          "355515362",
+          "363690780",
+          "365269285",
+          "396253875",
+          "401286134",
+          "402283487",
+          "407973971"
+        ],
+        "known_review_fingerprints": [
+          "000708acedc2eea7222c0ceab3e663d10d35ceecadb9d2eca6c60e931db87d04",
+          "1bcdca8721b86ddee459b8b6ecd71976a08bde3e7f828a394241b1cda1b44f35",
+          "2e3dbf9d15ddc7bd0f9aa28af4e91de5165b517535c5c4cf9d9d9d820d6624b1",
+          "41e676a8e55ef129bc84852c2635c575c1d5328e17fbc17401fb891b4e0226a2",
+          "4b9685184bac134986b047f29b45b79f6e4caed536e91eabcf1a8fc0649af590",
+          "4c97b41fb7e58e7a3f9d890539c4f10233bf3c502251fc2bd1200eb1ceea4a87",
+          "5cd407bb3a9e3925dbf652977e8fc1746e17cd007763b58a2cf7dfecde6cfc39",
+          "81cfb9cea9b5a99d6af5b27292dfde30b3f39cf15d90b4a4e38767c03ab1520c"
+        ],
+        "baseline_sha256": "f6b2b12895ba5a448ce08c56ae0ec6b584cd0f84b64a2916f0c21ef5ccc2d18b"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "AUTO5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-AUTO5-Car-Fire-Extinguisher-UL-rated-5-B-C-Red/16930199"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "AUTO5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-AUTO5-Car-Fire-Extinguisher-UL-rated-5-B-C-Red/16930199"
+        }
+      ]
+    },
+    {
+      "item_id": "5307728214",
+      "retailer_item_id": "5307728214",
+      "product_url": "https://www.walmart.com/ip/First-Alert-1046856-10-Year-Battery-Ionization-Smoke-Alarm/5307728214",
+      "listing_title": "First Alert 1046856, 10 Year Battery Ionization Smoke Alarm",
+      "brand_name": "First Alert",
+      "product_name": "1046856 10-Year Battery Smoke Alarm",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 234,
+      "canonical_product_sku_id": 235,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046856",
+      "manufacturer_sku": "1046856",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 249,
+      "existing_review_count": 20,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 20,
+        "latest_review_date": "2026-08-06",
+        "last_collected_at": "2026-08-30T03:07:50.440000",
+        "known_external_review_ids": [
+          "378164416",
+          "387596923",
+          "391541188",
+          "394425016",
+          "398073245",
+          "405057970",
+          "405131569",
+          "406791240",
+          "408027176",
+          "408142494",
+          "408517146",
+          "408696290",
+          "411414661",
+          "421205177",
+          "422865146",
+          "425895765",
+          "426540237",
+          "427329538",
+          "430257837",
+          "435366062"
+        ],
+        "known_review_fingerprints": [
+          "07440d669646e5d87f8b6e2434c8106eeedc08e6f0ea3c4e0cbd80c6dea74200",
+          "1007e88976fbf93371bf1dccef268ccbb2c1e43ceb18a7e5ce16a6284c72709e",
+          "1fdea0754606994511d6a5aa19449a37804ae0db631c8dc227373ee4ef0877c1",
+          "24c7901b5bcfb18873528bbd220760c3242f8f0f27109bdf61cb363321f0f70a",
+          "35348b721f314bfebe6b4dcb26bb28bf05ef0fb313b4c0308e5e7476a344dc96",
+          "35b78a5ee58e0de6f0acb66e16a76e855dfc4eeba1197423604412396e9f9edb",
+          "47ba9027b70bb0808dcfc3fa5a91616617c174a47177ebf7405146bc7ccc25fc",
+          "74c994d8e42bbcce22f3bf01b468ce68074763ee0fc8831b450af1b4f5aea048",
+          "84274d1a9564e909ed5449b2cd3698426c5afa5fb2b1ee338527b858f5fde4a2",
+          "86ca2478b242192673a7853c5c41c2a9939bce700cf99a3fd6a4599fc35ee067",
+          "a00374a7fa21072d1b953192d132ff7aca451bc9ba77588b4af543a4de23a81f",
+          "a05e15d8043baaa32027fe952db05cea123b89c472837d11a92b9d43ec47a3ea",
+          "a77bfea987e73a89a9508be39f4bb8e0b6c5383a75e9a139fb105da80e678b85",
+          "b9d7a3216c0848cc1264238d811721506e6ec70592ebe40ae7b544634694cc3e",
+          "b9dbc0c4aed4d4866070344e35b0ee3d97ff7db0c8fd6368169df083ee4396ce",
+          "ba435f32c95517d31563ac4f04995c2ddc71ea7ee6cf61e3f26beba0e1c1cae5",
+          "c3b9825fbb97d00103cbcf5afb47be768fd4fe91970dd03b957524af6ed5ff7a",
+          "c68ef08eff60697ed2670c46ad32049e246c5837a7bde070fbb2dc0244857c90",
+          "d1d8762000a2cc9ff3b02b333143b28ee74d00f7df4a976d734c65dca0ccc891",
+          "f64003176eaecc64bab13ad05a0d834d350fdf2047041ead1524677f1a61ca8c"
+        ],
+        "baseline_sha256": "be1ddcd78d17d3d71496d9e41c1d6b3865e0e5b885639a1a307e40904071cb4b"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046856",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046856-10-Year-Battery-Ionization-Smoke-Alarm/5307728214"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046856",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046856-10-Year-Battery-Ionization-Smoke-Alarm/5307728214"
+        }
+      ]
+    },
+    {
+      "item_id": "5439314282",
+      "retailer_item_id": "5439314282",
+      "product_url": "https://www.walmart.com/ip/First-Alert-SMCO200V-Battery-Operated-2-in-1-Smoke-and-CO-Alarm-with-Voice-and-Location-Alerts-1046795/5439314282",
+      "listing_title": "First Alert SMCO200V Battery-Operated 2-in-1 Smoke and CO Alarm with Voice and Location Alerts, 1046795",
+      "brand_name": "First Alert",
+      "product_name": "1046795 Battery-Operated 2-in-1 Smoke Alarm & CO Alarm with Voice Alerts",
+      "category_name": "Smoke + Carbon Monoxide Combo Alarm",
+      "canonical_product_id": 231,
+      "canonical_product_sku_id": 232,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046795",
+      "manufacturer_sku": "1046795",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 252,
+      "existing_review_count": 13,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 13,
+        "latest_review_date": "2026-01-20",
+        "last_collected_at": "2026-08-30T03:08:00.262000",
+        "known_external_review_ids": [
+          "390354883",
+          "391107561",
+          "403187730",
+          "405547742",
+          "406433167",
+          "406815216",
+          "407225700",
+          "409199883",
+          "410758379",
+          "413418166",
+          "413427215",
+          "413467836",
+          "413657091"
+        ],
+        "known_review_fingerprints": [
+          "164bb6bc6fddacb5e64d33de41b7dffa0d2cbc5b43b3408ba5f2bad07084778e",
+          "40a7bdcda8463f9ddfee38bd318af24940f0b3d04c63e8a72e85b09f2874ad26",
+          "4527751be32062ced5d055fe5aefeb7c4ad435482ce5bdd6996e92c47ee1dd5c",
+          "46c1a67c338d618648b297239e0a93e3f1c21ec1d31b57deffa9fb9c19047ef4",
+          "61a51972587cf6a1a380cb69ca73ebd6a5455b5592951d59f93bc0b5d3f9e56a",
+          "683648b985bc870b13467ce1c7f4818940321541115b99722fd077d5cc01ba86",
+          "7862d5f11ffa8bf7f38e219c05bc14b1e87f6fc97ab43a0c3f185bee2a3823ba",
+          "8b41f17ced8a855c5c3d343ae838535770584b4dec6ef7eb6f173b3d00b62b17",
+          "a09774abc09885b364abf0ece1eade5bd861679a0e1624d61ad005de9a2624a0",
+          "ce4237d495c26e99430d5ac0a5f259a21407094f66603e5f6818c6af1ea30ed7",
+          "def502cba4f9f38c55977598317fb518f3370dbc899d4f48d99e06a63a95843d",
+          "f0890ff91f82befeb70a5cd86b16b272d8f6fc66d66f5be758397ad57d68afc2",
+          "f700b303331f6abd454f53fa6e623731f27650a35b4f637cb2fcbeec70ec3009"
+        ],
+        "baseline_sha256": "f3ad44e2242542cbeb55519eba551ea1d263f06fffff67f24cf3f56532eb1e82"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046795",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-SMCO200V-Battery-Operated-2-in-1-Smoke-and-CO-Alarm-with-Voice-and-Location-Alerts-1046795/5439314282"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046795",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-SMCO200V-Battery-Operated-2-in-1-Smoke-and-CO-Alarm-with-Voice-and-Location-Alerts-1046795/5439314282"
+        }
+      ]
+    },
+    {
+      "item_id": "144916710",
+      "retailer_item_id": "144916710",
+      "product_url": "https://www.walmart.com/ip/BRK-KITCHEN5-First-Alert-Kitchen-Fire-Extinguisher-Ul-Rated-5-B-C-Kfe2S5/144916710",
+      "listing_title": "First Alert Rechargeable Kitchen Fire Extinguisher UL Rated 5-B:C, KITCHEN5",
+      "brand_name": "First Alert",
+      "product_name": "KITCHEN5 Kitchen Fire Extinguisher UL Rated 5-B:C (White)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 240,
+      "canonical_product_sku_id": 241,
+      "mapping_status": "exact",
+      "manufacturer_model": "KITCHEN5",
+      "manufacturer_sku": "KITCHEN5",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 243,
+      "existing_review_count": 6,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 6,
+        "latest_review_date": "2025-12-10",
+        "last_collected_at": "2026-08-30T03:08:00.981000",
+        "known_external_review_ids": [
+          "223003015",
+          "235718734",
+          "322181576",
+          "361795847",
+          "401121386",
+          "407988423"
+        ],
+        "known_review_fingerprints": [
+          "1a4ae39c44ab9450c5a849366f5905629d9f3d3971f7184307c16c9faa18d4c6",
+          "42dbe9bcdeb2f8396ddd58e8ced483949ee2fe0128d24da652e0c8bb86861d04",
+          "4f9daeffc33e63ca46d9decebc21e34b827fe6ee7ce7cff5d7cac80f9e13df33",
+          "99205a6ef842667dddc047178c684ad3bb694758378e5e2a31ca3e4f77dafa98",
+          "9b11e562a5dcc1dc8b40a7c301b39710e5ae4a66c66347888acdbb9a4d2a8b42",
+          "f931d980ed378665abe3ba6c886b0fbc4b457f331154c003d75a06501d118ab9"
+        ],
+        "baseline_sha256": "01a8a8aeb4bd4115992bc115e188aa7e7587f2d5a36b669355ee37a0fb87951d"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "KITCHEN5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/BRK-KITCHEN5-First-Alert-Kitchen-Fire-Extinguisher-Ul-Rated-5-B-C-Kfe2S5/144916710"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "KITCHEN5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/BRK-KITCHEN5-First-Alert-Kitchen-Fire-Extinguisher-Ul-Rated-5-B-C-Kfe2S5/144916710"
+        }
+      ]
+    },
+    {
+      "item_id": "38219677",
+      "retailer_item_id": "38219677",
+      "product_url": "https://www.walmart.com/ip/First-Alert-BRK-3120B-Hardwired-Photoelectric-and-Ionization-Smoke-Alarm-with-Battery-Backup-85-Decibels/38219677",
+      "listing_title": "First Alert BRK 3120B Hardwired Photoelectric and Ionization Smoke Alarm with Battery Backup, 85 Decibels",
+      "brand_name": "First Alert",
+      "product_name": "3120B Hardwire Dual Sensor Smoke Alarm with Battery Backup",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 235,
+      "canonical_product_sku_id": 236,
+      "mapping_status": "exact",
+      "manufacturer_model": "3120B",
+      "manufacturer_sku": "3120B",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 245,
+      "existing_review_count": 20,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 20,
+        "latest_review_date": "2026-02-14",
+        "last_collected_at": "2026-08-30T03:08:02.340000",
+        "known_external_review_ids": [
+          "314614468",
+          "320069579",
+          "324025356",
+          "335513237",
+          "341359290",
+          "349824442",
+          "349915072",
+          "354537405",
+          "354886488",
+          "356613049",
+          "357084517",
+          "357864829",
+          "360047812",
+          "363534544",
+          "365594494",
+          "367324410",
+          "368620852",
+          "375524933",
+          "379389781",
+          "416597895"
+        ],
+        "known_review_fingerprints": [
+          "17b061a0a77f41b8b45dc6acd54c15ec15bd4152c73af72927d62c262f4c39a0",
+          "3090eb431cbc0f246f6742bd0c4047dde64aebe5e5f8505011700f732324be82",
+          "33e31990da5c918268e4422d2dd065b6251a92b39a800f69fc9a793b19534ac0",
+          "453893252e8a0f1f913b35608e65d28ea609cdf4f4787a8ad9aa1b93b583d6a3",
+          "4bd3d5252f6371d25fdf2c543deb44b2119dd03c01788b569f89ecaf0c58e52f",
+          "50dddaec7230cc47e7abee38225f85e515f91af31d553a44611a8196bf46f404",
+          "74fc1ee4a78867b8eaa295898f4ca63a9c1cb0957837806d1640ebc9305242bc",
+          "780db1f04a4868aa5fcdbc83ef55f41226e836f8aa5790413222ffa25cef6a50",
+          "7abcf0bb7f4d86209e01cb7da8033acef55d4fbf87edb7c132961fdf2a04c51a",
+          "8347417b0cd3def2557cd6a983a85d760d5a505c9a45e5fd3e70fd46a1374990",
+          "8cfa3eabb7d554225b6dc31f7ec823b48996703bbc2a8add7794e98660942592",
+          "aaad6ef14048a45f8da993400aa8f4134c2e6f1a5f33c9d31593a4bc9db0fec8",
+          "c1021bfbc23b54874897478ec68b4c9c78dd46777fe88686d35436e52d3302c9",
+          "c53b731e220dadfea73dc0a46180d0ac9147576638db3ab993adf49109f71ab9",
+          "cf09b02f993fa4e4ec9bca8f99d0f6784a29c2eae137d4114632336b62683d41",
+          "dbc1a08bf26b30b332c2eaba4d2217b686d2d2db95c794ff7e6a1f8f4649196a",
+          "de6529ec9a8c94bfd7e268d6d7f3d1e9d8ba2137d24ac71765ecbef017f6df3e",
+          "e554da4c7cf72225c5ba6ff7c3345bbde0bcd9ccb4b0fa13a07feec5ef2b1e08",
+          "f3bdb2d56dfabedec910763b97be5af15c2c168aa419888b1b8441d73093003d",
+          "f9007ebc2001ab05a18aef687613c1fcc75192ebaf9d12d2390565967c97edb3"
+        ],
+        "baseline_sha256": "252bd4bc0d42e3d8dedada94374607f6f3aec17864fb79a28170e0bcb1f9de6a"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "3120B",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-BRK-3120B-Hardwired-Photoelectric-and-Ionization-Smoke-Alarm-with-Battery-Backup-85-Decibels/38219677"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "3120B",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-BRK-3120B-Hardwired-Photoelectric-and-Ionization-Smoke-Alarm-with-Battery-Backup-85-Decibels/38219677"
+        }
+      ]
+    },
+    {
+      "item_id": "118216243",
+      "retailer_item_id": "118216243",
+      "product_url": "https://www.walmart.com/ip/First-Alert-REC5-Recreation-Fire-Extinguisher-UL-Rated-5-B-C-White/118216243",
+      "listing_title": "First Alert REC5 Recreation Fire Extinguisher UL Rated 5-B:C, White",
+      "brand_name": "First Alert",
+      "product_name": "REC5 Rechargeable Recreation Fire Extinguisher UL Rated 5-B:C (White)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 244,
+      "canonical_product_sku_id": 245,
+      "mapping_status": "exact",
+      "manufacturer_model": "REC5",
+      "manufacturer_sku": "REC5",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 242,
+      "existing_review_count": 5,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 5,
+        "latest_review_date": "2020-06-06",
+        "last_collected_at": "2026-08-30T03:08:03.410000",
+        "known_external_review_ids": [
+          "223001793",
+          "223002145",
+          "223003287",
+          "223005428",
+          "230188287"
+        ],
+        "known_review_fingerprints": [
+          "04c683cc59822504dc736ed4b3aaed697c82b23ffbaed632d5fb6fa653fb83e3",
+          "10e0bfc864b7ee8e253562d9a8f9ca3c273b6f2246a097614ea3eaedad5136bb",
+          "69fbbe8a79d6bac12956f48c7af96dd2ab59d9c28a43f760feaa05ca78b7f4d3",
+          "983514fa5156084072a20ba06bc7a8b7c101198d0f4dcf2bd8038d312e76e863",
+          "b9c4413d02ac228fc741c308d68a7f821feda812c605c3fe6716b9045fc243c4"
+        ],
+        "baseline_sha256": "753f81e1423229105e918887c7b4e663e271a495d48008e2d9655699196ee8fb"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "REC5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-REC5-Recreation-Fire-Extinguisher-UL-Rated-5-B-C-White/118216243"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "REC5",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-REC5-Recreation-Fire-Extinguisher-UL-Rated-5-B-C-White/118216243"
+        }
+      ]
+    },
+    {
+      "item_id": "2754243920",
+      "retailer_item_id": "2754243920",
+      "product_url": "https://www.walmart.com/ip/First-Alert-PRC710-White-Battery-Photoelectric-Carbon-Monoxide-Smoke-Combination-Alarm/2754243920",
+      "listing_title": "First Alert PRC710, White Battery, Photoelectric Carbon Monoxide & Smoke Combination Alarm",
+      "brand_name": "First Alert",
+      "product_name": "PRC710 10-Year Battery Combination Smoke & Carbon Monoxide Alarm",
+      "category_name": "Smoke + Carbon Monoxide Combo Alarm",
+      "canonical_product_id": 242,
+      "canonical_product_sku_id": 243,
+      "mapping_status": "exact",
+      "manufacturer_model": "PRC710",
+      "manufacturer_sku": "PRC710",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 255,
+      "existing_review_count": 3,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 3,
+        "latest_review_date": "2026-06-03",
+        "last_collected_at": "2026-08-30T03:08:03.954000",
+        "known_external_review_ids": [
+          "419038256",
+          "422541678",
+          "427492418"
+        ],
+        "known_review_fingerprints": [
+          "32b920dbef45354962234e4828f951759acc6effefe53ba13bdcf32e5e558704",
+          "4b3d81d654af9067313fc9e58bcf8d84ee11e655fd9251d7d5c29d42707d1afc",
+          "ba49e092105427143e0c3c7990a1034a8b6c47d51aa72e7fe71f64c51f9b77a1"
+        ],
+        "baseline_sha256": "53550d24ab5d5ab82efbb9c34e34c0a82f6b231dcacadf8856b48de35376dbd3"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "PRC710",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-PRC710-White-Battery-Photoelectric-Carbon-Monoxide-Smoke-Combination-Alarm/2754243920"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "PRC710",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-PRC710-White-Battery-Photoelectric-Carbon-Monoxide-Smoke-Combination-Alarm/2754243920"
+        }
+      ]
+    },
+    {
+      "item_id": "5426711299",
+      "retailer_item_id": "5426711299",
+      "product_url": "https://www.walmart.com/ip/First-Alert-SM210L-Sealed-10-Year-Battery-Smoke-Alarm-with-Safety-Path-Light-and-Slim-Profile-1046747/5426711299",
+      "listing_title": "First Alert SM210L Sealed 10-Year-Battery Smoke Alarm with Safety Path Light and Slim Profile, 1046747",
+      "brand_name": "First Alert",
+      "product_name": "1046747 10-Year Battery Smoke Alarm with Safety Path Light",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 229,
+      "canonical_product_sku_id": 230,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046747",
+      "manufacturer_sku": "1046747",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 248,
+      "existing_review_count": 13,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 13,
+        "latest_review_date": "2026-08-05",
+        "last_collected_at": "2026-08-30T03:08:12.327000",
+        "known_external_review_ids": [
+          "365377551",
+          "389432971",
+          "394466676",
+          "394901902",
+          "395681438",
+          "397801585",
+          "397900940",
+          "398670980",
+          "400272594",
+          "407293187",
+          "419010439",
+          "433444027",
+          "435229453"
+        ],
+        "known_review_fingerprints": [
+          "1afedcba57f706dc762e174f754d37f316aa65f37102e838953684e5b309a637",
+          "29c7e8c18ccc73b9aab74f0a27badbb34a90974e29852c7cf5c6fdcf14a253e6",
+          "351021b78999656719624b88e3ad5ee9b51d934771a3e24ff7c2a79c4235ed74",
+          "3a39a76e45da7e50d9925a73617f1c0feb06cd42040136a28e8df655ffd4cfe2",
+          "452b11c4ca7b3aef60cff5a066439eb105ac926df4f329d5a32f5d78e00ae933",
+          "5019e374cc84cab84cade0c3d4ed003f7679e6ffeefc5cbf942331155efad38f",
+          "5aa53da3662e16df8d346c1990b62d4abeaa6d2ee721901f684c14ea94310d12",
+          "72808347850a8b1a8b7c37efe99f6d3e6b128f1ac2130ade9d6527b96a57361e",
+          "73f9a1d96ba62159efa97a66181bdbc88c6cc650cb22f9cea93129694131a236",
+          "772cc08243438dfd35c8704d9131c26c41cfa501349ffe0d416e982be8c05fd8",
+          "a7d77d0fa690696087877e788054f95f0a2d106d1a192835b605538844b8801f",
+          "eacdcce384a8eaaf1f7a00a7c08ae9e836a94b237f7f361af27a4b878d44cb34",
+          "eec032d63c3ec9969f9913a87f27ec53fb0b6642cd150b812eed0613ac1347ed"
+        ],
+        "baseline_sha256": "68e85b53114bf757d4cbe1ed2af139b1bc867791f197d993838e135665eabe9e"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046747",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-SM210L-Sealed-10-Year-Battery-Smoke-Alarm-with-Safety-Path-Light-and-Slim-Profile-1046747/5426711299"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046747",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-SM210L-Sealed-10-Year-Battery-Smoke-Alarm-with-Safety-Path-Light-and-Slim-Profile-1046747/5426711299"
+        }
+      ]
+    },
+    {
+      "item_id": "145703941",
+      "retailer_item_id": "145703941",
+      "product_url": "https://www.walmart.com/ip/First-Alert-Marine-Fire-Extinguishr-Rchrgbl-1A-10B-C-MARINE1/145703941",
+      "listing_title": "First Alert MARINE1 Rechargeable Boat Fire Extinguisher UL Rated 10-B:C, White",
+      "brand_name": "First Alert",
+      "product_name": "MARINE1 Rechargeable Marine Fire Extinguisher UL Rated 1-A: 10-B:C (White)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 241,
+      "canonical_product_sku_id": 242,
+      "mapping_status": "exact",
+      "manufacturer_model": "MARINE1",
+      "manufacturer_sku": "MARINE1",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 257,
+      "existing_review_count": 1,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 1,
+        "latest_review_date": "2026-05-12",
+        "last_collected_at": "2026-08-30T03:08:13.036000",
+        "known_external_review_ids": [
+          "425318327"
+        ],
+        "known_review_fingerprints": [
+          "2d22308dc3e87919cdbecf977e7332557c0b3e2eca7bc0823aa30f19e69b29b9"
+        ],
+        "baseline_sha256": "7ef0319989b194293486268a4eab442e8968d166a49313781e0e821e03b1c4ed"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "MARINE1",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-Marine-Fire-Extinguishr-Rchrgbl-1A-10B-C-MARINE1/145703941"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "MARINE1",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-Marine-Fire-Extinguishr-Rchrgbl-1A-10B-C-MARINE1/145703941"
+        }
+      ]
+    },
+    {
+      "item_id": "5439314281",
+      "retailer_item_id": "5439314281",
+      "product_url": "https://www.walmart.com/ip/First-Alert-1046755-Battery-Photoelectric-Smoke-Alarm/5439314281",
+      "listing_title": "First Alert 1046755, Battery Photoelectric Smoke Alarm",
+      "brand_name": "First Alert",
+      "product_name": "1046755 10-Year Battery Smoke Alarm with Voice Alerts",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 230,
+      "canonical_product_sku_id": 231,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046755",
+      "manufacturer_sku": "1046755",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 246,
+      "existing_review_count": 12,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 12,
+        "latest_review_date": "2026-07-17",
+        "last_collected_at": "2026-08-30T03:08:14.344000",
+        "known_external_review_ids": [
+          "356473663",
+          "385272877",
+          "388202818",
+          "388791815",
+          "393244971",
+          "394824055",
+          "399329231",
+          "399451645",
+          "400411346",
+          "414896097",
+          "415376714",
+          "432821187"
+        ],
+        "known_review_fingerprints": [
+          "2b7b9287dd3ff3d728f873b129cf7dc06891d7b487c5629999332f954f2ac7fd",
+          "34279b403921ea17786e6d7a6fa11302b0465791ee9c4afd097fe4ee14280a4c",
+          "395975a5650a5e7e113430670d3523609012fc723ab591a8cd2c1fc387c90c3e",
+          "3bd4c7aff609f115cd56fdaf34d08f964b8d6e100f34d9ce0125c8790080276d",
+          "440d9c61cd850dd0b751fb45031dab1d27bc4bad953b6e9dd2be1f97a709fe6d",
+          "648db099d288294149ca4b7fce7f1bdaa078db9840722f4e782e649ffe9a084c",
+          "690cbeb28504bb352068289f952af78a6e7ebe9a975a4340a579a341af069e9f",
+          "7c0a84daabc649a3f398a0651397c8a0bba4504a23899411e8dbb83a821dfc7f",
+          "82d7ce7bc7a30c0dd0e695c8f27f28c253385a21ba96c275bba9b2f28f11a657",
+          "c4784b5ad3f7ea2838bb11f1b1f738f401371169e0c24c801abfbe8f5c39fa19",
+          "e447d33864a52f2ffd853b81f1283f48637b008e06c7e2d57372c23fa71b3bd2",
+          "f1244f06a129210aa534c0c0403b799bdd89469f343b1f540e38084b0f7ab985"
+        ],
+        "baseline_sha256": "f97ef2a1c69fddf020c814b159e623ebd16533dc9bbafed384d03899acef2c24"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046755",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046755-Battery-Photoelectric-Smoke-Alarm/5439314281"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046755",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046755-Battery-Photoelectric-Smoke-Alarm/5439314281"
+        }
+      ]
+    },
+    {
+      "item_id": "295188449",
+      "retailer_item_id": "295188449",
+      "product_url": "https://www.walmart.com/ip/First-Alert-HOME2PRO-Rechargeable-Compliance-Fire-Extinguisher-UL-rated-2-A-10-B-C-White/295188449",
+      "listing_title": "First Alert HOME2PRO Rechargeable Compliance Fire Extinguisher UL rated 2-A:10-B:C, White",
+      "brand_name": "First Alert",
+      "product_name": "HOME2PRO Rechargeable Compliance Fire Extinguisher 2-A:10-B:C (Red)",
+      "category_name": "Fire Extinguisher",
+      "canonical_product_id": 239,
+      "canonical_product_sku_id": 240,
+      "mapping_status": "exact",
+      "manufacturer_model": "HOME2PRO",
+      "manufacturer_sku": "HOME2PRO",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 256,
+      "existing_review_count": 1,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 1,
+        "latest_review_date": "2026-05-08",
+        "last_collected_at": "2026-08-30T03:08:14.851000",
+        "known_external_review_ids": [
+          "424896799"
+        ],
+        "known_review_fingerprints": [
+          "ae131173270440b504285c08bd0184871bd0ed9e87d26d46f48c3507f97d553e"
+        ],
+        "baseline_sha256": "e022d20115b0f64fa6e9071bc45fbb0967d67988e58c61bc0d779eb598eb842b"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "HOME2PRO",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-HOME2PRO-Rechargeable-Compliance-Fire-Extinguisher-UL-rated-2-A-10-B-C-White/295188449"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "HOME2PRO",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-HOME2PRO-Rechargeable-Compliance-Fire-Extinguisher-UL-rated-2-A-10-B-C-White/295188449"
+        }
+      ]
+    },
+    {
+      "item_id": "5394569642",
+      "retailer_item_id": "5394569642",
+      "product_url": "https://www.walmart.com/ip/First-Alert-1046727-Battery-Powered-Photoelectric-Sensor-Smoke-Detector/5394569642",
+      "listing_title": "First Alert 1046727, Battery Powered Photoelectric Sensor Smoke Detector",
+      "brand_name": "First Alert",
+      "product_name": "1046727 Battery-Operated Smoke Alarm with Slim Profile Design",
+      "category_name": "Smoke Alarm",
+      "canonical_product_id": 228,
+      "canonical_product_sku_id": 229,
+      "mapping_status": "exact",
+      "manufacturer_model": "1046727",
+      "manufacturer_sku": "1046727",
+      "gtin": null,
+      "variant_name": null,
+      "existing_azure_listing_id": 254,
+      "existing_review_count": 1,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 1,
+        "latest_review_date": "2025-11-28",
+        "last_collected_at": "2026-08-30T03:08:15.762000",
+        "known_external_review_ids": [
+          "406233780"
+        ],
+        "known_review_fingerprints": [
+          "dc9377ce34acf01b338c6ceb1e2fa4f7457ea41a6464df677d70c27406592927"
+        ],
+        "baseline_sha256": "1336509da07d54dd8657509bc8b64019e20bfb9b62c3c2a33eeab4aa1b73519c"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 1,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "1046727",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046727-Battery-Powered-Photoelectric-Sensor-Smoke-Detector/5394569642"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "1046727",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/First-Alert-1046727-Battery-Powered-Photoelectric-Sensor-Smoke-Detector/5394569642"
+        }
+      ]
+    },
+    {
+      "item_id": "19667153272",
+      "retailer_item_id": "19667153272",
+      "product_url": "https://www.walmart.com/ip/X-Sense-Smoke-Carbon-Monoxide-Detector-Combo-10-Year-Sensor-Digital-Display-Standalone-Alarm-Certified-Latest-UL-Standards-3-PACK-SC01/19667153272",
+      "listing_title": "X-Sense Smoke and Carbon Monoxide Detector Combo, 10-Year Sensor with Digital Display, Standalone Alarm, Certified to Latest UL Standards, 3 PACK, SC01",
+      "brand_name": "X-Sense",
+      "product_name": "SC01 Standalone Smoke and CO Alarm",
+      "category_name": "Smoke + Carbon Monoxide Combo Alarm",
+      "canonical_product_id": 246,
+      "canonical_product_sku_id": 253,
+      "mapping_status": "exact",
+      "manufacturer_model": "ZASXS00310WUS",
+      "manufacturer_sku": "ZASXS00310WUS",
+      "gtin": null,
+      "variant_name": "3-Pack",
+      "existing_azure_listing_id": 241,
+      "existing_review_count": 20,
+      "availability_status": "unknown",
+      "resume": {
+        "known_review_count": 20,
+        "latest_review_date": "2025-06-09",
+        "last_collected_at": "2026-08-30T03:08:23.379000",
+        "known_external_review_ids": [
+          "1f645d82-a1e9-953d-286a-3277bc90b607",
+          "369414218",
+          "373664130",
+          "375095560",
+          "375397429",
+          "377740033",
+          "380651118",
+          "388182389",
+          "398742c0-ef65-c89f-ffeb-59b171bf9c89",
+          "44b5df59-6750-0e4e-aa1c-3aaa3d892985",
+          "578fee89-094e-6706-aff1-9a000a5a72c0",
+          "57f304bf-11a0-1ca3-3892-007a9f348a8b",
+          "58decf09-c7bb-f6a6-d1cb-52cb2d3f7ce3",
+          "7700a953-8a77-94ce-fb7f-0af2eed1215d",
+          "7b82294d-22a5-0fde-dfd7-d818f8e15a9c",
+          "9c95cb74-9572-1d72-f954-46ac5b58ca76",
+          "a77a18c8-f9d7-1e6c-1563-b58c538413dd",
+          "be7312b8-6170-327b-1d4e-3e3676d5c9bc",
+          "d339ea52-2b27-d8c8-7183-538246744002",
+          "f3e07b12-9804-91f3-6000-3b8fa736c452"
+        ],
+        "known_review_fingerprints": [
+          "01d8302e743c6495365fe2eff54b0198ffa547ad34e28f69832007dfd11511b1",
+          "087f85ea4b1dd84a98d800bb2986853829802b73b157dacfc167e149c3b1b6be",
+          "1d63faaff8e19e8479577060770be6db3dbe27fb00eed9f696084515cff0dba0",
+          "2d7f550d2af5685f9258308d62047747bbfd27244bb81169c2ba6f11e17c803b",
+          "4415af63e4370cb5c5e6b9d00450fe13d30de915880efc31919807e2fe7248b9",
+          "66cfb40e097b9972ecb6b6f0816e12402e8706ae5fa0903f12a1ec3d1916b2b2",
+          "69e76dae37b652c0d363d3a23cbb3784155d174569ea036a3948c501c61f7da5",
+          "6a51fce46b4c770d7c41bd700fd492c1aff26d768b83c309331b963899df8d21",
+          "6e2ffc9af7bf266bc70f43aed7a93bd0ca778c1d1bc5c61fa19995eee94f46f2",
+          "6f0f96e8f4ceffc85bbb674aaada1e85822ec589294865a4c46a2027adfe1c04",
+          "8c1799694624dd1f054421efef6fd9916763331e0e06fffe434f16127ae0c874",
+          "967a3e4ab70369c9cce51bd3eeb817e3c423d939fb8d8d916f75eab28a37ab76",
+          "a62c043606afdb918c2a284278dba9c5a06fa1b56695c604ccaafce71e3540ff",
+          "b9b753d2b35491b8b3844e7120ea00036c270a77671a0b640c2531e35d683830",
+          "c4b36aa3bcc1e8477cc91165e15c09d0892aa68ead6eb33023619a860457fdd5",
+          "e6c7b4430f7b5d268769f07d90e07fa90b368420eeee3acaa465410cd69b8d8f",
+          "e6e0b48577f375985619496872c95dc89861160cc881b78bef0c461ba4e92aa0",
+          "f18452e859b6a6196861822104990db20d5c661d7fd727932eba592561053ba8",
+          "fd6137b66bf4cbce508934f6cf4a3e10bccac90fad48c9c488805211f0f1a600",
+          "fe13c0789a306168531cace72375deb8eb63aa43b309b54869e3f93d44be940f"
+        ],
+        "baseline_sha256": "00b025db1a7ef94fa6ae3dec896eaf23a17db69a36de15c76250e706684676f0"
+      },
+      "identity_evidence": {
+        "authority": "live confirmed primary listing/SKU bridge",
+        "prior_target_manifest_reused": true
+      },
+      "pack_quantity": 3,
+      "manufacturer_identifiers": [
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "ZASXS00310WUS",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Smoke-Carbon-Monoxide-Detector-Combo-10-Year-Sensor-Digital-Display-Standalone-Alarm-Certified-Latest-UL-Standards-3-PACK-SC01/19667153272"
+        },
+        {
+          "identifier_type": "mpn",
+          "value": "ZASXS00310WUS",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": true,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Smoke-Carbon-Monoxide-Detector-Combo-10-Year-Sensor-Digital-Display-Standalone-Alarm-Certified-Latest-UL-Standards-3-PACK-SC01/19667153272"
+        },
+        {
+          "identifier_type": "manufacturer_model",
+          "value": "SC01",
+          "source_name": null,
+          "market_code": "US",
+          "is_primary": false,
+          "mapping_status": "confirmed",
+          "confidence_score": null,
+          "provenance_url": "https://www.walmart.com/ip/X-Sense-Smoke-Carbon-Monoxide-Detector-Combo-10-Year-Sensor-Digital-Display-Standalone-Alarm-Certified-Latest-UL-Standards-3-PACK-SC01/19667153272"
+        }
+      ]
+    }
+  ],
+  "content_sha256": "b6f0a24c4a51ed2f0f51c1f9caec392348d1e97fc4ccbd43a8c8776f9ab106e9"
+}
