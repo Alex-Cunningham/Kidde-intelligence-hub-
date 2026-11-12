@@ -51,3 +51,5 @@ An unattended refresh is complete only after actual source capture, schema/ident
 ## First cloud pilot
 
 Run 43256958235 passed all 50 original regression checks and preserved its blocked-source artifacts. Home Depot and Lowe's returned HTTP 403; Walmart presented a human-verification challenge. No source observations were accepted. A run-manifest scope defect was also found and corrected with a regression test (51 checks now). Do not repeat the blocked retailer requests to test this correction; use validation-only dispatch. These access restrictions prevent unattended cloud acquisition until a supported provider feed or authorized accessible runner is established.
+
+Validation-only run 43257730916 passed with the corrected 51-test suite and no retailer requests. Live hosted reporting passed 75 numerical comparisons against the sealed projection, and both browser and ChatGPT report creation were exercised. The operating guide is version 1.1, uses team roles and assigns no named backup. Ownership remains with the existing account.
