@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
   "allocation_sha256": "939be48543f458293c11eddb383e7a66918161409b8f98cbc33f2ae13dae75c9",
-  "attempts": {},
+  "attempts": {
+    "github-43266759995-1:apish_lowes:1000456461:1": {
+      "provider": "apish",
+      "route": "apish_lowes",
+      "reserved_units": 1,
+      "state": "dispatching",
+      "at": "2026-11-12T17:11:35.725862+00:00"
+    }
+  },
   "account_holds": {},
   "route_holds": {}
 }
