@@ -11,21 +11,26 @@ Ownership remains under the existing account. Any trained, authorized team membe
 
 ## What is scheduled
 
-The workflow starts Mondays at 07:00 America/Chicago, with manual Run workflow available. GitHub may delay scheduled starts. It runs the isolated `tools/weekly_runtime` code, tests the importer/orchestration, collects bounded public pages from governed Home Depot US, Walmart and Lowe's target manifests, preserves evidence/checkpoints and emits a candidate disposition. It has no SQL credentials and cannot refresh Power BI. All access challenges stop that source; a human must resolve access through the retailer's supported interface. Do not add proxy rotation, stealth tools or CAPTCHA solvers.
+The active **Kidde prepaid provider capture** workflow is [.github/workflows/kidde-provider-weekly.yml](../.github/workflows/kidde-provider-weekly.yml). It starts Mondays at 07:00 America/Chicago; GitHub can delay starts. Manual dispatch defaults to validation only. Enable Collect explicitly for a paid-provider request within the existing finite prepaid allowance. The legacy browser collector stays manual, with its original source access holds intact.
 
-This is bounded collection, not a complete-market census. Amazon, Target, Best Buy and Kidde.com are not implemented in this legacy weekly runner. Their data already in the approved reporting release remains available. These four automated adapters are an explicit integration gap, not silent success. Current target mappings are retained from the governed August 31 pilot; adding products needs verified mapping and stable source identity.
+The current pilot requests page one of three exact retained listings: API.SH Lowe’s 1000456461, API.SH Best Buy 6633005, Scavio Home Depot 337593875. It is not all-product coverage or a complete weekly delta. Scavio Home Depot uses nonchronological photoreview order. Walmart listing 10099167 stays blocked for missing provenance. Amazon, Target and Kidde.com have no enabled unattended adapter. BlueCart and RedCircle remain deactivated.
+
+Cloud pilot [43266759995](https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/43266759995) passed 37 provider tests, returned 60 schema-valid records (55 dated 2026), and reported four credits used. Original response hashes were independently checked after artifact download. **Zero additions were accepted**. The workflow correctly reports partial or unqualified scope as red. The existing 52 weekly tests also pass.
 
 ## Run and debug
 
-1. Open Actions, choose Kidde weekly collection, then Run workflow on main.
-2. Keep Collect enabled for source capture; choose one source when diagnosing.
-3. Open the resulting run. Expand the first red step and read its classification.
-4. Download the `kidde-weekly-RUN-ATTEMPT` artifact. Preserve raw files and hashes. Read `weekly_run_report.json`, `qa_report.json`, `approval_handoff.json` and source checkpoints.
-5. Access denied/HTTP 401/403/429 or a human check requires operator action. Schema/identity/hash conflicts require engineering review. Do not retry an ambiguous write: this collector does not write accepted data.
-6. Never interpret a red run as zero reviews. Never interpret a green test step as successful collection.
-7. Existing snapshots, quarantines and production SQL remain protected. Candidate promotion and publication of a new reporting mirror are separate controlled operations.
+1. Open Actions → **Kidde prepaid provider capture** → Run workflow on main. Keep Collect off to validate without requests; choose one route when investigating.
+2. For capture, enable Collect. Read `provider_run_report.json` in the `kidde-provider-RUN-ATTEMPT` artifact, then each route’s `evaluation-01.json`, `session.json` and `response-01.json`. Archive original files and hashes before the 30-day artifact expiry.
+3. An existing shared financial ledger reserved **40 API.SH units and 40 Scavio units** for this integration. `config/allocation.json` binds those reservations. The private `weekly-provider-state` branch commits dispatch intent before every provider request. This is a subdivision of existing funds, not a new credit pool. Unknown/failed requests keep consuming their reserved upper bound.
+4. **The allocation expires November 30, 2026 at 00:00 UTC.** It cannot renew or reset itself. API.SH’s observed key expires December 4; Scavio is set to cancel with access through December 3. No purchases, automatic recharges, overages or subscription reactivation are configured.
+5. HTTP access/quota errors, redirects, server errors, missing or excessive charge evidence and unknown outcomes block the provider. Schema failures hold their route. A `dispatching` record without a verified result blocks the same provider across later runs. Do not use Run again, delete state, extend expiry or reset counters as a remedy.
+6. Have an authorized technical operator reconcile the exact request and original evidence with provider usage. Review any proposed state correction and preserve prior history. Do not blindly replay an ambiguous outcome. Keep credentials encrypted in GitHub Actions secrets; never paste them into logs, docs or code.
+7. The two deployed secrets are `KIDDE_APISH_EVALUATION_KEY` and `KIDDE_SCAVIO_EVALUATION_KEY`; their transfer to this private repository was specifically approved. No source cookies, browser sessions or SQL credentials are deployed.
+8. Source identity, own-product attribution, syndication, date basis, optional-field semantics and deduplication remain mandatory before candidate ingestion. Existing holds remain. Accepted SQL, Power BI and the reporting mirror are not changed by this collector.
 
-Artifacts remain in GitHub for 30 days; download and archive them in the approved evidence store before expiry. No emails or paid AI calls are configured. Repository administrators control GitHub access; do not make the repository public.
+## Remaining integration gates
+
+Qualify the three observed feeds; expand verified listing scope beyond this pilot; resolve Walmart provenance; establish supported unattended Amazon, Target and Kidde.com routes; connect qualified candidates to separately approved immutable reporting releases. The full acquisition-to-reporting system is **not yet unattended end to end**.
 
 ## Reporting walkthrough
 
@@ -37,7 +42,9 @@ The site has the same dates, one-competitor selector, retailer multi-select, pre
 
 ## Engineering locations
 
-- `.github/workflows/kidde-weekly-collection.yml`: active schedule and manual job.
+- `.github/workflows/kidde-provider-weekly.yml`: active finite prepaid schedule and manual job.
+- `tools/provider_runtime`: existing provider clients, immutable evidence and cloud escrow tests.
+- `.github/workflows/kidde-weekly-collection.yml`: legacy manual browser diagnostics only.
 - `tools/weekly_runtime/config/weekly.yaml`: portable limits; source target manifests under config/targets.
 - `tools/weekly_runtime/src/weekly_agents/collection.py`: collector and challenge stop handling.
 - `tools/weekly_runtime/tests`: offline regressions and fixtures.
