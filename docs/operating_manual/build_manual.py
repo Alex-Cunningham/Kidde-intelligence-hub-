@@ -162,6 +162,8 @@ for p in D.paragraphs:
 # Word for the web requires paragraph properties before bookmark markers.
 assert all(p.pPr is None or p[0] is p.pPr for p in D.element.iter(qn('w:p')))
 D.save(ROOT/'Kidde_Intelligence_Hub_Operating_Manual.docx')
+import subprocess,sys
+subprocess.run([sys.executable,str(ROOT/'apply_brand_format.py'),str(ROOT/'Kidde_Intelligence_Hub_Operating_Manual.docx')],check=True)
 assert set(x['target'] for x in links)<=set(anchors)
 assert len(anchors)==len(set(anchors))
 (ROOT/'navigation-and-figures-verification.json').write_text(json.dumps({'version':VERSION,'section_links':len(SECTIONS),'quick_question_links':len(QUESTIONS),'internal_hyperlinks':len(links),'bookmark_count':len(anchors),'figure_count':fig_count,'all_targets_exist':True,'links':links,'anchors':anchors},indent=2)+'\n')

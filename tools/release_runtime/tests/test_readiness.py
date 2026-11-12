@@ -22,3 +22,11 @@ class ReadinessTests(unittest.TestCase):
         m.update(tenant_id="tenant", application_id="app", workspace_id="group",
                  approved_folder="approved", reporting_service_machine_ingest=True)
         self.assertFalse(check(self.config)["end_to_end_ready"])
+    def test_filled_permissions_and_sources_are_not_live_acceptance(self):
+        for route in self.config["source_routes"].values():
+            route["status"] = "QUALIFIED_WEEKLY_DELTA"
+        self.config["machine_publication"].update(tenant_id="tenant", application_id="app",
+            workspace_id="group", approved_folder="approved", reporting_service_machine_ingest=True)
+        result = check(self.config)
+        self.assertFalse(result["end_to_end_ready"])
+        self.assertIn({"component": "Publication acceptance", "reason": "FULL_PIPELINE_LIVE_VERIFIED_REQUIRED"}, result["blockers"])

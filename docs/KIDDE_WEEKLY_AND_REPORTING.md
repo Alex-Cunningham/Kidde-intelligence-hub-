@@ -2,7 +2,7 @@
 
 The weekly system is still **not end-to-end ready**. The user requested completion and confirmed that a Microsoft administrator must provision the missing automation identity. [The exact administrator setup](automation/MICROSOFT_ADMIN_SETUP.md), branch-bound federation configuration and a reviewed-source query template are prepared. None of that access or model migration has been applied.
 
-`tools/release_runtime/` now contains an isolated immutable database/release engine, publication outbox, restart reconciliation and engineering regression tests. It is not yet wired to real Microsoft or reporting-service publication adapters. The new engineering workflow records passing tests separately from actual readiness.
+`tools/release_runtime/` now contains an isolated immutable database/release engine, publication outbox, restart reconciliation and an HTTPS Power BI refresh/live-metric adapter. The refresh adapter is offline-tested and is not enabled in the weekly workflow. It requires administrator setup, a changing model source and a durable pre-dispatch journal. Graph source publication and reporting-service machine publication remain unimplemented. The engineering workflow records passing tests separately from actual readiness; filling in permission IDs alone cannot clear the live-acceptance gates.
 
 A prepaid Target probe returned eight cards, only two dated 2026. One has literal text/date/rating matching an existing Target identity; the other matches an Amazon review and lacks original/syndication context. Neither was imported. The provider documents an eight-card ceiling with no pagination. Amazon's exact reviews endpoint was refused by the existing key restriction. The user approved adding that endpoint; the website's endpoint picker did not apply the selection, so the key remains restricted. The refusal was narrowed to the Amazon route using hash-verified original evidence; healthy API.SH routes remain usable. Original dispatches and all reserved credits remain unchanged. No blocked Amazon retry was made.
 
@@ -12,6 +12,8 @@ The accepted release remains `rebuilt-35465-nov11`, 35,465 overall / 23,068 date
 
 The shared operating manual now includes 12 question-based quick links, 23 linked sections, return navigation and 20 annotated screenshots. Dashboard controls, report generation, GitHub runs, logs, artifacts, checkpoints and safe repair procedures are illustrated. The editable source, unchanged screenshot originals, annotations and document are backed up in `docs/operating_manual/`. This is documentation only; source qualification and release gates remain in effect.
 
+The November 12 reference-format edition applies TruePoint branding from the supplied SOP: logo, Aptos text, blue-green headings and branded footer. The existing shared document's downloaded bytes match the authored file, and Word Reading View shows the new branding. If the editing canvas shows the prior layout, use View → Reading View. The builder reapplies this format on future edits. The guide's older implementation register is dated evidence; use this walkthrough and the current readiness artifact for later engineering changes.
+
 # Kidde weekly operations and reporting
 
 Ownership remains under the existing account. Any trained, authorized team member may operate the system using these procedures. No named backup is assigned.
@@ -20,7 +22,7 @@ Ownership remains under the existing account. Any trained, authorized team membe
 
 - Reporting: https://kidde-intelligence-reporting.truepoint-co-5031.chatgpt.site
 - ChatGPT plugin: **Kidde Intelligence Reporting**. Use the private plugin in the TruePoint workspace.
-- Weekly workflow: https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/workflows/kidde-weekly-collection.yml
+- Weekly workflow: https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/workflows/kidde-provider-weekly.yml
 - SOP: https://truepointagency.sharepoint.com/:w:/r/sites/TruePointDocuments/_layouts/15/Doc.aspx?sourcedoc=%7B92D85CD2-2068-465E-85FE-8B4EEFB0D82E%7D&action=default
 
 ## What is scheduled

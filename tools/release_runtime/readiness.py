@@ -16,6 +16,12 @@ def check(config):
             blockers.append({"component": "Microsoft publication", "reason": "MISSING_" + field.upper()})
     if not machine.get("reporting_service_machine_ingest"):
         blockers.append({"component": "ChatGPT reporting", "reason": "MACHINE_INGEST_NOT_CONFIGURED"})
+    # Permission fields and passing unit tests are not evidence of live delivery.
+    for gate in ("durable_refresh_journal", "sharepoint_publication_live_verified",
+                 "model_release_metadata_configured", "powerbi_refresh_live_verified",
+                 "reporting_publication_live_verified", "full_pipeline_live_verified"):
+        if machine.get(gate) is not True:
+            blockers.append({"component": "Publication acceptance", "reason": gate.upper() + "_REQUIRED"})
     if config.get("production_azure_sql_writes") is not False:
         blockers.append({"component": "scope", "reason": "PRODUCTION_SQL_MUST_STAY_UNCHANGED"})
     return {"end_to_end_ready": not blockers, "blockers": blockers,

@@ -61,6 +61,13 @@
     "reporting_service_machine_ingest": false,
     "sharepoint_drive_id": null,
     "sharepoint_folder_item_id": null,
-    "administrator_setup_requested": true
+    "administrator_setup_requested": true,
+    "durable_refresh_journal": false,
+    "sharepoint_publication_live_verified": false,
+    "model_release_metadata_configured": false,
+    "powerbi_refresh_live_verified": false,
+    "reporting_publication_live_verified": false,
+    "full_pipeline_live_verified": false,
+    "powerbi_refresh_adapter": "implemented_offline_tests_only"
   }
 }

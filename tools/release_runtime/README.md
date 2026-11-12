@@ -20,7 +20,18 @@ must stage immutable release envelopes. The outbox records attempts before a
 write, reconciles an uncertain outcome before retrying, and requires all planned
 destination postflights before activating the database release. `activate` changes
 only this database's active pointer; it does not magically change a remote
-service. Remote activation/refresh and rollback adapters are still required.
+service. Graph source publication, reporting-service publication, cross-service
+activation and rollback integration are still required.
+
+`powerbi.py` implements a real HTTPS refresh/postflight adapter, currently offline
+tested only. It does not migrate or upload the model. An approved changing source,
+ReleaseMetadata query, shared-workspace identity, source credentials, Execute Queries
+permission and a durable pre-dispatch journal are prerequisites. Dispatch exactly
+once, then poll `verify`; it checks the exact refresh receipt and queries live release
+ID, hash and six integer population metrics. A transport failure after POST stays
+held without another POST. Never automatically attach a later unrelated refresh
+to an uncertain dispatch. Keep the journal durable before dispatch, not merely as
+an artifact at job end. The production workflow does not call this adapter yet.
 
 `metrics` reconciles rating counts, written counts, rating sum, top/bottom-two
 counts and dated-2026 counts. Reading a fresh output file is not live Power BI

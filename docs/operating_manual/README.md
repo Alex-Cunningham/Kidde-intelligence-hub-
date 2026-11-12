@@ -2,9 +2,9 @@
 
 Use the [shared team guide](https://truepointagency.sharepoint.com/:w:/r/sites/TruePointDocuments/_layouts/15/Doc.aspx?sourcedoc=%7B92D85CD2-2068-465E-85FE-8B4EEFB0D82E%7D&action=default) for ordinary dashboard use and troubleshooting. Start with **Find an answer** or **Contents**. Each section links back.
 
-Saved revision 1.3.1 includes 12 question links, 23 linked sections, 81 internal links and 20 annotated screenshots. Its local print render is 31 pages; Word may paginate differently. Screenshot examples were captured November 12, 2026.
+The November 12 reference-format edition preserves 12 question links, 23 linked sections, 81 internal links and 20 annotated screenshots. Its local print render is 44 pages; Word may paginate differently. Screenshot examples were captured November 12, 2026.
 
-The same existing SharePoint document now contains revision 1.3.1. Its downloaded text, all 81 links and all 20 image hashes match the local source. Live question, contents and return links passed.
+The reference-format upload to the same SharePoint document was downloaded again and is byte-identical (SHA-256 `445ef8cf0a3376cec4528b342e671fa4d1d25f31e81870d917209616e611a8ea`). It retains the requested TruePoint logo, Aptos typography, blue-green headings and branded footer, with all 81 internal links and 20 SOP figures. Word Reading View visually confirms the new TruePoint logo, blue-green title, Aptos body and version 1.4. It paginates to 46 pages; the local render is 44. The editing canvas can retain the prior layout; use View → Reading View. Internal link targets and retained images pass package checks; new-version live click-through acceptance remains pending.
 
 Use **View → Reading View** for the team reference. If the editing canvas shows an older revision, do not recreate or reupload the document. If image-based reading-view links stall, turn on **Accessibility Mode** in the reader toolbar. The final live navigation checks passed in that mode, including the troubleshooting shortcut, Back to contents, Overview and Find an answer.
 
@@ -12,6 +12,8 @@ Use **View → Reading View** for the team reference. If the editing canvas show
 
 - `Kidde_Intelligence_Hub_Operating_Manual.docx`: editable backup of the shared guide.
 - `manual_content.py`: procedure text.
+- `truepoint-format-template.docx`: reference branding with reference body instructions removed.
+- `apply_brand_format.py`: applies that branding after each rebuild, preserving the guide content and navigation.
 - `build_manual.py`: document layout, bookmarks, question links and cross-reference checks.
 - `build_visual_figures.py`: figure crops, separate vector highlights and captions.
 - `visual-guide-assets/`: unchanged screenshot originals, composed figures and provenance hashes.
