@@ -58,8 +58,17 @@
       "schema_ok": false
     }
   },
-  "account_holds": {
-    "apish": "PROVIDER_ACCESS_OR_TRANSPORT_FAILURE"
+  "account_holds": {},
+  "route_holds": {
+    "apish_amazon": "EXACT_ENDPOINT_PERMISSION_REFUSED"
   },
-  "route_holds": {}
+  "hold_resolutions": {
+    "nov12-routequalification-v1:apish_amazon:B0CY3BZCX9:1": {
+      "kind": "ACCOUNT_TO_EXACT_ENDPOINT_SCOPE",
+      "response_sha256": "1689bd97b92098c3cc7f0db3c85f34f83bb644cff00af43ac1c90e3b9afd9e25",
+      "evidence": "Original API.SH 403 identifies only the disallowed Amazon reviews endpoint",
+      "reserved_units_not_refunded": 5,
+      "resolved_at": "2026-11-12T19:52:12.793119+00:00"
+    }
+  }
 }
