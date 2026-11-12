@@ -2,7 +2,9 @@
 
 Use the [shared team guide](https://truepointagency.sharepoint.com/:w:/r/sites/TruePointDocuments/_layouts/15/Doc.aspx?sourcedoc=%7B92D85CD2-2068-465E-85FE-8B4EEFB0D82E%7D&action=default) for ordinary dashboard use and troubleshooting. Start with **Find an answer** or **Contents**. Each section links back.
 
-Version 1.3 includes 12 question links, 23 linked sections, 81 internal links and 20 annotated screenshots. Its local print render is 32 pages; Word may paginate differently. Screenshot examples were captured November 12, 2026.
+Prepared revision 1.3.1 includes 12 question links, 23 linked sections, 81 internal links and 20 annotated screenshots. Its local print render is 31 pages; Word may paginate differently. Screenshot examples were captured November 12, 2026.
+
+The shared document currently contains version 1.3 with all navigation and screenshots. Revision 1.3.1 changes bookmark placement and direct heading formatting for Word compatibility; its final upload and live return-link test are pending a Mac unlock.
 
 ## Files in this folder
 

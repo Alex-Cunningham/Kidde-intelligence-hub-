@@ -9,9 +9,9 @@ from docx.oxml.ns import qn
 from manual_content import TITLE,SUBTITLE,SECTIONS
 from build_visual_figures import FIGURES,ASSETS
 ROOT=Path(__file__).resolve().parent
-VERSION='1.3'
+VERSION='1.3.1'
 D=Document();sec=D.sections[0];sec.page_width=Inches(8.5);sec.page_height=Inches(11)
-sec.top_margin=sec.bottom_margin=Inches(.62);sec.left_margin=sec.right_margin=Inches(.7)
+sec.top_margin=Inches(.62);sec.bottom_margin=Inches(.9);sec.left_margin=sec.right_margin=Inches(.7)
 for name in ['Normal','Title','Subtitle','Heading 1','Heading 2','Heading 3','Caption']:
  style=D.styles[name];style.font.name='Arial';style.font.color.rgb=RGBColor(0,0,0)
  style.paragraph_format.space_after=Pt(7);style.paragraph_format.line_spacing=1.08
@@ -33,7 +33,8 @@ def bookmark(p,name):
  global bookmark_counter
  start=OxmlElement('w:bookmarkStart');start.set(qn('w:id'),str(bookmark_counter));start.set(qn('w:name'),name)
  end=OxmlElement('w:bookmarkEnd');end.set(qn('w:id'),str(bookmark_counter))
- p._p.insert(1 if p._p.pPr is not None else 0,start);p._p.append(end);bookmark_counter+=1;anchors.append(name)
+ parent=p._p.getparent();index=parent.index(p._p)
+ parent.insert(index,start);parent.insert(index+2,end);bookmark_counter+=1;anchors.append(name)
 
 def internal(p,text,target):
  link=OxmlElement('w:hyperlink');link.set(qn('w:anchor'),target);link.set(qn('w:history'),'1')
@@ -98,7 +99,6 @@ for i,(title,_) in enumerate(SECTIONS):
 D.add_page_break()
 for i,(title,paragraphs) in enumerate(SECTIONS):
  p=D.add_paragraph(title,'Heading 1')
- if i in (5,11,12,16,20):p.paragraph_format.page_break_before=True
  bookmark(p,'section_'+str(i));back()
  # Keep the procedure's trigger and result next to its visual examples.
  if paragraphs:D.add_paragraph(paragraphs[0])
@@ -152,6 +152,13 @@ for i,(title,paragraphs) in enumerate(SECTIONS):
 D.core_properties.title=TITLE;D.core_properties.subject=SUBTITLE;D.core_properties.author='TruePoint Agency';D.core_properties.version=VERSION
 for node in list(D.styles.element.iter(qn('w:pBdr'))):node.getparent().remove(node)
 for node in list(D.element.iter(qn('w:pBdr'))):node.getparent().remove(node)
+# Keep anchors outside styled paragraphs for Word web compatibility.
+for p in D.paragraphs:
+ if p.style.name in ('Title','Subtitle','Heading 1','Heading 2','Heading 3','Caption'):
+  for run in p.runs:
+   run.font.name='Arial'
+   if p.style.font.size is not None:run.font.size=p.style.font.size
+   if p.style.font.bold is not None:run.bold=p.style.font.bold
 # Word for the web requires paragraph properties before bookmark markers.
 assert all(p.pPr is None or p[0] is p.pPr for p in D.element.iter(qn('w:p')))
 D.save(ROOT/'Kidde_Intelligence_Hub_Operating_Manual.docx')
