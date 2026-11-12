@@ -1,3 +1,7 @@
+## Visual operating guide — version 1.3
+
+The shared operating manual now includes 12 question-based quick links, 23 linked sections, return navigation and 20 annotated screenshots. Dashboard controls, report generation, GitHub runs, logs, artifacts, checkpoints and safe repair procedures are illustrated. The editable source, unchanged screenshot originals, annotations and document are backed up in `docs/operating_manual/`. This is documentation only; source qualification and release gates remain in effect.
+
 # Kidde weekly operations and reporting
 
 Ownership remains under the existing account. Any trained, authorized team member may operate the system using these procedures. No named backup is assigned.

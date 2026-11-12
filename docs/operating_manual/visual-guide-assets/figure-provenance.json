@@ -1,0 +1,282 @@
+[
+  {
+    "id": "overview",
+    "source": "overview.png",
+    "source_sha256": "42acfb1eafe4bf3cf4ffdb9b752d9c5123ad64f8427bd6bb29eef19d76c036d9",
+    "figure_sha256": "0254a82f564ef1e5757b14606ff70de0486247964cf06ecb9b5b70db29503191",
+    "crop": [
+      280,
+      185,
+      1280,
+      365
+    ],
+    "vector_highlight_count": 4,
+    "url": "https://app.powerbi.com/groups/me/reports/b4918716-5cb3-4644-bacd-a541bd3f8935/55df9ec20035a054cd3d?experience=power-bi"
+  },
+  {
+    "id": "retailers",
+    "source": "retailer-dropdown.png",
+    "source_sha256": "2fe77b8e867519263659f919cc52ba63a56009ffe065d779484e1ae9d8386b7e",
+    "figure_sha256": "773365fd22369f0e3e9a69fa3b89879114f6415b4d3f12ad584286e0302b1545",
+    "crop": [
+      280,
+      265,
+      660,
+      385
+    ],
+    "vector_highlight_count": 2,
+    "url": "same dashboard Overview page"
+  },
+  {
+    "id": "compare",
+    "source": "compare.png",
+    "source_sha256": "9492d83f9b4f7767dc4fce03852e00deb21661e07ce92a45e709f2738528625a",
+    "figure_sha256": "5e80265851a350acf637c56e8da343a43c4646930628cdc47a7758b12eb1f67e",
+    "crop": [
+      280,
+      250,
+      1280,
+      290
+    ],
+    "vector_highlight_count": 3,
+    "url": "dashboard Compare page"
+  },
+  {
+    "id": "compare-review-links",
+    "source": "compare-review-links.png",
+    "source_sha256": "cb299c9ce6b454699ef5c52111093ae1453b188778ee9b5e158ce2b657180683",
+    "figure_sha256": "440feb2e1c79981c4ea9e9f2edc4c6b6625a8a65ca02eb5913492b6011b85da9",
+    "crop": [
+      280,
+      483,
+      1280,
+      380
+    ],
+    "vector_highlight_count": 2,
+    "url": "dashboard Compare page lower section"
+  },
+  {
+    "id": "products",
+    "source": "products.png",
+    "source_sha256": "f55db22aafb938cf3f89a076d0b6e70f0646c7f6b223e10b638809a513135280",
+    "figure_sha256": "73013fe3529fdb3f76bcb5d51b0254621548afdd99d8f0ee7942d7ba27e97205",
+    "crop": [
+      280,
+      266,
+      1280,
+      203
+    ],
+    "vector_highlight_count": 3,
+    "url": "dashboard Products page"
+  },
+  {
+    "id": "voice",
+    "source": "customer-voice-details.png",
+    "source_sha256": "2b8e3f89fc445ad151d0cda73ba4824b7261eebe4fae7cbcf81df7ccde7dd41c",
+    "figure_sha256": "7c3b1f34d09036aaf8d08f437bbf2f04c9cab0fef1b4130a002f0368e97f2897",
+    "crop": [
+      280,
+      128,
+      1280,
+      425
+    ],
+    "vector_highlight_count": 3,
+    "url": "dashboard Customer Voice page"
+  },
+  {
+    "id": "reviews",
+    "source": "reviews-table.png",
+    "source_sha256": "635c201d38dc9037b5bbcd3be3e9b182162561f74d738934e14bce4c079a6043",
+    "figure_sha256": "4e353f63bac565c68d5ebbd86045b92fe414201926673389b27440907ec1e273",
+    "crop": [
+      285,
+      365,
+      1275,
+      417
+    ],
+    "vector_highlight_count": 2,
+    "url": "dashboard Reviews page"
+  },
+  {
+    "id": "review-detail",
+    "source": "review-detail.png",
+    "source_sha256": "6d68447d7e43529c977cf313036202250c8928195f1ee7ceaca3e339286b7ec3",
+    "figure_sha256": "a87e7deedcd323055d87074502af6d4f9dc9c9164f628ef5538bc8f01e186269",
+    "crop": [
+      285,
+      488,
+      1275,
+      350
+    ],
+    "vector_highlight_count": 2,
+    "url": "dashboard Reviews page selected review example"
+  },
+  {
+    "id": "insights",
+    "source": "insights.png",
+    "source_sha256": "d6a01160819e52cc24d6a4b97c802aa914694541b74e6b67cdba6a4705ae78ca",
+    "figure_sha256": "a6fe2df53ff5ce4db12b115e56d723334eba5aebe25b9004455e3846655571eb",
+    "crop": [
+      280,
+      275,
+      1280,
+      548
+    ],
+    "vector_highlight_count": 3,
+    "url": "dashboard Insights page"
+  },
+  {
+    "id": "reporting",
+    "source": "reporting.png",
+    "source_sha256": "5b0ea8c3b42a11cbe68d1fc1ad21561d3d6952f724a40518572888fe74b7690d",
+    "figure_sha256": "77fd8de9fe93e5220de31bcbb75a4a417fed7c2ec15cf60fe50eeffde4db9c6c",
+    "crop": [
+      250,
+      290,
+      1150,
+      505
+    ],
+    "vector_highlight_count": 2,
+    "url": "https://kidde-intelligence-reporting.truepoint-co-5031.chatgpt.site"
+  },
+  {
+    "id": "downloads",
+    "source": "report-downloads.png",
+    "source_sha256": "d40386263ae225c652de92a0ed21c1bece6b98c985232e111c2b638da17f68ad",
+    "figure_sha256": "dd06cdca36733d615875bd6b23a2ae34bae5ff23cf11b8b308a94dbeedcaf729",
+    "crop": [
+      270,
+      8,
+      1110,
+      405
+    ],
+    "vector_highlight_count": 2,
+    "url": "private reporting site results section"
+  },
+  {
+    "id": "repository",
+    "source": "github-repository.png",
+    "source_sha256": "efef5497a0fc05b00881117a2117737306457025dd19277fd0840de72f2a777a",
+    "figure_sha256": "1cf88c04e0f7dd40f4e12f1b1b0fd1672fecb4b1db7c2d0c3088618c1d3da7ad",
+    "crop": [
+      215,
+      52,
+      925,
+      765
+    ],
+    "vector_highlight_count": 3,
+    "url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-"
+  },
+  {
+    "id": "actions",
+    "source": "github-actions.png",
+    "source_sha256": "27427db10b7617b862d80e785777d592d96cc79dea88fd7b97b3a94f2e2e386f",
+    "figure_sha256": "3323322d37ad6deaefc186214e10c7000733e67d8058c4eb84eae951fba691b5",
+    "crop": [
+      5,
+      105,
+      1620,
+      330
+    ],
+    "vector_highlight_count": 3,
+    "url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/workflows/kidde-provider-weekly.yml"
+  },
+  {
+    "id": "run-form",
+    "source": "github-run-form.png",
+    "source_sha256": "d1c305ebff3e3d0d04165f74ae703ba639f7d34c94c30dd171a33d704e95d1de",
+    "figure_sha256": "f273ed13d8fbecae818b21de4963efe0c059e4c46cf28499cffeb29169539989",
+    "crop": [
+      1237,
+      155,
+      337,
+      337
+    ],
+    "vector_highlight_count": 4,
+    "url": "GitHub provider workflow manual run panel"
+  },
+  {
+    "id": "run-summary",
+    "source": "github-run-summary.png",
+    "source_sha256": "85b3f6851f26f38890f68bcad866a424adeb9bf560d487be72d350a324fef76f",
+    "figure_sha256": "44d1600de9864ebbb500d31046c7562f96025501c74c2234a81c9a29081f357a",
+    "crop": [
+      350,
+      300,
+      1250,
+      495
+    ],
+    "vector_highlight_count": 1,
+    "url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/43266759995"
+  },
+  {
+    "id": "job-log",
+    "source": "github-job-log.png",
+    "source_sha256": "5531beab53073c3d41f383be4c66b9f2af7acfb72f4daa3f0665cf0d1a5b40d4",
+    "figure_sha256": "61238b684ca1d144f3a3f6e6a0d8352af082b36a983e8697b91512e07cdbb8bd",
+    "crop": [
+      365,
+      429,
+      1265,
+      253
+    ],
+    "vector_highlight_count": 2,
+    "url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/43266759995/job/131352284210"
+  },
+  {
+    "id": "artifacts",
+    "source": "github-artifacts.png",
+    "source_sha256": "6b6c93e90a4874401da131092c767cc12f5d8cde1eb849390dc5709dba13bdab",
+    "figure_sha256": "9a8e7dec3fe47c3493e90dbd6be3ff4f6cee911937d2f3e34c7ac1c262011c13",
+    "crop": [
+      365,
+      570,
+      1266,
+      220
+    ],
+    "vector_highlight_count": 2,
+    "url": "GitHub pilot run Artifacts section"
+  },
+  {
+    "id": "checkpoint",
+    "source": "github-checkpoint.png",
+    "source_sha256": "c7d8a05c301bb54808aaa8f52c483f09aa3650f72198f09406bb4ec8521c753f",
+    "figure_sha256": "1543520865f64a1e5ef1b190eb8d77de0ed868eea76b0a2f3193976b22d7cb73",
+    "crop": [
+      375,
+      345,
+      750,
+      220
+    ],
+    "vector_highlight_count": 2,
+    "url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/blob/weekly-provider-state/provider-credit-state.json"
+  },
+  {
+    "id": "secrets",
+    "source": "github-secrets.png",
+    "source_sha256": "ee98eeb4d60171dbbfe403b6a04731744d076eb6499b9243b54e7cb5d2f2f728",
+    "figure_sha256": "cdddc08df633aee5a9863452441cc4444019c0ec0d967839ddd96443c039fc34",
+    "crop": [
+      203,
+      540,
+      1235,
+      257
+    ],
+    "vector_highlight_count": 2,
+    "url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/settings/secrets/actions"
+  },
+  {
+    "id": "scaling",
+    "source": "reading-scale.png",
+    "source_sha256": "3395253b64ba4e280f6e92b9c8515ef4f423a90b2adc3f440e95e9d91efd3445",
+    "figure_sha256": "3cb40d7bc382e1ea28e921fd0afbcd2bdcc37d33822ff2e2c8aa4b7c037cea3a",
+    "crop": [
+      70,
+      45,
+      775,
+      365
+    ],
+    "vector_highlight_count": 1,
+    "url": "Power BI Viewing ribbon Zoom menu"
+  }
+]

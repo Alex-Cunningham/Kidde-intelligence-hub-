@@ -1,0 +1,383 @@
+{
+  "version": "1.3",
+  "section_links": 23,
+  "quick_question_links": 12,
+  "internal_hyperlinks": 81,
+  "bookmark_count": 46,
+  "figure_count": 20,
+  "all_targets_exist": true,
+  "links": [
+    {
+      "text": "Choose one retailer, combine retailers or exclude Amazon",
+      "target": "section_5"
+    },
+    {
+      "text": "Compare Kidde with one competitor",
+      "target": "section_6"
+    },
+    {
+      "text": "Drill into a model, category, power source or sensor",
+      "target": "section_7"
+    },
+    {
+      "text": "Read the full review behind a score",
+      "target": "section_9"
+    },
+    {
+      "text": "Investigate support, chirping or recurring complaints",
+      "target": "section_8"
+    },
+    {
+      "text": "Create a PDF or CSV report in minutes",
+      "target": "section_11"
+    },
+    {
+      "text": "Run the weekly GitHub job safely",
+      "target": "section_12"
+    },
+    {
+      "text": "Find logs, artifacts and the reason a job is red",
+      "target": "section_17"
+    },
+    {
+      "text": "Fix a blank page, odd scale or unexpected numbers",
+      "target": "section_16"
+    },
+    {
+      "text": "Find the right files and test a code fix",
+      "target": "section_20"
+    },
+    {
+      "text": "Check access or missing credentials",
+      "target": "section_18"
+    },
+    {
+      "text": "Understand what must happen before new data goes live",
+      "target": "section_14"
+    },
+    {
+      "text": "Purpose ownership and operating standard",
+      "target": "section_0"
+    },
+    {
+      "text": "Current release and known boundaries",
+      "target": "section_1"
+    },
+    {
+      "text": "Start a session and answer a simple question",
+      "target": "section_2"
+    },
+    {
+      "text": "How data moves through the system",
+      "target": "section_3"
+    },
+    {
+      "text": "Metrics and interpretation",
+      "target": "section_4"
+    },
+    {
+      "text": "Overview procedure",
+      "target": "section_5"
+    },
+    {
+      "text": "Compare procedure",
+      "target": "section_6"
+    },
+    {
+      "text": "Products and model selection procedure",
+      "target": "section_7"
+    },
+    {
+      "text": "Customer Voice procedure",
+      "target": "section_8"
+    },
+    {
+      "text": "Reviews and evidence reading procedure",
+      "target": "section_9"
+    },
+    {
+      "text": "Insights and business interpretation",
+      "target": "section_10"
+    },
+    {
+      "text": "Create a report in minutes",
+      "target": "section_11"
+    },
+    {
+      "text": "Weekly data operations procedure",
+      "target": "section_12"
+    },
+    {
+      "text": "Evidence identity and exception handling",
+      "target": "section_13"
+    },
+    {
+      "text": "Candidate approval publication and rollback",
+      "target": "section_14"
+    },
+    {
+      "text": "Six page acceptance checklist",
+      "target": "section_15"
+    },
+    {
+      "text": "When the dashboard is offline or wrong",
+      "target": "section_16"
+    },
+    {
+      "text": "When collection or reporting fails",
+      "target": "section_17"
+    },
+    {
+      "text": "Access backups and separation of duties",
+      "target": "section_18"
+    },
+    {
+      "text": "Handoff training and recurring checks",
+      "target": "section_19"
+    },
+    {
+      "text": "System register and engineering commands",
+      "target": "section_20"
+    },
+    {
+      "text": "Implementation register and next build gates",
+      "target": "section_21"
+    },
+    {
+      "text": "Reference guidance and document control",
+      "target": "section_22"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    },
+    {
+      "text": "Back to contents",
+      "target": "toc"
+    },
+    {
+      "text": "Find an answer",
+      "target": "questions"
+    }
+  ],
+  "anchors": [
+    "top",
+    "questions",
+    "toc",
+    "section_0",
+    "section_1",
+    "section_2",
+    "section_3",
+    "section_4",
+    "section_5",
+    "fig_overview",
+    "fig_retailers",
+    "section_6",
+    "fig_compare",
+    "fig_compare_review_links",
+    "section_7",
+    "fig_products",
+    "section_8",
+    "fig_voice",
+    "section_9",
+    "fig_reviews",
+    "fig_review_detail",
+    "section_10",
+    "fig_insights",
+    "section_11",
+    "fig_reporting",
+    "fig_downloads",
+    "section_12",
+    "fig_actions",
+    "fig_run_form",
+    "section_13",
+    "section_14",
+    "section_15",
+    "section_16",
+    "fig_scaling",
+    "section_17",
+    "fig_run_summary",
+    "fig_job_log",
+    "fig_artifacts",
+    "fig_checkpoint",
+    "section_18",
+    "fig_secrets",
+    "section_19",
+    "section_20",
+    "fig_repository",
+    "section_21",
+    "section_22"
+  ]
+}
