@@ -1,0 +1,42 @@
+name: Kidde pipeline engineering checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - tools/release_runtime/**
+      - tools/provider_runtime/**
+      - .github/workflows/kidde-pipeline-checks.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Source and escrow regression tests, no paid requests
+        working-directory: tools/provider_runtime
+        run: python -m unittest discover -s tests -q
+      - name: Database, immutable release and recovery regression tests
+        run: python -m unittest discover -s tools/release_runtime/tests -q
+      - name: Record actual end-to-end readiness separately from passing code tests
+        run: |
+          python tools/release_runtime/readiness.py --output readiness.json
+          python - <<'PY'
+          import json,os
+          r=json.load(open('readiness.json'))
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+            f.write('## Engineering checks passed; live end-to-end readiness: '+str(r['end_to_end_ready'])+'\n\n')
+            f.write('These tests make no provider requests or accepted-data changes.\n\n')
+            for b in r['blockers']:f.write('- '+b['component']+': '+b['reason']+'\n')
+          PY
+      - uses: actions/upload-artifact@v5
+        with:
+          name: kidde-pipeline-readiness
+          path: readiness.json
+          if-no-files-found: error
+          retention-days: 30

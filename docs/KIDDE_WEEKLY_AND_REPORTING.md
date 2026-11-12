@@ -1,3 +1,13 @@
+## Unattended integration continuation — November 12
+
+The weekly system is still **not end-to-end ready**. The user requested completion and confirmed that a Microsoft administrator must provision the missing automation identity. [The exact administrator setup](automation/MICROSOFT_ADMIN_SETUP.md), branch-bound federation configuration and a reviewed-source query template are prepared. None of that access or model migration has been applied.
+
+`tools/release_runtime/` now contains an isolated immutable database/release engine, publication outbox, restart reconciliation and engineering regression tests. It is not yet wired to real Microsoft or reporting-service publication adapters. The new engineering workflow records passing tests separately from actual readiness.
+
+A prepaid Target probe returned eight cards, only two dated 2026. One has literal text/date/rating matching an existing Target identity; the other matches an Amazon review and lacks original/syndication context. Neither was imported. The provider documents an eight-card ceiling with no pagination. Amazon's exact reviews endpoint was refused by the existing key restriction. The user approved adding that endpoint; the website's endpoint picker did not apply the selection, so the key remains restricted. The refusal was narrowed to the Amazon route using hash-verified original evidence; healthy API.SH routes remain usable. Original dispatches and all reserved credits remain unchanged. No blocked Amazon retry was made.
+
+The accepted release remains `rebuilt-35465-nov11`, 35,465 overall / 23,068 dated 2026. Production SQL, Power BI and the protected native snapshot were not changed. No subscription was reactivated, allowance reset or new purchase made.
+
 ## Visual operating guide — version 1.3.1
 
 The shared operating manual now includes 12 question-based quick links, 23 linked sections, return navigation and 20 annotated screenshots. Dashboard controls, report generation, GitHub runs, logs, artifacts, checkpoints and safe repair procedures are illustrated. The editable source, unchanged screenshot originals, annotations and document are backed up in `docs/operating_manual/`. This is documentation only; source qualification and release gates remain in effect.

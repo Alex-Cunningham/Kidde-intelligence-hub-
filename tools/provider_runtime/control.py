@@ -112,3 +112,52 @@ class Escrow:
         self.store.commit(new)
         self.state = new
 
+    def isolate_verified_endpoint_refusal(self, request_id, original_response):
+        """Narrow one documented API.SH endpoint refusal; never refund allowance.
+
+        Preserve the original attempt and record a separate resolution. Only an
+        exact retained 403 allowed-route response qualifies. Authentication,
+        quota, unknown outcomes and other unresolved attempts stay account-held.
+        """
+        row = self.state["attempts"].get(request_id)
+        if not row or row.get("provider") != "apish" or row.get("http_status") != 403:
+            raise ControlError("EXACT_ENDPOINT_REFUSAL_REQUIRED")
+        if hashlib.sha256(original_response).hexdigest() != row.get("response_sha256"):
+            raise ControlError("RESPONSE_HASH_MISMATCH")
+        try:
+            payload = json.loads(original_response)
+        except ValueError:
+            raise ControlError("EXACT_ENDPOINT_REFUSAL_REQUIRED") from None
+        allowed = payload.get("allowed_routes")
+        if (payload.get("success") is not False or not isinstance(allowed, list) or
+                not allowed or any(not isinstance(v, str) for v in allowed) or
+                not isinstance(payload.get("error"), str) or
+                not payload["error"].startswith("this API key isn't allowed to call /amazon/v1/reviews:") or
+                row.get("route") != "apish_amazon" or
+                any(v in ("*", "/amazon/*", "/amazon/v1/reviews") for v in allowed)):
+            raise ControlError("EXACT_ENDPOINT_REFUSAL_REQUIRED")
+        resolutions = self.state.get("hold_resolutions", {})
+        if request_id in resolutions:
+            return
+        for other_id, attempt in self.state["attempts"].items():
+            if other_id == request_id or attempt.get("provider") != "apish":
+                continue
+            if (attempt.get("state") != "captured" or attempt.get("http_status") != 200 or
+                    attempt.get("schema_ok") is not True or type(attempt.get("actual_units")) is not int or
+                    attempt["actual_units"] > attempt["reserved_units"]):
+                raise ControlError("OTHER_ACCOUNT_FAILURE_UNRESOLVED")
+        current_hold = self.state["account_holds"].get("apish")
+        if current_hold not in ("PROVIDER_ACCESS_OR_TRANSPORT_FAILURE", "UNVERIFIED_OR_EXCESS_PROVIDER_CHARGE"):
+            raise ControlError("ACCOUNT_HOLD_NOT_THIS_REFUSAL")
+        new = copy.deepcopy(self.state)
+        del new["account_holds"]["apish"]
+        new["route_holds"]["apish_amazon"] = "EXACT_ENDPOINT_PERMISSION_REFUSED"
+        new.setdefault("hold_resolutions", {})[request_id] = {
+            "kind": "ACCOUNT_TO_EXACT_ENDPOINT_SCOPE",
+            "response_sha256": row["response_sha256"],
+            "evidence": "Original API.SH 403 identifies only the disallowed Amazon reviews endpoint",
+            "reserved_units_not_refunded": row["reserved_units"],
+            "resolved_at": self.now().isoformat()}
+        self.store.commit(new)
+        self.state = new
+

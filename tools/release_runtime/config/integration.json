@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "accepted_release": "rebuilt-35465-nov11",
+  "accepted_source_sha256": "baedb952479a36e52b5517e90193509fc3cd1bacad6b377776bc96ac2c3e6186",
+  "expected_rows": 35465,
+  "expected_2026": 23068,
+  "production_azure_sql_writes": false,
+  "protected_native_mutation": false,
+  "retailers": [
+    "Amazon",
+    "Home Depot",
+    "Walmart",
+    "Target",
+    "Best Buy",
+    "Kidde.com",
+    "Lowe's"
+  ],
+  "source_routes": {
+    "Amazon": {
+      "route": "apish_amazon",
+      "status": "BLOCKED_KEY_ENDPOINT_RESTRICTION",
+      "limit": "No paging; top public cards, potential other-marketplace fallback",
+      "approved_endpoint_change": "Approved by user; provider single-endpoint picker did not apply selection; permissions remain unchanged"
+    },
+    "Target": {
+      "route": "scavio_target",
+      "status": "CAPTURED_EIGHT_CARD_SAMPLE_PENDING_IDENTITY_QUALIFICATION",
+      "limit": "Eight anonymous review bodies; no paging",
+      "evidence_sha256": "9ae90a6a1e1db35ca53437c083d0005a9b2bd1450ceaf6da20a4cad82710c589"
+    },
+    "Walmart": {
+      "route": "scavio_walmart",
+      "status": "BLOCKED_LISTING_PROVENANCE"
+    },
+    "Home Depot": {
+      "route": "scavio_homedepot",
+      "status": "CAPTURED_PENDING_SOURCE_QUALIFICATION"
+    },
+    "Best Buy": {
+      "route": "apish_bestbuy",
+      "status": "CAPTURED_PENDING_SOURCE_QUALIFICATION"
+    },
+    "Lowe's": {
+      "route": "apish_lowes",
+      "status": "CAPTURED_PENDING_SOURCE_QUALIFICATION"
+    },
+    "Kidde.com": {
+      "route": null,
+      "status": "BLOCKED_AUTOMATED_SUBMISSION_DATE_FEED_UNAVAILABLE"
+    }
+  },
+  "machine_publication": {
+    "status": "MICROSOFT_ADMIN_SETUP_REQUIRED",
+    "tenant_id": null,
+    "application_id": null,
+    "workspace_id": null,
+    "semantic_model_id": "0b7a2f44-54b1-4565-a66d-415188d9cad7",
+    "current_report_id": "b4918716-5cb3-4644-bacd-a541bd3f8935",
+    "sharepoint_site": "https://truepointagency.sharepoint.com/sites/TruePointDocuments",
+    "approved_folder": null,
+    "reporting_service_machine_ingest": false,
+    "sharepoint_drive_id": null,
+    "sharepoint_folder_item_id": null,
+    "administrator_setup_requested": true
+  }
+}

@@ -88,4 +88,37 @@ class ProviderControlTests(unittest.TestCase):
         targets[0]['page']=2
         with self.assertRaises(ValueError):validate_targets(targets)
 
+    def refusal(self):
+        import hashlib
+        raw=json.dumps({'success':False,'error':"this API key isn't allowed to call /amazon/v1/reviews: its allowed endpoints are set at https://app.api.sh/keys",'allowed_routes':['/lowes/*']}).encode()
+        self.escrow.reserve('a','apish','apish_amazon',1)
+        self.escrow.finish('a',response_sha256=hashlib.sha256(raw).hexdigest(),actual_units=None,status=403,schema_ok=False)
+        return raw
+
+    def test_exact_endpoint_refusal_does_not_globally_block_healthy_routes(self):
+        raw=self.refusal()
+        self.escrow.isolate_verified_endpoint_refusal('a',raw)
+        self.assertNotIn('apish',self.escrow.state['account_holds'])
+        self.escrow.reserve('b','apish','apish_lowes',1)
+        with self.assertRaisesRegex(ControlError,'SOURCE_HOLD'):
+            self.escrow.reserve('c','apish','apish_amazon',1)
+        self.assertEqual(self.escrow.state['attempts']['a']['reserved_units'],1)
+
+    def test_refusal_resolution_requires_original_response_bytes(self):
+        self.refusal()
+        with self.assertRaisesRegex(ControlError,'HASH_MISMATCH'):
+            self.escrow.isolate_verified_endpoint_refusal('a',b'{}')
+
+    def test_endpoint_resolution_cannot_clear_other_unknown_outcome(self):
+        raw=self.refusal()
+        self.escrow.state['attempts']['other']={'provider':'apish','state':'dispatching'}
+        with self.assertRaisesRegex(ControlError,'OTHER_ACCOUNT_FAILURE'):
+            self.escrow.isolate_verified_endpoint_refusal('a',raw)
+
+    def test_refusal_resolution_preserves_original_receipt_and_is_idempotent(self):
+        raw=self.refusal();prior=copy.deepcopy(self.escrow.state['attempts'])
+        self.escrow.isolate_verified_endpoint_refusal('a',raw)
+        self.escrow.isolate_verified_endpoint_refusal('a',raw)
+        self.assertEqual(self.escrow.state['attempts'],prior)
+
 if __name__=='__main__':unittest.main()

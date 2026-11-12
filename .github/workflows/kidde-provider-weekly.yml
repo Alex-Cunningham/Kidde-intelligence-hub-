@@ -36,6 +36,9 @@ jobs:
           python-version: '3.12'
       - name: Verify escrow, evidence and provider regressions
         run: python -m unittest discover -s tests -q
+      - name: Verify immutable release and publication recovery regressions
+        working-directory: tools/release_runtime
+        run: python -m unittest discover -s tests -q
       - name: Capture within fixed prepaid allowance
         id: collection
         continue-on-error: true
@@ -56,6 +59,18 @@ jobs:
         with:
           name: kidde-provider-${{ github.run_id }}-${{ github.run_attempt }}
           path: tools/provider_runtime/artifacts
+          if-no-files-found: error
+          retention-days: 30
+      - name: Record missing full-pipeline integration gates
+        if: always()
+        working-directory: tools/release_runtime
+        run: python readiness.py --output ../provider_runtime/artifacts/end-to-end-readiness.json
+      - name: Preserve end-to-end readiness separately
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: kidde-end-to-end-readiness-${{ github.run_id }}
+          path: tools/provider_runtime/artifacts/end-to-end-readiness.json
           if-no-files-found: error
           retention-days: 30
       - name: Surface incomplete or unqualified capture
