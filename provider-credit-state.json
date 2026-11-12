@@ -28,8 +28,12 @@
       "provider": "scavio",
       "route": "scavio_homedepot",
       "reserved_units": 2,
-      "state": "dispatching",
-      "at": "2026-11-12T17:11:45.809890+00:00"
+      "state": "captured",
+      "at": "2026-11-12T17:11:45.809890+00:00",
+      "response_sha256": "761df84a6f41bd3ac963fc07f56b584ecc833de5a5cb5764fc4d8417431b9ef7",
+      "actual_units": 2,
+      "http_status": 200,
+      "schema_ok": true
     }
   },
   "account_holds": {},
