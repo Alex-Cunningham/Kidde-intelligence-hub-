@@ -28,8 +28,13 @@ The protected native table remains embedded and was not changed.
 
 The Monday **09:00 Central** weekly schedule is saved under the existing owner,
 after the 07:00 collector. Only the existing model-owner failure notification is
-selected. The first on-demand refresh from this source is under verification;
-a saved schedule alone does not prove a completed refresh or new-data delivery.
+selected. The first on-demand refresh completed November 12 at 17:09:21 Central (request
+`e194e2db-a05f-4b28-ab0a-a18c1c568a9a`). An independent post-refresh DAX query
+reconciled 35,465 rows, 23,068 dated 2026, rating sum 143,086 and 30,745 nonblank
+review texts. Protected native remains 4,450 rows / rating sum 12,100. Six report
+pages loaded with populated data and no observed model errors. This was a
+source-change rendering check, not exhaustive interaction acceptance. A completed
+refresh of the same accepted seed does not prove new-review delivery.
 
 GitHub-to-SharePoint delivery and reporting mirror publication still need
 implementation and acceptance. Built-in refresh does not itself collect or deliver

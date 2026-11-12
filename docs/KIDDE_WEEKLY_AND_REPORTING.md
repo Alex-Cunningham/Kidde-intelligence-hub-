@@ -7,9 +7,11 @@ The replacement model now reads the accepted JSON envelope from the team SharePo
 `automated-data` folder through **Kidde weekly data — existing account**. Power BI
 confirmed the source change and connection mapping. The saved schedule is Monday
 09:00 Central under the existing account, with only model-owner failure notifications.
-The first source refresh is under verification; do not call the full pipeline ready.
+The first source refresh completed November 12 at 17:09:21 Central. Independent
+post-refresh DAX results matched the baseline below, including the native snapshot.
+All six pages loaded with populated visuals. This does not make the full pipeline ready.
 
-Baseline independently queried before source change: **35,465 observations / 23,068
+Baseline independently queried before source change and after completed refresh: **35,465 observations / 23,068
 dated 2026 / rating sum 143,086 / 30,745 nonblank review texts**. Protected native:
 **4,450 rows / rating sum 12,100**. Source file uploaded and downloaded byte-identically.
 
