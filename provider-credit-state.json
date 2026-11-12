@@ -45,6 +45,13 @@
       "actual_units": 1,
       "http_status": 200,
       "schema_ok": true
+    },
+    "nov12-routequalification-v1:apish_amazon:B0CY3BZCX9:1": {
+      "provider": "apish",
+      "route": "apish_amazon",
+      "reserved_units": 5,
+      "state": "dispatching",
+      "at": "2026-11-12T19:44:05.924679+00:00"
     }
   },
   "account_holds": {},
