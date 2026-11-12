@@ -152,6 +152,8 @@ for i,(title,paragraphs) in enumerate(SECTIONS):
 D.core_properties.title=TITLE;D.core_properties.subject=SUBTITLE;D.core_properties.author='TruePoint Agency';D.core_properties.version=VERSION
 for node in list(D.styles.element.iter(qn('w:pBdr'))):node.getparent().remove(node)
 for node in list(D.element.iter(qn('w:pBdr'))):node.getparent().remove(node)
+# Word for the web requires paragraph properties before bookmark markers.
+assert all(p.pPr is None or p[0] is p.pPr for p in D.element.iter(qn('w:p')))
 D.save(ROOT/'Kidde_Intelligence_Hub_Operating_Manual.docx')
 assert set(x['target'] for x in links)<=set(anchors)
 assert len(anchors)==len(set(anchors))
