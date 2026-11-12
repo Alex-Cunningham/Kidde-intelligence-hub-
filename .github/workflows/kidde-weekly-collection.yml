@@ -65,7 +65,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Require a successful collection disposition
-        if: always()
+        if: always() && (github.event_name == 'schedule' || inputs.collect)
         env:
           OUTCOME: ${{ steps.collection.outcome }}
         run: |

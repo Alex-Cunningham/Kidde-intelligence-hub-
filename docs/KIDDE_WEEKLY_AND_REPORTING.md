@@ -1,6 +1,6 @@
 # Kidde weekly operations and reporting
 
-Owner and backup operator: Dmitri (assignment provisional; access must be granted to his confirmed account).
+Ownership remains under the existing account. Any trained, authorized team member may operate the system using these procedures. No named backup is assigned.
 
 ## Live entry points
 
@@ -47,3 +47,7 @@ The site has the same dates, one-competitor selector, retailer multi-select, pre
 ## Completion standard
 
 An unattended refresh is complete only after actual source capture, schema/identity checks, duplicate replay, candidate reconciliation, approved release publication, live report count checks and download verification. Until four missing adapters and candidate-to-report promotion are implemented and accepted, the system is not fully unattended end to end.
+
+## First cloud pilot
+
+Run 43256958235 passed all 50 original regression checks and preserved its blocked-source artifacts. Home Depot and Lowe's returned HTTP 403; Walmart presented a human-verification challenge. No source observations were accepted. A run-manifest scope defect was also found and corrected with a regression test (51 checks now). Do not repeat the blocked retailer requests to test this correction; use validation-only dispatch. These access restrictions prevent unattended cloud acquisition until a supported provider feed or authorized accessible runner is established.

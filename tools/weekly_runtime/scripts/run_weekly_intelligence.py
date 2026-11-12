@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.orchestration.weekly import WeeklyOrchestrator, sha256_file  # noqa: E402
+from src.orchestration.weekly import WeeklyOrchestrator, sha256_file, canonical_sha256  # noqa: E402
 from src.processing.weekly_source import load_contract  # noqa: E402
 from src.weekly_agents.collection import collect_source, playwright_fetcher  # noqa: E402
 from src.weekly_agents.configuration import load_weekly_config, validate_environment  # noqa: E402
@@ -188,8 +188,19 @@ def _build_spec(config: dict[str, Any], run_id: str, week_of: date, run_root: Pa
                 sources: list[tuple[str, dict[str, Any]]]) -> dict[str, Any]:
     rows = []
     for key, source in sources:
+        template = (ROOT / source["target_manifest"]).resolve()
+        manifest = json.loads(template.read_text())
+        manifest.pop("content_sha256", None)
+        manifest.update(run_id=run_id, week_of=week_of.isoformat(), template_sha256=sha256_file(template))
+        manifest["content_sha256"] = canonical_sha256(manifest)
+        bound = run_root / "manifests" / (key + ".json")
+        bound.parent.mkdir(parents=True, exist_ok=True)
+        if bound.exists() and json.loads(bound.read_text()) != manifest:
+            raise ValueError("bound run manifest changed; preserve checkpoint and start a new run")
+        if not bound.exists():
+            _write_json(bound, manifest)
         rows.append({"source_key": key, "display_name": source["display_name"],
-            "browser_required": True, "target_manifest": source["target_manifest"],
+            "browser_required": True, "target_manifest": str(bound),
             "target_id_field": source["target_id_field"],
             "capture_root": str((run_root / "capture" / key).resolve()),
             "limits": {name: int(source[name]) for name in (

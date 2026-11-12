@@ -151,5 +151,20 @@ class WeeklyAgentsV1Tests(unittest.TestCase):
         self.assertEqual(len(calls), 1)
         self.assertEqual(result['totals']['targets_blocked'], 2)
 
+
+    def test_portable_template_is_bound_to_each_run_without_changing_original(self):
+        from scripts.run_weekly_intelligence import _build_spec
+        from datetime import date
+        template = self.root / 'template.json'
+        template.write_text(json.dumps({'run_id':'old-run','targets':[]}))
+        original = template.read_bytes()
+        source = {'target_manifest':str(template),'display_name':'Home Depot US','target_id_field':'internet_id', 'max_targets':1,'max_pages_per_target':1,'max_pages':1,'max_raw_reviews':10}
+        spec = _build_spec({},'new-run',date(2026,11,12),self.root/'run',[('home_depot_us',source)])
+        bound = json.loads(Path(spec['sources'][0]['target_manifest']).read_text())
+        self.assertEqual(bound['run_id'],'new-run')
+        self.assertEqual(template.read_bytes(),original)
+        digest=bound.pop('content_sha256')
+        self.assertEqual(digest,canonical_sha256(bound))
+
 if __name__ == "__main__":
     unittest.main()
