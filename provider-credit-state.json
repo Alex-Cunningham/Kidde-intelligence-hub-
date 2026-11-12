@@ -50,10 +50,16 @@
       "provider": "apish",
       "route": "apish_amazon",
       "reserved_units": 5,
-      "state": "dispatching",
-      "at": "2026-11-12T19:44:05.924679+00:00"
+      "state": "captured",
+      "at": "2026-11-12T19:44:05.924679+00:00",
+      "response_sha256": "1689bd97b92098c3cc7f0db3c85f34f83bb644cff00af43ac1c90e3b9afd9e25",
+      "actual_units": null,
+      "http_status": 403,
+      "schema_ok": false
     }
   },
-  "account_holds": {},
+  "account_holds": {
+    "apish": "PROVIDER_ACCESS_OR_TRANSPORT_FAILURE"
+  },
   "route_holds": {}
 }
