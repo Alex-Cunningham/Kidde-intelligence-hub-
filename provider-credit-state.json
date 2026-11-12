@@ -23,6 +23,13 @@
       "actual_units": 1,
       "http_status": 200,
       "schema_ok": true
+    },
+    "github-43266759995-1:scavio_homedepot:337593875:1": {
+      "provider": "scavio",
+      "route": "scavio_homedepot",
+      "reserved_units": 2,
+      "state": "dispatching",
+      "at": "2026-11-12T17:11:45.809890+00:00"
     }
   },
   "account_holds": {},
