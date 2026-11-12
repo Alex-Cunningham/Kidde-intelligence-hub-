@@ -2,9 +2,11 @@
 
 Use the [shared team guide](https://truepointagency.sharepoint.com/:w:/r/sites/TruePointDocuments/_layouts/15/Doc.aspx?sourcedoc=%7B92D85CD2-2068-465E-85FE-8B4EEFB0D82E%7D&action=default) for ordinary dashboard use and troubleshooting. Start with **Find an answer** or **Contents**. Each section links back.
 
-Prepared revision 1.3.1 includes 12 question links, 23 linked sections, 81 internal links and 20 annotated screenshots. Its local print render is 31 pages; Word may paginate differently. Screenshot examples were captured November 12, 2026.
+Saved revision 1.3.1 includes 12 question links, 23 linked sections, 81 internal links and 20 annotated screenshots. Its local print render is 31 pages; Word may paginate differently. Screenshot examples were captured November 12, 2026.
 
-The shared document currently contains version 1.3 with all navigation and screenshots. Revision 1.3.1 changes bookmark placement and direct heading formatting for Word compatibility; its final upload and live return-link test are pending a Mac unlock.
+The same existing SharePoint document now contains revision 1.3.1. Its downloaded text, all 81 links and all 20 image hashes match the local source. Live question, contents and return links passed.
+
+Use **View → Reading View** for the team reference. If the editing canvas shows an older revision, do not recreate or reupload the document. If image-based reading-view links stall, turn on **Accessibility Mode** in the reader toolbar. The final live navigation checks passed in that mode, including the troubleshooting shortcut, Back to contents, Overview and Find an answer.
 
 ## Files in this folder
 

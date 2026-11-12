@@ -1,0 +1,20 @@
+{
+  "version": "1.3.1",
+  "download_sha256": "8342a0c65a09062626735315d66a3f9b19a798424f046958c464f15d8ce2df5f",
+  "all_text_matches": true,
+  "image_hashes_match": true,
+  "internal_links": 81,
+  "all_link_targets_exist": true,
+  "images": 20,
+  "same_sharepoint_document_id": "92D85CD2-2068-465E-85FE-8B4EEFB0D82E",
+  "rendered_pages": 31,
+  "live_navigation": {
+    "status": "PASS",
+    "view": "Word Reading View with Accessibility Mode enabled",
+    "question_shortcut": "Find logs/artifacts -> When collection or reporting fails, page 22",
+    "back_to_contents": "page 22 -> Contents, page 2",
+    "contents_section": "Overview procedure -> page 6, annotated Figure 1 visible",
+    "find_an_answer": "page 6 -> cover, page 1"
+  },
+  "word_web_caveat": "Editing view cached revision 1.3. Reading View shows saved 1.3.1. Image-based reader stalled on return navigation; Accessibility Mode rendered destinations immediately and all four tested jumps passed."
+}
