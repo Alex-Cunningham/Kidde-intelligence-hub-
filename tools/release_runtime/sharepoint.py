@@ -15,7 +15,8 @@ MAX_BYTES = 64 * 1024 * 1024
 
 class GraphSource:
     def __init__(self, drive_id, item_id, token, *, expected_parent,
-                 download_host='truepointagency.sharepoint.com', transport=None):
+                 download_host='truepointagency.sharepoint.com', transport=None,
+                 conditional_replace_verified=False):
         if any(not isinstance(v,str) or not re.fullmatch(r'[A-Za-z0-9_!-]+',v)
                for v in (drive_id,item_id)):
             raise ValueError('PINNED_DRIVE_AND_FILE_IDS_REQUIRED')
@@ -24,6 +25,7 @@ class GraphSource:
         self._url = 'https://graph.microsoft.com/v1.0/drives/'+quote(drive_id)+'/items/'+quote(item_id)
         self._token, self._parent, self._download_host = token, expected_parent, download_host
         self._transport = transport
+        self._conditional_replace_verified = conditional_replace_verified
 
     def _request(self, method, url, body=None, extra=None):
         u=urlsplit(url)
@@ -69,6 +71,10 @@ class GraphSource:
         return canonical(value)==canonical(envelope)
 
     def put(self,envelope,*,idempotency_key):
+        # PUT /content documentation does not guarantee If-Match semantics.
+        # Prove rejection of an obsolete ETag on the approved tenant first.
+        if self._conditional_replace_verified is not True:
+            raise ValueError('CONDITIONAL_REPLACE_NOT_LIVE_VERIFIED')
         if idempotency_key!=envelope['release']:
             raise ValueError('IDEMPOTENCY_KEY_CONFLICT')
         existing,etag=self._read()

@@ -108,7 +108,8 @@ def main():
             from sharepoint import GraphSource
             token = os.environ.get(spec.get('token_env', ''), '')
             adapters[name] = GraphSource(spec.get('drive_id'), spec.get('file_item_id'),
-                token, expected_parent=manifest['accepted_parent'])
+                token, expected_parent=manifest['accepted_parent'],
+                conditional_replace_verified=spec.get('conditional_replace_live_verified', False))
             continue
         endpoint = os.environ.get(spec.get('secret_env', ''), '')
         if not endpoint or not spec.get('allowed_hosts'):

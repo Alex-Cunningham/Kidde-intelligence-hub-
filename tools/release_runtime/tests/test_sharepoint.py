@@ -15,7 +15,7 @@ class SharePointTests(unittest.TestCase):
     def setUp(self):
         self.stored=envelope('base',[row()]);self.writes=[];self.download_headers=None
         self.source=GraphSource('b!drive','file123','not-a-real-token',
-                                expected_parent='base',transport=self.transport)
+                                expected_parent='base',transport=self.transport,conditional_replace_verified=True)
     def transport(self,method,url,headers,body):
         if method=='PUT':
             self.writes.append(headers);self.stored=json.loads(body)
@@ -26,6 +26,11 @@ class SharePointTests(unittest.TestCase):
             return 302,{'location':'https://truepointagency.sharepoint.com/download?temporary-token=redacted'},b''
         self.download_headers=headers
         return 200,{},canonical(self.stored).encode()
+    def test_unverified_conditional_write_cannot_dispatch(self):
+        self.source._conditional_replace_verified=False
+        with self.assertRaisesRegex(ValueError,'NOT_LIVE_VERIFIED'):
+            self.source.put(envelope('new',[row(),row('Walmart:102')]),idempotency_key='new')
+        self.assertEqual([],self.writes)
     def test_upload_and_exact_readback(self):
         new=envelope('new',[row(),row('Walmart:102')])
         self.source.put(new,idempotency_key='new')

@@ -142,3 +142,13 @@ Current source blockers remain separate from administrator setup: Amazon is paus
 - [Refresh a dataset in a group](https://learn.microsoft.com/en-us/rest/api/power-bi/datasets/refresh-dataset-in-group)
 - [Refresh history](https://learn.microsoft.com/en-us/rest/api/power-bi/datasets/get-refresh-history-in-group)
 - [Execute Queries and service-principal limitations](https://learn.microsoft.com/en-us/rest/api/power-bi/datasets/execute-queries-in-group)
+
+### Conditional replacement acceptance
+
+Microsoft's simple `PUT /content` reference does not document an If-Match
+guarantee. The adapter therefore refuses mutations by default. Before setting
+`conditional_replace_live_verified`, demonstrate that an obsolete ETag is
+rejected without changing the approved file, and preserve that result. If the
+tenant ignores the condition, use a documented conditional publication design
+and repeat the concurrency test; do not merely set the flag. A mocked 412 in
+unit tests is not tenant acceptance evidence.

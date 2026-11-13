@@ -98,6 +98,15 @@
       "nonblank_review_texts": 30745,
       "native_rows": 4450,
       "native_rating_sum": 12100
+    },
+    "owner_account_bridge": {
+      "power_automate_status": "CONNECTION_VALIDATION_FAILED_USER_REQUESTED_ALTERNATIVE",
+      "limited_endpoint_approved": true,
+      "working_endpoint_created": false,
+      "endpoint_secret_stored": false,
+      "direct_graph_adapter": "PREPARED_OFFLINE_TESTED_NOT_CONNECTED",
+      "administrator_setup": "docs/automation/MICROSOFT_ADMIN_SETUP.md",
+      "preserve_existing_owner_refresh": true
     }
   }
 }
