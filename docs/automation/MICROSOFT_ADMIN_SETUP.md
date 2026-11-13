@@ -1,5 +1,58 @@
 # Finish unattended Kidde publication
 
+## Immediate administrator request after Power Automate failure
+
+The existing-account Power BI refresh remains in place. Power Automate failed
+its SharePoint OAuth connection validation twice on November 12; no working
+publisher endpoint or GitHub endpoint secret was created. The user asked to
+leave Power Automate alone. Do not require a new Power BI workspace merely to
+upload the existing SharePoint source.
+
+The smallest Microsoft setup now needed is a **GitHub-to-SharePoint file
+publisher**, separate from Power BI refresh:
+
+1. Open [Entra app registrations](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
+   Register a single-tenant app named `Kidde weekly SharePoint publisher`.
+   Return its tenant and application/client IDs, never a password or secret.
+2. In API permissions, grant the Microsoft Graph **application** permission
+   `Files.SelectedOperations.Selected` and provide administrator consent.
+   Do not grant `Files.ReadWrite.All` or `Sites.ReadWrite.All` as a shortcut.
+3. Grant this app write access only to the **existing file**
+   `Shared Documents/Client Files/Kidde/Reporting/Competitor Dashboard/automated-data/accepted-model-data.json`
+   on `https://truepointagency.sharepoint.com/sites/TruePointDocuments`.
+   Selected scope consent alone grants no file access: the explicit resource
+   assignment is also required. Return the drive ID, file item ID and grant ID.
+   Confirm this file is not sensitivity-label protected against app-only updates.
+   If file-level Selected permissions are unavailable, stop for an explicit
+   decision rather than broadening to the entire site.
+4. Under Certificates and secrets → Federated credentials, add the GitHub trust
+   in `github-federated-credential.json`. It permits only
+   `Alex-Cunningham/Kidde-intelligence-hub-`, branch `main`, issuer
+   `https://token.actions.githubusercontent.com`, audience
+   `api://AzureADTokenExchange`. No long-lived client secret is requested.
+5. Keep file version history enabled and preserve the existing model-owner
+   SharePoint connection. Leave Power BI's Monday 09:00 Central refresh and
+   the current internal model/report IDs unchanged. No Power BI application
+   permission or model migration is needed for this limited file-upload setup.
+6. Test the app's access to this exact file and rejection of another file. Return
+   the non-secret IDs through the restricted project configuration. Engineering
+   must then run the prepared fixed-file Graph adapter, read the uploaded bytes
+   back, reconcile the source seal and test an actual scheduled model refresh.
+
+Prepared adapter: `tools/release_runtime/sharepoint.py`. It preserves the
+accepted row prefix, checks the current parent and ETag, reads back the source,
+blocks Amazon additions and never forwards the Graph bearer token to the
+SharePoint download URL. It is covered by offline tests; no app-only live
+upload has been tested. The full pipeline remains incomplete until source
+qualification, persistent cloud release storage, the reporting mirror update
+and actual model acceptance are also demonstrated.
+
+A server-side verifier for the refreshed model remains a separate requirement
+for automatic end-to-end acceptance. The optional shared-workspace design below
+is one way to provide it. Uploading the file alone must not mark a release as
+fully accepted or imply that the model has already refreshed.
+
+
 ## Current choice: existing-account scheduled refresh
 
 The user selected the existing account on November 12 and paused Amazon collection.
@@ -60,7 +113,7 @@ The current Recovery Observations model source is the approved SharePoint envelo
 1. Select an existing licensed **shared Power BI workspace** for the internal report, or approve creation of a restricted one. The current URL uses My Workspace; Microsoft does not support service-principal access to My Workspace. Confirm the workspace ID and the final report/model IDs after migration. Do not buy capacity or start a trial as part of this setup.
 2. Register a dedicated Entra application for Kidde weekly publication. Configure GitHub workload federation using `github-federated-credential.json` in this folder. Its trust is restricted to this repository's `main` branch. No long-lived client secret is needed for the proposed GitHub-to-Entra exchange. The administrator must approve creation of this trust; it has not been created by the agent.
 3. Permit the dedicated application's security group to use the required Fabric/Power BI APIs under the tenant's applicable settings. Grant the app only the necessary role in the selected internal workspace. Do not enable access tenant-wide. Do not add broad Power BI delegated/application API permissions as a substitute for workspace and tenant settings.
-4. Approve a **dedicated publication folder** under the existing TruePoint SharePoint site `https://truepointagency.sharepoint.com/sites/TruePointDocuments`. Proposed location: `Shared Documents/Client Files/Kidde/Reporting/Competitor Dashboard/automated-data/`. This location does not exist merely because it is proposed here. Give the publication app selected-resource write access to that folder, with the appropriate Microsoft Graph Selected scope and explicit resource grant. Do not grant unrestricted `Sites.ReadWrite.All`. Return the site/drive/folder item IDs and the folder's exact URL. Confirm how the semantic-model owner will read it.
+4. Approve a **dedicated publication folder** under the existing TruePoint SharePoint site `https://truepointagency.sharepoint.com/sites/TruePointDocuments`. Proposed location: `Shared Documents/Client Files/Kidde/Reporting/Competitor Dashboard/automated-data/`. This folder already exists and contains the accepted seed; do not create a duplicate. Give the publication app selected-resource write access to that folder, with the appropriate Microsoft Graph Selected scope and explicit resource grant. Do not grant unrestricted `Sites.ReadWrite.All`. Return the site/drive/folder item IDs and the folder's exact URL. Confirm how the semantic-model owner will read it.
 5. Connect a **copy of the current model first** to the reviewed JSON envelope in that folder. `reviewed-source.m` is the proposed Observations query; add `release-metadata.m` as the ReleaseMetadata query using the same exact approved folder parameter. Confirm both evaluate in Power Query and preserve all existing columns, types, measures and relationships. These templates are not yet live-tested. Keep the original embedded query as rollback evidence.
 6. Configure the model's SharePoint Online credentials using an approved model owner/connection supported by the tenant. Power BI's source authentication is separate from the app that requests refresh. An API token that starts refresh does not configure source credentials. Validate unattended refresh with the browser and local computer closed. Do not assume GitHub federation can directly replace the connector's stored organizational-account credentials.
 7. Return only non-secret IDs in `tools/release_runtime/config/integration.json`: tenant ID, app/client ID, workspace ID, final model ID, approved folder and relevant item IDs. Runtime tokens remain in process memory. Any required secret must be provisioned directly into the approved secret store, not committed or pasted into this document.
@@ -77,7 +130,7 @@ The current Recovery Observations model source is the approved SharePoint envelo
 
 The scheduled job must collect each approved retailer without a browser/Keychain/user session; validate raw bytes and identity/date/product provenance; quarantine conflicts; import only eligible additions into a separate immutable internal release; publish both reporting and model source; refresh Power BI once; verify live counts and metric sums; and retain a tested rollback. A second run of the same evidence must add zero duplicate rows. Test a timeout after delivery and an authentication failure. Preserve Walmart `423286309`, other existing holds, the 4,450-review protected native snapshot and production Azure SQL.
 
-Current source blockers remain separate from administrator setup: Amazon key route restriction; Amazon/Target sample limits; Walmart listing provenance; provider identity/product qualification for captured Lowe's/Home Depot/Best Buy; and an unattended Kidde.com feed with explicit submission dates. Completing the Microsoft setup alone does not clear them. Provider allowances expire November 30 and must not silently renew or exceed their existing reservation.
+Current source blockers remain separate from administrator setup: Amazon is paused by the user; Target sample limits; Walmart listing provenance; provider identity/product qualification for captured Lowe's/Home Depot/Best Buy; and an unattended Kidde.com feed with explicit submission dates. Completing the Microsoft setup alone does not clear them. Provider allowances expire November 30 and must not silently renew or exceed their existing reservation.
 
 ## Official references
 

@@ -14,7 +14,7 @@ from test_pipeline import row, Sink
 class WeeklyTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory(); self.root = Path(self.tmp.name)
-        self.rows = [row('Walmart:102')]
+        self.rows = [row('Walmart:102', Written=0, Month='2026-10', Year='2026')]
         rows_hash = sha(canonical(self.rows).encode())
         def write(name, value):
             raw = json.dumps(value).encode(); (self.root/name).write_bytes(raw)

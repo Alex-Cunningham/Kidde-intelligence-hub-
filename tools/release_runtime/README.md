@@ -70,3 +70,10 @@ On a lost publication response, reconcile the exact release before another
 write. A second batch cannot branch from a release awaiting publication.
 Incoming identity conflicts persist as holds across subsequent batches.
 No Azure SQL writer is part of this runtime.
+
+`sharepoint.py` is the prepared direct Graph alternative to the failed Power
+Automate connection. It uses a caller-provided short-lived token, fixed drive/file
+IDs, an ETag precondition, exact accepted-prefix preservation and stored-source
+seal verification. It does not obtain credentials, grant permissions or configure
+Power BI. See `docs/automation/MICROSOFT_ADMIN_SETUP.md` for the smallest selected-
+file permission request. This path is not configured or live-verified yet.

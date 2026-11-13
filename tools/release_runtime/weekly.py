@@ -54,6 +54,14 @@ def load_batch(manifest_path, *, expected_manifest_sha256, source_config):
         raise ValueError('IMPORTER_FIRST_AND_REPLAY_REQUIRED')
     if any(r.get('Retailer') != route for r in rows):
         raise ValueError('BATCH_RETAILER_BOUNDARY_CONFLICT')
+    for row in rows:
+        # The live model uses Written, Year and Month. Valid review text alone
+        # must not silently disappear from its written-review/date measures.
+        written = int(bool(row.get('ReviewText') and row['ReviewText'].strip()))
+        if (type(row.get('Written')) is not int or row['Written'] != written or
+                row.get('Month') != row['SourceDate'][:7] or
+                row.get('Year') != row['SourceDate'][:4]):
+            raise ValueError('MODEL_PROJECTION_FIELDS_DO_NOT_RECONCILE')
     return manifest, rows, dict(rows_sha256=rows_hash,
         proof_manifest_sha256=expected_manifest_sha256,
         source_identity_verified=True, own_product_verified=True,
