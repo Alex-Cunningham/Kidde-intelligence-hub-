@@ -50,3 +50,23 @@ The GitHub engineering-checks workflow records this readiness separately from
 passing unit tests. No production SQL endpoint or credentials are used here.
 
 Administrator setup: [Microsoft setup](../../docs/automation/MICROSOFT_ADMIN_SETUP.md).
+
+### Qualified weekly batch integration
+
+`weekly.py` validates hash-bound normalized rows, the pinned source contract,
+source identity/product/date proofs, the historical-hold reconciliation, and
+first-import/duplicate-replay receipts before opening the persistent database.
+Amazon is rejected even if a caller supplies a purported qualified contract.
+Each batch is retailer scoped; a blocked route does not qualify another route.
+
+The process requires three independently verified destinations: reporting,
+SharePoint model source, and the refreshed Power BI model. HTTP 200 or a
+successful source upload does not establish dashboard delivery. Endpoint hosts
+must be pinned in `machine_publication.destination_endpoints`; endpoint URLs
+are supplied only through encrypted secrets, never configuration or logs.
+These connections are not live until configured and tested with a real release.
+
+On a lost publication response, reconcile the exact release before another
+write. A second batch cannot branch from a release awaiting publication.
+Incoming identity conflicts persist as holds across subsequent batches.
+No Azure SQL writer is part of this runtime.

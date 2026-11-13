@@ -157,6 +157,11 @@ class Releases:
                 return dict(json.loads(prior[1]), replay=True)
             if self.active() != expected_parent:
                 raise ValueError("STALE_BASELINE")
+            # A publication interrupted after one destination must be reconciled
+            # before another batch can fork the same accepted parent.
+            if self.db.execute("SELECT 1 FROM releases WHERE parent=? AND id!=? LIMIT 1",
+                               (expected_parent, self.active())).fetchone():
+                raise ValueError("PRIOR_RELEASE_REQUIRES_RECONCILIATION")
             base = self.rows(expected_parent)
             index = {r["ObservationKey"]: r for r in base}
             held = {r[0] for r in self.db.execute("SELECT identity FROM holds")}
@@ -182,6 +187,9 @@ class Releases:
             for key in conflicts:
                 incoming.pop(key)
                 excluded.append({"identity": key, "reason": "INCOMING_ID_CONFLICT"})
+            for item in excluded:
+                self.db.execute("INSERT INTO holds VALUES(?,?) ON CONFLICT(identity) DO NOTHING",
+                                (item["identity"], item["reason"]))
             additions = list(incoming.values())
             new_rows = base + additions
             new_id = expected_parent if not additions else "weekly-" + sha(
@@ -218,6 +226,8 @@ class Releases:
         envelope = self.envelope(release)
         # Reconcile before any retry: a timeout may have occurred after upload.
         if not adapter.verify(envelope):
+            if item[0] == "dispatching":
+                raise ValueError("PUBLICATION_OUTCOME_UNKNOWN_RECONCILE_BEFORE_RETRY")
             with self.db:
                 self.db.execute("UPDATE outbox SET state='dispatching' WHERE release_id=? AND destination=?",
                                 (release, destination))

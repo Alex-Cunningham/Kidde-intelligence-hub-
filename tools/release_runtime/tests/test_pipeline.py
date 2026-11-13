@@ -139,5 +139,28 @@ class PipelineTests(unittest.TestCase):
     def test_invalid_calendar_date_rejected(self):
         with self.assertRaises(ValueError):self.ingest([row("Walmart:102", SourceDate="2026-02-30")])
 
+    def test_interrupted_publication_blocks_competing_batch(self):
+        self.ingest()
+        with self.assertRaisesRegex(ValueError, "PRIOR_RELEASE_REQUIRES_RECONCILIATION"):
+            self.ingest([row("Walmart:102")], batch="second")
+        self.assertEqual(self.store.active(), "baseline")
+
+    def test_incoming_conflict_persists_across_batches(self):
+        self.ingest([row("Walmart:102"), row("Walmart:102", Rating=1)])
+        result = self.ingest([row("Walmart:102")], batch="second")
+        self.assertEqual(result["added"], 0)
+        self.assertEqual(result["quarantine"][0]["reason"], "EXISTING_HOLD")
+
+    def test_unknown_write_cannot_be_blindly_repeated(self):
+        r = self.ingest()["release"]
+        class LostReceipt(Sink):
+            def verify(self, envelope): return False
+        sink = LostReceipt(); sink.fail_after_write = True
+        with self.assertRaises(TimeoutError): self.store.publish(r, "reporting", sink)
+        sink.fail_after_write = False
+        with self.assertRaisesRegex(ValueError, "PUBLICATION_OUTCOME_UNKNOWN"):
+            self.store.publish(r, "reporting", sink)
+        self.assertEqual(sink.calls, 1)
+
 
 if __name__ == "__main__":unittest.main()

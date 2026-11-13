@@ -2,10 +2,16 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from sample_routes import audit
+from sample_routes import audit, capture
+from unittest.mock import patch
 
 
 class SampleRouteTests(unittest.TestCase):
+    def test_paused_amazon_cannot_load_credentials_or_spend(self):
+        with patch('sample_routes.load_credential') as credential:
+            with self.assertRaisesRegex(ValueError, 'AMAZON_PAUSED_BY_USER'):
+                capture('apish_amazon', 'B0CY3BZCX9', 'test', 'unused', None)
+            credential.assert_not_called()
     def test_foreign_marketplace_is_visible_never_promoted(self):
         r = audit({"asin":"B0CY3BZCX9", "reviews_from":"amazon.ca", "reviews":[{"id":"R1"}]},
                   "apish_amazon", "B0CY3BZCX9")
