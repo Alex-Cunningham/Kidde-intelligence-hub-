@@ -96,14 +96,20 @@ def main():
     args = parser.parse_args()
     config = json.loads((Path(__file__).parent / 'config/integration.json').read_text())
     # Validate before loading any publishing credentials or opening the database.
-    load_batch(args.manifest, expected_manifest_sha256=args.manifest_sha256,
-               source_config=config['source_routes'])
+    manifest, _, _ = load_batch(args.manifest, expected_manifest_sha256=args.manifest_sha256,
+                               source_config=config['source_routes'])
     from http_destination import HttpDestination
     publication = config['machine_publication']
     endpoints = publication.get('destination_endpoints', {})
     adapters = {}
     for name in ('reporting', 'powerbi-source', 'powerbi-model'):
         spec = endpoints.get(name, {})
+        if name == 'powerbi-source' and spec.get('type') == 'graph_selected_file':
+            from sharepoint import GraphSource
+            token = os.environ.get(spec.get('token_env', ''), '')
+            adapters[name] = GraphSource(spec.get('drive_id'), spec.get('file_item_id'),
+                token, expected_parent=manifest['accepted_parent'])
+            continue
         endpoint = os.environ.get(spec.get('secret_env', ''), '')
         if not endpoint or not spec.get('allowed_hosts'):
             raise SystemExit('PUBLICATION_ADAPTERS_NOT_CONFIGURED_NO_DATABASE_WRITE')
