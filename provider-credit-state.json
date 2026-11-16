@@ -127,8 +127,12 @@
       "provider": "apish",
       "route": "apish_homedepot",
       "reserved_units": 1,
-      "state": "dispatching",
-      "at": "2026-11-16T15:50:30.971786+00:00"
+      "state": "captured",
+      "at": "2026-11-16T15:50:30.971786+00:00",
+      "response_sha256": "681d3ee51d2eda3312b9a3c14af842f530cca7566edee537a83cb9e45a1f9662",
+      "actual_units": 1,
+      "http_status": 200,
+      "schema_ok": true
     }
   },
   "account_holds": {},
