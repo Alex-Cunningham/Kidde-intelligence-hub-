@@ -72,8 +72,12 @@
       "provider": "apish",
       "route": "apish_bestbuy",
       "reserved_units": 1,
-      "state": "dispatching",
-      "at": "2026-11-16T14:38:17.685754+00:00"
+      "state": "captured",
+      "at": "2026-11-16T14:38:17.685754+00:00",
+      "response_sha256": "db3e3f888a4127fb5406c80095d65f9f895e673422ffa7cb58be9d9969cf2988",
+      "actual_units": 1,
+      "http_status": 200,
+      "schema_ok": true
     }
   },
   "account_holds": {},
