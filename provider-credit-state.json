@@ -151,6 +151,13 @@
       "actual_units": 1,
       "http_status": 200,
       "schema_ok": true
+    },
+    "fa-target-smi110-nov16-1007768163": {
+      "provider": "scavio",
+      "route": "scavio_target",
+      "reserved_units": 1,
+      "state": "dispatching",
+      "at": "2026-11-16T17:05:08.043662+00:00"
     }
   },
   "account_holds": {},
