@@ -178,8 +178,12 @@
       "provider": "scavio",
       "route": "scavio_target",
       "reserved_units": 1,
-      "state": "dispatching",
-      "at": "2026-11-16T21:06:59.647971+00:00"
+      "state": "captured",
+      "at": "2026-11-16T21:06:59.647971+00:00",
+      "response_sha256": "dbe54e6a55f20f4a3df1513f4f74b924199da92dd76e2b962573a3e6e20c45ed",
+      "actual_units": 1,
+      "http_status": 200,
+      "schema_ok": true
     }
   },
   "account_holds": {},
