@@ -89,6 +89,13 @@
       "actual_units": 2,
       "http_status": 200,
       "schema_ok": true
+    },
+    "fa-hd-nov16-337593929-p1": {
+      "provider": "apish",
+      "route": "apish_homedepot",
+      "reserved_units": 1,
+      "state": "dispatching",
+      "at": "2026-11-16T15:50:00.421423+00:00"
     }
   },
   "account_holds": {},
