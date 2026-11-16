@@ -67,6 +67,13 @@
       "actual_units": 1,
       "http_status": 200,
       "schema_ok": true
+    },
+    "github-43887760300-1:apish_bestbuy:6633005:1": {
+      "provider": "apish",
+      "route": "apish_bestbuy",
+      "reserved_units": 1,
+      "state": "dispatching",
+      "at": "2026-11-16T14:38:17.685754+00:00"
     }
   },
   "account_holds": {},
