@@ -173,6 +173,13 @@
       "actual_units": 1,
       "http_status": 200,
       "schema_ok": true
+    },
+    "fa-target-voice-combo-nov16-90075135": {
+      "provider": "scavio",
+      "route": "scavio_target",
+      "reserved_units": 1,
+      "state": "dispatching",
+      "at": "2026-11-16T21:06:59.647971+00:00"
     }
   },
   "account_holds": {},
