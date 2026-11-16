@@ -138,8 +138,12 @@
       "provider": "apish",
       "route": "apish_homedepot",
       "reserved_units": 1,
-      "state": "dispatching",
-      "at": "2026-11-16T15:50:38.687925+00:00"
+      "state": "captured",
+      "at": "2026-11-16T15:50:38.687925+00:00",
+      "response_sha256": "0dec2fe1c7b1d6337708f901895706becd66e5b8228d5635447ce8f000315eb5",
+      "actual_units": 0,
+      "http_status": 502,
+      "schema_ok": false
     },
     "fa-target-garage10-nov16-54144818": {
       "provider": "scavio",
@@ -186,7 +190,9 @@
       "schema_ok": true
     }
   },
-  "account_holds": {},
+  "account_holds": {
+    "apish": "PROVIDER_ACCESS_OR_TRANSPORT_FAILURE"
+  },
   "route_holds": {
     "apish_amazon": "EXACT_ENDPOINT_PERMISSION_REFUSED"
   },
