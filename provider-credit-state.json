@@ -61,8 +61,12 @@
       "provider": "apish",
       "route": "apish_lowes",
       "reserved_units": 1,
-      "state": "dispatching",
-      "at": "2026-11-16T14:38:09.014166+00:00"
+      "state": "captured",
+      "at": "2026-11-16T14:38:09.014166+00:00",
+      "response_sha256": "5fa83685c9cff4976ced1e339fb9fb42914aabca7973e18b5e8b9bdded30994f",
+      "actual_units": 1,
+      "http_status": 200,
+      "schema_ok": true
     }
   },
   "account_holds": {},
