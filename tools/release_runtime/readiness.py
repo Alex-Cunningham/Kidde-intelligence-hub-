@@ -4,8 +4,10 @@ import json
 from pathlib import Path
 
 
-def check(config):
+def check(config, *, paid_collection_paused=False):
     blockers, deferred = [], []
+    if paid_collection_paused:
+        blockers.append({"component": "Paid collection", "reason": "PAUSED_BY_USER"})
     for retailer in config["retailers"]:
         route = config["source_routes"].get(retailer, {})
         if route.get("status") == "PAUSED_BY_USER":
@@ -46,7 +48,14 @@ def main():
     parser = argparse.ArgumentParser();parser.add_argument("--output", required=True)
     parser.add_argument("--require-ready", action="store_true");args = parser.parse_args()
     config = json.loads((Path(__file__).parent / "config/integration.json").read_text())
-    result = check(config);Path(args.output).parent.mkdir(parents=True, exist_ok=True)
+    policy_path = Path(__file__).parents[1] / 'provider_runtime/config/execution-policy.json'
+    try:
+        policy = json.loads(policy_path.read_text())
+    except (OSError, ValueError):
+        policy = {}
+    # Missing or malformed policy cannot authorize a paid pipeline.
+    paused = not isinstance(policy, dict) or policy.get('schema_version') != 1 or policy.get('paid_collection_paused') is not False
+    result = check(config, paid_collection_paused=paused);Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     Path(args.output).write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result))
     return 2 if args.require_ready and not result["end_to_end_ready"] else 0

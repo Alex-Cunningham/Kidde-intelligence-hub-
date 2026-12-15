@@ -7,6 +7,13 @@ from unittest.mock import patch
 
 
 class SampleRouteTests(unittest.TestCase):
+    def test_paid_target_probe_is_paused_before_credentials(self):
+        from control import ControlError
+        with patch('sample_routes.load_credential') as credential:
+            with self.assertRaisesRegex(ControlError, 'PAID_COLLECTION_PAUSED_BY_USER'):
+                capture('scavio_target', '95193662', 'test', 'unused', None)
+            credential.assert_not_called()
+
     def test_paused_amazon_cannot_load_credentials_or_spend(self):
         with patch('sample_routes.load_credential') as credential:
             with self.assertRaisesRegex(ValueError, 'AMAZON_PAUSED_BY_USER'):
