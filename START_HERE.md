@@ -8,6 +8,8 @@ Use this private repository as the shared source of code, callable Codex skills,
 
 ## Copy to the next host
 
+Use the current `main` branch for installation code. The backup release’s automatic “Source code” ZIP is pinned to its historical tag; it does not include later setup fixes. Download the 20 sealed data ZIPs and index separately.
+
 Follow [Copy the system to a new host](docs/handover/NEW_HOST.md). Download all 20 private release assets as well as the code; a clone or source ZIP omits the backup assets and service connections. New-account deployment and cutover are still required.
 
 ## Open it in desktop Codex
