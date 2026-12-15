@@ -69,8 +69,9 @@ def prepare(config,core,objects,out):
     else:s=re.sub(r'https://chatgpt.com/plugins/plugin_asdk_app_sites_[a-zA-Z0-9]+',config['reporting_plugin_url'],s)
     p.write_text(s)
   if label=='support':
+   p=dst/'worker/index.js';s=p.read_text();s=s.replace("'kidde-dashboard-support.truepoint-co-5031.chatgpt.site'",','.join(repr(h) for h in dict.fromkeys([urlparse(config['support_site_url']).hostname,urlparse(config['reporting_site_url']).hostname])));p.write_text(s)
    p=dst/'bridge/support.example.json';j=json.loads(p.read_text());j['site']=config['support_site_url'];p.write_text(json.dumps(j,indent=2)+'\n')
- (out/'RUNTIME_SETUP.json').write_text(json.dumps({'set_environment_names_only':['RESTORE_ADMIN_EMAIL','SUPPORT_ADMIN_EMAIL'],'restore_admin_email':email,'paid_collection_paused':True,'amazon_paused':True,'automatic_deploy':False,'new_accounts_required':True,'identity_mapping':config.get('verified_identity_map',{}),'runner_automatically_started':False},indent=2)+'\n')
+ (out/'RUNTIME_SETUP.json').write_text(json.dumps({'set_environment_names_only':['RESTORE_ADMIN_EMAIL','SUPPORT_ADMIN_EMAIL'],'restore_admin_email':email,'support_site_url':config['support_site_url'],'reporting_site_url':config['reporting_site_url'],'paid_collection_paused':True,'amazon_paused':True,'automatic_deploy':False,'new_accounts_required':True,'identity_mapping':config.get('verified_identity_map',{}),'runner_automatically_started':False},indent=2)+'\n')
  return {'prepared':True,'output':str(out),'live_deployed':False,'paid_collection_paused':True,'amazon_paused':True}
 
 def main():
