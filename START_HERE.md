@@ -2,6 +2,10 @@
 
 Use this private repository as the shared source of code, callable Codex skills, site backups and the Word operating guide. The current sites and Power BI report still have account-bound ownership. This package prepares their transfer; it does not claim that transfer or unattended delivery is complete.
 
+## Copy to the next host
+
+Follow [Copy the system to a new host](docs/handover/NEW_HOST.md). Download all 20 private release assets as well as the code; a clone or source ZIP omits the backup assets and service connections. New-account deployment and cutover are still required.
+
 ## Open it in desktop Codex
 
 1. Sign in to GitHub with your own authorized account. You need access to this private repository. Downloading a link does not grant access.

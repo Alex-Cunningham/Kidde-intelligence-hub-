@@ -14,47 +14,64 @@
     },
     {
       "name": "Power BI shipping report",
-      "status": "OWNER_MY_WORKSPACE_TRANSFER_PENDING_CURRENT_EXPORT_REQUIRED",
+      "status": "FRESH_REPORT_AND_MODEL_BACKUP_SEALED_NEW_ACCOUNT_PUBLICATION_PENDING",
       "url": "https://app.powerbi.com/groups/me/reports/b4918716-5cb3-4644-bacd-a541bd3f8935/55df9ec20035a054cd3d?experience=power-bi",
       "report_id": "b4918716-5cb3-4644-bacd-a541bd3f8935",
-      "semantic_model_id": "0b7a2f44-54b1-4565-a66d-415188d9cad7"
+      "semantic_model_id": "0b7a2f44-54b1-4565-a66d-415188d9cad7",
+      "backup_asset": "core-system.zip",
+      "backup_file": "Kidde-Shipping-2026-12-15.pbix",
+      "backup_sha256": "6ca7a3261f011e5f7b8761742f23ebbc33fa473fa937eb5a84ef050d8871b243"
     },
     {
       "name": "Reporting site",
-      "status": "SOURCE_EXPORTED_LIVE_OWNERSHIP_AND_DATABASE_TRANSFER_PENDING",
+      "status": "SOURCE_AND_COMPLETE_LOGICAL_DATABASE_BACKUP_SEALED_NEW_HOST_PENDING",
       "project_id": "appgprj_6af5e0f712588191b86a4983442a893f",
       "url": "https://kidde-intelligence-reporting.truepoint-co-5031.chatgpt.site",
       "source_commit": "c3d300b9db73030ee80bc48d6f8b314843d8904d",
       "path": "tools/reporting_service",
-      "audience": "custom_owner_only_observed"
+      "audience": "custom_owner_only_observed",
+      "observations": 35465,
+      "import_batches": 355,
+      "saved_reports": 6,
+      "saved_report_objects": 12,
+      "report_objects_regenerated": true,
+      "original_r2_bytes_compared": false
     },
     {
       "name": "Support site and event listener",
-      "status": "SOURCE_EXPORTED_PORTABLE_CONFIGURATION_ADDED_LIVE_WORKER_TRANSFER_PENDING",
+      "status": "SOURCE_LOGICAL_DATABASE_AND_DURABLE_EVENT_HISTORY_BACKED_UP_NEW_HOST_PENDING",
       "project_id": "appgprj_6af686d7594081918cb0c743bd5e714f",
       "url": "https://kidde-dashboard-support.truepoint-co-5031.chatgpt.site",
       "source_commit": "3efe0e92e718b78d48e0863a6a7561f7facb80fd",
       "path": "tools/support_service",
-      "audience": "workspace_all_observed"
+      "audience": "workspace_all_observed",
+      "requests": 2,
+      "events": 6,
+      "webhook_deliveries": 1,
+      "attachment_count": 0,
+      "new_runner_automatically_started": false
     },
     {
       "name": "Shared Word SOP",
-      "status": "V2_2_SAVED_AND_BYTE_VERIFIED_IN_SHAREPOINT",
+      "status": "V2_3_SAVED_AND_BYTE_VERIFIED_IN_SHAREPOINT",
       "url": "https://truepointagency.sharepoint.com/sites/TruePointDocuments/Shared%20Documents/Client%20Files/Kidde/Reporting/Competitor%20Dashboard/Kidde%20Intelligence%20Hub%20Operating%20Manual%20v2.1.docx",
       "drive_id": "b!NtKKudepdUySW3uHZ4WLI4OaFm9Q3MpJut9pNj7c0xnDUZbt_ufNRq0jbZLsKjtc",
       "item_id": "01TXXRU5VD47N3XNPXOFHJRPGFTTQ4KUUX",
       "path": "docs/operating_manual/Kidde_Intelligence_Hub_Operating_Manual.docx",
-      "sharepoint_version": "7.0",
-      "sha256": "ae8c7162799fd3a0f2e2b18d8ba316e084b68dc8f30bf82e197bff3b78e48959"
+      "sha256": "07fca04b5927f879168f454b537cd2f70816bc0f43f0c438e141f588fa265753",
+      "sharepoint_version": "8.0"
     },
     {
       "name": "Accepted dashboard source",
-      "status": "TEAM_SHAREPOINT_FILE_EXISTS_PUBLISHER_NOT_CONFIGURED",
+      "status": "CURRENT_SHAREPOINT_BYTES_DOWNLOADED_AND_SEALED",
       "url": "https://truepointagency.sharepoint.com/sites/TruePointDocuments/Shared%20Documents/Client%20Files/Kidde/Reporting/Competitor%20Dashboard/automated-data/accepted-model-data.json",
       "drive_id": "b!NtKKudepdUySW3uHZ4WLI4OaFm9Q3MpJut9pNj7c0xnDUZbt_ufNRq0jbZLsKjtc",
       "item_id": "01TXXRU5UMPGP7663Z2ZAJ5ULDZ74DLP2V",
       "last_metadata_modified": "2026-12-01T21:16:39Z",
-      "note": "No live source byte-level acceptance performed for this handover."
+      "note": "December 15 backup of December 1 accepted source. Distinct from 35,465-observation hosted reporting release.",
+      "sha256": "733a501155a12ab3492db9800fa47f7bac07fdf9f0cee6fa0fbd14bebd28d218",
+      "rows": 38699,
+      "release": "usi-verified-2026-12-01"
     },
     {
       "name": "Provider control ledger",
@@ -106,8 +123,16 @@
     },
     {
       "name": "Local acquisition evidence and databases",
-      "status": "NOT_FULLY_ARCHIVED_IN_REPO_INVENTORY_AND_RECONCILIATION_REQUIRED",
-      "note": "Do not declare a complete off-Mac migration. Existing project evidence and acquisition stores must be separately inventoried, sealed and transferred to restricted team storage."
+      "status": "SEALED_BACKUPS_UPLOADED_PRIVATE_RELEASE_SHA256_VERIFIED",
+      "note": "20 archives; credential/runtime exclusions are recorded. Archive index includes source paths, file hashes and one credential-like HTML hold. This is historical evidence, not a new accepted import."
     }
-  ]
+  ],
+  "handoff_mode": "PRIVATE_REPOSITORY_COPY_THEN_NEW_ACCOUNT_HOSTING",
+  "backup_package_complete": true,
+  "new_host_deployed": false,
+  "backup_release": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/releases/tag/host-copy-2026-12-15",
+  "archive_index": "docs/handover/archive-index.json",
+  "backup_asset_count": 20,
+  "backup_zip_bytes": 5981484749,
+  "github_upload_digests_verified": true
 }

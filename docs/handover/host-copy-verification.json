@@ -1,0 +1,28 @@
+{
+  "release_id": 483661347,
+  "release_tag": "host-copy-2026-12-15",
+  "repository_private": true,
+  "all_assets_uploaded": true,
+  "archive_count": 20,
+  "archive_bytes": 5981484749,
+  "archive_index_sha256": "da02bfa564b105a9054af2c6a05fb2491a64d7a3e807456c1a80ba26ead68a59",
+  "all_github_sha256_digests_match": true,
+  "sop_sharepoint_version": "8.0",
+  "sop_byte_readback_identical": true,
+  "offline_restore": {
+    "reporting_observations": 35465,
+    "reporting_import_batches": 355,
+    "reporting_reports": 6,
+    "objects": 12,
+    "support_requests": 2,
+    "support_events": 6,
+    "support_webhook_deliveries": 1,
+    "replay_safe": true,
+    "unauthorized_rejected": true,
+    "tamper_rejected": true,
+    "network_requests": 0
+  },
+  "new_account_live_cutover": false,
+  "paid_collection_paused": true,
+  "amazon_paused": true
+}

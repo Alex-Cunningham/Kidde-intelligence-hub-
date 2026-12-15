@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "release_tag": "host-copy-2026-12-15",
+  "repository": "Alex-Cunningham/Kidde-intelligence-hub-",
+  "archives": [
+    {
+      "file": "core-system.zip",
+      "bytes": 44361690,
+      "sha256": "576ea3a2160327f769de94aa41763cf9d15530b3e236607c0e4b6c4182fa7914",
+      "files": 13,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 198421553,
+      "verification": {
+        "verified_files": 13,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "brk-review-expansion-nov16.zip",
+      "bytes": 141239731,
+      "sha256": "369a584577dc558223477e2b315c717a2e64b6e4f55fee1d439d25adfa4ef561",
+      "files": 637,
+      "excluded": 1,
+      "credential_holds": 1,
+      "raw_bytes": 1101073205,
+      "verification": {
+        "verified_files": 637,
+        "excluded": 1,
+        "extracted": false
+      }
+    },
+    {
+      "file": "first-alert-10k-2026-11-05.zip",
+      "bytes": 84556246,
+      "sha256": "c08a44c4216055cebc44728a943b131d7a00fb98bbfd1db8abcd0a089116f31a",
+      "files": 3324,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 696456667,
+      "verification": {
+        "verified_files": 3324,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "first-alert-2026-nov02.zip",
+      "bytes": 992925825,
+      "sha256": "0364700a7dfdfe54d2d0f816bd610a0870badda29dd2c8d4ca9844cd23f4da42",
+      "files": 5621,
+      "excluded": 5,
+      "credential_holds": 5,
+      "raw_bytes": 2984616056,
+      "verification": {
+        "verified_files": 5621,
+        "excluded": 5,
+        "extracted": false
+      }
+    },
+    {
+      "file": "first-alert-2026-oct31.zip",
+      "bytes": 79656312,
+      "sha256": "fbfa6eb8266a90ec9ee61fa7e3b009f5ac3a71d96b5ac16b9fda33e39a6036cc",
+      "files": 461,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 250713847,
+      "verification": {
+        "verified_files": 461,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "kidde16000-oct29.zip",
+      "bytes": 758259109,
+      "sha256": "1c20b1fda4a4b8c0406e05b5373b8cefccdf8b8bc8772f70e5769f12b3e298cb",
+      "files": 4523,
+      "excluded": 1,
+      "credential_holds": 1,
+      "raw_bytes": 2223963118,
+      "verification": {
+        "verified_files": 4523,
+        "excluded": 1,
+        "extracted": false
+      }
+    },
+    {
+      "file": "review-volume-nov16.zip",
+      "bytes": 168843924,
+      "sha256": "b56223ce4b3754548d5935ca3f3ce8ccf01e1aba889d4e42f7cd026d783a63c7",
+      "files": 1296,
+      "excluded": 7,
+      "credential_holds": 4,
+      "raw_bytes": 1257245638,
+      "verification": {
+        "verified_files": 1296,
+        "excluded": 7,
+        "extracted": false
+      }
+    },
+    {
+      "file": "usi-review-collection-dec01.zip",
+      "bytes": 38564845,
+      "sha256": "c2a7ab8b0fbdb06cd291ca03e2dd2514007a4c44c5fdf03e63c304ed534e8d0c",
+      "files": 36,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 262802125,
+      "verification": {
+        "verified_files": 36,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "usi-review-collection-nov21.zip",
+      "bytes": 438888801,
+      "sha256": "ce3cd20835ce3e2446dc89260d33d73324698138c9cdc6a04918e3c0d2f2e18a",
+      "files": 1371,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 3226261372,
+      "verification": {
+        "verified_files": 1371,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "xsense-review-collection-nov20.zip",
+      "bytes": 728219332,
+      "sha256": "e067a13baadb1d0def8e695afefc0917fab10ec5df108a24da5f71774f6e185d",
+      "files": 1499,
+      "excluded": 1,
+      "credential_holds": 1,
+      "raw_bytes": 4836305856,
+      "verification": {
+        "verified_files": 1499,
+        "excluded": 1,
+        "extracted": false
+      }
+    },
+    {
+      "file": "xsense-review-expansion-nov16.zip",
+      "bytes": 142530771,
+      "sha256": "c2f099e89cc9964d0464f1147a4853f31bed7ae867f3761df1b784f909313c4a",
+      "files": 509,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 1132135157,
+      "verification": {
+        "verified_files": 509,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "xsense-review-expansion-nov17.zip",
+      "bytes": 176912289,
+      "sha256": "95f884652816ab3bc2bbeb5c756f7be68e39fbcd4f07a8b6d60a2941a5cc0ac9",
+      "files": 698,
+      "excluded": 2,
+      "credential_holds": 0,
+      "raw_bytes": 1464571017,
+      "verification": {
+        "verified_files": 698,
+        "excluded": 2,
+        "extracted": false
+      }
+    },
+    {
+      "file": "xsense-review-expansion-nov19.zip",
+      "bytes": 113252426,
+      "sha256": "ee1635dc070f8ed5b75bd3c1a94c8812c9dee84414cfaa376bb855e41e48486e",
+      "files": 210,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 756121306,
+      "verification": {
+        "verified_files": 210,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "xsense-volume-expansion-nov19.zip",
+      "bytes": 430436596,
+      "sha256": "8174ddff09a653a1ea91cf4a3327e517799b0ff12b02246571298a24446c5137",
+      "files": 1135,
+      "excluded": 1,
+      "credential_holds": 1,
+      "raw_bytes": 3118916166,
+      "verification": {
+        "verified_files": 1135,
+        "excluded": 1,
+        "extracted": false
+      }
+    },
+    {
+      "file": "acquisition-data.zip",
+      "bytes": 1107072257,
+      "sha256": "0695f2269f424c175ccc24f709cc34518ae43e8e64056d019fee2c578776558a",
+      "files": 22760,
+      "excluded": 19,
+      "credential_holds": 10,
+      "raw_bytes": 6638573004,
+      "verification": {
+        "verified_files": 22760,
+        "excluded": 19,
+        "extracted": false
+      }
+    },
+    {
+      "file": "original-acquisition-evidence.zip",
+      "bytes": 53006499,
+      "sha256": "bc87b34429d1a570331ad64ffbcff09bf1850e87d3a6c8586238590892c0b434",
+      "files": 4518,
+      "excluded": 86,
+      "credential_holds": 3,
+      "raw_bytes": 251745632,
+      "verification": {
+        "verified_files": 4518,
+        "excluded": 86,
+        "extracted": false
+      }
+    },
+    {
+      "file": "latest-acquisition-code.zip",
+      "bytes": 1200984,
+      "sha256": "4448d313543aa80276e2f63bbb9cab35c5b324656600b28cbf849ce0c365b17e",
+      "files": 361,
+      "excluded": 1,
+      "credential_holds": 0,
+      "raw_bytes": 3468600,
+      "verification": {
+        "verified_files": 361,
+        "excluded": 1,
+        "extracted": false
+      }
+    },
+    {
+      "file": "dashboard-and-release-evidence.zip",
+      "bytes": 481509579,
+      "sha256": "f27eda5c9e345f4529bb5431b08c4308a158981687833d65e83b6f08dcf42884",
+      "files": 2950,
+      "excluded": 3,
+      "credential_holds": 0,
+      "raw_bytes": 1219765886,
+      "verification": {
+        "verified_files": 2950,
+        "excluded": 3,
+        "extracted": false
+      }
+    },
+    {
+      "file": "provenance-supplement.zip",
+      "bytes": 35737,
+      "sha256": "5f0e59a719880c3dcf68caa60c6b9662857e67a9344bf72a7f03d8cf8c0a9def",
+      "files": 25,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 121323,
+      "verification": {
+        "verified_files": 25,
+        "excluded": 0,
+        "extracted": false
+      }
+    },
+    {
+      "file": "saved-report-files.zip",
+      "bytes": 11796,
+      "sha256": "5b3e28f2d83699a74d2e2cb830a5316f49ef4a16f18b86d936f7b209406c1063",
+      "files": 13,
+      "excluded": 0,
+      "credential_holds": 0,
+      "raw_bytes": 25793,
+      "verification": {
+        "verified_files": 13,
+        "excluded": 0,
+        "extracted": false
+      }
+    }
+  ],
+  "complete": true,
+  "paid_collection_paused": true,
+  "amazon_paused": true,
+  "new_host_deployed": false,
+  "credential_like_holds": [
+    {
+      "archive": "original-acquisition-evidence.zip",
+      "path": "payload/acquisition/tonight-20261104/collection/xsense-sc07-mr-page.html",
+      "reason": "CREDENTIAL_LIKE_VALUE_RETAINED_LOCALLY",
+      "sha256": "081d8fda16297eae51e5735a5158946bb3b6b441dae18ad00abaf64c10cd6398"
+    }
+  ],
+  "provenance_supplement_files": 25,
+  "missing_optional_source_paths": [
+    "original-repository/migrations"
+  ],
+  "report_files_regenerated": true,
+  "original_r2_bytes_compared": false
+}
