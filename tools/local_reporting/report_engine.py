@@ -34,7 +34,7 @@ def validate_rows(rows):
             if not isinstance(r.get(f),str) or not r[f].strip(): raise ValueError(f'Missing required {f}')
         if r['ObservationKey'] in seen: raise ValueError('Duplicate identity')
         seen.add(r['ObservationKey'])
-        
+
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',r['SourceDate']): raise ValueError('Noncanonical date')
         date.fromisoformat(r['SourceDate'])
         if type(r.get('Rating')) is not int or not 1<=r['Rating']<=5: raise ValueError('Invalid rating')
