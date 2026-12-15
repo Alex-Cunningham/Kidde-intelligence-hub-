@@ -1,0 +1,22 @@
+KIDDE DASHBOARD REBUILD — ACCEPTANCE RECORD
+
+The replacement report is rebuilt, saved and reopened successfully. Six visible pages follow the original structure: Overview, Compare, Products, Customer Voice, Insights and Reviews. Seven earlier recovery pages remain hidden as backups.
+
+LIVE DATA
+35,465 distinct observations overall; 23,068 dated 2026. Within the seven approved reporting retailers, the report has 33,485 observations overall and 21,088 dated 2026. Kidde contributes 15,337 ratings and 12,256 written reviews in 2026; First Alert contributes 4,497 ratings and 3,470 written reviews. The separate protected native projection remains 4,450 reviews at 2.72.
+
+VERIFICATION
+70 independently calculated live scenarios, covering 350 KPI comparisons, passed without discrepancies. Saved-report inspection found no overlaps or off-canvas items across 97 visible visuals. All six pages were inspected and captured in reading view. The saved report was reopened and its live Overview reconciled.
+
+The Walmart Overview trend renders with 1,340 ratings and 1,336 written reviews. Home Depot plus Walmart reconciles to 8,469 ratings and 5,391 written reviews. Compare with Amazon and CO reconciles Kidde 1,651/1,651 and First Alert 455/454; both blue review buttons opened the replacement Reviews page with matching brand, retailer, category and dates. Selecting a review displays the original feedback and provenance. Products Smoke plus CORE17 20SD10 reconciles to 651 ratings and 349 written reviews. Combined Chirping and Support selections carry to the Reviews destination and return either-theme feedback. Reset restores saved defaults.
+
+FIXES
+Corrected calendar boundary omissions, obsolete report/page links, comparison score clipping, active navigation text sizing, table readability and width, product selector overlap, and multi-theme navigation. Primary Kidde trends are red; competitor comparisons remain blue. Source listing descriptions and CORE17 labels remain human-readable. Full review bodies use scrollable tables; excerpt cards direct readers to full feedback.
+
+DATA BOUNDARY
+This dashboard uses the preserved November 5 snapshot. It does not imply new acquisition, canonical SQL delivery, or a newly configured automatic SQL refresh. Coverage remains partial. Unverified model/edition equivalence is explicitly unavailable. Keyword themes are signals for investigation, not confirmed defects, NPS or causal findings. Original report/model, production SQL and protected native data were not changed.
+
+ARTIFACTS
+REBUILD_STATUS.json contains live counts, page IDs, tested scenarios and limitations. live-numerical-acceptance.json contains the numerical audit. saved-layout-acceptance.json and saved-report-definition.json record the downloaded report definition. Kidde-Rebuilt-Dashboard.pbix is a report-and-data backup. screenshot-gallery.html presents all six final page captures.
+
+Report: https://app.powerbi.com/groups/me/reports/b4918716-5cb3-4644-bacd-a541bd3f8935/55df9ec20035a054cd3d?experience=power-bi

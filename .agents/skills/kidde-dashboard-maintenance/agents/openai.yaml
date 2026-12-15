@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kidde Dashboard Maintenance"
+  short_description: "Fix dashboard and site issues with verification"
+  default_prompt: "Use $kidde-dashboard-maintenance to check the current system and complete my request."

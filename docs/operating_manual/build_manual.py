@@ -1,5 +1,8 @@
 """Build the team SOP with deterministic internal links and annotated UI figures."""
 from pathlib import Path
+import sys
+if "--rebuild-legacy-template" not in sys.argv:
+    raise SystemExit("Legacy builder stopped: edit the current shared DOCX and preserve its v2.2 links/screenshots. This builder contains historical v1 content. See docs/handover/TEAM_TRANSFER.md.")
 import json
 from docx import Document
 from docx.shared import Inches,Pt,RGBColor

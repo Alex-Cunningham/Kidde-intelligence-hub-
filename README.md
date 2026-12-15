@@ -1,5 +1,7 @@
 # Kidde Product & Competitive Intelligence Hub
 
+**Team installation and handover: [START_HERE.md](START_HERE.md).** Use that entry point for the shipping dashboard, repository skills and current automation boundaries. The catalog examples below describe earlier engineering components.
+
 This repository implements manufacturer-side Kidde catalog collection and the proven First Alert/Lowe's ingestion vertical slice into the Azure SQL schema created by migrations `001`–`004`.
 
 ## Safety and scope

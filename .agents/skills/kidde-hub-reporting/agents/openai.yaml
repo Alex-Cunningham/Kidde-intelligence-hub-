@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kidde Hub Reporting"
+  short_description: "Create reports from an approved dated release"
+  default_prompt: "Use $kidde-hub-reporting to check the current system and complete my request."

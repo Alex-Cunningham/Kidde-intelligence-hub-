@@ -1,0 +1,18 @@
+{
+  "replacement_model": "0b7a2f44-54b1-4565-a66d-415188d9cad7",
+  "recovery_rows": 35465,
+  "native_snapshot_rows_separate": 4450,
+  "retailer_scope": [
+    "Amazon",
+    "Best Buy",
+    "Home Depot US",
+    "Kidde.com",
+    "Lowe's",
+    "Target",
+    "Walmart"
+  ],
+  "original_report_untouched": true,
+  "SQL_modified": false,
+  "measures_restored": 76,
+  "tables": 13
+}
