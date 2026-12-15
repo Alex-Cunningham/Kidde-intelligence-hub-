@@ -4,9 +4,9 @@ This is the selected handoff: keep the package in the existing private repositor
 
 ## 1. Get the code AND the backup assets
 
-1. Open [the private repository](https://github.com/Alex-Cunningham/Kidde-intelligence-hub-) while signed in with an authorized GitHub account.
+1. Use the current `main` branch for installation code, rather than the automatic historical “Source code” ZIP on the backup release. Open [the private repository](https://github.com/Alex-Cunningham/Kidde-intelligence-hub-) while signed in with an authorized GitHub account.
 2. Create a **private** repository in the new host's account. Copy all branches with supported GitHub/Git tools, including `weekly-provider-state`. Download ZIP copies of source alone omit this separate control branch. Do not overwrite or initialize a fresh spending ledger.
-3. Open [the December 15 backup release](https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/releases/tag/host-copy-2026-12-15). Download `archive-index.json` and **all 20 ZIP assets**. A fork, clone, template or source ZIP does not copy release attachments, Actions secrets, service accounts or live Sites databases.
+3. Open [the December 15 backup release](https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/releases/tag/host-copy-2026-12-15). Download `archive-index.json`, `CODEX_SETUP_PROMPT.txt` and **all 20 ZIP assets**. A fork, clone, template or source ZIP does not copy release attachments, Actions secrets, service accounts or live Sites databases.
 4. Mirror these exact assets into a private release in the new repository. Compare file sizes and SHA-256 values against the index before relying on that copy. Keep the archive index and each archive's internal `manifest.json` together. About 6 GB of downloads and roughly 30 GB of extracted evidence require adequate disk space.
 5. Open the new repository checkout as a local Codex task. Python 3.12+ and Node 24 are used by the checks. Run the doctor and offline tests in START_HERE.md. No paid requests or live imports are part of installation.
 
@@ -96,3 +96,11 @@ Record each check, date and result in the new repository:
 - New URLs, owners of service connections and any remaining limitations are recorded in assets.json and the shared Word SOP.
 
 The December 15 package proves recoverable backups and an offline restore rehearsal. It does not prove these future new-account acceptance checks. Keep `transfer_complete: false` and retain the original system until they pass.
+
+## Fresh-download acceptance and repeat test
+
+The [December 15 clean-host run](https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839) passed downloads, all archive-member seals, database restore, clean site builds and local report export. See the [full receipt](verification/fresh-host-2026-12-15.json). All 20 ZIP assets (5,981,484,749 bytes) and 51,960 files were verified on hosted Ubuntu using a temporary GitHub read token, without Mac files or original Microsoft/Sites/provider credentials. The exact setup prompt was also downloaded and compared.
+
+To repeat, enable Actions if the new fork has them disabled, then choose **Actions → Kidde fresh-download handover acceptance → Run workflow**. The quick runtime job must pass before the full-asset job begins. Inspect both jobs and download fresh-host-acceptance-report. Do not interpret the smaller runtime-only smoke receipt as verification of all 20 archives. The workflow needs repository-read access to its mirrored private release, but no provider or live-site secrets.
+
+The test caught and corrected the extracted core path, complete-module artifact validation and the new-host result-link binding. The correct path is `payload/core`. Site completion tests use rollback-only fixtures and retain the original restored history. Independent-account publication, permissions, plugin installation, Power BI refresh and actual support/email delivery remain pending until the teammate signs in. Paid collection and Amazon remain paused.

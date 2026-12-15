@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "os": "Linux",
+  "python": "3.12.16",
+  "repository": "Alex-Cunningham/Kidde-intelligence-hub-",
+  "release": "host-copy-2026-12-15",
+  "runtime_only": false,
+  "source_commit": "efa3ff4f8059e63787193a0acf77a88c02840a72",
+  "mac_files_used": false,
+  "original_service_credentials_used": false,
+  "paid_collection_paused": true,
+  "amazon_paused": true,
+  "live_new_account_deployment_verified": false,
+  "steps": [
+    {
+      "name": "prompt_and_pause_controls",
+      "passed": true,
+      "seconds": 0.0,
+      "result": {
+        "pauses_verified": true,
+        "separate_control_branch_available": true,
+        "exact_prompt_sha256": "f11153f4e71e39d9c6c37f2904569e1c1fa9a1dda2d5c0b616316f53ca686806"
+      }
+    },
+    {
+      "name": "download_all_published_assets",
+      "passed": true,
+      "seconds": 62.1,
+      "result": {
+        "downloaded_archives": 20,
+        "bytes": 5981484749,
+        "assets": [
+          {
+            "file": "core-system.zip",
+            "bytes": 44361690,
+            "sha256": "576ea3a2160327f769de94aa41763cf9d15530b3e236607c0e4b6c4182fa7914"
+          },
+          {
+            "file": "brk-review-expansion-nov16.zip",
+            "bytes": 141239731,
+            "sha256": "369a584577dc558223477e2b315c717a2e64b6e4f55fee1d439d25adfa4ef561"
+          },
+          {
+            "file": "first-alert-10k-2026-11-05.zip",
+            "bytes": 84556246,
+            "sha256": "c08a44c4216055cebc44728a943b131d7a00fb98bbfd1db8abcd0a089116f31a"
+          },
+          {
+            "file": "first-alert-2026-nov02.zip",
+            "bytes": 992925825,
+            "sha256": "0364700a7dfdfe54d2d0f816bd610a0870badda29dd2c8d4ca9844cd23f4da42"
+          },
+          {
+            "file": "first-alert-2026-oct31.zip",
+            "bytes": 79656312,
+            "sha256": "fbfa6eb8266a90ec9ee61fa7e3b009f5ac3a71d96b5ac16b9fda33e39a6036cc"
+          },
+          {
+            "file": "kidde16000-oct29.zip",
+            "bytes": 758259109,
+            "sha256": "1c20b1fda4a4b8c0406e05b5373b8cefccdf8b8bc8772f70e5769f12b3e298cb"
+          },
+          {
+            "file": "review-volume-nov16.zip",
+            "bytes": 168843924,
+            "sha256": "b56223ce4b3754548d5935ca3f3ce8ccf01e1aba889d4e42f7cd026d783a63c7"
+          },
+          {
+            "file": "usi-review-collection-dec01.zip",
+            "bytes": 38564845,
+            "sha256": "c2a7ab8b0fbdb06cd291ca03e2dd2514007a4c44c5fdf03e63c304ed534e8d0c"
+          },
+          {
+            "file": "usi-review-collection-nov21.zip",
+            "bytes": 438888801,
+            "sha256": "ce3cd20835ce3e2446dc89260d33d73324698138c9cdc6a04918e3c0d2f2e18a"
+          },
+          {
+            "file": "xsense-review-collection-nov20.zip",
+            "bytes": 728219332,
+            "sha256": "e067a13baadb1d0def8e695afefc0917fab10ec5df108a24da5f71774f6e185d"
+          },
+          {
+            "file": "xsense-review-expansion-nov16.zip",
+            "bytes": 142530771,
+            "sha256": "c2f099e89cc9964d0464f1147a4853f31bed7ae867f3761df1b784f909313c4a"
+          },
+          {
+            "file": "xsense-review-expansion-nov17.zip",
+            "bytes": 176912289,
+            "sha256": "95f884652816ab3bc2bbeb5c756f7be68e39fbcd4f07a8b6d60a2941a5cc0ac9"
+          },
+          {
+            "file": "xsense-review-expansion-nov19.zip",
+            "bytes": 113252426,
+            "sha256": "ee1635dc070f8ed5b75bd3c1a94c8812c9dee84414cfaa376bb855e41e48486e"
+          },
+          {
+            "file": "xsense-volume-expansion-nov19.zip",
+            "bytes": 430436596,
+            "sha256": "8174ddff09a653a1ea91cf4a3327e517799b0ff12b02246571298a24446c5137"
+          },
+          {
+            "file": "acquisition-data.zip",
+            "bytes": 1107072257,
+            "sha256": "0695f2269f424c175ccc24f709cc34518ae43e8e64056d019fee2c578776558a"
+          },
+          {
+            "file": "original-acquisition-evidence.zip",
+            "bytes": 53006499,
+            "sha256": "bc87b34429d1a570331ad64ffbcff09bf1850e87d3a6c8586238590892c0b434"
+          },
+          {
+            "file": "latest-acquisition-code.zip",
+            "bytes": 1200984,
+            "sha256": "4448d313543aa80276e2f63bbb9cab35c5b324656600b28cbf849ce0c365b17e"
+          },
+          {
+            "file": "dashboard-and-release-evidence.zip",
+            "bytes": 481509579,
+            "sha256": "f27eda5c9e345f4529bb5431b08c4308a158981687833d65e83b6f08dcf42884"
+          },
+          {
+            "file": "provenance-supplement.zip",
+            "bytes": 35737,
+            "sha256": "5f0e59a719880c3dcf68caa60c6b9662857e67a9344bf72a7f03d8cf8c0a9def"
+          },
+          {
+            "file": "saved-report-files.zip",
+            "bytes": 11796,
+            "sha256": "5b3e28f2d83699a74d2e2cb830a5316f49ef4a16f18b86d936f7b209406c1063"
+          }
+        ],
+        "index_sha256": "da02bfa564b105a9054af2c6a05fb2491a64d7a3e807456c1a80ba26ead68a59"
+      }
+    },
+    {
+      "name": "verify_every_archive_member",
+      "passed": true,
+      "seconds": 108.2,
+      "result": {
+        "archives_verified": 20,
+        "files_verified": 51960,
+        "extracted_runtime_archives": 2,
+        "details": [
+          {
+            "file": "core-system.zip",
+            "verified_files": 13,
+            "excluded": 0,
+            "extracted": true
+          },
+          {
+            "file": "brk-review-expansion-nov16.zip",
+            "verified_files": 637,
+            "excluded": 1,
+            "extracted": false
+          },
+          {
+            "file": "first-alert-10k-2026-11-05.zip",
+            "verified_files": 3324,
+            "excluded": 0,
+            "extracted": false
+          },
+          {
+            "file": "first-alert-2026-nov02.zip",
+            "verified_files": 5621,
+            "excluded": 5,
+            "extracted": false
+          },
+          {
+            "file": "first-alert-2026-oct31.zip",
+            "verified_files": 461,
+            "excluded": 0,
+            "extracted": false
+          },
+          {
+            "file": "kidde16000-oct29.zip",
+            "verified_files": 4523,
+            "excluded": 1,
+            "extracted": false
+          },
+          {
+            "file": "review-volume-nov16.zip",
+            "verified_files": 1296,
+            "excluded": 7,
+            "extracted": false
+          },
+          {
+            "file": "usi-review-collection-dec01.zip",
+            "verified_files": 36,
+            "excluded": 0,
+            "extracted": false
+          },
+          {
+            "file": "usi-review-collection-nov21.zip",
+            "verified_files": 1371,
+            "excluded": 0,
+            "extracted": false
+          },
+          {
+            "file": "xsense-review-collection-nov20.zip",
+            "verified_files": 1499,
+            "excluded": 1,
+            "extracted": false
+          },
+          {
+            "file": "xsense-review-expansion-nov16.zip",
+            "verified_files": 509,
+            "excluded": 0,
+            "extracted": false
+          },
+          {
+            "file": "xsense-review-expansion-nov17.zip",
+            "verified_files": 698,
+            "excluded": 2,
+            "extracted": false
+          },
+          {
+            "file": "xsense-review-expansion-nov19.zip",
+            "verified_files": 210,
+            "excluded": 0,
+            "extracted": false
+          },
+          {
+            "file": "xsense-volume-expansion-nov19.zip",
+            "verified_files": 1135,
+            "excluded": 1,
+            "extracted": false
+          },
+          {
+            "file": "acquisition-data.zip",
+            "verified_files": 22760,
+            "excluded": 19,
+            "extracted": false
+          },
+          {
+            "file": "original-acquisition-evidence.zip",
+            "verified_files": 4518,
+            "excluded": 86,
+            "extracted": false
+          },
+          {
+            "file": "latest-acquisition-code.zip",
+            "verified_files": 361,
+            "excluded": 1,
+            "extracted": false
+          },
+          {
+            "file": "dashboard-and-release-evidence.zip",
+            "verified_files": 2950,
+            "excluded": 3,
+            "extracted": false
+          },
+          {
+            "file": "provenance-supplement.zip",
+            "verified_files": 25,
+            "excluded": 0,
+            "extracted": false
+          },
+          {
+            "file": "saved-report-files.zip",
+            "verified_files": 13,
+            "excluded": 0,
+            "extracted": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "core_databases_and_dashboard_backup",
+      "passed": true,
+      "seconds": 1.0,
+      "result": {
+        "sqlite_integrity_passed": [
+          "campaign-budget.sqlite3",
+          "support-hosted.sqlite3",
+          "support-event-history.sqlite3",
+          "rebuilt-nov11.sqlite3",
+          "reporting-hosted.sqlite3",
+          "acquisition-queue.sqlite3"
+        ],
+        "accepted_source_rows": 38699,
+        "accepted_release": "usi-verified-2026-12-01",
+        "pbix_includes_model": true
+      }
+    },
+    {
+      "name": "prepare_from_downloaded_backups",
+      "passed": true,
+      "seconds": 0.7,
+      "result": {
+        "prepared_under_distinct_fixture_ids": true,
+        "live_sites_created": false,
+        "runner_paused": true
+      }
+    },
+    {
+      "name": "full_data_restore_and_access_rehearsal",
+      "passed": true,
+      "seconds": 1.6,
+      "result": {
+        "sites": [
+          {
+            "site": "reporting",
+            "tables": [
+              {
+                "table": "releases",
+                "rows": 1
+              },
+              {
+                "table": "observations",
+                "rows": 35465
+              },
+              {
+                "table": "import_batches",
+                "rows": 355
+              },
+              {
+                "table": "reports",
+                "rows": 6
+              }
+            ],
+            "objects": 12,
+            "replay_verified": true,
+            "unauthorized_rejected": true,
+            "tamper_rejected": true,
+            "network_requests": 0,
+            "configured_site_result_links_verified": false
+          },
+          {
+            "site": "support",
+            "tables": [
+              {
+                "table": "requests",
+                "rows": 2
+              },
+              {
+                "table": "events",
+                "rows": 6
+              },
+              {
+                "table": "webhook_deliveries",
+                "rows": 1
+              }
+            ],
+            "objects": 0,
+            "replay_verified": true,
+            "unauthorized_rejected": true,
+            "tamper_rejected": true,
+            "network_requests": 0,
+            "configured_site_result_links_verified": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "offline_installation_checks",
+      "passed": true,
+      "seconds": 2.0,
+      "result": {
+        "output": "{\"status\": \"CONTROLS_BLOCKED\", \"report\": \"/tmp/tmpnmip2_k5/artifacts/controls-only/provider_run_report.json\", \"accepted_observations\": 0}\n{\"status\": \"CONTROLS_BLOCKED\", \"report\": \"/tmp/tmpb5fffgv8/artifacts/bad-control/provider_run_report.json\", \"accepted_observations\": 0}\n"
+      }
+    },
+    {
+      "name": "prepared_support_build",
+      "passed": true,
+      "seconds": 0.3,
+      "result": {
+        "built": true,
+        "artifact_validated": true
+      }
+    },
+    {
+      "name": "prepared_reporting_clean_install_and_build",
+      "passed": true,
+      "seconds": 28.4,
+      "result": {
+        "pinned_dependencies_installed": true,
+        "worker_build_produced": true
+      }
+    },
+    {
+      "name": "local_report_from_downloaded_snapshot",
+      "passed": true,
+      "seconds": 0.9,
+      "result": {
+        "pdf_and_csv_created": true,
+        "output_hashes_verified": true,
+        "snapshot_used": "sealed historical November mirror, not current dashboard source"
+      }
+    }
+  ],
+  "started_utc": "2026-12-15T21:16:28Z",
+  "runtime_setup_passed": true,
+  "portable_setup_passed": true,
+  "all_release_archives_tested": true,
+  "live_acceptance_blockers": [
+    "Independent GitHub/ChatGPT/Microsoft sign-ins not available in this runner",
+    "New-account Site publication, Power BI refresh, plugin grant and webhook/email delivery not exercised",
+    "Paid collection and Amazon deliberately paused"
+  ],
+  "github_run_url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839"
+}

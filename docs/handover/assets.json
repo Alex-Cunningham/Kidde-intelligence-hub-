@@ -53,13 +53,13 @@
     },
     {
       "name": "Shared Word SOP",
-      "status": "V2_4_EXACT_SETUP_PROMPT_SAVED_AND_BYTE_VERIFIED",
+      "status": "V2_5_FRESH_HOST_RESULTS_SAVED_AND_BYTE_VERIFIED",
       "url": "https://truepointagency.sharepoint.com/sites/TruePointDocuments/Shared%20Documents/Client%20Files/Kidde/Reporting/Competitor%20Dashboard/Kidde%20Intelligence%20Hub%20Operating%20Manual%20v2.1.docx",
       "drive_id": "b!NtKKudepdUySW3uHZ4WLI4OaFm9Q3MpJut9pNj7c0xnDUZbt_ufNRq0jbZLsKjtc",
       "item_id": "01TXXRU5VD47N3XNPXOFHJRPGFTTQ4KUUX",
       "path": "docs/operating_manual/Kidde_Intelligence_Hub_Operating_Manual.docx",
-      "sha256": "28c44d2381659723b23146d702da5fccf7ed012b13ffc00029364ae421586ef9",
-      "sharepoint_version": "9.0"
+      "sha256": "3a16d24fdffcb8e50d408751b5e8fb715ecf40980ff8a36ab689d6f9bc112c73",
+      "sharepoint_version": "10.0"
     },
     {
       "name": "Accepted dashboard source",
@@ -137,5 +137,11 @@
   "github_upload_digests_verified": true,
   "exact_setup_prompt": "CODEX_SETUP_PROMPT.md",
   "exact_setup_prompt_text": "docs/handover/CODEX_SETUP_PROMPT.txt",
-  "setup_prompt_sha256": "f11153f4e71e39d9c6c37f2904569e1c1fa9a1dda2d5c0b616316f53ca686806"
+  "setup_prompt_sha256": "f11153f4e71e39d9c6c37f2904569e1c1fa9a1dda2d5c0b616316f53ca686806",
+  "fresh_host_acceptance": {
+    "status": "FRESH_LINUX_DOWNLOAD_RESTORE_AND_BUILDS_PASSED",
+    "run_url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839",
+    "receipt": "docs/handover/verification/fresh-host-2026-12-15.json",
+    "live_new_account_deployment_verified": false
+  }
 }
