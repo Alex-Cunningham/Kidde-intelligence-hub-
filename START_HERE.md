@@ -2,6 +2,10 @@
 
 Use this private repository as the shared source of code, callable Codex skills, site backups and the Word operating guide. The current sites and Power BI report still have account-bound ownership. This package prepares their transfer; it does not claim that transfer or unattended delivery is complete.
 
+## Copy the exact setup prompt
+
+[Open the complete copy-and-paste Codex prompt](CODEX_SETUP_PROMPT.md). It includes the repository and backup links, setup, restoration and verification steps, with paid collection and Amazon paused. The same prompt is in the Word SOP.
+
 ## Copy to the next host
 
 Follow [Copy the system to a new host](docs/handover/NEW_HOST.md). Download all 20 private release assets as well as the code; a clone or source ZIP omits the backup assets and service connections. New-account deployment and cutover are still required.

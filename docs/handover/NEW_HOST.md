@@ -20,9 +20,7 @@ Extract each archive into its own new folder. Never unzip over a production data
 
 ## 2. Ask Codex to prepare the new installation
 
-Paste this after opening the **new** private checkout:
-
-> Read START_HERE.md, AGENTS.md and docs/handover/NEW_HOST.md. Verify every release asset and run the offline checks. Use my own permitted accounts to create new private reporting and support Sites and publish the backed-up Power BI report into my permitted workspace. Prepare the sealed restore payloads, rehearse them offline, restore into new empty databases and verify private access and downloads. Keep paid collection and Amazon paused. Do not use another person's credentials, start a second support consumer, replay old jobs or send historical completion emails. Do not retire the original services. Record any account, license or permission step that remains.
+Open [the exact copy-and-paste setup prompt](../../CODEX_SETUP_PROMPT.md), or download its [identical plain-text version](CODEX_SETUP_PROMPT.txt). Paste the entire prompt into a local Codex task while signed into the new host’s accounts. The same full text is in the Word SOP under “Copy the exact setup prompt into Codex.”
 
 Repository skills are in `.agents/skills/`: `kidde-review-collection`, `kidde-dashboard-maintenance`, `kidde-hub-reporting`. Open a fresh Codex turn after cloning. These are local callable instructions, not a transferred subscription or installed cloud plugin. Use your own supported model entitlement and service connections.
 
