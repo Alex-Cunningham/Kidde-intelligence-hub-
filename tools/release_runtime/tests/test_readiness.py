@@ -8,6 +8,9 @@ from readiness import check
 
 
 class ReadinessTests(unittest.TestCase):
+    def test_paid_pause_is_an_explicit_pipeline_blocker(self):
+        self.assertIn({'component':'Paid collection','reason':'PAUSED_BY_USER'},
+                      check(self.config, paid_collection_paused=True)['blockers'])
     def setUp(self):
         self.config = json.loads((Path(__file__).resolve().parents[1]/"config/integration.json").read_text())
     def test_current_state_cannot_claim_end_to_end_ready(self):

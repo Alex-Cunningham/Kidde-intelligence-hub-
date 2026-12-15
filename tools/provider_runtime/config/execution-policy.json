@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "paid_collection_paused": true,
+  "amazon_paused": true,
+  "decision_date": "2026-12-15",
+  "decision": "User selected Keep paid collection blocked when offered renewal of the remaining 26 API.SH and 27 Scavio credits through January 15, 2027.",
+  "renewal_approved": false,
+  "new_purchases_authorized": false
+}

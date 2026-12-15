@@ -28,7 +28,23 @@ CONTROL_CODES = frozenset({
     "CANONICAL_RESERVATION_REQUIRED", "CANONICAL_ALLOCATION_UNITS_MISMATCH",
     "OVERAGE_PROHIBITED", "DISPATCH_ALREADY_RESERVED_NO_REPLAY",
     "PERSISTED_SOURCE_HOLD", "PRIOR_PROVIDER_OUTCOME_UNKNOWN", "PREPAID_ESCROW_EXHAUSTED",
+    "PAID_COLLECTION_PAUSED_BY_USER", "EXECUTION_POLICY_UNVERIFIED",
 })
+
+
+def paid_collection_paused():
+    try:
+        policy = json.loads((ROOT / "config/execution-policy.json").read_text())
+    except (OSError, ValueError):
+        raise ControlError("EXECUTION_POLICY_UNVERIFIED") from None
+    if not isinstance(policy, dict) or policy.get("schema_version") != 1 or type(policy.get("paid_collection_paused")) is not bool:
+        raise ControlError("EXECUTION_POLICY_UNVERIFIED")
+    return policy["paid_collection_paused"]
+
+
+def require_paid_authorization():
+    if paid_collection_paused():
+        raise ControlError("PAID_COLLECTION_PAUSED_BY_USER")
 
 
 def control_failure(route, error, escrow=None):
@@ -68,6 +84,7 @@ def validate_targets(targets):
 
 
 def capture(target, escrow, output, run_id, transport=None):
+    require_paid_authorization()
     route = target["route"]
     provider, credential, _, _, units, client, default_transport = ROUTES[route]
     # Stop before the client marks a local session as inflight or reads credentials.
@@ -132,6 +149,8 @@ def main(argv=None):
               "power_bi_modified": False, "automatic_retries": 0, "sources": []}
     try:
         try:
+            paused = paid_collection_paused()
+            result["paid_collection_paused_by_user"] = paused
             escrow = Escrow(GitHubState(), config) if args.collect or checking else None
         except ControlError as error:
             result["sources"].append(control_failure("control_plane", error))
@@ -150,7 +169,7 @@ def main(argv=None):
                 try:
                     provider, _, _, _, units, _, _ = ROUTES[route]
                     controls = escrow.check_available(provider, route, units)
-                    row = {"route": route, "disposition": "CONTROL_CHECK_READY",
+                    row = {"route": route, "disposition": "BLOCKED_PAID_COLLECTION_PAUSED_BY_USER" if paused else "CONTROL_CHECK_READY",
                            "controls": controls, "accepted_observations": 0}
                 except ControlError as error:
                     row = control_failure(route, error, escrow)

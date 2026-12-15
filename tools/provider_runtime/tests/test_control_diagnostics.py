@@ -48,7 +48,7 @@ class ControlDiagnosticsTests(unittest.TestCase):
         client = Mock()
         route = list(run.ROUTES["apish_lowes"])
         route[5] = client
-        with tempfile.TemporaryDirectory() as folder, patch.dict(run.ROUTES, {"apish_lowes": tuple(route)}):
+        with tempfile.TemporaryDirectory() as folder, patch.dict(run.ROUTES, {"apish_lowes": tuple(route)}), patch.object(run, "paid_collection_paused", return_value=False):
             output = Path(folder) / "provider-session"
             with self.assertRaisesRegex(ControlError, "PREPAID_ALLOCATION_EXPIRED"):
                 run.capture(self.targets[0], self.escrow(self.expired), output, "no-dispatch")
@@ -78,6 +78,7 @@ class ControlDiagnosticsTests(unittest.TestCase):
             (root / "config").mkdir()
             (root / "config/targets.json").write_text(json.dumps(self.targets))
             (root / "config/allocation.json").write_text(json.dumps(self.config))
+            (root / "config/execution-policy.json").write_text(json.dumps({"schema_version":1,"paid_collection_paused":False}))
             expired = self.escrow(self.expired)
             with patch.object(run, "ROOT", root), patch.object(run, "GitHubState"), \
                     patch.object(run, "Escrow", return_value=expired), patch.object(run, "capture") as capture:
@@ -98,6 +99,7 @@ class ControlDiagnosticsTests(unittest.TestCase):
             (root / "config").mkdir()
             (root / "config/targets.json").write_text(json.dumps(self.targets))
             (root / "config/allocation.json").write_text(json.dumps(self.config))
+            (root / "config/execution-policy.json").write_text(json.dumps({"schema_version":1,"paid_collection_paused":False}))
             with patch.object(run, "ROOT", root), patch.object(run, "GitHubState"), \
                     patch.object(run, "Escrow", side_effect=ControlError("ESCROW_ALLOCATION_CHANGED")):
                 status = run.main(["--run-id", "bad-control", "--check-controls"])
@@ -105,6 +107,19 @@ class ControlDiagnosticsTests(unittest.TestCase):
             self.assertEqual(status, 3)
             self.assertEqual(result["status"], "CONTROLS_BLOCKED")
             self.assertEqual(result["sources"][0]["reason"], "ESCROW_ALLOCATION_CHANGED")
+
+    def test_explicit_paid_pause_stops_before_control_or_client_dispatch(self):
+        escrow = Mock()
+        with patch.object(run, "paid_collection_paused", return_value=True):
+            with self.assertRaisesRegex(ControlError, "PAID_COLLECTION_PAUSED_BY_USER"):
+                run.capture(self.targets[0], escrow, Path("unused"), "paused")
+        escrow.check_available.assert_not_called()
+        escrow.reserve.assert_not_called()
+
+    def test_missing_execution_policy_denies_collection(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(run, "ROOT", Path(folder)):
+            with self.assertRaisesRegex(ControlError, "EXECUTION_POLICY_UNVERIFIED"):
+                run.require_paid_authorization()
 
 
 if __name__ == "__main__":

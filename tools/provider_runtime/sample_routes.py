@@ -10,6 +10,7 @@ import json
 import re
 from pathlib import Path
 from control import Escrow, GitHubState
+from run import require_paid_authorization
 from src.acquisition.credentials import load_credential
 
 ROOT = Path(__file__).resolve().parent
@@ -48,6 +49,7 @@ def capture(route, listing, run_id, output, escrow):
     # Check it before credentials, output files, reservations or HTTP dispatch.
     if route == 'apish_amazon':
         raise ValueError('AMAZON_PAUSED_BY_USER_NO_DISPATCH')
+    require_paid_authorization()
     cfg = ROUTES[route]
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", run_id):raise ValueError("INVALID_RUN_ID")
     if not re.fullmatch(r"B[A-Z0-9]{9}" if route == "apish_amazon" else r"[1-9][0-9]{6,12}", listing):
