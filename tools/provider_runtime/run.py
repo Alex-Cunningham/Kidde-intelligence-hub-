@@ -7,7 +7,7 @@ import os
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
-from control import Escrow, GitHubState
+from control import ControlError, Escrow, GitHubState
 from src.acquisition import apish_client, apish_bestbuy_client, scavio_homedepot_client
 
 ROOT = Path(__file__).resolve().parent
@@ -19,6 +19,31 @@ ROUTES = {
     "scavio_homedepot": ("scavio", "KIDDE_SCAVIO_EVALUATION_KEY", "www.homedepot.com", "Home Depot US", 2,
                          scavio_homedepot_client.ScavioHomeDepotEvaluation, scavio_homedepot_client._request),
 }
+
+# Only fixed codes may cross into artifacts/logs. Exception strings may contain keys.
+CONTROL_CODES = frozenset({
+    "REMOTE_STATE_UNAVAILABLE_NO_DISPATCH", "REMOTE_STATE_RESPONSE_INVALID",
+    "REMOTE_STATE_MUST_EXIST", "ESCROW_ALLOCATION_CHANGED", "ESCROW_SCHEMA_INVALID",
+    "PREPAID_ALLOCATION_EXPIRED", "UNALLOCATED_PROVIDER_OR_COST",
+    "CANONICAL_RESERVATION_REQUIRED", "CANONICAL_ALLOCATION_UNITS_MISMATCH",
+    "OVERAGE_PROHIBITED", "DISPATCH_ALREADY_RESERVED_NO_REPLAY",
+    "PERSISTED_SOURCE_HOLD", "PRIOR_PROVIDER_OUTCOME_UNKNOWN", "PREPAID_ESCROW_EXHAUSTED",
+})
+
+
+def control_failure(route, error, escrow=None):
+    code = error.args[0] if error.args else None
+    code = code if isinstance(code, str) and code in CONTROL_CODES else "UNCLASSIFIED_CONTROL_FAILURE"
+    result = {"route": route, "disposition": "BLOCKED_" + code,
+              "reason": code, "accepted_observations": 0}
+    if escrow is not None and route in ROUTES:
+        provider = ROUTES[route][0]
+        result["controls"] = {
+            "expires_at": escrow.config["expires_at"],
+            "account_hold_present": bool(escrow.state["account_holds"].get(provider)),
+            "route_hold_present": bool(escrow.state["route_holds"].get(route)),
+        }
+    return result
 
 
 def validate_targets(targets):
@@ -45,6 +70,9 @@ def validate_targets(targets):
 def capture(target, escrow, output, run_id, transport=None):
     route = target["route"]
     provider, credential, _, _, units, client, default_transport = ROUTES[route]
+    # Stop before the client marks a local session as inflight or reads credentials.
+    # reserve() repeats this check immediately before any HTTP dispatch.
+    escrow.check_available(provider, route, units)
     listing = target["binding"]["listing_id"]
     request_id = f"{run_id}:{route}:{listing}:1"
     response = {}
@@ -85,6 +113,8 @@ def capture(target, escrow, output, run_id, transport=None):
 def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument("--collect", action="store_true")
+    parser.add_argument("--check-controls", action="store_true",
+                        help="Read remote budget/holds only; never spend or collect")
     parser.add_argument("--run-id", required=True)
     parser.add_argument("--source", choices=("all", *ROUTES), default="all")
     args = parser.parse_args(argv)
@@ -95,13 +125,17 @@ def main(argv=None):
     config = json.loads((ROOT / "config/allocation.json").read_text())
     out = ROOT / "artifacts" / args.run_id
     out.mkdir(parents=True, exist_ok=False)
-    result = {"run_id": args.run_id, "mode": "collect" if args.collect else "validation_only",
+    checking = args.check_controls and not args.collect
+    result = {"run_id": args.run_id, "mode": "collect" if args.collect else "control_check" if checking else "validation_only",
               "scope": "One page per verified route; not full weekly delta or complete coverage",
               "accepted_observations": 0, "production_sql_modified": False,
               "power_bi_modified": False, "automatic_retries": 0, "sources": []}
     try:
         try:
-            escrow = Escrow(GitHubState(), config) if args.collect else None
+            escrow = Escrow(GitHubState(), config) if args.collect or checking else None
+        except ControlError as error:
+            result["sources"].append(control_failure("control_plane", error))
+            return 3
         except Exception:
             result["sources"].append({"route": "control_plane", "disposition": "BLOCKED_REMOTE_ESCROW_UNAVAILABLE"})
             return 3
@@ -112,18 +146,31 @@ def main(argv=None):
             if target.get("prior_hold"):
                 row = {"route": route, "disposition": "BLOCKED_EXISTING_SOURCE_HOLD",
                        "reason": target["prior_hold"], "accepted_observations": 0}
+            elif checking:
+                try:
+                    provider, _, _, _, units, _, _ = ROUTES[route]
+                    controls = escrow.check_available(provider, route, units)
+                    row = {"route": route, "disposition": "CONTROL_CHECK_READY",
+                           "controls": controls, "accepted_observations": 0}
+                except ControlError as error:
+                    row = control_failure(route, error, escrow)
             elif not args.collect:
                 row = {"route": route, "disposition": "CONFIG_VALIDATED_NO_REQUEST"}
             else:
                 try:
                     row = capture(target, escrow, out / route, args.run_id)
+                except ControlError as error:
+                    row = control_failure(route, error, escrow)
                 except Exception:
                     # Never include arbitrary exception text: may contain credentials.
                     row = {"route": route, "disposition": "BLOCKED_CHECK_PRIVATE_CONTROL_STATE",
                            "accepted_observations": 0}
             result["sources"].append(row)
     finally:
-        result["status"] = ("VALIDATED_NO_REQUEST" if not args.collect else
+        control_blocked = any(x["disposition"].startswith("BLOCKED_") for x in result["sources"])
+        result["status"] = (("CONTROLS_BLOCKED" if control_blocked else "CONTROLS_READY") if checking else
+                            "VALIDATION_BLOCKED" if control_blocked and not args.collect else
+                            "VALIDATED_NO_REQUEST" if not args.collect else
                             "CAPTURED_PENDING_QUALIFICATION" if all(
                                 x.get("schema_valid") is True for x in result["sources"]) else "PARTIAL_OR_BLOCKED")
         (out / "provider_run_report.json").write_text(json.dumps(result, indent=2) + "\n")
@@ -133,9 +180,12 @@ def main(argv=None):
                 h.write("Raw observations remain separate from accepted data. No SQL or Power BI changes.\n\n")
                 for row in result["sources"]:
                     h.write(f"- {row['route']}: {row.get('disposition')}; schema valid: {row.get('schema_valid', 'not tested')}\n")
+                    if row.get("controls"):
+                        h.write("  - Controls: " + json.dumps(row["controls"], sort_keys=True) + "\n")
+                h.write("\nBlocked controls must be reconciled; rerunning does not renew prepaid authorization or clear holds.\n")
         print(json.dumps({"status": result["status"], "report": str(out / "provider_run_report.json"),
                           "accepted_observations": 0}))
-    return 0 if result["status"] == "VALIDATED_NO_REQUEST" else 2 if result["status"] == "CAPTURED_PENDING_QUALIFICATION" else 3
+    return 0 if result["status"] in ("VALIDATED_NO_REQUEST", "CONTROLS_READY") else 2 if result["status"] == "CAPTURED_PENDING_QUALIFICATION" else 3
 
 
 if __name__ == "__main__":

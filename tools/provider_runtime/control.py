@@ -69,7 +69,8 @@ class Escrow:
         if self.state.get("schema_version") != 1:
             raise ControlError("ESCROW_SCHEMA_INVALID")
 
-    def reserve(self, request_id, provider, route, units):
+    def check_available(self, provider, route, units):
+        """Read-only dispatch preflight; never reserves credits or calls a provider."""
         now = self.now()
         if now >= datetime.fromisoformat(self.config["expires_at"]):
             raise ControlError("PREPAID_ALLOCATION_EXPIRED")
@@ -83,8 +84,6 @@ class Escrow:
         if account["canonical_reservation"].get("max_extra_cents") != 0:
             raise ControlError("OVERAGE_PROHIBITED")
         attempts = self.state["attempts"]
-        if request_id in attempts:
-            raise ControlError("DISPATCH_ALREADY_RESERVED_NO_REPLAY")
         if self.state["account_holds"].get(provider) or self.state["route_holds"].get(route):
             raise ControlError("PERSISTED_SOURCE_HOLD")
         if any(x["provider"] == provider and x["state"] == "dispatching" for x in attempts.values()):
@@ -92,9 +91,16 @@ class Escrow:
         used = sum(x["reserved_units"] for x in attempts.values() if x["provider"] == provider)
         if used + units > account["units"]:
             raise ControlError("PREPAID_ESCROW_EXHAUSTED")
+        return {"expires_at": self.config["expires_at"], "reserved_units": used,
+                "allocation_units": account["units"], "remaining_units": account["units"] - used}
+
+    def reserve(self, request_id, provider, route, units):
+        if request_id in self.state["attempts"]:
+            raise ControlError("DISPATCH_ALREADY_RESERVED_NO_REPLAY")
+        self.check_available(provider, route, units)
         new = copy.deepcopy(self.state)
         new["attempts"][request_id] = {"provider": provider, "route": route,
-            "reserved_units": units, "state": "dispatching", "at": now.isoformat()}
+            "reserved_units": units, "state": "dispatching", "at": self.now().isoformat()}
         self.store.commit(new)  # CAS failure or uncertain commit stops BEFORE HTTP.
         self.state = new
 

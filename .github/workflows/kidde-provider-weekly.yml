@@ -51,6 +51,7 @@ jobs:
         run: |
           args=(--run-id "github-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}")
           if [[ "$COLLECT" == 'true' ]]; then args+=(--collect); fi
+          if [[ "$COLLECT" != 'true' ]]; then args+=(--check-controls); fi
           if [[ -n "$REQUESTED_SOURCE" ]]; then args+=(--source "$REQUESTED_SOURCE"); fi
           python run.py "${args[@]}"
       - name: Preserve original evidence and disposition
