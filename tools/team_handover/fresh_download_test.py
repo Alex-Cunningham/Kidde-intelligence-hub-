@@ -5,12 +5,12 @@ ROOT=Path(__file__).resolve().parents[2]
 s=importlib.util.spec_from_file_location('sealed_archive',ROOT/'tools/team_handover/archive.py');archive=importlib.util.module_from_spec(s);s.loader.exec_module(archive)
 
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--repository',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--release',default='host-copy-2026-12-15');a=p.parse_args()
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--repository',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--release',default='host-copy-2026-12-15');p.add_argument('--runtime-only',action='store_true');a=p.parse_args()
  if platform.system()!='Linux':raise RuntimeError('This acceptance run must use a fresh Linux runner')
  if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',a.repository):raise ValueError('Invalid repository')
  if a.output.exists():raise FileExistsError(a.output)
  a.output.mkdir(parents=True);downloads=a.output/'downloads';downloads.mkdir();proof=a.output/'fresh-host-report.json'
- report={'schema_version':1,'os':platform.system(),'python':platform.python_version(),'repository':a.repository,'release':a.release,'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'mac_files_used':False,'original_service_credentials_used':False,'paid_collection_paused':True,'amazon_paused':True,'live_new_account_deployment_verified':False,'steps':[],'started_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+ report={'schema_version':1,'os':platform.system(),'python':platform.python_version(),'repository':a.repository,'release':a.release,'runtime_only':a.runtime_only,'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'mac_files_used':False,'original_service_credentials_used':False,'paid_collection_paused':True,'amazon_paused':True,'live_new_account_deployment_verified':False,'steps':[],'started_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
  def save():proof.write_text(json.dumps(report,indent=2)+'\n')
  def step(name,fn):
   print('START',name,flush=True);t=time.monotonic()
@@ -38,18 +38,20 @@ def main():
   def one(v):
    assert Path(v['file']).name==v['file']
    command(['gh','release','download',a.release,'--repo',a.repository,'--pattern',v['file'],'--dir',downloads]);f=downloads/v['file'];assert f.stat().st_size==v['bytes'];assert archive.sha(f)==v['sha256'];print('DOWNLOADED',v['file'],flush=True);return {'file':v['file'],'bytes':v['bytes'],'sha256':v['sha256']}
-  with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:assets=list(pool.map(one,index['archives']))
+  selected=[v for v in index['archives'] if not a.runtime_only or v['file'] in ['core-system.zip','saved-report-files.zip']]
+  with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:assets=list(pool.map(one,selected))
   return {'downloaded_archives':len(assets),'bytes':sum(x['bytes'] for x in assets),'assets':assets,'index_sha256':archive.sha(downloads/'archive-index.json')}
  if step('download_all_published_assets',download) is None:return 1
  index=json.loads((downloads/'archive-index.json').read_text())
  def verify():
   results=[]
   for v in index['archives']:
+   if a.runtime_only and v['file'] not in ['core-system.zip','saved-report-files.zip']:continue
    dest=a.output/'extracted'/v['file'].removesuffix('.zip') if v['file'] in ['core-system.zip','saved-report-files.zip'] else None
    r=archive.verify(downloads/v['file'],v['sha256'],dest);results.append({'file':v['file'],**r});print('VERIFIED',v['file'],r['verified_files'],flush=True)
   return {'archives_verified':len(results),'files_verified':sum(r['verified_files'] for r in results),'extracted_runtime_archives':2,'details':results}
  if step('verify_every_archive_member',verify) is None:return 1
- core=a.output/'extracted/core-system/payload/core-final';objects=a.output/'extracted/saved-report-files/payload/report-objects';prepared=a.output/'prepared'
+ core=a.output/'extracted/core-system/payload/core';objects=a.output/'extracted/saved-report-files/payload/report-objects';prepared=a.output/'prepared'
  def validate_core():
   m=json.loads((core/'core-manifest.json').read_text())
   for item in m['files']:
@@ -85,5 +87,5 @@ def main():
   for name,sha in manifest['files'].items():assert archive.sha(out/name)==sha
   assert any(out.glob('*.pdf')) and any(out.glob('*.csv'));return {'pdf_and_csv_created':True,'output_hashes_verified':True,'snapshot_used':'sealed historical November mirror, not current dashboard source'}
  step('local_report_from_downloaded_snapshot',report_export)
- report['portable_setup_passed']=all(s['passed'] for s in report['steps']);report['live_acceptance_blockers']=['Independent GitHub/ChatGPT/Microsoft sign-ins not available in this runner','New-account Site publication, Power BI refresh, plugin grant and webhook/email delivery not exercised','Paid collection and Amazon deliberately paused'];save();print(json.dumps({'portable_setup_passed':report['portable_setup_passed'],'live_new_account_deployment_verified':False,'report':str(proof)}),flush=True);return 0 if report['portable_setup_passed'] else 1
+ report['runtime_setup_passed']=all(s['passed'] for s in report['steps']);report['portable_setup_passed']=report['runtime_setup_passed'] and not a.runtime_only;report['all_release_archives_tested']=not a.runtime_only;report['live_acceptance_blockers']=['Independent GitHub/ChatGPT/Microsoft sign-ins not available in this runner','New-account Site publication, Power BI refresh, plugin grant and webhook/email delivery not exercised','Paid collection and Amazon deliberately paused'];save();print(json.dumps({'portable_setup_passed':report['portable_setup_passed'],'runtime_setup_passed':report['runtime_setup_passed'],'runtime_only':a.runtime_only,'live_new_account_deployment_verified':False,'report':str(proof)}),flush=True);return 0 if report['runtime_setup_passed'] else 1
 if __name__=='__main__':raise SystemExit(main())

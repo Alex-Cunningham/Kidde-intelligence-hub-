@@ -16,7 +16,7 @@ For each asset, Codex uses the included verifier. Pick its exact SHA-256 from `a
 python3 tools/team_handover/archive.py verify --archive PATH/core-system.zip --sha256 HASH_FROM_INDEX --extract PRIVATE_NEW_FOLDER
 ```
 
-Extract each archive into its own new folder. Never unzip over a production database. The core files are under `payload/core-final`; saved report objects are under `payload/report-objects`. Evidence archive aliases retain their original relative paths. `provenance-supplement.zip` supplies 25 files held by an earlier over-broad credential scanner; its paths match their original archive aliases. One captured HTML file containing a credential-like value remains excluded. Credentials, caches and transient database files are deliberately excluded; re-authorize services under the new host instead. There was no original `migrations` directory to archive; supported site schemas remain in the source checkout.
+Extract each archive into its own new folder. Never unzip over a production database. The core files are under `payload/core`; saved report objects are under `payload/report-objects`. Evidence archive aliases retain their original relative paths. `provenance-supplement.zip` supplies 25 files held by an earlier over-broad credential scanner; its paths match their original archive aliases. One captured HTML file containing a credential-like value remains excluded. Credentials, caches and transient database files are deliberately excluded; re-authorize services under the new host instead. There was no original `migrations` directory to archive; supported site schemas remain in the source checkout.
 
 ## 2. Ask Codex to prepare the new installation
 
@@ -48,7 +48,7 @@ Use Sites' supported creation/publishing tools in the **new account** to create 
 Copy `tools/team_handover/new-host.example.json` into a private working folder and fill in the new repository, both project IDs, both HTTPS site URLs, the verified Power BI URL, a new manual URL and an authorized `@truepointagency.com` administrator email. Do not add credentials. The helper refuses the original repository and Site IDs. Keep both Sites private until restore and access tests pass.
 
 ```sh
-python3 tools/team_handover/prepare_new_host.py --config PRIVATE_CONFIG.json --core EXTRACTED_CORE/payload/core-final --report-objects EXTRACTED_REPORTS/payload/report-objects --output NEW_PREPARED_FOLDER
+python3 tools/team_handover/prepare_new_host.py --config PRIVATE_CONFIG.json --core EXTRACTED_CORE/payload/core --report-objects EXTRACTED_REPORTS/payload/report-objects --output NEW_PREPARED_FOLDER
 node tools/team_handover/rehearse_restore.mjs NEW_PREPARED_FOLDER
 ```
 

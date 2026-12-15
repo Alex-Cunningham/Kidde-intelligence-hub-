@@ -12,7 +12,51 @@ on:
 permissions:
   contents: read
 jobs:
+  runtime-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install the documented package manager
+        run: npm install --global pnpm@11.25.0
+      - name: Install pinned local reporting dependencies
+        run: python -m pip install -r tools/local_reporting/requirements.txt
+      - name: Quick runtime downloads, restoration and cold builds
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST_REPOSITORY: ${{ github.repository }}
+        run: python tools/team_handover/fresh_download_test.py --repository "$TEST_REPOSITORY" --output "$RUNNER_TEMP/kidde-fresh-host" --runtime-only
+      - name: Record acceptance scope
+        if: always()
+        run: |
+          python - <<'PY'
+          import json,os,pathlib
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/'kidde-fresh-host/fresh-host-report.json'
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+            f.write('## Fresh-host acceptance\n\nPaid collection and Amazon remain paused. No live services were changed.\n\n')
+            if p.exists():
+              j=json.loads(p.read_text())
+              for s in j['steps']:f.write('- '+s['name']+': '+('PASS' if s['passed'] else 'FAIL')+'\n')
+              f.write('\nIndependent new-account live deployment verified: false.\n')
+          PY
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with:
+          name: fresh-host-runtime-smoke-report
+          path: ${{ runner.temp }}/kidde-fresh-host/fresh-host-report.json
+          if-no-files-found: warn
+          retention-days: 30
   clean-host:
+    needs: runtime-smoke
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

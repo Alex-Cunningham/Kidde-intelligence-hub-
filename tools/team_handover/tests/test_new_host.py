@@ -32,5 +32,11 @@ class NewHostTests(unittest.TestCase):
    result=subprocess.run(['node',str(ROOT/'tools/team_handover/rehearse_restore.mjs'),str(out)],capture_output=True,text=True)
    self.assertEqual(result.returncode,0,result.stderr[-2000:]);self.assertIn('"replay_verified":true',result.stdout)
    self.assertFalse(json.loads((out/'RUNTIME_SETUP.json').read_text())['runner_automatically_started'])
+   for args in [['bash','scripts/build.sh'],['node','scripts/validate-artifact.mjs']]:
+    built=subprocess.run(args,cwd=out/'support-site',capture_output=True,text=True)
+    self.assertEqual(built.returncode,0,built.stdout[-1000:]+built.stderr[-2000:])
+   (out/'support-site/dist/server/restore-runtime.mjs').unlink()
+   missing=subprocess.run(['node','scripts/validate-artifact.mjs'],cwd=out/'support-site',capture_output=True,text=True)
+   self.assertNotEqual(missing.returncode,0);self.assertIn('ERR_MODULE_NOT_FOUND',missing.stderr)
    with self.assertRaises(FileExistsError):p.prepare(config(),core,objects,out)
 if __name__=='__main__':unittest.main()
