@@ -1,0 +1,8 @@
+{
+  "start": "2026-10-01",
+  "end": "2026-10-31",
+  "brands": ["Kidde", "First Alert"],
+  "retailers": ["Home Depot US", "Walmart"],
+  "group_by": ["brand", "retailer"],
+  "title": "October 2026 Kidde and First Alert ratings"
+}

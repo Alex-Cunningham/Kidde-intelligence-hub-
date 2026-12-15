@@ -1,3 +1,7 @@
+# Current version 2.2 — December 15, 2026
+
+The DOCX backup now follows the current shared v2.1 source plus the team-installation and transfer update. It preserves 28 inline images and 87 internal navigation links. See [the team transfer procedure](../handover/TEAM_TRANSFER.md). Edit the current DOCX natively; the historical builder below is stopped by default because its v1 text would overwrite later sections. Do not use the historical rebuild commands as the current update workflow.
+
 # Visual operating manual
 
 Use the [shared team guide](https://truepointagency.sharepoint.com/:w:/r/sites/TruePointDocuments/_layouts/15/Doc.aspx?sourcedoc=%7B92D85CD2-2068-465E-85FE-8B4EEFB0D82E%7D&action=default) for ordinary dashboard use and troubleshooting. Start with **Find an answer** or **Contents**. Each section links back.

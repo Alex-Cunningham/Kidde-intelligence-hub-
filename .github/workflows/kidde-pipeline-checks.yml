@@ -5,7 +5,15 @@ on:
     paths:
       - tools/release_runtime/**
       - tools/provider_runtime/**
+      - tools/team_handover/**
+      - tools/support_service/**
+      - tools/reporting_service/**
+      - tools/local_reporting/**
+      - .agents/skills/**
+      - docs/handover/**
       - .github/workflows/kidde-pipeline-checks.yml
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,6 +31,23 @@ jobs:
         run: python -m unittest discover -s tests -q
       - name: Database, immutable release and recovery regression tests
         run: python -m unittest discover -s tools/release_runtime/tests -q
+      - name: Portable installation and recovery asset checks
+        run: python -m unittest discover -s tools/team_handover/tests -q
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Support authorization, private queue, webhook and replay checks
+        working-directory: tools/support_service
+        run: |
+          node --check bridge/listener.mjs
+          node scripts/test.mjs
+      - name: Reporting calculations and export checks
+        working-directory: tools/reporting_service
+        run: node scripts/test-reporting.mjs
+      - name: Install pinned local reporting test dependencies
+        run: python -m pip install -r tools/local_reporting/requirements.txt
+      - name: Read-only reporting engine and stdio transport checks
+        run: python -m unittest discover -s tools/local_reporting -q
       - name: Record actual end-to-end readiness separately from passing code tests
         run: |
           python tools/release_runtime/readiness.py --output readiness.json

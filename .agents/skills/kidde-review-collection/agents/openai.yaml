@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kidde Review Collection"
+  short_description: "Collect evidence and validate guarded imports"
+  default_prompt: "Use $kidde-review-collection to check the current system and complete my request."

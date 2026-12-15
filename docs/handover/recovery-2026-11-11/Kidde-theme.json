@@ -1,0 +1,89 @@
+{
+  "name": "Kidde Review Intelligence",
+  "dataColors": [
+    "#C8102E",
+    "#1F4E79",
+    "#7552A3",
+    "#00897B",
+    "#C46B00",
+    "#5C6770",
+    "#795548"
+  ],
+  "background": "#F7F7F7",
+  "foreground": "#242424",
+  "tableAccent": "#C8102E",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 30,
+      "color": "#242424"
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 20,
+      "color": "#242424"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 16,
+      "color": "#242424"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#5C5C5C"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "title": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 20
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F7F7F7"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "values": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14
+          }
+        ]
+      }
+    }
+  }
+}
