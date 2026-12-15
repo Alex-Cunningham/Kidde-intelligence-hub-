@@ -31,11 +31,11 @@ jobs:
         run: python -m unittest discover -s tests -q
       - name: Database, immutable release and recovery regression tests
         run: python -m unittest discover -s tools/release_runtime/tests -q
-      - name: Portable installation and recovery asset checks
-        run: python -m unittest discover -s tools/team_handover/tests -q
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Portable installation and recovery asset checks
+        run: python -m unittest discover -s tools/team_handover/tests -q
       - name: Support authorization, private queue, webhook and replay checks
         working-directory: tools/support_service
         run: |

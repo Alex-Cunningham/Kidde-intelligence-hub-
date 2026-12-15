@@ -1,0 +1,15 @@
+{
+  "github_repository": "NEW-OWNER/NEW-PRIVATE-REPOSITORY",
+  "reporting_project_id": null,
+  "support_project_id": null,
+  "restore_admin_email": null,
+  "verified_identity_map": {
+    "reporting": {},
+    "support": {}
+  },
+  "dashboard_url": null,
+  "manual_url": null,
+  "reporting_site_url": null,
+  "support_site_url": null,
+  "reporting_plugin_url": null
+}

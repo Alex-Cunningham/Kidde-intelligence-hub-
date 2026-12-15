@@ -1,15 +1,28 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "date": "2026-12-15",
-  "paragraphs": 526,
+  "paragraphs": 568,
   "inline_figures": 28,
-  "internal_links": 87,
+  "internal_links": 89,
   "all_anchor_targets_exist": true,
-  "sha256": "ae8c7162799fd3a0f2e2b18d8ba316e084b68dc8f30bf82e197bff3b78e48959",
+  "sha256": "07fca04b5927f879168f454b537cd2f70816bc0f43f0c438e141f588fa265753",
   "sharepoint_uploaded": true,
   "sharepoint_readback_byte_identical": true,
-  "sharepoint_version": "7.0",
-  "rendered_pages": 53,
-  "native_property_order_verified": true,
-  "final_render_changed_pages": []
+  "new_host_live_cutover": false,
+  "rendered_pages": 57,
+  "sharepoint_version": "8.0",
+  "preserved_existing_inline_figures": 28,
+  "visually_checked_pages": [
+    1,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ]
 }
