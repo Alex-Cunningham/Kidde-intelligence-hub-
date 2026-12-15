@@ -33,3 +33,5 @@ The builder checks unique bookmarks, valid link targets and Word-compatible para
 Render the DOCX to PDF and inspect every page for clipping, orphaned headings and readable callouts. Test a question link, a contents link and a return link in Word for the web. Upload a new version of the existing SharePoint file, preserving its document ID and permissions. Download it again and compare full text, links and embedded image hashes. Keep release status and screenshots dated; documentation does not establish that source acquisition or data publication is complete.
 
 The scheduler, collector runtime and troubleshooting entry point are documented in [the operational walkthrough](../KIDDE_WEEKLY_AND_REPORTING.md). Do not merge the `weekly-provider-state` branch into code or reset its allowance.
+
+For recurring failed provider runs, use [Weekly failure diagnosis and recovery](../automation/WEEKLY_FAILURE_RECOVERY.md). It explains the non-spending control check, expired prepaid authorization, provider holds and the separate publication gates.
