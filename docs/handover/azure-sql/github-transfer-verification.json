@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "repository_private_verified": true,
+  "release_tag": "azure-sql-handoff-2026-12-18",
+  "release_url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/releases/tag/azure-sql-handoff-2026-12-18",
+  "uploaded_zip_bytes": 26930392,
+  "github_asset_digest": "sha256:dccd030e2c3e54e8408aaffcd1dffdc8f811a8c3a3066d8fdada709819ee715d",
+  "fresh_github_download_verified": true,
+  "all_internal_files_verified": 24,
+  "excluded_members": 0,
+  "downloaded_bacpac_sha256": "32b98de1f783c209a6792c566047086660f1a626b1d4e2c6a76b25209e28b62a",
+  "native_restored_bacpac_sha256": "32b98de1f783c209a6792c566047086660f1a626b1d4e2c6a76b25209e28b62a",
+  "downloaded_bacpac_matches_native_restore_test": true,
+  "new_account_ownership_verified": false,
+  "production_changes": false,
+  "paid_collection_paused": true,
+  "amazon_paused": true
+}

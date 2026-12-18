@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "audited_at": "2026-12-15",
+  "audited_at": "2026-12-18",
   "repository": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-",
   "transfer_complete": false,
   "paid_collection_paused": true,
@@ -53,13 +53,13 @@
     },
     {
       "name": "Shared Word SOP",
-      "status": "V2_5_FRESH_HOST_RESULTS_SAVED_AND_BYTE_VERIFIED",
+      "status": "V2_6_AZURE_SQL_RESTORE_SAVED_AND_BYTE_VERIFIED",
       "url": "https://truepointagency.sharepoint.com/sites/TruePointDocuments/Shared%20Documents/Client%20Files/Kidde/Reporting/Competitor%20Dashboard/Kidde%20Intelligence%20Hub%20Operating%20Manual%20v2.1.docx",
       "drive_id": "b!NtKKudepdUySW3uHZ4WLI4OaFm9Q3MpJut9pNj7c0xnDUZbt_ufNRq0jbZLsKjtc",
       "item_id": "01TXXRU5VD47N3XNPXOFHJRPGFTTQ4KUUX",
       "path": "docs/operating_manual/Kidde_Intelligence_Hub_Operating_Manual.docx",
-      "sha256": "3a16d24fdffcb8e50d408751b5e8fb715ecf40980ff8a36ab689d6f9bc112c73",
-      "sharepoint_version": "10.0"
+      "sha256": "6d7f00e2608502b15d366df25a39cac77cfae47f26d1a88aa45527604a6e67bf",
+      "sharepoint_version": "11.0"
     },
     {
       "name": "Accepted dashboard source",
@@ -125,6 +125,33 @@
       "name": "Local acquisition evidence and databases",
       "status": "SEALED_BACKUPS_UPLOADED_PRIVATE_RELEASE_SHA256_VERIFIED",
       "note": "20 archives; credential/runtime exclusions are recorded. Archive index includes source paths, file hashes and one credential-like HTML hold. This is historical evidence, not a new accepted import."
+    },
+    {
+      "name": "Azure SQL full logical export",
+      "status": "BACPAC_RESTORED_TABLE_DATA_AND_APPLICATION_SCHEMA_VERIFIED_IDENTITY_REBINDING_REQUIRED",
+      "server": "kidde-intelligence-sql.database.windows.net",
+      "database": "Kidde-Intelligence",
+      "resource_group": "Kidde-Intelligence-Hub",
+      "region": "centralus",
+      "release_url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/releases/tag/azure-sql-handoff-2026-12-18",
+      "archive_index": "docs/handover/azure-sql/azure-sql-archive-index.json",
+      "restore_guide": "docs/handover/AZURE_SQL_RESTORE.md",
+      "verification": "docs/handover/azure-sql/verification.json",
+      "tables": 59,
+      "views": 24,
+      "rows_across_all_base_tables": 62208,
+      "reviews_table_rows": 15003,
+      "review_date_range": [
+        "2018-02-24",
+        "2026-11-27"
+      ],
+      "latest_collected_at_utc": "2026-12-01T21:15:02.429000Z",
+      "year_filter_applied": false,
+      "production_unchanged": true,
+      "test_restore_deleted": true,
+      "original_external_user_is_non_login_placeholder_after_import": true,
+      "new_account_restore_verified": false,
+      "note": "Additional supplement; does not replace the 20 December 15 archives or the distinct dashboard/reporting snapshots. No credentials or Azure account ownership transferred."
     }
   ],
   "handoff_mode": "PRIVATE_REPOSITORY_COPY_THEN_NEW_ACCOUNT_HOSTING",
@@ -143,5 +170,12 @@
     "run_url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839",
     "receipt": "docs/handover/verification/fresh-host-2026-12-15.json",
     "live_new_account_deployment_verified": false
-  }
+  },
+  "supplemental_backup_releases": [
+    {
+      "release": "azure-sql-handoff-2026-12-18",
+      "index": "docs/handover/azure-sql/azure-sql-archive-index.json",
+      "mandatory_for": "independent Azure SQL restoration"
+    }
+  ]
 }

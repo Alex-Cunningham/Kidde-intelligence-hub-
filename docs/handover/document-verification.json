@@ -1,11 +1,11 @@
 {
-  "version": "2.5",
-  "date": "2026-12-15",
-  "paragraphs": 588,
+  "version": "2.6",
+  "date": "2026-12-18",
+  "paragraphs": 619,
   "inline_figures": 28,
-  "internal_links": 93,
+  "internal_links": 96,
   "all_anchor_targets_exist": true,
-  "sha256": "3a16d24fdffcb8e50d408751b5e8fb715ecf40980ff8a36ab689d6f9bc112c73",
+  "sha256": "6d7f00e2608502b15d366df25a39cac77cfae47f26d1a88aa45527604a6e67bf",
   "sharepoint_uploaded": true,
   "sharepoint_readback_byte_identical": true,
   "new_host_live_cutover": false,
@@ -14,13 +14,15 @@
   "setup_prompt_exact_word_and_github_match": true,
   "fresh_host_run": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839",
   "fresh_host_portable_setup_passed": true,
-  "rendered_pages": 61,
-  "unchanged_rendered_pages_verified": 57,
+  "rendered_pages": 64,
+  "unchanged_rendered_pages_verified": 59,
   "visually_checked_pages": [
     1,
-    48,
-    54,
-    61
+    2,
+    62,
+    63,
+    64
   ],
-  "sharepoint_version": "10.0"
+  "sharepoint_version": "11.0",
+  "azure_sql_restore_section_added": true
 }
