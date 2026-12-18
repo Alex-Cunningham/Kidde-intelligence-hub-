@@ -18,6 +18,10 @@ python3 tools/team_handover/archive.py verify --archive PATH/core-system.zip --s
 
 Extract each archive into its own new folder. Never unzip over a production database. The core files are under `payload/core`; saved report objects are under `payload/report-objects`. Evidence archive aliases retain their original relative paths. `provenance-supplement.zip` supplies 25 files held by an earlier over-broad credential scanner; its paths match their original archive aliases. One captured HTML file containing a credential-like value remains excluded. Credentials, caches and transient database files are deliberately excluded; re-authorize services under the new host instead. There was no original `migrations` directory to archive; supported site schemas remain in the source checkout.
 
+## Azure SQL is an additional required supplement
+
+For independent SQL hosting, also download and mirror the [December 18 Azure SQL backup](AZURE_SQL_RESTORE.md), its index and verification receipt. The original 20 archives did not contain this live database. The new supplement restores 59 tables and 24 views, with 15,003 rows in `dbo.reviews`; all data hashes and application objects passed a separate Azure restore. Follow the linked restore procedure into a new empty database under the new account. The original external user becomes a non-login placeholder and needs deliberate destination identity binding. Do not point the shipping Power BI report at this SQL copy: its accepted SharePoint source remains separate. Paid collection and Amazon stay paused.
+
 ## 2. Ask Codex to prepare the new installation
 
 Open [the exact copy-and-paste setup prompt](../../CODEX_SETUP_PROMPT.md), or download its [identical plain-text version](CODEX_SETUP_PROMPT.txt). Paste the entire prompt into a local Codex task while signed into the new host’s accounts. The same full text is in the Word SOP under “Copy the exact setup prompt into Codex.”

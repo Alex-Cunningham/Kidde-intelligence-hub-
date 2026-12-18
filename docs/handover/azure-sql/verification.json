@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "verified_utc": "2026-12-18T16:06:22.449168+00:00",
+  "status": "FULL_LOGICAL_EXPORT_DATA_AND_APPLICATION_SCHEMA_RESTORED_AND_VERIFIED",
+  "source_database": "Kidde-Intelligence",
+  "source_server": "kidde-intelligence-sql.database.windows.net",
+  "table_count": 59,
+  "view_count": 24,
+  "total_rows_all_base_tables": 62208,
+  "reviews_table_rows": 15003,
+  "source_snapshot_started_utc": "2026-12-18T15:38:32.120019+00:00",
+  "source_snapshot_finished_utc": "2026-12-18T15:38:51.706657+00:00",
+  "final_source_snapshot_utc": "2026-12-18T16:01:00.273207+00:00",
+  "review_date_min": "2018-02-24",
+  "review_date_max": "2026-11-27",
+  "latest_collected_at_utc": "2026-12-01T21:15:02.429000Z",
+  "year_filter_applied": false,
+  "sqlpackage_version": "170.6.60.2",
+  "export_exit_code": 0,
+  "export_elapsed_seconds": 20.53,
+  "restore_exit_code": 0,
+  "restore_elapsed_seconds": 219.95,
+  "restore_target": "Kidde-Handoff-Restore-20261218",
+  "all_59_table_counts_and_data_hashes_match": true,
+  "all_24_view_outputs_match": true,
+  "computed_column_outputs_match": true,
+  "all_constraints_checked": true,
+  "data_and_application_schema_verified": true,
+  "source_data_schema_permissions_and_recorded_config_unchanged": true,
+  "production_mutation_commands_issued": 0,
+  "automatic_source_serverless_resume_observed": true,
+  "config_comparison_exclusions": {
+    "earliestRestoreDate": "Native rolling backup retention advances with time; not a user configuration change."
+  },
+  "native_copy_status": "FAILED_SOURCE_FREE_LIMIT_ENABLED_NO_SOURCE_SETTING_CHANGED",
+  "consistency_proof": "Restored table values match the single consistent source SNAPSHOT recorded before read-only export; source data/schema also match at subsequent snapshots. Direct export alone was not assumed consistent.",
+  "schema_application_operations": [],
+  "schema_identity_operations_not_applied": [
+    {
+      "operation": "Drop",
+      "Value": "[acunningham@truepointagency.com]",
+      "Type": "SqlUser"
+    },
+    {
+      "operation": "Create",
+      "Value": "[acunningham@truepointagency.com]",
+      "Type": "SqlUser"
+    },
+    {
+      "operation": "Create",
+      "Value": "[db_datareader] for [acunningham@truepointagency.com]",
+      "Type": "SqlRoleMembership"
+    }
+  ],
+  "original_external_user_restored_as_non_login_placeholder": true,
+  "external_identity_binding_verified": false,
+  "new_account_restore_verified": false,
+  "production_cutover_performed": false,
+  "transfer_complete": false,
+  "temporary_resource_cleanup": {
+    "verified_absent": [
+      "Kidde-Handoff-Restore-20261218",
+      "Kidde-Handoff-Export-20261218"
+    ],
+    "remaining_databases": [
+      "Kidde-Intelligence",
+      "master"
+    ]
+  },
+  "credential_like_pattern_matches": 0,
+  "credential_scan_scope": "All non-null text/XML cells in all base tables; no matching serialized credential/bearer pattern. This is a bounded pattern check, not a claim about every possible secret format.",
+  "database_scoped_credentials_count": 0,
+  "external_data_sources_count": 0,
+  "paid_collection_paused": true,
+  "amazon_paused": true,
+  "retailer_provider_calls": 0,
+  "new_review_imports": 0,
+  "dashboard_changes": 0,
+  "bacpac": {
+    "file": "Kidde-Intelligence-2026-12-18.bacpac",
+    "bytes": 21174821,
+    "sha256": "32b98de1f783c209a6792c566047086660f1a626b1d4e2c6a76b25209e28b62a"
+  },
+  "schema_dacpac": {
+    "file": "production-schema.dacpac",
+    "sha256": "c6d65d8c0abf18709842c3c19e0ec4b8260878b3aa8f5e7ce325fb01fc0eeb32"
+  },
+  "recorded_original_region": "centralus",
+  "limitations": [
+    "New-host Azure ownership, network/access configuration and application cutover still require the new host account.",
+    "Original external user authentication must be rebound deliberately in the destination; historical metadata is preserved.",
+    "Azure SQL data is distinct from the 38,699-row dashboard source and 35,465-observation reporting mirror."
+  ]
+}
