@@ -2,15 +2,16 @@
 import argparse,concurrent.futures,hashlib,importlib.util,json,os,platform,re,sqlite3,subprocess,sys,time,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
+import setup_contract
 s=importlib.util.spec_from_file_location('sealed_archive',ROOT/'tools/team_handover/archive.py');archive=importlib.util.module_from_spec(s);s.loader.exec_module(archive)
 
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--repository',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--release',default='host-copy-2026-12-15');p.add_argument('--runtime-only',action='store_true');a=p.parse_args()
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--repository',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--release',default='host-copy-2026-12-15');p.add_argument('--runtime-only',action='store_true');p.add_argument('--sql-release',default='azure-sql-handoff-2026-12-18');p.add_argument('--setup-release',default='azure-sql-handoff-2026-12-18');a=p.parse_args()
  if platform.system()!='Linux':raise RuntimeError('This acceptance run must use a fresh Linux runner')
  if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',a.repository):raise ValueError('Invalid repository')
  if a.output.exists():raise FileExistsError(a.output)
  a.output.mkdir(parents=True);downloads=a.output/'downloads';downloads.mkdir();proof=a.output/'fresh-host-report.json'
- report={'schema_version':1,'os':platform.system(),'python':platform.python_version(),'repository':a.repository,'release':a.release,'runtime_only':a.runtime_only,'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'mac_files_used':False,'original_service_credentials_used':False,'paid_collection_paused':True,'amazon_paused':True,'live_new_account_deployment_verified':False,'steps':[],'started_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+ report={'schema_version':1,'os':platform.system(),'python':platform.python_version(),'repository':a.repository,'release':a.release,'sql_release':a.sql_release,'setup_release':a.setup_release,'fresh_native_sql_import_performed':False,'runtime_only':a.runtime_only,'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'mac_files_used':False,'original_service_credentials_used':False,'paid_collection_paused':True,'amazon_paused':True,'live_new_account_deployment_verified':False,'steps':[],'started_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
  def save():proof.write_text(json.dumps(report,indent=2)+'\n')
  def step(name,fn):
   print('START',name,flush=True);t=time.monotonic()
@@ -30,10 +31,18 @@ def main():
   command(['git','show','origin/weekly-provider-state:provider-credit-state.json'])
   return {'pauses_verified':True,'separate_control_branch_available':True,'exact_prompt_sha256':hashlib.sha256(body).hexdigest()}
  if step('prompt_and_pause_controls',policy) is None:return 1
+ def current_setup():
+  command(['gh','release','download',a.setup_release,'--repo',a.repository,'--pattern','setup-prompt-index.json','--dir',downloads])
+  if (downloads/'setup-prompt-index.json').read_bytes()!=(ROOT/'docs/handover/setup-prompt-index.json').read_bytes():raise ValueError('Current setup index does not match checkout')
+  setup=json.loads((downloads/'setup-prompt-index.json').read_text())
+  for item in setup['files']:
+   if Path(item['file']).name!=item['file']:raise ValueError('Unsafe setup asset filename')
+   command(['gh','release','download',a.setup_release,'--repo',a.repository,'--pattern',item['file'],'--dir',downloads])
+  return setup_contract.verify_prompt(ROOT,downloads,setup)
+ if step('download_current_prompt_and_sop',current_setup) is None:return 1
  def download():
   command(['gh','release','download',a.release,'--repo',a.repository,'--pattern','archive-index.json','--dir',downloads])
   index=json.loads((downloads/'archive-index.json').read_text());assert (downloads/'archive-index.json').read_bytes()==(ROOT/'docs/handover/archive-index.json').read_bytes()
-  command(['gh','release','download',a.release,'--repo',a.repository,'--pattern','CODEX_SETUP_PROMPT.txt','--dir',downloads]);assert (downloads/'CODEX_SETUP_PROMPT.txt').read_bytes()==(ROOT/'docs/handover/CODEX_SETUP_PROMPT.txt').read_bytes()
   assert len(index['archives'])==20
   def one(v):
    assert Path(v['file']).name==v['file']
@@ -51,6 +60,19 @@ def main():
    r=archive.verify(downloads/v['file'],v['sha256'],dest);results.append({'file':v['file'],**r});print('VERIFIED',v['file'],r['verified_files'],flush=True)
   return {'archives_verified':len(results),'files_verified':sum(r['verified_files'] for r in results),'extracted_runtime_archives':2,'details':results}
  if step('verify_every_archive_member',verify) is None:return 1
+ def sql_supplement():
+  command(['gh','release','download',a.sql_release,'--repo',a.repository,'--pattern','azure-sql-archive-index.json','--dir',downloads])
+  if (downloads/'azure-sql-archive-index.json').read_bytes()!=(ROOT/'docs/handover/azure-sql/azure-sql-archive-index.json').read_bytes():raise ValueError('SQL supplement index differs from checkout')
+  sql_index=json.loads((downloads/'azure-sql-archive-index.json').read_text())
+  if len(sql_index['archives'])!=1:raise ValueError('Expected one SQL supplement archive')
+  item=sql_index['archives'][0]
+  if item['file']!='azure-sql-handoff.zip':raise ValueError('Unexpected SQL asset filename')
+  command(['gh','release','download',a.sql_release,'--repo',a.repository,'--pattern',item['file'],'--dir',downloads])
+  f=downloads/item['file']
+  if f.stat().st_size!=item['bytes']:raise ValueError('SQL archive size differs')
+  dest=a.output/'extracted/azure-sql-handoff';r=archive.verify(f,item['sha256'],dest)
+  return {'archive_bytes':f.stat().st_size,'archive_sha256':archive.sha(f),'archive_verification':r,**setup_contract.verify_sql(ROOT,dest/'payload/azure-sql')}
+ if step('download_sql_supplement_and_replay_restore_evidence',sql_supplement) is None:return 1
  core=a.output/'extracted/core-system/payload/core';objects=a.output/'extracted/saved-report-files/payload/report-objects';prepared=a.output/'prepared'
  def validate_core():
   m=json.loads((core/'core-manifest.json').read_text())
@@ -87,5 +109,5 @@ def main():
   for name,sha in manifest['files'].items():assert archive.sha(out/name)==sha
   assert any(out.glob('*.pdf')) and any(out.glob('*.csv'));return {'pdf_and_csv_created':True,'output_hashes_verified':True,'snapshot_used':'sealed historical November mirror, not current dashboard source'}
  step('local_report_from_downloaded_snapshot',report_export)
- report['runtime_setup_passed']=all(s['passed'] for s in report['steps']);report['portable_setup_passed']=report['runtime_setup_passed'] and not a.runtime_only;report['all_release_archives_tested']=not a.runtime_only;report['live_acceptance_blockers']=['Independent GitHub/ChatGPT/Microsoft sign-ins not available in this runner','New-account Site publication, Power BI refresh, plugin grant and webhook/email delivery not exercised','Paid collection and Amazon deliberately paused'];save();print(json.dumps({'portable_setup_passed':report['portable_setup_passed'],'runtime_setup_passed':report['runtime_setup_passed'],'runtime_only':a.runtime_only,'live_new_account_deployment_verified':False,'report':str(proof)}),flush=True);return 0 if report['runtime_setup_passed'] else 1
+ report['runtime_setup_passed']=all(s['passed'] for s in report['steps']);report['portable_setup_passed']=report['runtime_setup_passed'] and not a.runtime_only;report['all_release_archives_tested']=not a.runtime_only;report['total_backup_archives_verified']=3 if a.runtime_only else 21;report['live_acceptance_blockers']=['Independent GitHub/ChatGPT/Microsoft sign-ins not available in this runner','New-account Azure SQL import and identity binding not exercised; downloaded backup and sealed prior native restore evidence verified','New-account Site publication, Power BI refresh, plugin grant and webhook/email delivery not exercised','Paid collection and Amazon deliberately paused'];save();print(json.dumps({'portable_setup_passed':report['portable_setup_passed'],'runtime_setup_passed':report['runtime_setup_passed'],'runtime_only':a.runtime_only,'live_new_account_deployment_verified':False,'report':str(proof)}),flush=True);return 0 if report['runtime_setup_passed'] else 1
 if __name__=='__main__':raise SystemExit(main())

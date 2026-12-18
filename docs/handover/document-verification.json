@@ -1,28 +1,31 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "date": "2026-12-18",
   "paragraphs": 619,
   "inline_figures": 28,
   "internal_links": 96,
   "all_anchor_targets_exist": true,
-  "sha256": "6d7f00e2608502b15d366df25a39cac77cfae47f26d1a88aa45527604a6e67bf",
+  "sha256": "872c56320482cb76d6b9b1cf0d49a56d19022a3a9f961044ebd00be7730d0bda",
   "sharepoint_uploaded": true,
   "sharepoint_readback_byte_identical": true,
   "new_host_live_cutover": false,
   "preserved_existing_inline_figures": 28,
-  "setup_prompt_sha256": "f11153f4e71e39d9c6c37f2904569e1c1fa9a1dda2d5c0b616316f53ca686806",
+  "setup_prompt_sha256": "788534edd484a329b172a36d85985a386adeddee0985c549383661d845575677",
   "setup_prompt_exact_word_and_github_match": true,
-  "fresh_host_run": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839",
   "fresh_host_portable_setup_passed": true,
-  "rendered_pages": 64,
-  "unchanged_rendered_pages_verified": 59,
+  "rendered_pages": 65,
   "visually_checked_pages": [
     1,
-    2,
-    62,
-    63,
-    64
+    58,
+    59,
+    60,
+    61,
+    62
   ],
-  "sharepoint_version": "11.0",
-  "azure_sql_restore_section_added": true
+  "sharepoint_version": "12.0",
+  "azure_sql_restore_section_added": true,
+  "fresh_host_current_prompt_test_status": "PENDING_HOSTED_RUN",
+  "setup_prompt_includes_azure_sql": true,
+  "historical_fresh_host_run": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839",
+  "unchanged_paragraph_text_verified": 615
 }
