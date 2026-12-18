@@ -10,17 +10,22 @@ Set up a complete, independently hosted copy of the Kidde Intelligence Hub under
 Source repository:
 https://github.com/Alex-Cunningham/Kidde-intelligence-hub-
 
-Backup release:
+Core backup release (20 ZIP assets):
 https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/releases/tag/host-copy-2026-12-15
+
+Azure SQL backup and current setup assets:
+https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/releases/tag/azure-sql-handoff-2026-12-18
 
 Keep paid collection and Amazon paused throughout. Do not purchase credits, renew allowances, reactivate billing, call paid providers or scrape Amazon.
 
 1. Download and inspect the package
 
 - Confirm I have authorized access to the private repository.
-- Read START_HERE.md, AGENTS.md, docs/handover/NEW_HOST.md, assets.json and the included operating manual.
+- Read START_HERE.md, AGENTS.md, docs/handover/NEW_HOST.md, docs/handover/assets.json, docs/handover/AZURE_SQL_RESTORE.md and the current operating manual.
 - Create a private repository under my GitHub account. Copy the source and all required branches, especially weekly-provider-state. Preserve its existing ledger, receipts and holds.
-- Download archive-index.json and all 20 ZIP assets from the backup release. A clone or source ZIP alone is insufficient.
+- Download archive-index.json and all 20 ZIP assets from the core backup release. Also download azure-sql-archive-index.json and azure-sql-handoff.zip from the Azure SQL release. A clone or source ZIP alone is insufficient.
+- Download setup-prompt-index.json, CODEX_SETUP_PROMPT.txt and the current SOP named in that index from the Azure SQL release. Compare their hashes with current main. Use this current prompt and SOP; copies embedded in historical archives or the December 15 release are older records.
+- Mirror both releases, their indexes and the current setup assets into private releases in my new repository. Keep the original tags or update the new repository’s references explicitly.
 - Verify every archive’s size, SHA-256 and internal manifest using the included tools. Mirror all backup assets into a private release in my new repository.
 - Extract into separate, new private folders. Never overwrite an existing production database or copy another person’s credentials.
 
@@ -31,7 +36,18 @@ Keep paid collection and Amazon paused throughout. Do not purchase credits, rene
 - Install the documented dependencies and run the doctor, offline tests and restoration rehearsal.
 - Investigate failures and fix relevant packaging problems before continuing. Do not weaken authorization, validation or spending controls to make tests pass.
 
-3. Deploy under my accounts
+3. Restore Azure SQL under my account
+
+- Follow docs/handover/AZURE_SQL_RESTORE.md. Verify and extract the additional SQL archive into its own new private folder; its payload is under payload/azure-sql. Keep the BACPAC, schema-only DACPAC, inventories, principal exceptions and receipts together.
+- Use my own permitted Microsoft account and Azure subscription. Confirm the intended destination and its cost before provisioning a new SQL server/database; no Azure identity or free allowance transfers. Do not change the original database, its settings, firewall or access.
+- Create a new empty destination with compatible collation/settings, install the documented SqlPackage/ODBC/Python dependencies, and authenticate through my own supported sign-in. Never copy the original account’s credentials or put secrets in Git or command text.
+- Import Kidde-Intelligence-2026-12-18.bacpac only into that new empty destination. A DACPAC alone does not contain the reviews. Save the successful import log; an Online status or accepted operation is not proof of restoration. Stop on conflicts rather than deleting existing tables.
+- Run the read-only inventory and comparison tools against the sealed production-inventory-final.json. Require all 59 table counts and data hashes to match, including 15,003 dbo.reviews rows and 62,208 rows across all base tables. Check all 24 views, the computed URL hash, indexes, constraints and identities. Review a read-only SqlPackage DeployReport; never apply a source plan to production.
+- The original external Microsoft user imports as a non-login placeholder. Preserve that history and review only the exact principal-exceptions.json difference; do not suppress other differences. Configure my own destination identity and least-privilege access through supported controls, record deliberate destination-only security changes and verify my account can query it.
+- Keep SQL separate from the 38,699-row accepted dashboard source and the 35,465-observation reporting mirror. Do not combine them, redirect the shipping dashboard to SQL or infer new collection from the export date. SQL review dates stop November 27, 2026; the latest recorded collection is December 1, 2026.
+- Update only my new host’s private connection settings after verification. Test read-only application queries before separately authorizing writers. Retain the original system for rollback. A successful historical restore receipt does not prove my new-account restoration succeeded.
+
+4. Deploy Sites under my accounts
 
 - Use my own permitted ChatGPT/Sites and Microsoft accounts. Discover available tools and workspaces before asking me for information.
 - Create new private reporting and support Sites with new project IDs and empty databases. Do not deploy into the original owner’s Sites.
@@ -40,7 +56,7 @@ Keep paid collection and Amazon paused throughout. Do not purchase credits, rene
 - Restore the sealed databases and report objects using the documented administrator restore pages. Verify exact counts, replay safety, access controls and downloads. Disable restore access after acceptance.
 - Preserve historical ownership unless an old-to-new identity mapping has been independently verified. Do not expose everyone’s historical requests or reports to all users.
 
-4. Restore the dashboard and reporting
+5. Restore the dashboard and reporting
 
 - Publish the current report-and-model PBIX under my Microsoft account into a permitted workspace.
 - Put the accepted dashboard source in restricted storage controlled by my account. Update its source mapping, reconnect credentials and configure scheduled refresh.
@@ -48,7 +64,7 @@ Keep paid collection and Amazon paused throughout. Do not purchase credits, rene
 - Connect the new reporting Site’s plugin through supported ChatGPT controls. Verify its installation link, reporting status, dated preview and PDF/CSV export.
 - Check all six dashboard pages, filters, drill navigation, release totals and rating sums. Complete and inspect an actual refresh.
 
-5. Reconnect support and workflow controls
+6. Reconnect support and workflow controls
 
 - Keep support event driven through its webhook; do not introduce periodic model polling.
 - Set up a permitted persistent runner under my account where required. Do not assume a closed Codex chat or someone else’s subscription supplies an always-on worker.
@@ -56,7 +72,7 @@ Keep paid collection and Amazon paused throughout. Do not purchase credits, rene
 - Verify a harmless support request end to end. Ask for the test recipient and explicit approval before sending a test email; retain its actual delivery receipt.
 - Keep paid_collection_paused and amazon_paused true. Do not reset the budget ledger. Run non-spending workflow checks, and distinguish expected collection blocks from successful live acquisition.
 
-6. Complete the handoff
+7. Complete the handoff
 
 - Update the operating manual and asset register with my new links, setup steps, verified results and remaining limitations. Preserve its formatting, screenshots and clickable navigation.
 - Commit relevant changes to my private repository and verify its automated checks.
@@ -64,5 +80,5 @@ Keep paid collection and Amazon paused throughout. Do not purchase credits, rene
 - Continue through all available setup and verification work. Ask only for genuinely required sign-ins, permissions, destination choices or missing information.
 - Never claim a deployment, refresh, email or unattended pipeline works without direct evidence. If something cannot be completed, identify the exact blocker and required action.
 
-Finish with my new repository, dashboard, reporting site, support site, plugin installation and SOP links, plus a concise checklist of what passed and what remains blocked.
+Finish with my new repository, Azure SQL destination and restore-verification receipt, dashboard, reporting site, support site, plugin installation and SOP links, plus a concise checklist of what passed and what remains blocked.
 ```

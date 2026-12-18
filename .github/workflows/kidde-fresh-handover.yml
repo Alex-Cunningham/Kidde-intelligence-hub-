@@ -5,6 +5,12 @@ on:
     branches: [main]
     paths:
       - tools/team_handover/fresh_download_test.py
+      - tools/team_handover/setup_contract.py
+      - tools/team_handover/sql/**
+      - CODEX_SETUP_PROMPT.md
+      - docs/handover/CODEX_SETUP_PROMPT.txt
+      - docs/handover/setup-prompt-index.json
+      - docs/operating_manual/Kidde_Intelligence_Hub_Operating_Manual.docx
       - tools/team_handover/prepare_new_host.py
       - tools/team_handover/restore_runtime.mjs
       - tools/support_service/scripts/validate-artifact.mjs

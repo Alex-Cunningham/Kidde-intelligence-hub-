@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "version": "2.7",
+  "release_tag": "azure-sql-handoff-2026-12-18",
+  "prompt_file": "CODEX_SETUP_PROMPT.txt",
+  "sop_file": "Kidde_Intelligence_Hub_Operating_Manual-v2.7.docx",
+  "paid_collection_paused": true,
+  "amazon_paused": true,
+  "files": [
+    {
+      "file": "CODEX_SETUP_PROMPT.txt",
+      "bytes": 8543,
+      "sha256": "788534edd484a329b172a36d85985a386adeddee0985c549383661d845575677"
+    },
+    {
+      "file": "Kidde_Intelligence_Hub_Operating_Manual-v2.7.docx",
+      "bytes": 5465024,
+      "sha256": "872c56320482cb76d6b9b1cf0d49a56d19022a3a9f961044ebd00be7730d0bda"
+    }
+  ]
+}
