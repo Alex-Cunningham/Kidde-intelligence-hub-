@@ -24,8 +24,11 @@
   ],
   "sharepoint_version": "12.0",
   "azure_sql_restore_section_added": true,
-  "fresh_host_current_prompt_test_status": "PENDING_HOSTED_RUN",
+  "fresh_host_current_prompt_test_status": "PASSED_CLEAN_LINUX_DOWNLOAD_RESTORE_BUILDS_AND_SQL_PACKAGE_PROOF",
   "setup_prompt_includes_azure_sql": true,
   "historical_fresh_host_run": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839",
-  "unchanged_paragraph_text_verified": 615
+  "unchanged_paragraph_text_verified": 615,
+  "fresh_host_run": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/50339541131",
+  "fresh_host_receipt": "docs/handover/verification/fresh-host-2026-12-18.json",
+  "hosted_fresh_native_sql_import_performed": false
 }
