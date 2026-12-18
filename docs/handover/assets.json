@@ -166,9 +166,13 @@
   "exact_setup_prompt_text": "docs/handover/CODEX_SETUP_PROMPT.txt",
   "setup_prompt_sha256": "788534edd484a329b172a36d85985a386adeddee0985c549383661d845575677",
   "fresh_host_acceptance": {
-    "status": "FRESH_LINUX_DOWNLOAD_RESTORE_AND_BUILDS_PASSED",
-    "run_url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/49649150839",
-    "receipt": "docs/handover/verification/fresh-host-2026-12-15.json",
+    "status": "CURRENT_PROMPT_SOP_ALL_21_ARCHIVES_LOCAL_RESTORE_BUILDS_AND_SQL_PACKAGE_VERIFICATION_PASSED",
+    "run_url": "https://github.com/Alex-Cunningham/Kidde-intelligence-hub-/actions/runs/50339541131",
+    "receipt": "docs/handover/verification/fresh-host-2026-12-18.json",
+    "archives_verified": 21,
+    "sealed_files_verified": 51984,
+    "zip_bytes": 6008415141,
+    "fresh_native_sql_import_performed": false,
     "live_new_account_deployment_verified": false
   },
   "supplemental_backup_releases": [
