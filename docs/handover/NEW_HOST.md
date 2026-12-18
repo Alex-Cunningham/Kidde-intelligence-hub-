@@ -1,5 +1,7 @@
 # Copy the system to a new host
 
+For a ready-to-send message, use [the exact handoff instructions](../../HANDOFF.md).
+
 This is the selected handoff: keep the package in the existing private repository, then let the next host create their own private copy. No original service is retired until the replacement passes the checks below. Paid collection and Amazon remain paused.
 
 ## 1. Get the code AND the backup assets

@@ -1,5 +1,7 @@
 # Kidde Product & Competitive Intelligence Hub
 
+[Send these exact handoff instructions](HANDOFF.md) — repository, required sign-ins and the complete setup route.
+
 **New host: [copy the exact Codex setup prompt](CODEX_SETUP_PROMPT.md).** The full prompt also appears in the shared Word SOP.
 
 **Team installation and handover: [START_HERE.md](START_HERE.md).** Use that entry point for the shipping dashboard, repository skills and current automation boundaries. The catalog examples below describe earlier engineering components.
