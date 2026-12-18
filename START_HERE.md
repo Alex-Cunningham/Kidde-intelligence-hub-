@@ -1,5 +1,7 @@
 # Start here: Kidde team package
 
+[Send these exact handoff instructions](HANDOFF.md) — repository, required sign-ins and the complete setup route.
+
 Use this private repository as the shared source of code, callable Codex skills, site backups and the Word operating guide. The current sites and Power BI report still have account-bound ownership. This package prepares their transfer; it does not claim that transfer or unattended delivery is complete.
 
 ## Copy the exact setup prompt

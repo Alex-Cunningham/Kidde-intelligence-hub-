@@ -4,16 +4,18 @@ from pathlib import Path
 W='{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 
 def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
-def word_prompt(path):
+def word_prompt(path,bookmark="exact_codex_setup_prompt_text"):
  with zipfile.ZipFile(path) as z:root=ET.fromstring(z.read('word/document.xml'))
- ps=[p for p in root.iter(W+'p') if any(b.get(W+'name')=='exact_codex_setup_prompt_text' for b in p.iter(W+'bookmarkStart'))]
+ ps=[p for p in root.iter(W+'p') if any(b.get(W+'name')==bookmark for b in p.iter(W+'bookmarkStart'))]
  if len(ps)!=1:raise ValueError('Exact prompt bookmark missing or duplicated')
  return ''.join(e.text or '' if e.tag==W+'t' else '\n' if e.tag==W+'br' else '\t' if e.tag==W+'tab' else '' for e in ps[0].iter())+'\n'
 
 def verify_prompt(root,downloads,index):
  root=Path(root);downloads=Path(downloads)
  files=index['files'];names=[x['file'] for x in files]
- if len(names)!=len(set(names)) or set(names)!={index['prompt_file'],index['sop_file']}:raise ValueError('Setup file list mismatch')
+ expected={index['prompt_file'],index['sop_file']}
+ if index.get('handoff_file'):expected.add(index['handoff_file'])
+ if len(names)!=len(set(names)) or set(names)!=expected:raise ValueError('Setup file list mismatch')
  for item in files:
   if Path(item['file']).name!=item['file'] or item['file'] in ('','..','.'):raise ValueError('Unsafe setup filename')
   p=downloads/item['file']
@@ -26,7 +28,12 @@ def verify_prompt(root,downloads,index):
  text=body.decode()
  for required in ('azure-sql-handoff.zip','production-inventory-final.json','new empty destination','paid_collection_paused and amazon_paused true'):
   if required not in text:raise ValueError('Required setup instruction missing: '+required)
- return {'prompt_sha256':hashlib.sha256(body).hexdigest(),'github_plain_text_markdown_and_word_identical':True,'published_sop_matches_checkout':True}
+ handoff_verified=False
+ if index.get('handoff_file'):
+  plain=(root/'docs/handover/HANDOFF_MESSAGE.txt').read_bytes();formatted=(root/'HANDOFF.md').read_text().replace('**','').replace('`','');normalized='\n'.join(line.rstrip() for line in formatted.splitlines())+'\n'
+  if normalized.encode()!=plain or (downloads/index['handoff_file']).read_bytes()!=plain or word_prompt(sop,'exact_handoff_message_text').encode()!=plain:raise ValueError('Exact handoff message differs')
+  handoff_verified=True
+ return {'handoff_message_word_markdown_and_download_identical':handoff_verified,'prompt_sha256':hashlib.sha256(body).hexdigest(),'github_plain_text_markdown_and_word_identical':True,'published_sop_matches_checkout':True}
 
 def verify_sql(root,payload):
  root=Path(root);payload=Path(payload);receipt=json.loads((payload/'verification.json').read_text());bacpac=payload/receipt['bacpac']['file']

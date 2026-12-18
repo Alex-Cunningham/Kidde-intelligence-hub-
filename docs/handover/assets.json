@@ -53,13 +53,13 @@
     },
     {
       "name": "Shared Word SOP",
-      "status": "V2_7_AZURE_SQL_EXACT_SETUP_PROMPT",
+      "status": "V2_8_EXACT_TEAM_HANDOFF_MESSAGE",
       "url": "https://truepointagency.sharepoint.com/sites/TruePointDocuments/Shared%20Documents/Client%20Files/Kidde/Reporting/Competitor%20Dashboard/Kidde%20Intelligence%20Hub%20Operating%20Manual%20v2.1.docx",
       "drive_id": "b!NtKKudepdUySW3uHZ4WLI4OaFm9Q3MpJut9pNj7c0xnDUZbt_ufNRq0jbZLsKjtc",
       "item_id": "01TXXRU5VD47N3XNPXOFHJRPGFTTQ4KUUX",
       "path": "docs/operating_manual/Kidde_Intelligence_Hub_Operating_Manual.docx",
-      "sha256": "872c56320482cb76d6b9b1cf0d49a56d19022a3a9f961044ebd00be7730d0bda",
-      "sharepoint_version": "12.0"
+      "sha256": "0ec61623b09f53e38240d25d1930574a5919b2f8173324fc4cb169cdbcdffb3a",
+      "sharepoint_version": "13.0"
     },
     {
       "name": "Accepted dashboard source",
@@ -182,5 +182,8 @@
       "mandatory_for": "independent Azure SQL restoration"
     }
   ],
-  "current_setup_assets_index": "docs/handover/setup-prompt-index.json"
+  "current_setup_assets_index": "docs/handover/setup-prompt-index.json",
+  "exact_handoff_message": "HANDOFF.md",
+  "exact_handoff_message_text": "docs/handover/HANDOFF_MESSAGE.txt",
+  "handoff_message_sha256": "9c5b922de5cbf85e9e85f9177de16c2031e68503a8640ac7857ac92672cf96b5"
 }
